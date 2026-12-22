@@ -66,6 +66,8 @@ EntryTicket.loadUnit({ needs: { questions: 5 } }).then(unit => {
 });
 ```
 
+- **Spiral review:** `unit.pick("questions", n)` and `unit.pick("terms", n)` take about a quarter of their items from units numbered before this one. Those items have `review` set to that unit's name. Show it beside the question, and pass `review: q.review` in the `questions` list for `showResults`. A game that picks for itself finds past items in `unit.review.questions` and `unit.review.terms`, and `unit.reviewShare(n, list)` says how many to use. Adding `&review=off` to a link turns review off.
+- **Daily tickets:** `&set=12` in the address narrows every list, review included, to that numbered set, so a class gets the same small pool that day and new items next time. `loadUnit` does this, so a game needs nothing extra. `SET` in `shared/unit.js` holds the sizes: keep each at least as big as the most a game uses.
 - `needs` says what the game can't run without. Give the same `needs` in the game's block in `games.js`, so the site offers the game only where there is enough.
 - The page address holds the choice: `games/x.html?unit=us-history-6`, or `?unit=us-history-6&topics=6.2,6.3` for part of a unit.
 - With no unit in the address, `loadUnit` shows a "Which class are you in?" screen and uses that class's current unit. With too few questions it explains that and links back. The game does nothing in either case.

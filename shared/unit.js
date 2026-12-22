@@ -14,9 +14,9 @@ function choice(){
   const q=new URLSearchParams(location.search),at=find(q.get("unit"));
   if(!at)return null;
   const topics=(q.get("topics")||"").split(",").filter(t=>at.unit.topics[t]);
-  return{...at,key:at.course.id+"-"+at.unit.id,topics};
+  return{...at,key:at.course.id+"-"+at.unit.id,topics,review:q.get("review")!=="off"};
 }
-const query=(key,topics)=>"?unit="+key+(topics&&topics.length?"&topics="+topics.join(","):"");
+const query=(key,topics,review=true)=>"?unit="+key+(topics&&topics.length?"&topics="+topics.join(","):"")+(review?"":"&review=off");
 function data(key){
   return cache[key]||=new Promise(done=>{const s=document.createElement("script");
     s.src=root+"content/"+key+".js";s.onload=()=>done(files[key]||{});s.onerror=()=>{delete cache[key];done({})};document.head.append(s)});
@@ -33,13 +33,12 @@ async function currentUnits(){
   for(const c of COURSES){const m=new RegExp(c.name+"[^\\d\\n]*(\\d+)","i").exec(text);out[c.id]=m?c.units.find(u=>u.id===+m[1]):undefined}
   return out;
 }
-const enough=(c,needs)=>Object.entries(needs||{}).every(([k,n])=>(c[k]||[]).length>=n);
 
 // The daily ticket's numbered sets. The list is put in one fixed mixed order, spread across topics, and each set takes
 // the next stretch of it, starting over at the end. A set holds a little more than a game uses, so neighbors' games differ.
-const SET={questions:14,terms:10,sorts:2,events:7,puzzles:1};
-function slice(list,kind,set,seed){
-  const size=SET[kind];if(list.length<=size)return list;
+const SET={questions:14,terms:11,sorts:2,events:7,puzzles:1};
+function slice(list,kind,set,seed,size=SET[kind]){
+  if(list.length<=size)return list;
   let h=2166136261;for(const ch of seed+kind)h=Math.imul(h^ch.charCodeAt(),16777619);
   const rnd=()=>{h=h+0x6D2B79F5|0;let t=Math.imul(h^h>>>15,1|h);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
   const by={};for(const x of list)(by[x.topic||x.topics[0]]||=[]).push([rnd(),x]);
@@ -49,9 +48,27 @@ function slice(list,kind,set,seed){
 // The set number in the address, or null when this is not a daily ticket
 function setNumber(){const s=new URLSearchParams(location.search).get("set");return /^\d{1,6}$/.test(s||"")?+s:null}
 
-// Up to n items in random order, taking turns between topics so no topic is left out
+// Spiral review: questions and terms from units the class has finished, meaning those numbered before this one.
+// Loads the unit just before and two others, at random or by the daily ticket's set number. Each item says which unit it
+// came from in "review". A daily ticket keeps two questions and two terms from each of those units.
+async function past(at,now,set){
+  const done=at.review?at.course.units.filter(u=>u.id<at.unit.id):[],older=done.slice(0,-1);
+  const from=[...done.slice(-1),...(set===null?shuffle(older):older.map((_,i)=>older[(2*set+i)%older.length])).slice(0,2)];
+  const all=await Promise.all(from.map(u=>data(at.course.id+"-"+u.id))),out={questions:[],terms:[]},same=s=>s.trim().toLowerCase();
+  for(const[k,f]of[["questions","prompt"],["terms","term"]]){
+    const have=new Set(now[k].map(x=>same(x[f])));
+    all.forEach((d,i)=>(d[k]||[]).forEach(x=>{if(!have.has(same(x[f]))){have.add(same(x[f]));out[k].push({...x,review:from[i].name})}}));
+    if(set!==null)out[k]=from.flatMap(u=>slice(out[k].filter(x=>x.review===u.name),k,set,at.course.id+"-"+u.id+"-review",2));
+  }
+  return out;
+}
+// How many of n should be review: about a quarter
+const share=(n,list)=>Math.min(n>1?Math.max(1,Math.floor(n/4)):0,list.length);
+const enough=(c,needs)=>Object.entries(needs||{}).every(([k,n])=>(c[k]||[]).length>=n);
+
+// Up to n items in random order, taking turns between topics (or past units) so none is left out
 function pick(list,n){
-  const by={};for(const x of shuffle(list))(by[x.topic||x.topics[0]]||=[]).push(x);
+  const by={};for(const x of shuffle(list))(by[x.review||x.topic||x.topics[0]]||=[]).push(x);
   const piles=shuffle(Object.values(by)),out=[];
   while(out.length<n&&piles.some(p=>p.length))for(const p of piles)if(p.length&&out.length<n)out.push(p.pop());
   return shuffle(out);
@@ -73,14 +90,15 @@ function loadUnit({needs={}}={}){return new Promise(async done=>{
     screen("Which class are you in?","",COURSES.filter(c=>now[c.id]).map(c=>({name:c.name,small:now[c.id].name,href:location.pathname+query(c.id+"-"+now[c.id].id)})));
     return;
   }
-  const home=root+"index.html"+query(at.key,at.topics);
+  const home=root+"index.html"+query(at.key,at.topics,at.review);
   document.querySelectorAll("a[data-home]").forEach(a=>{a.href=home});
   const c=await content(at.key,at.topics);
   if(!enough(c,needs)){screen("This game isn’t ready for your unit yet",at.course.name+", "+at.unit.name+", doesn’t have enough questions for it.",[{name:"Pick another game",href:home}]);return}
-  const set=setNumber();
+  const set=setNumber(),review=await past(at,c,set),names=Object.assign({},...at.course.units.map(u=>u.topics));
   if(set!==null){for(const k of LISTS)c[k]=slice(c[k],k,set,at.key);document.querySelectorAll("a[data-home]").forEach(a=>{a.hidden=true})}
-  done({...c,course:at.course.id,courseName:at.course.name,unit:at.unit.id,label:at.unit.name,topics:at.topics.length?at.topics:Object.keys(at.unit.topics),
-    topicName:t=>at.unit.topics[t]||"",homeLink:home,pick:(kind,n)=>pick(c[kind],n)});
+  done({...c,review,course:at.course.id,courseName:at.course.name,unit:at.unit.id,label:at.unit.name,topics:at.topics.length?at.topics:Object.keys(at.unit.topics),
+    topicName:t=>names[t]||"",homeLink:home,
+    pick(kind,n){const old=review[kind]||[],r=share(Math.min(n,c[kind].length+1),old);return shuffle([...pick(c[kind],n-r),...pick(old,r)])},reviewShare:share});
 })}
 window.EntryTicket=Object.assign(window.EntryTicket||{},{loadUnit,site:{LISTS,find,choice,query,content,enough,currentUnits,slice,setNumber,screen}});
 }

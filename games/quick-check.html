@@ -24,12 +24,12 @@ const box=document.getElementById("game");let n,answers;
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function ask(focus){
   const q=QUESTIONS[n];
-  box.innerHTML=`<div class="dots" aria-hidden="true">${QUESTIONS.map((_,i)=>`<i class="${i<=n?"on":""}"></i>`).join("")}</div><p>Question ${n+1} of ${QUESTIONS.length}</p><h2 tabindex="-1"></h2><div class="opts"></div><p id="say" role="status"></p><p id="why" style="margin-bottom:16px"></p><button class="main" id="next" hidden>${n+1<QUESTIONS.length?"Next question":"See my results"}</button>`;
+  box.innerHTML=`<div class="dots" aria-hidden="true">${QUESTIONS.map((_,i)=>`<i class="${i<=n?"on":""}"></i>`).join("")}</div><p>Question ${n+1} of ${QUESTIONS.length}<span id="from"></span></p><h2 tabindex="-1"></h2><div class="opts"></div><p id="say" role="status"></p><p id="why" style="margin-bottom:16px"></p><button class="main" id="next" hidden>${n+1<QUESTIONS.length?"Next question":"See my results"}</button>`;
   const h=box.querySelector("h2"),opts=box.querySelector(".opts"),next=box.querySelector("#next");
-  h.textContent=q.prompt;if(focus)h.focus();
+  h.textContent=q.prompt;if(q.review)box.querySelector("#from").textContent=". Review from "+q.review;if(focus)h.focus();
   mix(q.options).forEach(o=>{const b=document.createElement("button");b.textContent=o;b.onclick=()=>{
     const right=q.options[0],ok=o===right;
-    answers.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why});
+    answers.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review});
     for(const x of opts.children){x.disabled=true;if(x.textContent===right)x.classList.add("right")}
     if(!ok)b.classList.add("wrong");
     box.querySelector("#say").textContent=ok?"Correct!":"Not quite.";box.querySelector("#why").textContent=q.why;
