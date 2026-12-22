@@ -69,6 +69,7 @@ function loadUnit({needs={}}={}){return new Promise(async done=>{
   const c=await content(at.key,at.topics);
   if(!enough(c,needs)){screen("This game isn’t ready for your unit yet",at.course.name+", "+at.unit.name+", doesn’t have enough questions for it.",[{name:"Pick another game",href:home}]);return}
   const review=await past(at,c),names=Object.assign({},...at.course.units.map(u=>u.topics));
+  const voice=document.createElement("script");voice.src=root+"shared/read-aloud.js";document.body.append(voice);   // adds the read aloud button
   done({...c,review,course:at.course.id,courseName:at.course.name,unit:at.unit.id,label:at.unit.name,topics:at.topics.length?at.topics:Object.keys(at.unit.topics),
     topicName:t=>names[t]||"",homeLink:home,
     pick(kind,n){const old=review[kind]||[],r=share(Math.min(n,c[kind].length+1),old);return shuffle([...pick(c[kind],n-r),...pick(old,r)])},reviewShare:share});

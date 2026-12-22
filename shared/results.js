@@ -270,7 +270,7 @@
     });
     if (r.written) {
       body.appendChild(el('h3', null, r.written.prompt || 'Written response'));
-      body.appendChild(el('p', { style: 'white-space:pre-wrap;overflow-wrap:anywhere;margin:0' }, r.written.answer));
+      body.appendChild(el('p', { 'data-read': '', style: 'white-space:pre-wrap;overflow-wrap:anywhere;margin:0' }, r.written.answer));
     }
     if (typeof o.onPlayAgain === 'function') {
       body.appendChild(el('button', { class: 'again', type: 'button' }, 'Play again')).addEventListener('click', o.onPlayAgain);

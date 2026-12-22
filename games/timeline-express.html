@@ -24,7 +24,7 @@ button{font:700 18px/1.2 Barlow,"Segoe UI",Roboto,Arial,sans-serif;cursor:pointe
 .go:hover{background:#ff9378}
 .plain{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--soft)}
 .plain:hover{background:#ffffff18}
-#home{display:block;background:var(--deep);color:var(--ink);padding:10px max(4vw,16px);font-weight:600}
+#top{display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--deep);padding:4px max(4vw,16px)}#home{color:var(--ink);padding:10px 0;font-weight:600}
 .wrap{max-width:1080px;margin:auto;padding:0 max(4vw,16px)}
 
 /* start */
@@ -92,7 +92,7 @@ h1[tabindex]:focus,h2[tabindex]:focus{outline:0}
 </style>
 </head>
 <body>
-<a id="home" href="../index.html" data-home hidden>All games</a>
+<div id="top" data-read-aloud><a id="home" href="../index.html" data-home hidden>All games</a></div>
 <main>
 
 <section id="start">
@@ -224,6 +224,7 @@ function draw(){
     h+=`<li class="stop ${m===undefined?'':m?'ok':'no'} ${S.placed&&i===c?'new':''}"><b>${E(i).year}</b>${esc(E(i).event)} ${m===undefined?'':m?'<em>Correct</em>':'<em>Missed</em>'}</li>`;
   });
   if(!S.placed)h+=gap(S.line.length);
+  if(S.placed)$('track').dataset.read='';else delete $('track').dataset.read;   // read aloud: after an answer, only the ticket
   $('track').innerHTML=h;
 }
 const gap=k=>`<li class="gap"><button data-k="${k}">${gapName(k)}</button></li>`;
