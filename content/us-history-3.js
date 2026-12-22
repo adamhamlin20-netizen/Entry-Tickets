@@ -274,5 +274,13 @@ addUnit("us-history", 3, {
     { topic: "3.8", year: 1791, event: "The Bill of Rights is ratified", why: "It answered a main complaint of the Anti-Federalists." },
     { topic: "3.10", year: 1794, event: "Washington puts down the Whiskey Rebellion", why: "He showed that the new government could enforce its laws." },
     { topic: "3.10", year: 1798, event: "Congress passes the Alien and Sedition Acts", why: "Critics said the laws attacked free speech." }
+  ],
+  puzzles: [
+    { topics: ["3.3", "3.5", "3.8", "3.9"], groups: [
+      { name: "Battles of the Revolution", words: ["Lexington", "Saratoga", "Yorktown", "Trenton"], why: "The war began at Lexington and Concord, and its last major battle was at Yorktown." },
+      { name: "Founders", words: ["Hamilton", "Madison", "Franklin", "Jefferson"], why: "They helped shape the new nation's government." },
+      { name: "Goes before the word Act", words: ["Stamp", "Sugar", "Tea", "Quartering"], why: "These British laws angered colonists." },
+      { name: "Ideas in the Constitution", words: ["Veto", "Federalism", "Checks and balances", "Separation of powers"], why: "They limit and divide the government's power." }
+    ] }
   ]
 });

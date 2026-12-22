@@ -263,5 +263,13 @@ addUnit("us-history", 5, {
     { topic: "5.10", year: 1868, event: "The 14th Amendment promises equal protection of the laws", why: "It also made people born in the US citizens." },
     { topic: "5.10", year: 1870, event: "The 15th Amendment bars denying the vote because of race", why: "States later found ways to block Black voters anyway." },
     { topic: "5.11", year: 1877, event: "Federal troops stop protecting Reconstruction governments", why: "The deal that made Hayes president brought Reconstruction to an end." }
+  ],
+  puzzles: [
+    { topics: ["5.5", "5.8"], groups: [
+      { name: "Battles of the Civil War", words: ["Gettysburg", "Vicksburg", "Antietam", "Shiloh"], why: "Antietam came in 1862, and Gettysburg and Vicksburg in 1863." },
+      { name: "Union generals", words: ["Grant", "Sherman", "Meade", "McClellan"], why: "Grant took command of all Union armies in 1864." },
+      { name: "Confederate leaders", words: ["Lee", "Longstreet", "Jefferson Davis", "Stonewall Jackson"], why: "Davis was the Confederate president, and the others were generals." },
+      { name: "Fighters against slavery", words: ["Douglass", "Tubman", "Stowe", "Garrison"], why: "They used speeches, escapes and writing to oppose slavery." }
+    ] }
   ]
 });

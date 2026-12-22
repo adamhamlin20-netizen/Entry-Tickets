@@ -504,5 +504,25 @@ addUnit("us-history", 6, {
       why: "The Supreme Court allowed segregation by law, which strengthened Jim Crow across the South." },
     { topic: "6.13", year: 1896, event: "William Jennings Bryan gives his “Cross of Gold” speech",
       why: "Bryan won Democratic and Populist support by calling for silver money to help farmers in debt. He lost the election to William McKinley." }
+  ],
+  puzzles: [
+    { topics: ["6.3", "6.6", "6.7", "6.9", "6.11"], groups: [
+      { name: "Tools workers used in labor disputes", words: ["Strike", "Union", "Boycott", "Picket line"], why: "Workers acted together to pressure owners for better pay and hours." },
+      { name: "Leaders of big business", words: ["Carnegie", "Rockefeller", "Vanderbilt", "Morgan"], why: "They built fortunes in steel, oil, railroads and banking." },
+      { name: "Native leaders who resisted removal", words: ["Sitting Bull", "Crazy Horse", "Chief Joseph", "Geronimo"], why: "Each resisted being forced onto a reservation." },
+      { name: "Reformers", words: ["Addams", "Riis", "Willard", "Anthony"], why: "They worked on settlement houses, housing, temperance and women's suffrage." }
+    ] },
+    { topics: ["6.2", "6.5", "6.10", "6.13"], groups: [
+      { name: "Inventions of the late 1800s", words: ["Telephone", "Phonograph", "Light bulb", "Typewriter"], why: "New technology changed homes and offices." },
+      { name: "People making a living in the West", words: ["Miner", "Rancher", "Homesteader", "Cowboy"], why: "Land, minerals and cattle drew many people west." },
+      { name: "Ways city people had fun", words: ["Vaudeville shows", "Baseball games", "Amusement parks", "Dance halls"], why: "More leisure time created a growing entertainment business." },
+      { name: "Goals of the Populists", words: ["Free silver", "Income tax", "Railroad control", "Secret ballot"], why: "Populists wanted more help for farmers and more power for voters." }
+    ] },
+    { topics: ["6.3", "6.4", "6.8", "6.9", "6.10", "6.12", "6.13"], groups: [
+      { name: "Homelands of many new immigrants", words: ["Italy", "Poland", "Russia", "Greece"], why: "A growing share of immigrants came from southern and eastern Europe." },
+      { name: "Features of crowded cities", words: ["Tenements", "Streetcars", "Settlement houses", "Political machines"], why: "Fast growth created problems and new ways of dealing with them." },
+      { name: "Life in the New South", words: ["Sharecropping", "Cotton mills", "Jim Crow", "Crop liens"], why: "Some industry grew, but farming, debt and segregation shaped daily life." },
+      { name: "Federal laws, by short name", words: ["Dawes", "Sherman", "Pendleton", "Interstate Commerce"], why: "They dealt with Native land, trusts, government jobs and railroads." }
+    ] }
   ]
 });

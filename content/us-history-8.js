@@ -315,5 +315,13 @@ addUnit("us-history", 8, {
     { topic: "8.13", year: 1970, event: "Millions of people take part in the first Earth Day", why: "The Environmental Protection Agency was created the same year." },
     { topic: "8.14", year: 1974, event: "Richard Nixon resigns over Watergate", why: "The scandal lowered public trust in government." },
     { topic: "8.8", year: 1975, event: "South Vietnam falls to communist forces", why: "The Vietnam War ended with the capture of Saigon." }
+  ],
+  puzzles: [
+    { topics: ["8.2", "8.7", "8.8", "8.9", "8.10", "8.13", "8.14"], groups: [
+      { name: "Places of Cold War conflict", words: ["Berlin", "Cuba", "Korea", "Vietnam"], why: "The US and communist powers faced off over each one." },
+      { name: "Civil rights leaders", words: ["Rosa Parks", "John Lewis", "Malcolm X", "Medgar Evers"], why: "They used different strategies to fight for equality." },
+      { name: "Great Society programs", words: ["Medicare", "Medicaid", "Head Start", "Job Corps"], why: "They began in the 1960s to reduce poverty." },
+      { name: "Troubles of the 1970s", words: ["Watergate", "Stagflation", "Gas shortages", "Three Mile Island"], why: "These events lowered public trust and confidence." }
+    ] }
   ]
 });

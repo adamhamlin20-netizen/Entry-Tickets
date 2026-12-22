@@ -160,5 +160,13 @@ addUnit("us-history", 9, {
     { topic: "9.6", year: 2003, event: "The United States invades Iraq", why: "The claim that Iraq had weapons of mass destruction proved false." },
     { topic: "9.4", year: 2008, event: "A housing collapse sets off a financial crisis", why: "It led to the deepest recession since the 1930s." },
     { topic: "9.2", year: 2015, event: "The Supreme Court rules that same-sex couples can marry nationwide", why: "The case was Obergefell v. Hodges." }
+  ],
+  puzzles: [
+    { topics: ["9.2", "9.3", "9.4", "9.6"], groups: [
+      { name: "Presidents since 1980", words: ["Reagan", "Clinton", "Bush", "Obama"], why: "Two presidents named Bush served in this period." },
+      { name: "Digital life", words: ["Internet", "Smartphones", "Social media", "Email"], why: "Digital technology changed work and daily life." },
+      { name: "End of the Cold War", words: ["Gorbachev", "Glasnost", "Berlin Wall", "INF Treaty"], why: "Reform, protest and diplomacy all played a part." },
+      { name: "US response to September 11, 2001", words: ["Patriot Act", "Airport screening", "Afghanistan war", "Homeland Security"], why: "The US acted both at home and overseas." }
+    ] }
   ]
 });

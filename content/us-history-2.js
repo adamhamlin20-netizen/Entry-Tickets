@@ -182,5 +182,13 @@ addUnit("us-history", 2, {
     { topic: "2.3", year: 1681, event: "William Penn receives a charter for Pennsylvania", why: "The colony became known for religious tolerance." },
     { topic: "2.6", year: 1739, event: "Enslaved people rebel along the Stono River", why: "South Carolina responded with harsher laws." },
     { topic: "2.7", year: 1740, event: "George Whitefield's preaching tour draws huge crowds", why: "His sermons helped spread the Great Awakening across the colonies." }
+  ],
+  puzzles: [
+    { topics: ["2.3", "2.5", "2.6", "2.7"], groups: [
+      { name: "English colonies", words: ["Virginia", "Pennsylvania", "Georgia", "Maryland"], why: "They were among the 13 British colonies on the mainland." },
+      { name: "Cash crops", words: ["Tobacco", "Rice", "Indigo", "Sugar"], why: "Planters grew these to sell overseas, mostly with enslaved labor." },
+      { name: "Religious groups", words: ["Puritans", "Quakers", "Catholics", "Anglicans"], why: "The colonies held a mix of faiths." },
+      { name: "Uprisings and wars, by first word", words: ["Stono", "Pueblo", "Bacon's", "Metacom's"], why: "The Stono Rebellion, Pueblo Revolt, Bacon's Rebellion and Metacom's War shook colonial society." }
+    ] }
   ]
 });

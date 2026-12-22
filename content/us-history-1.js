@@ -150,5 +150,13 @@ addUnit("us-history", 1, {
     { topic: "1.6", year: 1565, event: "The Spanish found St. Augustine in Florida", why: "It is the oldest lasting European-founded city in the continental US." },
     { topic: "1.3", year: 1585, event: "English settlers first land at Roanoke Island", why: "The colony failed, and its later settlers disappeared." },
     { topic: "1.6", year: 1598, event: "Juan de Onate leads Spanish settlers into New Mexico", why: "His harsh rule led to conflict with the Pueblo peoples." }
+  ],
+  puzzles: [
+    { topics: ["1.2", "1.3", "1.4"], groups: [
+      { name: "Foods first grown in the Americas", words: ["Maize", "Potatoes", "Tomatoes", "Cacao"], why: "They crossed the Atlantic to Europe and changed diets there." },
+      { name: "Brought to the Americas by Europeans", words: ["Horses", "Wheat", "Cattle", "Smallpox"], why: "These arrived as part of the Columbian Exchange." },
+      { name: "Explorers and conquerors", words: ["Columbus", "Cortes", "Pizarro", "Magellan"], why: "All four sailed for Spain." },
+      { name: "Native peoples", words: ["Aztec", "Pueblo", "Iroquois", "Chinook"], why: "Each built a society suited to its own environment." }
+    ] }
   ]
 });

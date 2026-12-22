@@ -281,5 +281,13 @@ addUnit("us-history", 4, {
     { topic: "4.8", year: 1838, event: "US troops force the Cherokee to march west", why: "Thousands died on the Trail of Tears." },
     { topic: "4.12", year: 1845, event: "Frederick Douglass publishes his life story", why: "It became a powerful argument against slavery." },
     { topic: "4.11", year: 1848, event: "Women's rights leaders meet at Seneca Falls", why: "They demanded equal rights, including the vote." }
+  ],
+  puzzles: [
+    { topics: ["4.2", "4.4", "4.5", "4.8", "4.9", "4.11"], groups: [
+      { name: "Presidents", words: ["Jefferson", "Monroe", "Jackson", "Van Buren"], why: "They served between 1801 and 1841." },
+      { name: "New technology", words: ["Steamboat", "Telegraph", "Cotton gin", "Mechanical reaper"], why: "These inventions sped up transport, communication and production." },
+      { name: "Reformers", words: ["Mann", "Dix", "Garrison", "Mott"], why: "They worked for schools, mental health care, abolition and women's rights." },
+      { name: "American writers", words: ["Emerson", "Thoreau", "Hawthorne", "Cooper"], why: "They helped create a national literature." }
+    ] }
   ]
 });
