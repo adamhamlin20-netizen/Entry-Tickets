@@ -26,6 +26,7 @@
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
+<script src="../shared/second-try.js"></script>
 <script src="kit.js"></script>
 <script>{
 const {$,el,mix}=Kit, box=$("#game"), COLORS=["#ff6b57","#5cc2e6","#ffc72e","#d08be8","#ff9f43"], EACH=5, ROUNDS=2;
@@ -39,9 +40,9 @@ ${[["M136 78C150 190 262 190 274 122",0],["M228 166C250 226 400 220 412 78",1],[
 <path d="M590 60q38 40 0 84" fill="none" stroke="#26130a" stroke-width="9"/><rect x="574" y="46" width="24" height="36" rx="9" fill="#26130a"/><rect x="574" y="124" width="24" height="36" rx="9" fill="#26130a"/></svg>`;
 
 function play(pack){
-  let rounds,r,log,t0,first;
+  let rounds,r,log,t0,first,second;
   $("#unit").textContent=pack.courseName;
-  const intro=()=>Kit.intro(box,{title:"Switchboard",scene,steps:["You are the telephone operator. Tap a term, then tap its meaning to connect the call.","Only your first try on each term counts for your score, but keep going until every call is through.","Each round has one wrong number: a meaning that fits none of the terms."],onStart:begin});
+  const intro=()=>Kit.intro(box,{title:"Switchboard",scene,steps:["You are the telephone operator. Tap a term, then tap its meaning to connect the call.","Miss one? Try again. Your results show your score on the first try and after a second try.","Each round has one wrong number: a meaning that fits none of the terms."],onStart:begin});
   function begin(){
     const list=Kit.dealWithReview(pack.terms,Math.min(pack.terms.length,EACH*ROUNDS),pack.review.terms,pack);
     rounds=[];const n=Math.max(1,Math.round(list.length/EACH)),size=Math.ceil(list.length/n);
@@ -49,10 +50,10 @@ function play(pack){
     r=0;log=[];t0=new Date();round();
     Kit.clock.start(()=>{const over=log.length===list.length;if(!$("#next:not([hidden])",box))record(rounds[r]);Kit.finish(box,"Switchboard",pack,log,t0,begin,!over)});
   }
-  function record(list){for(const t of list){const g=first.get(t),prompt="What does “"+t.term+"” mean?";log.push(...g?[{prompt,studentAnswer:g.meaning,correctAnswer:t.meaning,correct:g===t,review:t.review}]:[])}}
+  function record(list){for(const t of list){const g=first.get(t),prompt="What does “"+t.term+"” mean?";log.push(...g?[{prompt,studentAnswer:g.meaning,correctAnswer:t.meaning,correct:g===t,review:t.review,...second.has(t)&&{secondAnswer:second.get(t).meaning,secondCorrect:second.get(t)===t}}]:[])}}
   function round(){
     const list=rounds[r],old=list.filter(t=>t.review),spare=mix(pack.terms.filter(t=>!list.includes(t)))[0],meanings=mix(spare?[...list,spare]:list);
-    let held=null,done=0;first=new Map();
+    let held=null,done=0;first=new Map();second=new Map();
     const say=el("div",{className:"say"},"Tap a term to pick up its cable.");say.setAttribute("role","status");
     const next=el("button",{className:"main",id:"next",hidden:true,textContent:r+1<rounds.length?"Next round":"See my results",onclick(){++r<rounds.length?round():Kit.finish(box,"Switchboard",pack,log,t0,begin)}});
     const make=(t,kind)=>{const b=el("button",{textContent:t[kind],onclick:()=>tap(b)});b.t=t;b.kind=kind;b.setAttribute("aria-pressed","false");return b};
@@ -70,7 +71,7 @@ function play(pack){
       if(b.classList.contains("set"))return;
       if(!held||held.kind===b.kind){const same=held===b;hold(same?null:b);say.textContent=same?"Tap a term to pick up its cable.":b.kind==="term"?"Now tap the meaning of “"+b.t.term+"”.":"Now tap the term it describes.";return}
       const a=b.kind==="term"?b:held,m=b.kind==="term"?held:b,ok=a.t===m.t;hold(null);
-      if(!first.has(a.t))first.set(a.t,m.t);
+      if(!first.has(a.t))first.set(a.t,m.t);else if(!second.has(a.t))second.set(a.t,m.t);
       if(!ok){[a,m].forEach(x=>{x.classList.remove("bad");x.offsetWidth;x.classList.add("bad")});Kit.say(say,"Wrong number.","That meaning does not fit “"+a.t.term+"”. Try another connection.");return}
       links.push([a,m,COLORS[done%COLORS.length]]);draw();done++;
       [a,m].forEach(x=>{x.classList.add("set");x.setAttribute("aria-disabled","true")});

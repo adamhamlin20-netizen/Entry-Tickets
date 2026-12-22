@@ -46,6 +46,14 @@ Before you commit, run `node tools/check.js`. It checks every file against these
 ## Game length
 No game may take a student longer than 5 to 6 minutes, results screen included. Choose the number of items with that in mind, and have the game end early for a slow player, scoring only what they answered.
 
+## Second try on missed questions
+Every game gives one more try at what a student missed, and the results show the score on the first try and after the second.
+
+- After a miss, say only that it was wrong. Don't show the right answer or the reason yet, or the second try is worth nothing.
+- For multiple choice, load `../shared/second-try.js`, give each missed question a `retry` in the list for `showResults`, and pass the list through `EntryTicket.secondTry` first. The top of that file shows how. Games that use `games/kit.js` get this from `Kit.finish`.
+- A game with its own second try sets `secondAnswer` and `secondCorrect` on the question instead.
+- The second try stops 5 minutes 15 seconds after the game began, so end the first round by about 4:30.
+
 ## How a game uses it
 Load these before the game's own script:
 
