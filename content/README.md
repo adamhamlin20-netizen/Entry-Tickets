@@ -1,0 +1,61 @@
+# The question bank
+
+Every game takes its questions from here. There is one file per unit, named `<course>-<unit>.js`, such as `us-history-6.js`. Course ids are `us-history`, `human-geography` and `personal-finance`. Unit and topic numbers are listed in `courses.js`.
+
+A unit file looks like this. Leave out any list the unit doesn't have.
+
+```js
+addUnit("us-history", 6, {
+  questions: [
+    // Multiple choice. Four options, and the RIGHT ANSWER IS FIRST. Games shuffle them.
+    { topic: "6.6", prompt: "What is a trust?", options: ["Right", "Wrong", "Wrong", "Wrong"], why: "One or two sentences shown after answering." }
+  ],
+  terms: [
+    // The meaning must not contain the term. Terms are 4 to 24 letters, spaces, hyphens and apostrophes.
+    { topic: "6.6", term: "Monopoly", meaning: "One company controls nearly all of an industry" }
+  ],
+  sorts: [
+    // 2 or 3 groups and 6 to 10 items. "group" is the position in groups, counting from 0.
+    { topic: "6.7", prompt: "Sort each action by who took it", groups: ["Workers", "Owners"],
+      items: [{ text: "Went on strike", group: 0, why: "Short reason." }] }
+  ],
+  events: [
+    // For timelines. Leave the date out of the event text.
+    { topic: "6.2", year: 1869, event: "The transcontinental railroad is completed", why: "Short reason." }
+  ]
+});
+```
+
+## Rules
+- `topic` is required and must be one of that unit's topic numbers in `courses.js`.
+- Text is plain text, with no HTML. Write for high school students reading on a phone: keep prompts under about 160 characters and options under about 80.
+- Make the four options similar in length, so the right one doesn't stand out. Don't use "all of the above".
+- Write original questions. Don't copy questions from AP or NGPF materials.
+- Aim for 5 or more questions in each topic, because a teacher can narrow a link to a few topics.
+
+Before you commit, run `node tools/check.js`. It checks every file against these rules.
+
+## How a game uses it
+Load these before the game's own script:
+
+```html
+<script src="../content/courses.js"></script>
+<script src="../shared/unit.js"></script>
+<script src="../shared/results.js"></script>
+```
+
+Then start the game with:
+
+```js
+EntryTicket.loadUnit({ needs: { questions: 5 } }).then(unit => {
+  unit.courseName;               // "US History", pass as subject to showResults
+  unit.label;                    // "Period 6: 1865–1898", pass as topic to showResults
+  const ten = unit.pick("questions", 10);   // up to 10, in random order, spread across topics
+  // unit.questions, unit.terms, unit.sorts and unit.events hold everything in the link's unit and topics
+});
+```
+
+- `needs` says what the game can't run without. Give the same `needs` in the game's block in `games.js`, so the site offers the game only where there is enough.
+- The page address holds the choice: `games/x.html?unit=us-history-6`, or `?unit=us-history-6&topics=6.2,6.3` for part of a unit.
+- With no unit in the address, `loadUnit` shows a "Which class are you in?" screen and uses that class's current unit. With too few questions it explains that and links back. The game does nothing in either case.
+- Any link with `data-home` is pointed back at the home page for the same unit.
