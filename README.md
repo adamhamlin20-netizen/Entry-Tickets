@@ -3,13 +3,17 @@
 A plain website of short games. There is nothing to install or build. GitHub Pages serves the `main` branch.
 
 - `index.html` is the student home page. Students pick a class and get games for its current unit.
-- `teacher.html` makes links for a class, unit and topics.
+- `daily.html` sends a class to today’s game.
+- `teacher.html` has the daily links and makes links for a class, unit and topics.
 - `content/` holds the question bank, one file per unit. See [content/README.md](content/README.md).
 - `games.js` is the list of games, and `games/` holds one page per game.
 - `shared/` holds the site's style, the fonts, the results screen and the code that loads a unit.
 
 ## Move a class to its next unit
-Change its number under `CURRENT_UNIT` at the top of `content/courses.js`.
+Change its number in `content/current-units.txt`. The home page and the daily links follow it.
+
+## Daily links
+`daily.html?class=us-history` opens a different game each school day, the same one for the whole class, with the next set of questions from the class's current unit. `shared/daily.js` picks the game and set by the date in Denver, and `shared/unit.js` cuts the set. Weekends keep Friday's ticket.
 
 ## Add a game
 1. Copy `games/quick-check.html` and change it. [content/README.md](content/README.md) shows how a game gets its questions.
