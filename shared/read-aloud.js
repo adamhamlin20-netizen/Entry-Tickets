@@ -34,7 +34,7 @@
   }
   function collect(root) {
     var out = [];
-    function add(el, text) { text = tidy(text); if (/[\p{L}\p{N}]/u.test(text) && !PROGRESS.test(text)) out.push({ el: el, text: text }); }
+    function add(el, text) { text = tidy(text); if (/[\p{L}\p{N}]/u.test(text) && !PROGRESS.test(text) && !(out.length && out[out.length - 1].text === text)) out.push({ el: el, text: text }); }
     function walk(e) {
       if (e.hasAttribute('data-read')) { if (seen(e)) add(e, e.getAttribute('data-read')); return; }
       if (e.matches(SKIP) || !seen(e)) return;
@@ -124,7 +124,7 @@
     'font:700 16px/1.2 var(--et-font,system-ui,sans-serif);border:2px solid currentColor;border-radius:999px;background:transparent;color:inherit;box-shadow:none;cursor:pointer}' +
     '.read-aloud svg{width:20px;height:20px;flex:none;fill:currentColor}dialog>.read-aloud.read-aloud{margin:0 0 14px;display:flex}.read-aloud[hidden]{display:none!important}' +
     /* The bar stays in view, so the button and the clock are there when a question is further down the page. */
-    'html{scroll-padding-top:72px}header.top{position:sticky;top:0;z-index:5;background:var(--bg);box-shadow:0 0 0 16px var(--bg);clip-path:inset(0 -16px);padding-block:8px}header.top>a{white-space:nowrap}' +
+    'html{scroll-padding-top:72px}header.top{position:sticky;top:0;z-index:5;background:var(--bg);box-shadow:0 0 0 16px var(--bg);clip-path:inset(0 -16px);padding-block:8px}header.top>a{white-space:nowrap;flex:none}' +
     '@media(max-width:480px){header.top{gap:10px}.read-aloud.read-aloud{padding-inline:10px;gap:6px;font-size:15px}}';
   document.head.append(css);
   var button = document.createElement('button'), text = document.createElement('span');
