@@ -19,10 +19,10 @@ function choice(){
 const query=(key,topics,review=true)=>"?unit="+key+(topics&&topics.length?"&topics="+topics.join(","):"")+(review?"":"&review=off");
 function data(key){
   return cache[key]||=new Promise(done=>{const s=document.createElement("script");
-    s.src=root+"content/"+key+".js";s.onload=()=>done(files[key]||{});s.onerror=()=>{delete cache[key];done({})};document.head.append(s)});
+    s.src=root+"content/"+key+".js";s.onload=()=>done(files[key]||{});s.onerror=()=>{delete cache[key];s.remove();done({failed:true})};document.head.append(s)});
 }
 async function content(key,topics){
-  const d=await data(key),out={};
+  const d=await data(key),out={failed:!!d.failed};   // failed: the file did not download
   for(const k of LISTS)out[k]=(d[k]||[]).filter(x=>!topics||!topics.length||(x.topics||[x.topic]).every(t=>topics.includes(t)));
   // Questions built on a quote or picture are kept apart, so a game that can't show the source never gets one
   out.sources=out.questions.filter(q=>q.source);out.questions=out.questions.filter(q=>!q.source);
@@ -53,9 +53,7 @@ function setNumber(){const s=new URLSearchParams(location.search).get("set");ret
 // Spiral review: questions and terms from units the class has finished, meaning those numbered before this one.
 // Loads the unit just before and two others, at random or by the daily ticket's set number. Each item says which unit it
 // came from in "review". A daily ticket keeps two questions and two terms from each of those units.
-async function past(at,now,set){
-  const done=at.review?at.course.units.filter(u=>u.id<at.unit.id):[],older=done.slice(0,-1);
-  const from=[...done.slice(-1),...(set===null?shuffle(older):older.map((_,i)=>older[(2*set+i)%older.length])).slice(0,2)];
+async function past(at,now,set,from){
   const all=await Promise.all(from.map(u=>data(at.course.id+"-"+u.id))),out={questions:[],terms:[]},same=s=>s.trim().toLowerCase();
   for(const[k,f]of[["questions","prompt"],["terms","term"]]){
     const have=new Set(now[k].map(x=>same(x[f])));
@@ -63,6 +61,12 @@ async function past(at,now,set){
     if(set!==null)out[k]=from.flatMap(u=>slice(out[k].filter(x=>x.review===u.name),k,set,at.course.id+"-"+u.id+"-review",2));
   }
   return out;
+}
+// The past units are picked, and start to download, before the unit itself has arrived
+function pastUnits(at,set){
+  const done=at.review?at.course.units.filter(u=>u.id<at.unit.id):[],older=done.slice(0,-1);
+  const from=[...done.slice(-1),...(set===null?shuffle(older):older.map((_,i)=>older[(2*set+i)%older.length])).slice(0,2)];
+  from.forEach(u=>data(at.course.id+"-"+u.id));return from;
 }
 // How many of n should be review: about a quarter
 const share=(n,list)=>Math.min(n>1?Math.max(1,Math.floor(n/4)):0,list.length);
@@ -73,7 +77,7 @@ function pickSources(list,n){
   // No two about the same quote or picture
   const of=q=>q.source.quote||q.source.image,out=[];
   for(const q of pick(list.filter(q=>!seen.has(q)),list.length))if(out.length<n&&!out.some(o=>of(o)===of(q)))out.push(q);
-  out.forEach(q=>seen.add(q));return out;
+  out.forEach(q=>{seen.add(q);if(q.source.image)new Image().src=root+"content/sources/"+q.source.image});return out;   // the picture starts to download now
 }
 const enough=(c,needs)=>Object.entries(needs||{}).every(([k,n])=>(c[k]||[]).length>=n);
 
@@ -94,19 +98,21 @@ function screen(title,text,links){
     if(l.small){const s=document.createElement("span");s.textContent=l.small;s.style.cssText="display:block;font-weight:400;font-size:16px";a.append(s)}card.append(a)}
   box.append(card);document.body.append(box);h.focus();
 }
+const retry=()=>screen("The game didn’t load","Check your internet connection and try again. If it still doesn’t open, tell your teacher.",[{name:"Try again",href:location.href}]);
 function loadUnit({needs={},sources=false}={}){return new Promise(async done=>{
   const at=choice();
   if(!at){
-    const now=await currentUnits().catch(()=>({}));
+    const now=await currentUnits().catch(()=>null);if(!now)return retry();
     screen("Which class are you in?","",COURSES.filter(c=>now[c.id]).map(c=>({name:c.name,small:now[c.id].name,href:location.pathname+query(c.id+"-"+now[c.id].id)})));
     return;
   }
   const home=root+"index.html"+query(at.key,at.topics,at.review);
   document.querySelectorAll("a[data-home]").forEach(a=>{a.href=home});
-  const c=await content(at.key,at.topics);
+  const set=setNumber(),from=pastUnits(at,set),c=await content(at.key,at.topics);
+  if(c.failed)return retry();
   if(!enough(c,needs)){screen("This game isn’t ready for your unit yet",at.course.name+", "+at.unit.name+", doesn’t have enough questions for it.",[{name:"Pick another game",href:home}]);return}
   if(!sources)c.sources=[];
-  const set=setNumber(),review=await past(at,c,set),names=Object.assign({},...at.course.units.map(u=>u.topics));
+  const review=await past(at,c,set,from),names=Object.assign({},...at.course.units.map(u=>u.topics));
   if(set!==null){for(const k of [...LISTS,"sources"])c[k]=slice(c[k],k,set,at.key);document.querySelectorAll("a[data-home]").forEach(a=>{a.hidden=true})}
   const voice=document.createElement("script");voice.src=root+"shared/read-aloud.js";document.body.append(voice);   // adds the read aloud button
   done({...c,review,course:at.course.id,courseName:at.course.name,unit:at.unit.id,label:at.unit.name,topics:at.topics.length?at.topics:Object.keys(at.unit.topics),

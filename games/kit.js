@@ -36,9 +36,11 @@ const Kit = {
     const go = Kit.el('button', { className: 'main', id: 'begin', textContent: 'Start the game', onclick: onStart });
     box.append(Kit.el('div', { className: 'pad' }, Kit.el('h1', { textContent: title }), Kit.el('ol', {}, ...steps.map(s => Kit.el('li', { textContent: s }))), go));
   },
+  /* Closes an enlarged source picture that is still open when time runs out. */
+  closePicture() { document.querySelectorAll('dialog.source-big[open]').forEach(d => d.close()); },
   /* Offers a second try at missed questions that carry a retry (see ../shared/second-try.js), then shows the results. */
   async finish(box, title, pack, questions, startedAt, again, ranOut) {
-    Kit.clock.stop(); box.className = 'done';
+    Kit.clock.stop(); Kit.closePicture(); box.className = 'done';
     questions = await EntryTicket.secondTry({ container: box, questions, startedAt });
     EntryTicket.showResults({ container: box, gameTitle: title, subject: pack.courseName, topic: pack.label + (ranOut ? ' (time ran out)' : ''), questions, startedAt, onPlayAgain: again });
     scrollTo(0, 0);

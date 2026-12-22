@@ -62,7 +62,7 @@
     return s;
   }
 
-  /* Black or white, whichever reads better on the accent colour. */
+  /* Black or white, whichever reads better on the accent color. */
   function textOn(color) {
     var x = document.createElement('canvas').getContext('2d');
     x.fillStyle = color; x.fillRect(0, 0, 1, 1);
@@ -99,7 +99,7 @@
       about: [str(o.subject), str(o.topic)].filter(Boolean).join(': '),
       attempt: o.attempt, earned: s.earned, possible: s.possible,
       review: qs.some(function (q) { return q.review; }) ? qs.filter(function (q) { return q.review && q.ok; }).length + ' of ' + qs.filter(function (q) { return q.review; }).length + ' correct' : '',
-      missed: missed, after: retried.length ? s.earned + fixed : null,
+      count: qs.length, missed: missed, after: retried.length ? s.earned + fixed : null,
       second: !missed.length ? '' : retried.length ? fixed + ' of ' + retried.length + ' right' : 'Not taken',
       written: o.written && str(o.written.answer) ? { prompt: str(o.written.prompt), answer: str(o.written.answer) } : null,
       finishedAt: end, ticket: ticketNumber(), name: '', word: '',
@@ -115,7 +115,7 @@
     return out;
   }
   function missedTitle(r) {
-    return !r.missed.length ? 'No questions missed' : (r.after == null ? 'Questions missed: ' : 'Missed on the first try: ') + r.missed.length;
+    return !r.count ? 'No questions answered' : !r.missed.length ? 'No questions missed' : (r.after == null ? 'Questions missed: ' : 'Missed on the first try: ') + r.missed.length;
   }
 
   /* Draws the results as one tall picture. Run once to measure, once to paint. */
@@ -152,7 +152,7 @@
       }
       function rule() { if (paint) { x.fillStyle = RULE; x.fillRect(M, y, W - 2 * M, 2); } }
 
-      /* Header band: measure its height first so the colour goes underneath. */
+      /* Header band: measure its height first so the color goes underneath. */
       var both = r.after != null, size = both ? 76 : 104, scores = [[r.earned + ' / ' + r.possible, 'First try']], sw = 0;
       if (both) scores.push([r.after + ' / ' + r.possible, 'After second try']);
       scores.forEach(function (s) {
@@ -226,6 +226,7 @@
     var host = typeof o.container === 'string' ? document.querySelector(o.container) : o.container;
     if (!host) throw new Error('EntryTicket.showResults: container not found');
     var r = read(o), box = el('div'), root = box.attachShadow({ mode: 'open' });
+    document.querySelectorAll('dialog.source-big[open]').forEach(function (d) { d.close(); });   /* an enlarged picture left open */
     host.textContent = ''; host.appendChild(box);
     var css = getComputedStyle(box), look = {
       accent: css.getPropertyValue('--et-accent').trim() || '#1d4e89',

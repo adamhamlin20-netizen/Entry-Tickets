@@ -32,7 +32,7 @@
 const {$,el,mix}=Kit, box=$("#game"), COLORS=["#ff6b57","#5cc2e6","#ffc72e","#d08be8","#ff9f43"], EACH=5, ROUNDS=2;
 const jack=(x,y)=>`<circle cx="${x}" cy="${y}" r="11" fill="#d9a441"/><circle cx="${x}" cy="${y}" r="5" fill="#1b0d06"/>`;
 const cable=(d,c)=>`<path d="${d}" fill="none" stroke="#1b0d06" stroke-width="13" opacity=".35" transform="translate(4 7)"/><path d="${d}" fill="none" stroke="${c}" stroke-width="10" stroke-linecap="round"/>`;
-const scene=`<svg class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A wooden telephone switchboard with coloured cables"><path fill="#f0b35a" d="M0 0h640v290H0z"/><path fill="#d98f3a" d="M0 236h640v54H0z"/>
+const scene=`<svg class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A wooden telephone switchboard with colored cables"><path fill="#f0b35a" d="M0 0h640v290H0z"/><path fill="#d98f3a" d="M0 236h640v54H0z"/>
 <path fill="#6d3b22" d="M78 22h484v232H78z"/><path fill="#8a4d2c" d="M78 22h484v14H78z"/><path fill="#3a1d11" d="M98 48h444v150H98z"/><path fill="#8a4d2c" d="M58 214h524v34H58z"/><path fill="#5a2f1a" d="M58 240h524v14H58z"/>
 ${[78,122,166].map(y=>Array.from({length:9},(_,i)=>jack(136+i*46,y)).join("")).join("")}
 ${[["M136 78C150 190 262 190 274 122",0],["M228 166C250 226 400 220 412 78",1],["M320 78C330 170 446 200 458 166",3],["M366 122C390 226 490 210 504 122",2]].map(([d,c])=>cable(d,COLORS[c])).join("")}

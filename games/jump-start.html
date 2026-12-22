@@ -33,7 +33,9 @@ dialog p{margin-bottom:12px}dialog .main{width:100%;margin-top:6px}
 #say{min-height:26px;margin:14px 0 4px;font-weight:700}
 #results{max-width:680px;margin:12px auto 40px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-@media(max-width:480px){#where span{display:none}}
+.bar>*{white-space:nowrap}
+@media(max-width:480px){#where span{display:none}.bar{column-gap:10px;font-size:16px}#cells i{width:7px}}
+@media(max-width:380px){.bar{font-size:15px;padding-inline:10px}#cells i{width:5px}}
 </style></head><body>
 <div class="stage" id="stage">
   <header class="bar"><a href="../index.html" data-home>All games</a>
@@ -70,7 +72,7 @@ const STRETCHES=[
   [[80,75,190],[80,75]],
   [[65,-10,120,{x:150,time:4.4}],[215,-60]],
   [[8,0,120,{y:170,time:5}],[120,110]],
-  [[130,50,95],[130,45]]
+  [[105,35,130],[105,35]]
 ];
 const RUN=230,GRAVITY=1800,JUMP=640,AIRJUMP=570,W=30,H=44;
 
@@ -116,7 +118,7 @@ function welcome(){
   const touch=document.body.classList.contains("touch");
   panel(`<h1 tabindex="-1">Jump Start</h1>
     <p>Your robot has a dead battery. Every jump uses one charge, and you earn charge by answering questions.</p>
-    <p>Right on the first try earns <strong>${FIRST_TRY} jumps</strong>. If it takes more tries you earn <strong>${LATER_TRY}</strong>. Press jump again in the air for a second jump, which reaches the light bulbs.</p>
+    <p>Right on the first try earns <strong>${FIRST_TRY} jumps</strong>. If it takes more tries, you earn <strong>${LATER_TRY}</strong>. Press jump again in the air for a second jump, which reaches the light bulbs.</p>
     <p>You have five and a half minutes.</p>
     <p>${touch?"Use the buttons at the bottom to move and jump.":"Move with the arrow keys or A and D. Jump with the space bar."}</p>
     <button class="main" id="go">Start</button>
@@ -143,6 +145,7 @@ function ask(bonus){
     };opts.append(b)});
 }
 function timeUp(){
+  document.querySelectorAll(".source-big[open]").forEach(d=>d.close());
   if(pending)answers.push({prompt:pending.q.prompt,studentAnswer:pending.first,correctAnswer:pending.q.options[0],correct:false,note:pending.q.why,review:pending.q.review,source:pending.q.source,secondAnswer:pending.second,secondCorrect:false});
   finish(true);
 }
@@ -299,7 +302,7 @@ function robot(dt){
   for(let i=0;i<3;i++){g.fillStyle=i<energy?LIT:INK;g.fillRect(-9+i*7,-22,5,9)}
   g.restore();
 }
-let last=0,left=0;
+let last=0,left=0,drawn=0;
 function frame(now){
   requestAnimationFrame(frame);const gone=(now-last)/1000||0,dt=Math.min(.05,gone);last=now;
   if(!bot||$("stage").hidden)return;
@@ -307,7 +310,7 @@ function frame(now){
   if(!box.open){left+=dt;while(left>=1/120){left-=1/120;tick(1/120);if(box.open){left=0;break}}}
   const aim=state==="end"&&next===QUESTIONS.length?1:next/QUESTIONS.length*.8;glow+=clamp(aim-glow,-dt,dt*.5);if(aim===1)glow=1;
   const k=1-Math.exp(-dt*7);cam.x+=(bot.x+bot.face*30-cam.x)*k;cam.y+=((bot.on||bot.y>cam.y?Math.min(bot.y,bot.safe.y+60):Math.min(cam.y,bot.y+150))-cam.y)*k;
-  hud();draw(dt);
+  hud();if(!box.open||now-drawn>250){drawn=now;draw(dt)}   // behind a question, a few pictures a second is enough
 }
 EntryTicket.loadUnit({needs:{questions:5},sources:true}).then(u=>{unit=u;$("unit").textContent=u.courseName;reset();size();welcome();requestAnimationFrame(frame)});
 }</script></body></html>

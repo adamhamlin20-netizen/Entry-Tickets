@@ -1,4 +1,4 @@
-/* Shared look for the picture games: Stepping Stones, Switchboard, Crack the Term, Sorting Office. */
+/* Shared look for the picture games: Quick Check, Stepping Stones, Switchboard, Crack the Term, Sorting Office. */
 .top span{text-align:end;font-size:15px;line-height:1.3}
 #clock{font-weight:700;font-variant-numeric:tabular-nums}#clock:not(:empty)::before{content:"\00b7";margin:0 8px}#clock.low{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
 .board{max-width:900px;margin:0 auto;background:var(--paper);border-radius:14px;overflow:hidden}
@@ -12,6 +12,8 @@
 .opts button:disabled{cursor:default;opacity:1}
 .right{border-color:var(--good)!important;box-shadow:inset 0 0 0 2px var(--good)}.wrong{border-color:var(--bad)!important;box-shadow:inset 0 0 0 2px var(--bad)}
 .say{margin-block:16px}.say b{display:block;font-size:19px}.say:empty{display:none}
+@media(max-height:700px){.board>svg:not(:has(+.pad h1)){max-height:24vh}}
+@media(max-width:480px){.top #unit:has(+#clock:not(:empty)){display:none}.top #clock::before{content:none!important}}
 #game.done{max-width:680px;margin-inline:auto}
 @media(max-width:640px){.board{margin-inline:-6px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

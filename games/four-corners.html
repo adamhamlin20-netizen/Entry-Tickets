@@ -161,7 +161,7 @@ function tick(){
   if(!s)finish("time");
 }
 function finish(how){
-  clearInterval(timer);G.ended=new Date();
+  clearInterval(timer);G.ended=new Date();G.late=how==="time";
   const n=G.found.length,missed=G.groups.filter(g=>!G.found.includes(g)&&!G.fixed.includes(g)),more=G.fixed.length?`, and ${G.fixed.length} more on your second try`:"";
   const title=n===4?(G.wrong.length?"You found all four groups":"All four groups, no wrong guesses"):how==="time"?`Time is up. You found ${n} of 4 groups${more}`:`${G.second.size?"":"Out of guesses. "}You found ${n} of 4 groups${more}`;
   box.innerHTML=`<div class="end"><div><h2 tabindex="-1">${title}</h2><p>Read why the words go together, then get your results.</p></div><button class="go">See my results</button></div>
@@ -170,7 +170,7 @@ function finish(how){
 }
 function results(){
   const total=G.wrong.length;
-  EntryTicket.showResults({container:box,gameTitle:"Four Corners",subject:unit.courseName,topic:unit.label,attempt,startedAt:G.began,finishedAt:G.ended,
+  EntryTicket.showResults({container:box,gameTitle:"Four Corners",subject:unit.courseName,topic:unit.label+(G.late?" (time ran out)":""),attempt,startedAt:G.began,finishedAt:G.ended,
     questions:G.groups.map(g=>{const ok=G.found.includes(g),again=G.second.get(g);return{prompt:"Group: "+g.name,studentAnswer:ok?g.words.join(", "):"did not find this group",correctAnswer:g.words.join(", "),correct:ok,note:g.why,secondAnswer:again?.join(", "),secondCorrect:G.fixed.includes(g)}}),
     written:{prompt:"Wrong guesses: "+total,answer:total?G.wrong.map(w=>w.words.join(", ")).join("\n"):"None"},
     onPlayAgain:start});
