@@ -27,7 +27,7 @@ function ask(focus){
   const q=QUESTIONS[n];
   box.innerHTML=`<div class="dots" aria-hidden="true">${QUESTIONS.map((_,i)=>`<i class="${i<=n?"on":""}"></i>`).join("")}</div><p>Question ${n+1} of ${QUESTIONS.length}<span id="from"></span></p><h2 tabindex="-1"></h2><div class="opts"></div><p id="say" role="status"></p><p id="why" style="margin-bottom:16px"></p><button class="main" id="next" hidden>${n+1<QUESTIONS.length?"Next question":"See my results"}</button>`;
   const h=box.querySelector("h2"),opts=box.querySelector(".opts"),next=box.querySelector("#next");
-  h.textContent=q.prompt;if(q.review)box.querySelector("#from").textContent=". Review from "+q.review;const src=EntryTicket.sourceCard(q);if(src)h.before(src);if(focus)h.focus({preventScroll:!!src});if(focus&&src)box.scrollIntoView();
+  h.textContent=q.prompt;if(q.review)box.querySelector("#from").textContent=". Review from "+q.review;const src=EntryTicket.sourceCard(q,focus?box:null);if(src)h.before(src);if(focus)h.focus({preventScroll:!!src});if(focus&&src)box.scrollIntoView();
   mix(q.options).forEach(o=>{const b=document.createElement("button");b.textContent=o;b.onclick=()=>{
     const right=q.options[0],ok=o===right;
     answers.push({prompt:EntryTicket.sourcePrompt(q),studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review});

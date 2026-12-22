@@ -1,9 +1,11 @@
 // Checks the question bank. Run: node tools/check.js
 const fs=require("fs"),path=require("path"),vm=require("vm"),dir=path.join(__dirname,"..","content");
 const box={};vm.createContext(box);
-vm.runInContext(fs.readFileSync(path.join(dir,"courses.js"),"utf8")+";this.COURSES=COURSES;this.CURRENT_UNIT=CURRENT_UNIT",box);
+vm.runInContext(fs.readFileSync(path.join(dir,"courses.js"),"utf8")+";this.COURSES=COURSES",box);
 let bad=0;const LISTS=["questions","terms","sorts","events","puzzles"];
 const rows=[],used=new Set(),pics=path.join(dir,"sources");
+const now=fs.readFileSync(path.join(dir,"current-units.txt"),"utf8");
+for(const c of box.COURSES){const m=new RegExp(c.name+"[^\\d\\n]*(\\d+)","i").exec(now);if(!m||!c.units.some(u=>u.id===+m[1])){bad++;console.log(`current-units.txt: ${c.name} needs a unit number`)}}
 for(const f of fs.readdirSync(dir).filter(f=>f.endsWith(".js")&&f!=="courses.js").sort()){
   const say=(where,m)=>{bad++;console.log(`${f}: ${where}: ${m}`)};
   let calls=[];box.addUnit=(...a)=>calls.push(a);

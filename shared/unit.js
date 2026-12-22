@@ -28,14 +28,39 @@ async function content(key,topics){
   out.sources=out.questions.filter(q=>q.source);out.questions=out.questions.filter(q=>!q.source);
   return out;
 }
+// The unit each class is on now, from content/current-units.txt. A line that can't be read gives undefined.
+async function currentUnits(){
+  const r=await fetch(root+"content/current-units.txt",{cache:"no-cache"});if(!r.ok)throw new Error("current-units.txt: "+r.status);
+  const text=await r.text(),out={};
+  for(const c of COURSES){const m=new RegExp(c.name+"[^\\d\\n]*(\\d+)","i").exec(text);out[c.id]=m?c.units.find(u=>u.id===+m[1]):undefined}
+  return out;
+}
+
+// The daily ticket's numbered sets. The list is put in one fixed mixed order, spread across topics, and each set takes
+// the next stretch of it, starting over at the end. A set holds a little more than a game uses, so neighbors' games differ.
+const SET={questions:14,sources:3,terms:11,sorts:2,events:7,puzzles:1};
+function slice(list,kind,set,seed,size=SET[kind]){
+  if(list.length<=size)return list;
+  let h=2166136261;for(const ch of seed+kind)h=Math.imul(h^ch.charCodeAt(),16777619);
+  const rnd=()=>{h=h+0x6D2B79F5|0;let t=Math.imul(h^h>>>15,1|h);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+  const by={};for(const x of list)(by[x.topic||x.topics[0]]||=[]).push([rnd(),x]);
+  const order=Object.values(by).flatMap(p=>p.sort((a,b)=>a[0]-b[0]).map(([,x],i)=>[(i+rnd())/p.length,x])).sort((a,b)=>a[0]-b[0]).map(p=>p[1]);
+  return Array.from({length:size},(_,i)=>order[(set*size+i)%order.length]);
+}
+// The set number in the address, or null when this is not a daily ticket
+function setNumber(){const s=new URLSearchParams(location.search).get("set");return /^\d{1,6}$/.test(s||"")?+s:null}
+
 // Spiral review: questions and terms from units the class has finished, meaning those numbered before this one.
-// Loads the unit just before and two others at random. Each item says which unit it came from in "review".
-async function past(at,now){
-  const done=at.review?at.course.units.filter(u=>u.id<at.unit.id):[],from=[...done.slice(-1),...shuffle(done.slice(0,-1)).slice(0,2)];
+// Loads the unit just before and two others, at random or by the daily ticket's set number. Each item says which unit it
+// came from in "review". A daily ticket keeps two questions and two terms from each of those units.
+async function past(at,now,set){
+  const done=at.review?at.course.units.filter(u=>u.id<at.unit.id):[],older=done.slice(0,-1);
+  const from=[...done.slice(-1),...(set===null?shuffle(older):older.map((_,i)=>older[(2*set+i)%older.length])).slice(0,2)];
   const all=await Promise.all(from.map(u=>data(at.course.id+"-"+u.id))),out={questions:[],terms:[]},same=s=>s.trim().toLowerCase();
   for(const[k,f]of[["questions","prompt"],["terms","term"]]){
     const have=new Set(now[k].map(x=>same(x[f])));
     all.forEach((d,i)=>(d[k]||[]).forEach(x=>{if(!x.source&&!have.has(same(x[f]))){have.add(same(x[f]));out[k].push({...x,review:from[i].name})}}));
+    if(set!==null)out[k]=from.flatMap(u=>slice(out[k].filter(x=>x.review===u.name),k,set,at.course.id+"-"+u.id+"-review",2));
   }
   return out;
 }
@@ -45,7 +70,10 @@ const share=(n,list)=>Math.min(n>1?Math.max(1,Math.floor(n/4)):0,list.length);
 const seen=new Set();
 function pickSources(list,n){
   n=Math.min(2,Math.floor(n/3),list.length);if(list.filter(q=>!seen.has(q)).length<n)list.forEach(q=>seen.delete(q));
-  const out=pick(list.filter(q=>!seen.has(q)),n);out.forEach(q=>seen.add(q));return out;
+  // No two about the same quote or picture
+  const of=q=>q.source.quote||q.source.image,out=[];
+  for(const q of pick(list.filter(q=>!seen.has(q)),list.length))if(out.length<n&&!out.some(o=>of(o)===of(q)))out.push(q);
+  out.forEach(q=>seen.add(q));return out;
 }
 const enough=(c,needs)=>Object.entries(needs||{}).every(([k,n])=>(c[k]||[]).length>=n);
 
@@ -69,7 +97,8 @@ function screen(title,text,links){
 function loadUnit({needs={},sources=false}={}){return new Promise(async done=>{
   const at=choice();
   if(!at){
-    screen("Which class are you in?","",COURSES.map(c=>{const u=c.units.find(u=>u.id===CURRENT_UNIT[c.id]);return{name:c.name,small:u.name,href:location.pathname+query(c.id+"-"+u.id)}}));
+    const now=await currentUnits().catch(()=>({}));
+    screen("Which class are you in?","",COURSES.filter(c=>now[c.id]).map(c=>({name:c.name,small:now[c.id].name,href:location.pathname+query(c.id+"-"+now[c.id].id)})));
     return;
   }
   const home=root+"index.html"+query(at.key,at.topics,at.review);
@@ -77,11 +106,12 @@ function loadUnit({needs={},sources=false}={}){return new Promise(async done=>{
   const c=await content(at.key,at.topics);
   if(!enough(c,needs)){screen("This game isn’t ready for your unit yet",at.course.name+", "+at.unit.name+", doesn’t have enough questions for it.",[{name:"Pick another game",href:home}]);return}
   if(!sources)c.sources=[];
-  const review=await past(at,c),names=Object.assign({},...at.course.units.map(u=>u.topics));
+  const set=setNumber(),review=await past(at,c,set),names=Object.assign({},...at.course.units.map(u=>u.topics));
+  if(set!==null){for(const k of [...LISTS,"sources"])c[k]=slice(c[k],k,set,at.key);document.querySelectorAll("a[data-home]").forEach(a=>{a.hidden=true})}
   done({...c,review,course:at.course.id,courseName:at.course.name,unit:at.unit.id,label:at.unit.name,topics:at.topics.length?at.topics:Object.keys(at.unit.topics),
     topicName:t=>names[t]||"",homeLink:home,
     pick(kind,n){const old=review[kind]||[],r=share(Math.min(n,c[kind].length+1),old),s=kind==="questions"?pickSources(c.sources,n):[];
       return shuffle([...s,...pick(c[kind],n-r-s.length),...pick(old,r)])},pickSources:n=>pickSources(c.sources,n),reviewShare:share});
 })}
-window.EntryTicket=Object.assign(window.EntryTicket||{},{loadUnit,site:{LISTS,find,choice,query,content,enough}});
+window.EntryTicket=Object.assign(window.EntryTicket||{},{loadUnit,site:{LISTS,find,choice,query,content,enough,currentUnits,slice,setNumber,screen}});
 }

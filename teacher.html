@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Make a class link</title>
+<title>Links for your classes</title>
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="shared/site.css">
@@ -16,33 +16,41 @@ fieldset{border:0;padding:0;margin:0}legend{font-weight:700;padding:0}
 .l{padding-block:14px;border-top:1px solid light-dark(#e4dccb,#5a4733)}.l:first-child{border:0;padding-top:0}
 .l code{display:block;font:15px/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;margin-block:6px 10px}
 .l button{min-height:44px;padding:8px 16px}
+.days{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px}th,td{text-align:start;padding:11px 14px 11px 0;border-top:1px solid light-dark(#e4dccb,#5a4733)}thead th{border:0}td a{display:inline-block;padding-block:4px}
+tr.today{font-weight:700}h3{font-size:24px;margin:26px 0 8px}summary{cursor:pointer;min-height:44px;padding-block:9px;font-weight:700}#numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}#numbers ul{margin:4px 0 0;padding-left:20px}
 .none{color:var(--soft)}h2{font-size:28px;margin-bottom:14px}
 </style></head><body>
 <header class="wrap top"><a href="index.html">Student home page</a></header>
-<main class="wrap"><h1>Make a class link</h1>
+<main class="wrap"><h1>Links for your classes</h1>
+<section class="box" style="margin-top:24px"><h2>Daily ticket</h2><p>Post a class’s link in Canvas once. Each school day it opens a different game with the next set of questions from the unit that class is on, and everyone in the class gets the same game.</p>
+<div id="daily" style="margin-top:14px"></div><p id="told" role="status"></p>
+<h3>Coming up</h3><p>Open a game to try it before class, or to give an absent student that day’s ticket. Weekends keep Friday’s ticket.</p><div class="days" id="days" tabindex="0" role="region" aria-label="Daily games"></div>
+<h3 id="move">Move a class to another unit</h3><ol><li>Open <a href="https://github.com/adamhamlin20-netizen/Entry-Tickets/edit/main/content/current-units.txt">your unit list on GitHub</a> and sign in if it asks.</li><li>Change the number beside the class.</li><li>Choose “Commit changes”, then “Commit changes” again.</li></ol><p>The daily links and the student home page switch a few minutes later. Come back here to check that the table shows the new unit.</p>
+<details><summary>Unit numbers</summary><div id="numbers"></div></details></section>
+<h2 style="margin-top:40px">Make a link for one unit or topic</h2>
 <p style="margin-top:10px">Choose what you are teaching, then copy a link into Canvas. Students who use it get questions from that unit, with a little review mixed in if you want it.</p>
 <div class="two">
 <section class="box"><label class="f">Class<select id="course"></select></label><label class="f">Unit<select id="unit"></select></label>
 <fieldset><legend>Topics</legend><p class="none" style="margin-block:4px 10px">Leave them all unchecked to use the whole unit.</p><div id="topics"></div></fieldset><label class="t" style="margin-top:14px"><input type="checkbox" id="review" checked><span>Mix in review from finished units<small>About a quarter of the questions or terms come from units before this one.</small></span></label></section>
 <section class="box"><h2>Links</h2><div id="links"></div><p id="say" role="status"></p></section>
 </div>
-<section class="box" style="margin-top:24px"><h2>The main student page</h2><p>The <a href="index.html">student home page</a> always uses the unit each class is on now, so one link in Canvas can last all year:</p><ul id="now"></ul>
-<p>To move a class to its next unit, change its number at the top of <a href="https://github.com/adamhamlin20-netizen/Entry-Tickets/edit/main/content/courses.js">this file on GitHub</a>, then choose “Commit changes”. The site updates a few minutes later.</p></section>
+<section class="box" style="margin-top:24px"><h2>The main student page</h2><p>The <a href="index.html">student home page</a> always uses the unit each class is on now, so one link in Canvas can last all year:</p><ul id="now"></ul></section>
 </main>
 <footer class="wrap"><p>Links hold only the class, unit, topics and review choice.</p></footer>
 <script src="content/courses.js"></script>
 <script src="shared/unit.js"></script>
 <script src="games.js"></script>
-<script>{
-const {query,content,enough,LISTS}=EntryTicket.site,$=i=>document.getElementById(i);
+<script src="shared/daily.js"></script>
+<script>(async()=>{
+const {query,content,enough,LISTS,currentUnits}=EntryTicket.site,{today,ticket}=EntryTicket.daily,now=await currentUnits().catch(()=>({})),$=i=>document.getElementById(i);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
 const course=()=>COURSES.find(c=>c.id===$("course").value),unit=()=>course().units.find(u=>u.id===+$("unit").value);
 const plural=(n,w)=>n+" "+(n===1?w:w+"s");
 const count=(c,t)=>LISTS.map(k=>[c[k].filter(x=>!t||x.topic===t||x.topics?.includes(t)).length,k.slice(0,-1)]).filter(x=>x[0]).map(x=>plural(...x)).join(", ")||"nothing yet";
 let turn=0;
 $("course").innerHTML=COURSES.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join("");
-$("now").innerHTML=COURSES.map(c=>`<li><b>${esc(c.name)}</b>: ${esc(c.units.find(u=>u.id===CURRENT_UNIT[c.id]).name)}</li>`).join("");
-function units(){$("unit").innerHTML=course().units.map(u=>`<option value="${u.id}"${u.id===CURRENT_UNIT[course().id]?" selected":""}>${esc(u.name)}${u.id===CURRENT_UNIT[course().id]?" (now)":""}</option>`).join("");topics()}
+$("now").innerHTML=COURSES.map(c=>`<li><b>${esc(c.name)}</b>: ${esc(now[c.id]?.name||"no unit found")}</li>`).join("");
+function units(){$("unit").innerHTML=course().units.map(u=>`<option value="${u.id}"${u===now[course().id]?" selected":""}>${esc(u.name)}${u===now[course().id]?" (now)":""}</option>`).join("");topics()}
 async function topics(){
   const mine=++turn,u=unit(),c=await content(course().id+"-"+u.id);if(mine!==turn)return;
   $("topics").innerHTML=Object.entries(u.topics).map(([t,n])=>`<label class="t"><input type="checkbox" id="t-${t}" value="${t}"><span>${t} ${esc(n)}<small>${count(c,t)}</small></span></label>`).join("");
@@ -54,8 +62,21 @@ async function links(){
   $("say").textContent="";
   $("links").innerHTML=`<p>${on.length?plural(on.length,"topic"):"Whole unit"}: ${count(c)}</p>`+(ok.length?[{title:"All games for this choice",page:"index.html"},...ok].map((g,i)=>`<div class="l"${i?"":' style="margin-top:14px"'}><b>${esc(g.title)}</b><code>${esc(full(g.page))}</code><button data-u="${esc(full(g.page))}">Copy link</button></div>`).join(""):'<p class="none" style="margin-top:12px">There aren’t enough questions here for any game yet. Try more topics or another unit.</p>');
 }
-$("links").onclick=async e=>{const u=e.target.dataset.u;if(!u)return;
-  try{await navigator.clipboard.writeText(u);$("say").textContent="Link copied."}catch{$("say").textContent="Copying is blocked here. Select the link and copy it."}};
+const copier=say=>async e=>{const u=e.target.dataset.u;if(!u)return;
+  try{await navigator.clipboard.writeText(u);$(say).textContent="Link copied."}catch{$(say).textContent="Copying is blocked here. Select the link and copy it."}};
+$("links").onclick=copier("say");$("daily").onclick=copier("told");
+const permanent=c=>new URL("daily.html?class="+c.id,location.href).href;
+$("daily").innerHTML=COURSES.map(c=>`<div class="l"><b>${esc(c.name)}</b><code>${esc(permanent(c))}</code><button data-u="${esc(permanent(c))}" aria-label="Copy the ${esc(c.name)} link">Copy link</button></div>`).join("");
+$("numbers").innerHTML=COURSES.map(c=>`<div><b>${esc(c.name)}</b><ul>${c.units.map(u=>`<li>${u.id}: ${esc(u.name.replace(/^(Unit|Period) \d+: /,""))}</li>`).join("")}</ul></div>`).join("");
+// The last two school days, today and the next six
+async function days(){
+  const t=today(),list=[];for(let i=-4;i<=12;i++){const d=new Date(Date.parse(t)+i*864e5);if(d.getUTCDay()%6)list.push(d.toISOString().slice(0,10))}
+  const from=Math.max(0,list.findIndex(d=>d>=t)-2),show=list.slice(from,from+9);
+  const cell=async(c,d)=>{const k=now[c.id]&&await ticket(c,now[c.id],d);return k?`<td><a href="daily.html?class=${c.id}&date=${d}">${esc(k.game.title)}</a></td>`:"<td>No game</td>"};
+  const rows=await Promise.all(show.map(async d=>`<tr${d===t?' class="today"':""}><th scope="row">${d===t?"Today, ":""}${new Date(d).toLocaleDateString("en-US",{timeZone:"UTC",weekday:"short",month:"short",day:"numeric"})}</th>${(await Promise.all(COURSES.map(c=>cell(c,d)))).join("")}</tr>`));
+  $("days").innerHTML=`<table><thead><tr><th scope="col">Day</th>${COURSES.map(c=>`<th scope="col">${esc(c.name)}<br><span class="none" style="font-weight:400">${now[c.id]?esc(now[c.id].name):"No unit found. Check the unit list."}</span></th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table>`;
+}
+days();
 $("course").onchange=units;$("unit").onchange=topics;$("topics").onchange=$("review").onchange=links;
 units();
-}</script></body></html>
+})()</script></body></html>

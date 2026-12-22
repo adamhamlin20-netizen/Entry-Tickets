@@ -58,7 +58,7 @@ function play(pack){
   }
   function ask(q){
     if(!q.source){const from=q.review?back:pool;from.splice(from.indexOf(q),1)}
-    const src=EntryTicket.sourceCard(q);
+    const src=EntryTicket.sourceCard(q,panel);
     const h=el("h2",{tabIndex:-1,textContent:q.prompt}),say=el("div",{className:"say"}),next=el("button",{className:"main",id:"next",hidden:true}),right=q.options[0];
     say.setAttribute("role","status");
     const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
