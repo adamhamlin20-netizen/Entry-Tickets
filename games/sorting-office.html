@@ -29,7 +29,7 @@
 <script>{
 const {$,el,mix}=Kit, box=$("#game"), COLORS=["#c8283a","#69307a","#a3500b"], TOTAL=10;
 const parcel=(x,y,w,h)=>`<path fill="#e3b878" d="M${x} ${y}h${w}v${h}h-${w}z"/><path fill="#c3924f" d="M${x} ${y+h-9}h${w}v9h-${w}z"/><path fill="#c99550" d="M${x+w*.44} ${y}h${w*.12}v${h}h-${w*.12}z"/><path fill="#c8283a" d="M${x+w-24} ${y+8}h15v18h-15z"/>`;
-const scene=`<svg class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Parcels on a belt in front of three coloured mail slots"><path fill="#5cb2d6" d="M0 0h640v290H0z"/><path fill="#8fd0e8" d="M0 0h640v26H0z"/><path fill="#164f74" d="M0 200h640v90H0z"/>
+const scene=`<svg class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Parcels on a belt in front of three colored mail slots"><path fill="#5cb2d6" d="M0 0h640v290H0z"/><path fill="#8fd0e8" d="M0 0h640v26H0z"/><path fill="#164f74" d="M0 200h640v90H0z"/>
 ${COLORS.map((c,i)=>{const x=64+i*180;return `<path fill="#0d3550" opacity=".35" d="M${x+10} 58h152v148H${x+10}z"/><path fill="${c}" d="M${x} 66q0-20 20-20h112q20 0 20 20v134H${x}z"/><path fill="#fff" opacity=".22" d="M${x} 66q0-20 20-20h112q20 0 20 20v4H${x}z"/><rect x="${x+22}" y="86" width="108" height="20" rx="10" fill="#0b1c28"/><path fill="#fff3d6" d="M${x+30} 128h92v28H${x+30}z"/><path d="M${x+42} 138h68M${x+42} 147h44" stroke="#164f74" stroke-width="4"/>`}).join("")}
 <path fill="#fff3d6" d="M298 100l46-18 14 24-46 14z"/><path fill="#c8283a" d="M334 88l9-4 5 9-9 3z"/>
 ${parcel(52,180,118,68)}${parcel(224,164,92,84)}${parcel(380,188,136,60)}
@@ -38,7 +38,7 @@ ${parcel(52,180,118,68)}${parcel(224,164,92,84)}${parcel(380,188,136,60)}
 function play(pack){
   let jobs,n,log,t0,tally;
   $("#unit").textContent=pack.courseName;
-  const intro=()=>Kit.intro(box,{title:"Sorting Office",scene,steps:["Read the parcel on the belt.","Tap the slot where it belongs. You can also press 1, 2 or 3.","You get one try with each parcel, so read carefully."],onStart:begin});
+  const intro=()=>Kit.intro(box,{title:"Sorting Office",scene,steps:["Read the parcel on the belt.","Tap the slot where it belongs. You can also press 1, 2, or 3.","You get one try with each parcel, so read carefully."],onStart:begin});
   function begin(){
     // Two different sorts when the unit has them, otherwise one
     const sets=Kit.deal(pack.sorts,Math.min(2,pack.sorts.length));

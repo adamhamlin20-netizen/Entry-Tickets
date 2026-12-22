@@ -3,44 +3,47 @@
 <title>Quick Check</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="../shared/site.css">
+<link rel="stylesheet" href="kit.css">
 <style>
-#game{background:var(--paper);border-radius:14px;padding:clamp(20px,4vw,40px);max-width:760px;margin:12px auto 0}
-#game.done{padding:0;background:none;max-width:680px}
 .dots{display:flex;gap:6px;margin-bottom:20px}.dots i{flex:1;height:8px;border-radius:4px;background:light-dark(#e4dccb,#5a4733)}.dots .on{background:var(--ink)}
-#game h2{margin-block:8px 20px;font:700 clamp(21px,3vw,26px)/1.3 Figtree,system-ui,sans-serif;text-wrap:pretty}#game h2:focus{outline:none}
-.opts{display:grid;gap:10px}.opts button{justify-content:flex-start;text-align:start;font-weight:600}
-.opts button:disabled{cursor:default;opacity:1}.opts .right{border-color:var(--good);box-shadow:inset 0 0 0 2px var(--good)}.opts .wrong{border-color:var(--bad);box-shadow:inset 0 0 0 2px var(--bad)}
-#say{min-height:28px;margin-block:16px 4px;font-weight:700}
+.pad h2{margin-block:8px 20px;font:700 clamp(21px,3vw,26px)/1.3 Figtree,system-ui,sans-serif}
 </style></head><body>
-<header class="wrap top"><a href="../index.html" data-home>All games</a><span id="unit"></span></header>
-<main class="wrap"><h1 style="text-align:center">Quick Check</h1><div id="game"></div></main>
+<header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
+<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
 <script src="../shared/source.js"></script>
 <script src="../shared/second-try.js"></script>
+<script src="kit.js"></script>
 <script>{
-const LAST_QUESTION_AFTER=4.25*60000;   // after this the game ends at the next answer, which leaves time for the second try
-let QUESTIONS,unit,began;   // from the question bank: see content/README.md
-const box=document.getElementById("game");let n,answers;
-const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-function ask(focus){
-  const q=QUESTIONS[n];
-  box.innerHTML=`<div class="dots" aria-hidden="true">${QUESTIONS.map((_,i)=>`<i class="${i<=n?"on":""}"></i>`).join("")}</div><p>Question ${n+1} of ${QUESTIONS.length}<span id="from"></span></p><h2 tabindex="-1"></h2><div class="opts"></div><p id="say" role="status"></p><p id="why" style="margin-bottom:16px"></p><button class="main" id="next" hidden>${n+1<QUESTIONS.length?"Next question":"Finish"}</button>`;
-  const h=box.querySelector("h2"),opts=box.querySelector(".opts"),next=box.querySelector("#next");
-  h.textContent=q.prompt;if(q.review)box.querySelector("#from").textContent=". Review from "+q.review;const src=EntryTicket.sourceCard(q,focus?box:null);if(src)h.before(src);if(focus)h.focus({preventScroll:!!src});if(focus&&src)box.scrollIntoView();
-  mix(q.options).forEach(o=>{const b=document.createElement("button");b.textContent=o;b.onclick=()=>{
-    const right=q.options[0],ok=o===right;
-    answers.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});
-    for(const x of opts.children){x.disabled=true;if(ok&&x===b)x.classList.add("right")}
-    if(!ok)b.classList.add("wrong");
-    box.querySelector("#say").textContent=ok?"Correct!":"Not quite. You get a second try at this one at the end.";box.querySelector("#why").textContent=ok?q.why:"";
-    if(EntryTicket.played(began)>LAST_QUESTION_AFTER&&n+1<QUESTIONS.length){QUESTIONS.length=n+1;next.textContent="Time is up. Finish"}
-    next.hidden=false;next.focus();
-  };opts.append(b)});
-  next.onclick=()=>{n++;n<QUESTIONS.length?ask(true):done()};
+const {$,el,mix}=Kit, box=$("#game"), HOW_MANY=8;
+
+function play(pack){
+  let list,n,log,t0;   // list comes from the question bank: see content/README.md
+  $("#unit").textContent=pack.courseName;
+  function begin(){
+    list=pack.pick("questions",HOW_MANY);n=0;log=[];t0=new Date();ask();
+    Kit.clock.start(()=>Kit.finish(box,"Quick Check",pack,log,t0,begin,log.length<list.length));
+  }
+  function ask(){
+    const q=list[n],right=q.options[0],src=EntryTicket.sourceCard(q,box);
+    const h=el("h2",{tabIndex:-1,textContent:q.prompt}),say=el("div",{className:"say"});say.setAttribute("role","status");
+    const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<list.length?"Next question":"Finish",onclick(){++n<list.length?ask():Kit.finish(box,"Quick Check",pack,log,t0,begin)}});
+    const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
+      const ok=o===right;
+      log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});
+      for(const b of opts.children)b.disabled=true;
+      this.classList.add(ok?"right":"wrong");
+      Kit.say(say,ok?"Correct!":"Not quite.",ok?q.why:"You get a second try at this one at the end.");
+      next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
+    }})));
+    const dots=el("div",{className:"dots"},...list.map((_,i)=>el("i",{className:i<=n?"on":""})));dots.setAttribute("aria-hidden","true");
+    box.className="board";
+    box.replaceChildren(el("div",{className:"pad"},dots,el("p",{className:"count",textContent:`Question ${n+1} of ${list.length}.`+Kit.from(q)}),...(src?[src]:[]),h,opts,say,next));
+    h.focus({preventScroll:true});if(n||src)box.scrollIntoView();
+  }
+  Kit.intro(box,{title:"Quick Check",scene:"",steps:[`Answer up to ${HOW_MANY} questions from your unit.`,"Miss one? You get a second try at the end.","Then download your results and turn them in."],onStart:begin});
 }
-async function done(){box.className="done";answers=await EntryTicket.secondTry({container:box,questions:answers,startedAt:began});EntryTicket.showResults({container:box,gameTitle:"Quick Check",subject:unit.courseName,topic:unit.label,questions:answers,startedAt:began,onPlayAgain:start})}
-function start(){began=Date.now();box.className="";n=0;answers=[];QUESTIONS=unit.pick("questions",8);ask(false)}
-EntryTicket.loadUnit({needs:{questions:5},sources:true}).then(u=>{unit=u;document.getElementById("unit").textContent=u.courseName;start()});
+EntryTicket.loadUnit({needs:{questions:5},sources:true}).then(play);
 }</script></body></html>

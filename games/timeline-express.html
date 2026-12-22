@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <title>Timeline Express</title>
-<meta name="claude:search" content="A five-minute US History classroom game. Students read a train ticket with an event on it and place it in the right spot on a railroad timeline, then write one sentence and see a results screen with their score and missed events. Deep teal railroad poster look with yellow tickets. Also: timeline card game, bell ringer, warm-up, entry ticket.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
 <link rel="stylesheet" href="../shared/railroad-fonts.css">
@@ -38,6 +37,7 @@ button{font:700 18px/1.2 Barlow,"Segoe UI",Roboto,Arial,sans-serif;cursor:pointe
 /* play */
 header{background:var(--deep)}
 header .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px;font-weight:600}
+#clock{font-variant-numeric:tabular-nums}
 .rail{height:6px;background:var(--line)}.rail i{display:block;height:100%;background:var(--ticket);width:0;transition:width .4s}
 .play{display:grid;gap:20px 48px;padding-top:0;padding-bottom:60px}
 .ticket{background:var(--ticket);color:var(--tink);border-radius:12px;padding:18px 26px;
@@ -129,7 +129,7 @@ h1[tabindex]:focus,h2[tabindex]:focus{outline:0}
 </section>
 
 <section id="play" hidden>
-<header><div class="wrap"><span id="count"></span><span id="score"></span></div><div class="rail"><i id="bar"></i></div></header>
+<header><div class="wrap"><span id="count"></span><span id="clock"></span><span id="score"></span></div><div class="rail"><i id="bar"></i></div></header>
 <div class="wrap play">
 <div class="side"><div class="ticket" id="ticket"></div></div>
 <ol id="track" aria-label="Timeline, earliest to latest"></ol>
@@ -170,6 +170,7 @@ const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math
 const show=id=>{for(const s of ['start','play','write','shared','results','broken'])$(s).hidden=s!==id;scrollTo(0,0)};
 const LAST_TICKET_AFTER=200000;    // milliseconds. After this no new tickets, only second tries
 const LAST_RETRY_AFTER=240000;     // after four minutes the game moves on to the written question
+let timer;
 let GAME;   // filled in from the question bank at the bottom of this script
 let S=null,attempt=0;   // S holds the game in progress; events are stored by their index in GAME.events
 const E=i=>GAME.events[i];
@@ -190,7 +191,14 @@ function begin(){
   if(first===undefined)first=[...all].sort((a,b)=>E(a).year-E(b).year)[Math.floor(all.length/2)];
   const deck=shuffle(all.filter(i=>i!==first)).slice(0,Math.max(1,GAME.ticketsPerGame||10));
   S={deck,n:0,line:[first],marks:{},missed:[],log:[],second:false,placed:false,ok:null,written:'',started:Date.now(),ended:0,view:'play'};
-  show('play');draw();$('thead').focus({preventScroll:true});
+  show('play');draw();$('thead').focus({preventScroll:true});clearInterval(timer);timer=setInterval(tick,250);tick();
+}
+// Shows the time left for tickets, and moves on when it is gone
+function tick(){
+  if(S.view!=='play')return clearInterval(timer);
+  const s=Math.max(0,Math.ceil((LAST_RETRY_AFTER-EntryTicket.played(S.started))/1000));
+  $('clock').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')+' left';
+  if(!s){if(!S.second&&(!S.placed||S.n+1<S.deck.length))S.late=true;if(!S.placed||S.n+1<S.deck.length||!S.second&&S.missed.length)S.timeUp=true;wrapUp()}
 }
 function gapName(k){
   const a=S.line[k-1],b=S.line[k];
@@ -204,7 +212,7 @@ function place(k){
   // A ticket missed the first time stays off the track, so its year is still a puzzle on the second try
   if(ok){L.splice(k,0,c);S.marks[c]=true}else if(S.second)settle(c);
   S.placed=true;S.ok=ok;
-  if(EntryTicket.played(S.started)>(S.second?LAST_RETRY_AFTER:LAST_TICKET_AFTER))S.deck.length=S.n+1;
+  if(EntryTicket.played(S.started)>(S.second?LAST_RETRY_AFTER:LAST_TICKET_AFTER)){if(!S.second&&S.n+1<S.deck.length)S.late=true;S.deck.length=S.n+1}
   draw();$('next').focus({preventScroll:true});
   document.querySelector('.new')?.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 }
@@ -214,6 +222,10 @@ function next(){
   S.n++;S.placed=false;
   if(S.n>=S.deck.length&&!S.second&&S.missed.length&&EntryTicket.played(S.started)<LAST_RETRY_AFTER){S.second=true;S.deck=S.missed.map(m=>m.i);S.n=0}
   if(S.n<S.deck.length){draw();scrollTo(0,0);$('thead').focus({preventScroll:true});return}
+  wrapUp();
+}
+function wrapUp(){
+  clearInterval(timer);
   for(const m of S.missed)if(!S.line.includes(m.i))settle(m.i);
   if(GAME.writtenQuestion)toWrite();else finish();
 }
@@ -223,7 +235,7 @@ function draw(){
   $('score').textContent=S.log.filter(a=>a.ok||a.again?.ok).length+' correct';
   $('bar').style.width=100*done/T+'%';
   $('ticket').innerHTML=S.placed
-    ?`<h2>${esc(e.event)}</h2><div role="status"><p class="verdict">${S.ok?'Correct! It was '+e.year+'.':S.second?'Not quite. It was '+e.year+'.':'Not quite.'}</p><p class="why">${S.ok||S.second?esc(e.why||''):'You get a second try with this ticket at the end.'}</p></div><button class="go" id="next">${S.n+1<T||!S.second&&S.missed.length?'Next ticket':'Finish the line'}</button>`
+    ?`<h2>${esc(e.event)}</h2><div role="status"><p class="verdict">${S.ok?'Correct! It was '+e.year+'.':S.second?'Not quite. It was '+e.year+'.':'Not quite.'}</p><p class="why">${S.ok||S.second?esc(e.why||''):EntryTicket.played(S.started)<LAST_RETRY_AFTER?'You get a second try with this ticket at the end.':''}</p></div><button class="go" id="next">${S.n+1<T||!S.second&&S.missed.length?'Next ticket':'Finish the line'}</button>`
     :`<small>Where does this belong?</small><h2 id="thead" tabindex="-1">${esc(e.event)}</h2><p class="hint">Click a spot on the track. On a keyboard, use the up and down arrows, then Enter.</p>`;
   let h='';
   S.line.forEach((i,k)=>{
@@ -237,7 +249,7 @@ function draw(){
 }
 const gap=k=>`<li class="gap"><button data-k="${k}">${gapName(k)}</button></li>`;
 function toWrite(){
-  S.view='write';$('prompt').textContent=GAME.writtenQuestion;$('answer').value=S.written;$('nudge').textContent='';S.nudged=false;
+  S.view='write';$('prompt').textContent=GAME.writtenQuestion;$('answer').value=S.written;$('nudge').textContent=S.timeUp?'Time is up for tickets.':'';S.nudged=false;
   $('recap').innerHTML=S.line.map(i=>`<li>${E(i).year}: ${esc(E(i).event)}</li>`).join('');
   show('write');document.querySelector('#write h1').focus({preventScroll:true});
 }
@@ -245,7 +257,7 @@ function finish(){S.ended=Date.now();S.view='results';results()}
 function results(){
   if(shared){
     show('shared');
-    EntryTicket.showResults({container:$('shared'),gameTitle:'Timeline Express',subject:GAME.subject,topic:GAME.topic,attempt,
+    EntryTicket.showResults({container:$('shared'),gameTitle:'Timeline Express',subject:GAME.subject,topic:GAME.topic+(S.late?' (time ran out)':''),attempt,
       startedAt:new Date(S.started),finishedAt:new Date(S.ended),
       questions:S.log.map(a=>({prompt:E(a.i).event,studentAnswer:a.said,correctAnswer:String(E(a.i).year),correct:a.ok,note:E(a.i).why||'',secondAnswer:a.again?.said,secondCorrect:a.again?.ok})),
       written:GAME.writtenQuestion?{prompt:GAME.writtenQuestion,answer:S.written}:undefined,

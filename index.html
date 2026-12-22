@@ -69,6 +69,7 @@ if(at)(async()=>{
   $("heading").textContent=at.course.name+", "+at.unit.name;
   $("topics").textContent=at.topics.map(t=>at.unit.topics[t]).join("; ");
   const c=await content(at.key,at.topics);
+  if(c.failed){$("list").innerHTML='<li class="none">The games didn’t load. Check your internet connection, then <a href="">try again</a>.</li>';return}
   $("list").innerHTML=GAMES.filter(g=>enough(c,g.needs)).map(g=>`<li><a class="game" style="--c:var(--${color[at.course.id]})" href="${esc(g.page+query(at.key,at.topics,at.review))}"><b>About ${esc(g.minutes)} minutes</b><div><h3>${esc(g.title)}</h3><p>${esc(g.about)}</p></div><i class="button main">Play</i></a></li>`).join("")||'<li class="none">No games are ready for this unit yet. Check with your teacher.</li>';
 })();
 }</script></body></html>
