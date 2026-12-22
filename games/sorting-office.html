@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Sorting Office</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../shared/site.css">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--et-accent:#0a6791}
+.board.live{background:#164f74;color:#fff}.live .count{color:#cfe8f5}
+.belt{position:relative;background:#0d3550;border-radius:10px;padding:22px 16px 34px;margin-bottom:18px;overflow:hidden}
+.belt::after{content:"";position:absolute;inset:auto 0 0;height:20px;background:repeating-linear-gradient(90deg,#8fa7b3 0 22px,#61798a 22px 26px);border-top:4px solid #061f30}
+.parcel{position:relative;max-width:520px;min-height:128px;margin:0 auto;padding:22px 84px 22px 22px;background:linear-gradient(90deg,#0000 47%,#c9955033 47% 53%,#0000 53%),#e3b878;color:#2b1a08;border-radius:5px;box-shadow:inset 0 -9px #c3924f;font-weight:700;font-size:clamp(18px,2.8vw,22px);line-height:1.3;display:flex;align-items:center;overflow-wrap:anywhere;animation:slide .4s}
+.parcel::after{content:"";position:absolute;top:14px;right:14px;width:46px;height:54px;background:radial-gradient(circle at 50% 42%,#ffc72e 0 11px,#c8283a 12px);outline:3px dotted #fff3d6;outline-offset:-1px}
+@keyframes slide{from{transform:translateX(-70%);opacity:0}}
+.slots{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:12px}
+.slots button{flex-direction:column;justify-content:flex-start;gap:14px;background:var(--c);color:#fff;border:0;border-radius:12px;padding:18px 10px 14px;font-size:clamp(15px,2.4vw,20px);text-align:center;overflow-wrap:anywhere;min-height:132px}
+.slots button::before{content:"";flex:none;width:80%;height:16px;border-radius:8px;background:#0b1c28;box-shadow:0 3px #ffffff59}
+.slots button:disabled{cursor:default}.slots small{margin-top:auto;font-size:14px;font-weight:600}
+.slots .right,.slots .wrong{box-shadow:none}.slots .right{outline:5px solid #fff;outline-offset:-1px}.slots .dim{opacity:.55}
+.live .main{background:#ffc72e;color:#1d1408}.live :focus-visible{outline-color:#ffc72e}
+</style></head><body>
+<header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
+<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<script src="../content/courses.js"></script>
+<script src="../shared/unit.js"></script>
+<script src="../shared/results.js"></script>
+<script src="kit.js"></script>
+<script>{
+const {$,el,mix}=Kit, box=$("#game"), COLORS=["#c8283a","#69307a","#a3500b"], TOTAL=10;
+const parcel=(x,y,w,h)=>`<path fill="#e3b878" d="M${x} ${y}h${w}v${h}h-${w}z"/><path fill="#c3924f" d="M${x} ${y+h-9}h${w}v9h-${w}z"/><path fill="#c99550" d="M${x+w*.44} ${y}h${w*.12}v${h}h-${w*.12}z"/><path fill="#c8283a" d="M${x+w-24} ${y+8}h15v18h-15z"/>`;
+const scene=`<svg class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Parcels on a belt in front of three coloured mail slots"><path fill="#5cb2d6" d="M0 0h640v290H0z"/><path fill="#8fd0e8" d="M0 0h640v26H0z"/><path fill="#164f74" d="M0 200h640v90H0z"/>
+${COLORS.map((c,i)=>{const x=64+i*180;return `<path fill="#0d3550" opacity=".35" d="M${x+10} 58h152v148H${x+10}z"/><path fill="${c}" d="M${x} 66q0-20 20-20h112q20 0 20 20v134H${x}z"/><path fill="#fff" opacity=".22" d="M${x} 66q0-20 20-20h112q20 0 20 20v4H${x}z"/><rect x="${x+22}" y="86" width="108" height="20" rx="10" fill="#0b1c28"/><path fill="#fff3d6" d="M${x+30} 128h92v28H${x+30}z"/><path d="M${x+42} 138h68M${x+42} 147h44" stroke="#164f74" stroke-width="4"/>`}).join("")}
+<path fill="#fff3d6" d="M298 100l46-18 14 24-46 14z"/><path fill="#c8283a" d="M334 88l9-4 5 9-9 3z"/>
+${parcel(52,180,118,68)}${parcel(224,164,92,84)}${parcel(380,188,136,60)}
+<path fill="#061f30" d="M0 248h640v6H0z"/><path fill="#8fa7b3" d="M0 254h640v18H0z"/><path d="M0 263h640" stroke="#61798a" stroke-width="18" stroke-dasharray="4 26"/></svg>`;
+
+function play(pack){
+  let jobs,n,log,t0,tally;
+  $("#unit").textContent=pack.courseName;
+  const intro=()=>Kit.intro(box,{title:"Sorting Office",scene,steps:["Read the parcel on the belt.","Tap the slot where it belongs. You can also press 1, 2 or 3.","You get one try with each parcel, so read carefully."],onStart:begin});
+  function begin(){
+    // Two different sorts when the unit has them, otherwise one
+    const sets=Kit.deal(pack.sorts,Math.min(2,pack.sorts.length));
+    jobs=sets.flatMap((s,k)=>mix(s.items).slice(0,sets.length>1?TOTAL/2:TOTAL).map(item=>({s,k,item})));
+    n=0;log=[];t0=new Date();tally={};ask();
+    Kit.clock.start(()=>{document.removeEventListener("keydown",keyed);Kit.finish(box,"Sorting Office",pack,log,t0,begin,log.length<jobs.length)});
+  }
+  function ask(){
+    const {s,k,item}=jobs[n],right=s.groups[item.group];let over=false;
+    const h=el("h2",{tabIndex:-1,textContent:s.prompt}),say=el("div",{className:"say"}),card=el("div",{className:"parcel",textContent:item.text});say.setAttribute("role","status");
+    const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<jobs.length?"Next parcel":"See my results",onclick(){if(++n<jobs.length)return ask();document.removeEventListener("keydown",keyed);Kit.finish(box,"Sorting Office",pack,log,t0,begin)}});
+    const slots=el("div",{className:"slots"},...s.groups.map((g,i)=>{const c=tally[k+"-"+i]||0,b=el("button",{onclick:()=>send(i)},g,el("small",{textContent:c+" sorted"}));b.style.setProperty("--c",COLORS[i%3]);return b}));
+    slots.style.setProperty("--n",s.groups.length);
+    function send(i){
+      if(over||!s.groups[i])return;over=true;const ok=i===item.group,id=k+"-"+item.group;tally[id]=(tally[id]||0)+1;
+      log.push({prompt:s.prompt+" “"+item.text+"”",studentAnswer:s.groups[i],correctAnswer:right,correct:ok,note:item.why});
+      [...slots.children].forEach((b,j)=>{b.disabled=true;b.classList.add(j===item.group?"right":"dim")});
+      slots.children[item.group].lastChild.textContent=tally[id]+" sorted";
+      Kit.say(say,ok?"Correct!":"Wrong slot. It belongs in "+right+".",item.why);
+      next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
+    }
+    if(keyed)document.removeEventListener("keydown",keyed);
+    keyed=e=>{if(/^[1-3]$/.test(e.key)&&!e.ctrlKey&&!e.metaKey&&!e.altKey)send(e.key-1)};document.addEventListener("keydown",keyed);
+    box.className="board live";
+    box.replaceChildren(el("div",{className:"pad"},el("p",{className:"count",textContent:`Parcel ${n+1} of ${jobs.length}`}),h,el("div",{className:"belt"},card),slots,say,next));
+    h.focus({preventScroll:true});
+  }
+  let keyed=null;
+  intro();
+}
+EntryTicket.loadUnit({needs:{sorts:1}}).then(play);
+}</script></body></html>

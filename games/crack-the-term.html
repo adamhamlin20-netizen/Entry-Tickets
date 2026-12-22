@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Crack the Term</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../shared/site.css">
+<link rel="stylesheet" href="kit.css">
+<style>
+#door{transition:transform .7s;transform-origin:206px 150px}.open #door{transform:scaleX(.16)}
+#dial{transition:transform .35s;transform-origin:320px 150px}
+.lamp{fill:#5b2a2f}.lamp.on{fill:#ff4b3e;stroke:#ffd0a0;stroke-width:4}
+.slots{display:flex;flex-wrap:wrap;gap:8px 20px;margin-block:18px}.word{display:flex;gap:4px;max-width:100%}
+.word i{font:700 clamp(20px,5vw,34px)/1 "Passion One",Impact,sans-serif;width:1.25em;flex:0 1 1.25em;height:1.5em;display:grid;place-items:center;border-bottom:4px solid var(--line)}
+.word i.mark{border:0;flex-basis:.6em}.word i.miss{color:var(--bad)}
+.keys{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px}.keys button{padding:0;min-height:46px;font-size:19px}
+.keys button:disabled{opacity:.35;cursor:default}.keys button.right{opacity:1}
+@media(max-width:640px){.keys{grid-template-columns:repeat(7,minmax(0,1fr))}}
+</style></head><body>
+<header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
+<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<script src="../content/courses.js"></script>
+<script src="../shared/unit.js"></script>
+<script src="../shared/results.js"></script>
+<script src="kit.js"></script>
+<script>{
+const {$,el}=Kit, box=$("#game"), HOW_MANY=5, LIVES=5;
+const scene=`<svg class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidYMin slice" role="img" aria-label="A steel safe with a brass dial and five alarm lights"><path fill="#8f1f2f" d="M0 0h640v290H0z"/><path d="M0 0h640v18H0z" fill="#6f1322"/><path fill="#3b1820" d="M0 252h640v38H0z"/><path fill="#6f1322" d="M0 244h640v10H0z"/>
+<g><path fill="#c98a30" d="M34 52h124v92H34z"/><path fill="#f3d9a0" d="M44 62h104v72H44z"/><path fill="#5cc2e6" d="M44 62h104v40H44z"/><path fill="#d98f3a" d="M44 134v-30l30-22 26 22 20-12 28 16v26z"/></g>
+<path fill="#2a0d14" opacity=".4" d="M208 262h252l26-10V50z"/><path fill="#4d6472" d="M186 30h268v226H186z"/><path fill="#7f98a5" d="M186 30h268v10H186zM186 30h10v226h-10z"/><path fill="#2f424d" d="M200 256h34v12h-34zM406 256h34v12h-34z"/>
+<path fill="#1b272e" d="M206 62h228v178H206z"/><g fill="#ffc72e"><path d="M238 196h58v12h-58zM242 180h58v12h-58zM236 212h62v14h-62zM330 212h72v14h-72zM336 196h60v12h-60z"/></g><g fill="#e59d16"><path d="M238 204h58v4h-58zM242 188h58v4h-58zM236 222h62v4h-62zM330 222h72v4h-72zM336 204h60v4h-60z"/></g><path fill="#5cc2e6" d="M350 176l16-14 16 14-16 18z"/>
+<g id="door"><path fill="#6d8794" d="M206 62h228v178H206z"/><path fill="#93abb6" d="M206 62h228v8H206zM206 62h8v178h-8z"/><path fill="none" stroke="#4d6472" stroke-width="5" d="M224 80h192v142H224z"/><path d="M396 118v64" stroke="#d9a441" stroke-width="12" stroke-linecap="round"/><path d="M396 118v64" stroke="#ffe09a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="324" cy="156" r="50" fill="#33464f" opacity=".5"/><g id="dial"><circle cx="320" cy="150" r="50" fill="#d9a441"/><circle cx="320" cy="150" r="40" fill="#26353d"/><g stroke="#ffe09a" stroke-width="3">${Array.from({length:12},(_,i)=>`<path d="M320 114v8" transform="rotate(${i*30} 320 150)"/>`).join("")}</g><circle cx="320" cy="150" r="19" fill="#d9a441"/><path d="M320 118v32" stroke="#ffe09a" stroke-width="7" stroke-linecap="round"/></g></g>
+<g>${Array.from({length:LIVES},(_,i)=>`<circle class="lamp" cx="${272+i*24}" cy="51" r="7"/>`).join("")}</g>
+<g><path fill="#c98a30" d="M520 170h12v82h-12zM490 246h72v8h-72z"/><path fill="#ffe09a" d="M498 108h56l20 64h-96z"/><path fill="#ffc72e" d="M534 108h20l20 64h-28z"/></g></svg>`;
+
+function play(pack){
+  let list,n,log,t0,keyed=null;
+  $("#unit").textContent=pack.courseName;
+  const intro=()=>Kit.intro(box,{title:"Crack the Term",scene,steps:["Read the meaning, then pick letters to spell the term and open the safe.",`Each letter that is not in the term sets off an alarm light. At ${LIVES} lights, the safe locks.`,"Stuck? The hint fills in a letter but costs one light."],onStart:begin});
+  function begin(){list=Kit.deal(pack.terms,Math.min(pack.terms.length,HOW_MANY));n=0;log=[];t0=new Date();ask();
+    Kit.clock.start(()=>{document.removeEventListener("keydown",keyed);Kit.finish(box,"Crack the Term",pack,log,t0,begin,log.length<list.length)})}
+  function ask(){
+    const t=list[n],plain=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(),got=new Set(),isL=c=>/[A-Z]/.test(plain(c));
+    const need=new Set([...plain(t.term)].filter(c=>/[A-Z]/.test(c)));let lit=0,over=false,turn=0;
+    box.className="board";box.innerHTML=scene;
+    const slots=el("div",{className:"slots"}),say=el("div",{className:"say"}),live=el("div",{className:"say"});live.setAttribute("role","status");
+    const keys=el("div",{className:"keys"},...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map(c=>el("button",{textContent:c,onclick:()=>guess(c)})));
+    const hint=el("button",{id:"hint",textContent:"Hint: fill in a letter",onclick(){const c=[...plain(t.term)].find(c=>need.has(c)&&!got.has(c));lamp();if(!over){got.add(c);key(c,true);check("Hint used. ")}}});
+    const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<list.length?"Next safe":"See my results",onclick(){++n<list.length?ask():(document.removeEventListener("keydown",keyed),Kit.finish(box,"Crack the Term",pack,log,t0,begin))}});
+    const key=(c,ok)=>{const b=[...keys.children].find(b=>b.textContent===c);b.disabled=true;if(ok)b.classList.add("right")};
+    function draw(){
+      slots.replaceChildren(...t.term.split(/\s+/).map(w=>el("span",{className:"word"},...[...w].map(c=>{
+        const show=!isL(c)||got.has(plain(c)),i=el("i",{textContent:show||over?c.toUpperCase():""});if(!isL(c))i.className="mark";else if(!show&&over)i.className="miss";return i}))));
+      slots.setAttribute("role","img");slots.setAttribute("aria-label",[...t.term].map(c=>c===" "?"space":!isL(c)||got.has(plain(c))||over?c:"blank").join(", "));
+    }
+    const shown=()=>[...t.term].map(c=>!isL(c)||got.has(plain(c))?c:"_").join("");
+    function lamp(){box.querySelectorAll(".lamp")[lit++].classList.add("on");if(lit>=LIVES)end(false)}
+    function guess(c){
+      if(over||got.has(c)||[...keys.children].find(b=>b.textContent===c).disabled)return;
+      const ok=need.has(c);key(c,ok);turn+=ok?50:-35;$("#dial").style.transform=`rotate(${turn}deg)`;
+      if(ok){got.add(c);check(c+" is in the term. ")}else{lamp();if(!over)live.textContent=`No ${c}. ${LIVES-lit} alarm light${LIVES-lit===1?"":"s"} left.`}
+    }
+    function check(msg){draw();if([...need].every(c=>got.has(c)))end(true);else live.textContent=msg+`${LIVES-lit} alarm light${LIVES-lit===1?"":"s"} left.`}
+    function end(ok){
+      const had=shown();over=true;draw();
+      log.push({prompt:"Which term means: "+t.meaning,studentAnswer:ok?t.term:had.replace(/_/g,"").trim()?had+" (not finished)":"Not finished",correctAnswer:t.term,correct:ok});
+      if(ok)box.classList.add("open");keys.hidden=hint.hidden=true;
+      Kit.say(live,ok?"The safe is open!":"The alarm went off.",ok?"The term is "+t.term+".":"The term was "+t.term+".");
+      next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
+    }
+    if(keyed)document.removeEventListener("keydown",keyed);
+    keyed=e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const c=e.key.toUpperCase();if(/^[A-Z]$/.test(c)&&!over){e.preventDefault();guess(c)}};
+    document.addEventListener("keydown",keyed);
+    const h=el("h2",{tabIndex:-1,textContent:t.meaning});
+    live.textContent=`${LIVES} alarm lights left.`;draw();
+    box.append(el("div",{className:"pad"},el("p",{className:"count",textContent:`Safe ${n+1} of ${list.length}`}),h,slots,keys,live,hint,next));
+    h.focus({preventScroll:true});
+  }
+  intro();
+}
+EntryTicket.loadUnit({needs:{terms:5}}).then(play);
+}</script></body></html>

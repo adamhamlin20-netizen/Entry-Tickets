@@ -1,0 +1,38 @@
+/* Helpers shared by the picture games. A game page loads this after ../shared/results.js. */
+const Kit = {
+  $: (s, r = document) => r.querySelector(s),
+  mix(a) { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; },
+  /* Takes n in random order, taking turns between topics. Items used last time wait until the rest have had a turn. */
+  used: new Set(),
+  deal(list, n) {
+    const spread = items => { const by = {}; for (const x of Kit.mix(items)) (by[x.topic] ||= []).push(x);
+      const piles = Kit.mix(Object.values(by)), out = []; while (piles.some(p => p.length)) for (const p of piles) if (p.length) out.push(p.pop()); return out; };
+    const fresh = spread(list.filter(x => !Kit.used.has(x)));
+    if (fresh.length < n) { fresh.push(...spread(list.filter(x => Kit.used.has(x)))); list.forEach(x => Kit.used.delete(x)); }
+    const out = fresh.slice(0, n); out.forEach(x => Kit.used.add(x)); return out;
+  },
+  /* Makes an element. Text always goes in as text, never as markup. */
+  el(tag, props = {}, ...kids) { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter(k => k != null)); return e; },
+  say(box, head, why) { box.replaceChildren(Kit.el('b', { textContent: head }), why || ''); },
+  /* Every game ends within LIMIT seconds. When time runs out, stop() is called and should show the results.
+     Only what was answered is scored, and the ticket says that time ran out. */
+  LIMIT: 270,
+  clock: { start(stop) {
+    this.stop(); const end = performance.now() + Kit.LIMIT * 1000, face = Kit.$('#clock');
+    const tick = () => { const s = Math.max(0, Math.ceil((end - performance.now()) / 1000));
+      face.textContent = Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0') + ' left'; face.classList.toggle('low', s <= 60);
+      if (!s) { this.stop(); stop(); } };
+    this.timer = setInterval(tick, 250); tick();
+  }, stop() { clearInterval(this.timer); Kit.$('#clock').textContent = ''; } },
+  /* Opening screen: picture, title, how to play, start button. */
+  intro(box, { title, steps, scene, onStart }) {
+    box.className = 'board'; box.innerHTML = scene;
+    const go = Kit.el('button', { className: 'main', id: 'begin', textContent: 'Start the game', onclick: onStart });
+    box.append(Kit.el('div', { className: 'pad' }, Kit.el('h1', { textContent: title }), Kit.el('ol', {}, ...steps.map(s => Kit.el('li', { textContent: s }))), go));
+  },
+  finish(box, title, pack, questions, startedAt, again, ranOut) {
+    Kit.clock.stop(); box.className = 'done';
+    EntryTicket.showResults({ container: box, gameTitle: title, subject: pack.courseName, topic: pack.label + (ranOut ? ' (time ran out)' : ''), questions, startedAt, onPlayAgain: again });
+    scrollTo(0, 0);
+  }
+};

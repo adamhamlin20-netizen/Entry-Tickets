@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Stepping Stones</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../shared/site.css">
+<link rel="stylesheet" href="kit.css">
+<style>
+#frog,.stone{transition:transform .55s cubic-bezier(.4,0,.3,1),opacity .4s}
+#hop.up{animation:hop .55s}@keyframes hop{50%{transform:translateY(-52px)}}
+.stone.sunk{transform:translateY(46px);opacity:0}
+.picks{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.picks button{background:#5d7480;color:#fff;border-color:#37505d;border-radius:26px 30px 24px 32px;justify-content:center;text-align:center;min-height:72px}
+</style></head><body>
+<header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
+<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<script src="../content/courses.js"></script>
+<script src="../shared/unit.js"></script>
+<script src="../shared/results.js"></script>
+<script src="kit.js"></script>
+<script>{
+const {$,el,mix}=Kit, box=$("#game"), STEPS=6, MAX=8;
+const sx=i=>i<0?42:i>=STEPS?592:132+i*76, sy=i=>i<0||i>=STEPS?186:206+[0,10,-4,8,-2,6][i];
+const scene=()=>`<svg id="river" class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A frog on the bank of a river with six stones to cross">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f7a072"/><stop offset="1" stop-color="#ffe2a8"/></linearGradient><linearGradient id="wat" x2="0" y2="1"><stop stop-color="#6fc3cf"/><stop offset="1" stop-color="#14586f"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h640v150H0z"/><circle cx="452" cy="82" r="34" fill="#fff6d6"/>
+<path fill="#d98d7c" d="M0 122q70-66 150-30t130-22 150 34 210-30v80H0z"/><path fill="#9c6577" d="M0 142q110-44 230-14t210-10 200 6v34H0z"/>
+<path fill="url(#wat)" d="M0 148h640v142H0z"/><path d="M408 160h92M424 172h60M438 184h32" stroke="#fff1c4" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+<g stroke="#a9e0e2" stroke-width="3" stroke-linecap="round" opacity=".6"><path d="M120 172h44M250 166h34M330 262h60M170 268h40M520 250h30M96 238h24"/></g>
+${Array.from({length:STEPS},(_,i)=>`<g class="stone" data-i="${i}"><ellipse cx="${sx(i)}" cy="${sy(i)+15}" rx="37" ry="10" fill="#0d4256" opacity=".55"/><path d="M${sx(i)-32} ${sy(i)+10}q-4-20 18-23t38 3q14 10 8 20-32 12-64 0z" fill="#5d7480"/><path d="M${sx(i)-26} ${sy(i)-1}q8-12 26-12t28 8q-28 10-54 4z" fill="#b9c8c9"/></g>`).join("")}
+<path fill="#2f6b45" d="M0 176q50-6 88 14 12 14-4 30-10 40-84 70z"/><path fill="#59994f" d="M0 176q50-6 88 14 6 8 2 14-44-18-90-14z"/>
+<path fill="#2f6b45" d="M640 172q-52-2-86 18-12 14 4 30 14 40 82 70z"/><path fill="#59994f" d="M640 172q-52-2-86 18-6 8-2 14 44-20 88-14z"/>
+<g stroke="#2f6b45" stroke-width="5" stroke-linecap="round" fill="none"><path d="M10 182q0-50-6-86M20 184q4-40 14-66M626 178q0-46 8-90M614 178q-2-34-10-56"/></g><g fill="#7a4326"><rect x="-1" y="78" width="10" height="28" rx="5"/><rect x="30" y="100" width="9" height="25" rx="4"/><rect x="629" y="70" width="10" height="28" rx="5"/><rect x="599" y="106" width="9" height="24" rx="4"/></g>
+<g id="frog"><g id="hop"><ellipse cx="0" cy="1" rx="30" ry="5" fill="#123" opacity=".25"/><path d="M-30-2q-8-26 14-32 10-2 16 6l-6 26z" fill="#2c7a3d"/><path d="M-24-6q0-32 26-38 28-4 32 14 0 16-22 24l-16 5z" fill="#4cab4a"/><path d="M8-6q22-4 26-22-14 8-28 6z" fill="#dcefa2"/><path d="M14-12l6 12h12" fill="none" stroke="#2c7a3d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M-26 0h22" stroke="#2c7a3d" stroke-width="7" stroke-linecap="round"/><circle cx="18" cy="-44" r="10" fill="#4cab4a"/><circle cx="20" cy="-45" r="6.5" fill="#fff"/><circle cx="22" cy="-45" r="3.5" fill="#16240f"/><path d="M16-27q10 3 18-4" fill="none" stroke="#1d5a2b" stroke-width="2.5" stroke-linecap="round"/></g></g></svg>`;
+
+function play(pack){
+  let pool,at,asked,log,t0,panel;
+  $("#unit").textContent=pack.courseName;
+  const place=()=>{$("#frog").style.transform=`translate(${sx(at)}px,${sy(at)-(at<0||at>=STEPS?0:7)}px)`};
+  const hop=()=>{const h=$("#hop");h.classList.remove("up");h.getBoundingClientRect();h.classList.add("up")};
+  const count=()=>el("p",{className:"count",textContent:`Stone ${at+2} of ${STEPS}. ${MAX-asked} question${MAX-asked===1?"":"s"} left.`});
+  function intro(){at=-1;Kit.intro(box,{title:"Stepping Stones",scene:scene(),steps:["Choose a topic, then answer its question.","A right answer moves the frog one stone. A wrong answer sinks the stone, so try another.",`Cross all ${STEPS} stones before you run out of ${MAX} questions.`],onStart:begin});place()}
+  function begin(){
+    // Enough spares to offer a choice of topics each turn
+    pool=Kit.deal(pack.questions,Math.min(pack.questions.length,MAX+6));at=-1;asked=0;log=[];t0=new Date();
+    box.className="board";box.innerHTML=scene();panel=el("div",{className:"pad"});box.append(panel);place();choose();
+    Kit.clock.start(()=>{Kit.finish(box,"Stepping Stones",pack,log,t0,begin,at<STEPS&&asked<MAX)});
+  }
+  function choose(){
+    const seen=new Set(),offer=pool.filter(q=>q.topic&&!seen.has(q.topic)&&seen.add(q.topic)).slice(0,3);
+    if(offer.length<2)return ask(pool[0]);
+    const h=el("h2",{tabIndex:-1,textContent:"Which topic is your next stone?"});
+    panel.replaceChildren(count(),h,el("div",{className:"opts picks"},...offer.map(q=>el("button",{textContent:pack.topicName(q.topic),onclick:()=>ask(q)}))));
+    if(asked)h.focus({preventScroll:true});
+  }
+  function ask(q){
+    pool.splice(pool.indexOf(q),1);
+    const h=el("h2",{tabIndex:-1,textContent:q.prompt}),say=el("div",{className:"say"}),next=el("button",{className:"main",id:"next",hidden:true}),right=q.options[0];
+    say.setAttribute("role","status");
+    const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
+      const ok=o===right;asked++;log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why});
+      for(const b of opts.children){b.disabled=true;if(b.textContent===right)b.classList.add("right")}
+      if(ok){at++;hop();place()}else{this.classList.add("wrong");const s=$(`.stone[data-i="${at+1}"]`);s.classList.add("sunk")}
+      if(ok&&at===STEPS-1){at=STEPS;setTimeout(()=>{if($("#frog")){hop();place()}},650)}
+      const across=at>=STEPS,over=across||asked>=MAX||!pool.length;
+      Kit.say(say,across?"Correct, and you made it across!":ok?"Correct! The frog hops forward.":"Splash! The right answer: "+right,(over&&!across?"You are out of questions, "+(STEPS-at-1)+(STEPS-at-1===1?" stone":" stones")+" short. ":"")+(q.why||""));
+      next.textContent=over?"See my results":"Next stone";next.onclick=()=>{
+        if(over)return Kit.finish(box,"Stepping Stones",pack,log,t0,begin);
+        document.querySelectorAll(".sunk").forEach(s=>s.classList.remove("sunk"));choose()};
+      next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
+    }})));
+    panel.replaceChildren(count(),h,opts,say,next);h.focus({preventScroll:true});
+  }
+  intro();
+}
+EntryTicket.loadUnit({needs:{questions:8}}).then(play);
+}</script></body></html>
