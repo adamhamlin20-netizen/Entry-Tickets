@@ -50,6 +50,7 @@ dialog p{margin-bottom:12px}dialog .main{width:100%;margin-top:6px}
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
+<script src="../shared/source.js"></script>
 <script>{
 // ---------- Settings you might want to change ----------
 const COUNT=6;            // questions that count on the ticket, one per charging station
@@ -128,7 +129,7 @@ function ask(bonus){
   let q;if(bonus){if(!spare.length)spare=mix(unit.questions.filter(x=>!QUESTIONS.slice(next).includes(x)));q=spare.pop()||QUESTIONS[0]}else q=QUESTIONS[next];
   let first=null,second=null;   // the first answer is the score; the second is the second try
   panel(`<p class="small">${bonus?"Bonus question. It won’t change your score.":`Question ${next+1} of ${QUESTIONS.length}`}<span id="from"></span></p><h2 tabindex="-1"></h2><div class="opts"></div><p id="say" role="status"></p><p id="why" hidden></p><button class="main" id="on" hidden></button>`);
-  box.querySelector("h2").textContent=q.prompt;if(q.review)$("from").textContent=". Review from "+q.review;const opts=box.querySelector(".opts"),say=$("say");
+  box.querySelector("h2").textContent=q.prompt;const src=EntryTicket.sourceCard(q);if(src){box.querySelector("h2").before(src);box.scrollTop=0}if(q.review)$("from").textContent=". Review from "+q.review;const opts=box.querySelector(".opts"),say=$("say");
   mix(q.options).forEach((o,i)=>{const b=document.createElement("button"),n=document.createElement("b"),t=document.createElement("span");n.textContent=i+1;t.textContent=o;b.append(n,t);
     b.onclick=()=>{
       const right=o===q.options[0];if(first===null)first=o;else second??=o;b.disabled=true;if(!bonus)pending={q,first,second};
@@ -136,13 +137,13 @@ function ask(bonus){
       const clean=first===o,won=bonus||!clean?LATER_TRY:FIRST_TRY;
       for(const x of opts.children)x.disabled=true;b.classList.add("right");
       say.textContent=(clean?"Correct! ":"That’s it. ")+`You earned ${won} jumps.`;$("why").textContent=q.why;$("why").hidden=false;
-      if(!bonus){pending=null;answers.push({prompt:q.prompt,studentAnswer:first,correctAnswer:q.options[0],correct:clean,note:q.why,review:q.review,secondAnswer:second,secondCorrect:second===q.options[0]})}
+      if(!bonus){pending=null;answers.push({prompt:q.prompt,studentAnswer:first,correctAnswer:q.options[0],correct:clean,note:q.why,review:q.review,source:q.source,secondAnswer:second,secondCorrect:second===q.options[0]})}
       const on=$("on");on.hidden=false;on.textContent="Keep going";on.focus();on.scrollIntoView({block:"nearest"});
       on.onclick=()=>{energy+=won;if(!bonus){next++;falls=0}burst(bot.x,bot.y-24,16);hud();resume()};
     };opts.append(b)});
 }
 function timeUp(){
-  if(pending)answers.push({prompt:pending.q.prompt,studentAnswer:pending.first,correctAnswer:pending.q.options[0],correct:false,note:pending.q.why,review:pending.q.review,secondAnswer:pending.second,secondCorrect:false});
+  if(pending)answers.push({prompt:pending.q.prompt,studentAnswer:pending.first,correctAnswer:pending.q.options[0],correct:false,note:pending.q.why,review:pending.q.review,source:pending.q.source,secondAnswer:pending.second,secondCorrect:false});
   finish(true);
 }
 function finish(late){
@@ -308,5 +309,5 @@ function frame(now){
   const k=1-Math.exp(-dt*7);cam.x+=(bot.x+bot.face*30-cam.x)*k;cam.y+=((bot.on||bot.y>cam.y?Math.min(bot.y,bot.safe.y+60):Math.min(cam.y,bot.y+150))-cam.y)*k;
   hud();draw(dt);
 }
-EntryTicket.loadUnit({needs:{questions:5}}).then(u=>{unit=u;$("unit").textContent=u.courseName;reset();size();welcome();requestAnimationFrame(frame)});
+EntryTicket.loadUnit({needs:{questions:5},sources:true}).then(u=>{unit=u;$("unit").textContent=u.courseName;reset();size();welcome();requestAnimationFrame(frame)});
 }</script></body></html>

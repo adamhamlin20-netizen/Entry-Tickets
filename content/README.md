@@ -9,6 +9,9 @@ addUnit("us-history", 6, {
   questions: [
     // Multiple choice. Four options, and the RIGHT ANSWER IS FIRST. Games shuffle them.
     { topic: "6.6", prompt: "What is a trust?", options: ["Right", "Wrong", "Wrong", "Wrong"], why: "One or two sentences shown after answering." }
+    // A question can have a source: a short quote, or a picture from content/sources. See "Sources" below.
+    { topic: "6.13", prompt: "...", source: { quote: "The exact words...", credit: "Speaker, title, year" }, options: [...], why: "..." },
+    { topic: "6.1", prompt: "...", source: { image: "us-railroad-miles.svg", alt: "What the picture shows", credit: "Who made it" }, options: [...], why: "..." }
   ],
   terms: [
     // The meaning must not contain the term. Terms are 4 to 24 letters, spaces, hyphens and apostrophes.
@@ -40,6 +43,14 @@ addUnit("us-history", 6, {
 - Make the four options similar in length, so the right one doesn't stand out. Don't use "all of the above".
 - Write original questions. Don't copy questions from AP or NGPF materials.
 - Aim for 5 or more questions in each topic, because a teacher can narrow a link to a few topics.
+
+## Sources
+- Use only public domain or openly licensed material, or charts and maps you draw yourself from data you name. The `credit` says so. This repository is public.
+- Check a quote word for word against a reliable copy. Mark anything left out with an ellipsis. Aim for under 300 characters.
+- `alt` is read aloud and is all that some students get, so say everything needed to answer, without giving the answer away. The credit is on screen too, so it must not give the answer away either.
+- Charts and maps are drawn by `tools/draw-sources.py`. Change them there. Keep photos and cartoons under about 250 KB.
+- A game asks for these questions with `loadUnit({ sources: true })`. Then `unit.pick("questions", n)` mixes in up to 2, because they take longer to read. A game that picks for itself uses `unit.pickSources(n)`. Without `sources: true` a game never gets one.
+- To show one, load `../shared/source.js` and put `EntryTicket.sourceCard(question)` above the prompt. It is `null` when there is no source. Pass `source: q.source` in the `questions` list for `showResults`, which names the source beside the question.
 
 Before you commit, run `node tools/check.js`. It checks every file against these rules.
 

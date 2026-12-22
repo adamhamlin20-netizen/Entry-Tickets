@@ -4,7 +4,7 @@
    EntryTicket.showResults({
      container: '#results',            // element or selector; its contents are replaced
      gameTitle: 'Timeline Express',
-     questions: [{ prompt, studentAnswer, correctAnswer, correct: true, note, review,
+     questions: [{ prompt, studentAnswer, correctAnswer, correct: true, note, review, source,
                    // optional, for a missed question that was tried again:
                    secondAnswer, secondCorrect: true, secondPrompt }],
      // Everything below is optional
@@ -86,7 +86,7 @@
 
   function read(o) {
     var qs = (o.questions || []).map(function (q) {
-      return { prompt: str(q.prompt), yours: str(q.studentAnswer), right: str(q.correctAnswer), ok: q.correct === true, note: str(q.note), review: str(q.review),
+      return { prompt: str(q.prompt) + (q.source ? ' (Source: ' + str(q.source.credit).replace(/\.$/, '') + ')' : ''), yours: str(q.studentAnswer), right: str(q.correctAnswer), ok: q.correct === true, note: str(q.note), review: str(q.review),
         again: q.correct === true ? '' : str(q.secondAnswer), fixed: q.correct !== true && q.secondCorrect === true, asked: str(q.secondPrompt) };
     });
     var s = o.score || { earned: qs.filter(function (q) { return q.ok; }).length, possible: qs.length };

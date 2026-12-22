@@ -17,6 +17,7 @@
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
+<script src="../shared/source.js"></script>
 <script src="../shared/second-try.js"></script>
 <script>{
 const LAST_QUESTION_AFTER=4.25*60000;   // after this the game ends at the next answer, which leaves time for the second try
@@ -27,7 +28,7 @@ function ask(focus){
   const q=QUESTIONS[n];
   box.innerHTML=`<div class="dots" aria-hidden="true">${QUESTIONS.map((_,i)=>`<i class="${i<=n?"on":""}"></i>`).join("")}</div><p>Question ${n+1} of ${QUESTIONS.length}<span id="from"></span></p><h2 tabindex="-1"></h2><div class="opts"></div><p id="say" role="status"></p><p id="why" style="margin-bottom:16px"></p><button class="main" id="next" hidden>${n+1<QUESTIONS.length?"Next question":"Finish"}</button>`;
   const h=box.querySelector("h2"),opts=box.querySelector(".opts"),next=box.querySelector("#next");
-  h.textContent=q.prompt;if(q.review)box.querySelector("#from").textContent=". Review from "+q.review;if(focus)h.focus();
+  h.textContent=q.prompt;if(q.review)box.querySelector("#from").textContent=". Review from "+q.review;const src=EntryTicket.sourceCard(q,focus?box:null);if(src)h.before(src);if(focus)h.focus({preventScroll:!!src});if(focus&&src)box.scrollIntoView();
   mix(q.options).forEach(o=>{const b=document.createElement("button");b.textContent=o;b.onclick=()=>{
     const right=q.options[0],ok=o===right;
     answers.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});
@@ -41,5 +42,5 @@ function ask(focus){
 }
 async function done(){box.className="done";answers=await EntryTicket.secondTry({container:box,questions:answers,startedAt:began});EntryTicket.showResults({container:box,gameTitle:"Quick Check",subject:unit.courseName,topic:unit.label,questions:answers,startedAt:began,onPlayAgain:start})}
 function start(){began=Date.now();box.className="";n=0;answers=[];QUESTIONS=unit.pick("questions",8);ask(false)}
-EntryTicket.loadUnit({needs:{questions:5}}).then(u=>{unit=u;document.getElementById("unit").textContent=u.courseName;start()});
+EntryTicket.loadUnit({needs:{questions:5},sources:true}).then(u=>{unit=u;document.getElementById("unit").textContent=u.courseName;start()});
 }</script></body></html>

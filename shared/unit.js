@@ -24,6 +24,8 @@ function data(key){
 async function content(key,topics){
   const d=await data(key),out={};
   for(const k of LISTS)out[k]=(d[k]||[]).filter(x=>!topics||!topics.length||(x.topics||[x.topic]).every(t=>topics.includes(t)));
+  // Questions built on a quote or picture are kept apart, so a game that can't show the source never gets one
+  out.sources=out.questions.filter(q=>q.source);out.questions=out.questions.filter(q=>!q.source);
   return out;
 }
 // The unit each class is on now, from content/current-units.txt. A line that can't be read gives undefined.
@@ -36,7 +38,7 @@ async function currentUnits(){
 
 // The daily ticket's numbered sets. The list is put in one fixed mixed order, spread across topics, and each set takes
 // the next stretch of it, starting over at the end. A set holds a little more than a game uses, so neighbors' games differ.
-const SET={questions:14,terms:11,sorts:2,events:7,puzzles:1};
+const SET={questions:14,sources:3,terms:11,sorts:2,events:7,puzzles:1};
 function slice(list,kind,set,seed,size=SET[kind]){
   if(list.length<=size)return list;
   let h=2166136261;for(const ch of seed+kind)h=Math.imul(h^ch.charCodeAt(),16777619);
@@ -57,13 +59,22 @@ async function past(at,now,set){
   const all=await Promise.all(from.map(u=>data(at.course.id+"-"+u.id))),out={questions:[],terms:[]},same=s=>s.trim().toLowerCase();
   for(const[k,f]of[["questions","prompt"],["terms","term"]]){
     const have=new Set(now[k].map(x=>same(x[f])));
-    all.forEach((d,i)=>(d[k]||[]).forEach(x=>{if(!have.has(same(x[f]))){have.add(same(x[f]));out[k].push({...x,review:from[i].name})}}));
+    all.forEach((d,i)=>(d[k]||[]).forEach(x=>{if(!x.source&&!have.has(same(x[f]))){have.add(same(x[f]));out[k].push({...x,review:from[i].name})}}));
     if(set!==null)out[k]=from.flatMap(u=>slice(out[k].filter(x=>x.review===u.name),k,set,at.course.id+"-"+u.id+"-review",2));
   }
   return out;
 }
 // How many of n should be review: about a quarter
 const share=(n,list)=>Math.min(n>1?Math.max(1,Math.floor(n/4)):0,list.length);
+// Up to 2 source questions in a ticket, because they take longer to read. Ones already seen wait until the rest have had a turn.
+const seen=new Set();
+function pickSources(list,n){
+  n=Math.min(2,Math.floor(n/3),list.length);if(list.filter(q=>!seen.has(q)).length<n)list.forEach(q=>seen.delete(q));
+  // No two about the same quote or picture
+  const of=q=>q.source.quote||q.source.image,out=[];
+  for(const q of pick(list.filter(q=>!seen.has(q)),list.length))if(out.length<n&&!out.some(o=>of(o)===of(q)))out.push(q);
+  out.forEach(q=>seen.add(q));return out;
+}
 const enough=(c,needs)=>Object.entries(needs||{}).every(([k,n])=>(c[k]||[]).length>=n);
 
 // Up to n items in random order, taking turns between topics (or past units) so none is left out
@@ -83,7 +94,7 @@ function screen(title,text,links){
     if(l.small){const s=document.createElement("span");s.textContent=l.small;s.style.cssText="display:block;font-weight:400;font-size:16px";a.append(s)}card.append(a)}
   box.append(card);document.body.append(box);h.focus();
 }
-function loadUnit({needs={}}={}){return new Promise(async done=>{
+function loadUnit({needs={},sources=false}={}){return new Promise(async done=>{
   const at=choice();
   if(!at){
     const now=await currentUnits().catch(()=>({}));
@@ -94,12 +105,14 @@ function loadUnit({needs={}}={}){return new Promise(async done=>{
   document.querySelectorAll("a[data-home]").forEach(a=>{a.href=home});
   const c=await content(at.key,at.topics);
   if(!enough(c,needs)){screen("This game isn’t ready for your unit yet",at.course.name+", "+at.unit.name+", doesn’t have enough questions for it.",[{name:"Pick another game",href:home}]);return}
+  if(!sources)c.sources=[];
   const set=setNumber(),review=await past(at,c,set),names=Object.assign({},...at.course.units.map(u=>u.topics));
-  if(set!==null){for(const k of LISTS)c[k]=slice(c[k],k,set,at.key);document.querySelectorAll("a[data-home]").forEach(a=>{a.hidden=true})}
+  if(set!==null){for(const k of [...LISTS,"sources"])c[k]=slice(c[k],k,set,at.key);document.querySelectorAll("a[data-home]").forEach(a=>{a.hidden=true})}
   const voice=document.createElement("script");voice.src=root+"shared/read-aloud.js";document.body.append(voice);   // adds the read aloud button
   done({...c,review,course:at.course.id,courseName:at.course.name,unit:at.unit.id,label:at.unit.name,topics:at.topics.length?at.topics:Object.keys(at.unit.topics),
     topicName:t=>names[t]||"",homeLink:home,
-    pick(kind,n){const old=review[kind]||[],r=share(Math.min(n,c[kind].length+1),old);return shuffle([...pick(c[kind],n-r),...pick(old,r)])},reviewShare:share});
+    pick(kind,n){const old=review[kind]||[],r=share(Math.min(n,c[kind].length+1),old),s=kind==="questions"?pickSources(c.sources,n):[];
+      return shuffle([...s,...pick(c[kind],n-r-s.length),...pick(old,r)])},pickSources:n=>pickSources(c.sources,n),reviewShare:share});
 })}
 window.EntryTicket=Object.assign(window.EntryTicket||{},{loadUnit,site:{LISTS,find,choice,query,content,enough,currentUnits,slice,setNumber,screen}});
 }
