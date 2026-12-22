@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Make a class link</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="shared/site.css">
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:24px;align-items:start}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--paper);border-radius:14px;padding:22px}
+label.f{display:block;font-weight:700;margin-bottom:16px}
+select{display:block;width:100%;font:inherit;font-weight:500;min-height:48px;padding:8px 10px;margin-top:4px;border:2px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+fieldset{border:0;padding:0;margin:0}legend{font-weight:700;padding:0}
+.t{display:flex;gap:10px;align-items:flex-start;min-height:44px;padding-block:9px;border-top:1px solid light-dark(#e4dccb,#5a4733)}
+.t input{width:22px;height:22px;flex:none;margin:2px 0 0;accent-color:light-dark(#1d1408,#ffc72e)}.t small{display:block;font-size:14px;color:var(--soft)}
+.l{padding-block:14px;border-top:1px solid light-dark(#e4dccb,#5a4733)}.l:first-child{border:0;padding-top:0}
+.l code{display:block;font:15px/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;margin-block:6px 10px}
+.l button{min-height:44px;padding:8px 16px}
+.none{color:var(--soft)}h2{font-size:28px;margin-bottom:14px}
+</style></head><body>
+<header class="wrap top"><a href="index.html">Student home page</a></header>
+<main class="wrap"><h1>Make a class link</h1>
+<p style="margin-top:10px">Choose what you are teaching, then copy a link into Canvas. Students who use it get questions from that unit only.</p>
+<div class="two">
+<section class="box"><label class="f">Class<select id="course"></select></label><label class="f">Unit<select id="unit"></select></label>
+<fieldset><legend>Topics</legend><p class="none" style="margin-block:4px 10px">Leave them all unchecked to use the whole unit.</p><div id="topics"></div></fieldset></section>
+<section class="box"><h2>Links</h2><div id="links"></div><p id="say" role="status"></p></section>
+</div>
+<section class="box" style="margin-top:24px"><h2>The main student page</h2><p>The <a href="index.html">student home page</a> always uses the unit each class is on now, so one link in Canvas can last all year:</p><ul id="now"></ul>
+<p>To move a class to its next unit, change its number at the top of <a href="https://github.com/adamhamlin20-netizen/Entry-Tickets/edit/main/content/courses.js">this file on GitHub</a>, then choose “Commit changes”. The site updates a few minutes later.</p></section>
+</main>
+<footer class="wrap"><p>Links hold only the class, unit and topics.</p></footer>
+<script src="content/courses.js"></script>
+<script src="shared/unit.js"></script>
+<script src="games.js"></script>
+<script>{
+const {query,content,enough}=EntryTicket.site,$=i=>document.getElementById(i);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
+const course=()=>COURSES.find(c=>c.id===$("course").value),unit=()=>course().units.find(u=>u.id===+$("unit").value);
+const plural=(n,w)=>n+" "+(n===1?w:w+"s");
+const count=(c,t)=>["questions","terms","sorts","events"].map(k=>[c[k].filter(x=>!t||x.topic===t).length,k.slice(0,-1)]).filter(x=>x[0]).map(x=>plural(...x)).join(", ")||"nothing yet";
+let turn=0;
+$("course").innerHTML=COURSES.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join("");
+$("now").innerHTML=COURSES.map(c=>`<li><b>${esc(c.name)}</b>: ${esc(c.units.find(u=>u.id===CURRENT_UNIT[c.id]).name)}</li>`).join("");
+function units(){$("unit").innerHTML=course().units.map(u=>`<option value="${u.id}"${u.id===CURRENT_UNIT[course().id]?" selected":""}>${esc(u.name)}${u.id===CURRENT_UNIT[course().id]?" (now)":""}</option>`).join("");topics()}
+async function topics(){
+  const mine=++turn,u=unit(),c=await content(course().id+"-"+u.id);if(mine!==turn)return;
+  $("topics").innerHTML=Object.entries(u.topics).map(([t,n])=>`<label class="t"><input type="checkbox" id="t-${t}" value="${t}"><span>${t} ${esc(n)}<small>${count(c,t)}</small></span></label>`).join("");
+  links();
+}
+async function links(){
+  const mine=++turn,key=course().id+"-"+unit().id,on=[...$("topics").querySelectorAll(":checked")].map(x=>x.value),c=await content(key,on);if(mine!==turn)return;
+  const ok=GAMES.filter(g=>enough(c,g.needs)),full=p=>new URL(p+query(key,on),location.href).href;
+  $("say").textContent="";
+  $("links").innerHTML=`<p>${on.length?plural(on.length,"topic"):"Whole unit"}: ${count(c)}</p>`+(ok.length?[{title:"All games for this choice",page:"index.html"},...ok].map((g,i)=>`<div class="l"${i?"":' style="margin-top:14px"'}><b>${esc(g.title)}</b><code>${esc(full(g.page))}</code><button data-u="${esc(full(g.page))}">Copy link</button></div>`).join(""):'<p class="none" style="margin-top:12px">There aren’t enough questions here for any game yet. Try more topics or another unit.</p>');
+}
+$("links").onclick=async e=>{const u=e.target.dataset.u;if(!u)return;
+  try{await navigator.clipboard.writeText(u);$("say").textContent="Link copied."}catch{$("say").textContent="Copying is blocked here. Select the link and copy it."}};
+$("course").onchange=units;$("unit").onchange=topics;$("topics").onchange=links;
+units();
+}</script></body></html>

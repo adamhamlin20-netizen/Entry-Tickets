@@ -1,15 +1,19 @@
 # Entry tickets
 
-A plain website. There is nothing to install or build.
+A plain website of short games. There is nothing to install or build. GitHub Pages serves the `main` branch.
 
-- `index.html` is the home page. It draws itself from `games.js`.
-- `games.js` is the list of games.
-- `games/` holds one page per game.
-- `shared/` holds the site's style, fonts and the results screen.
+- `index.html` is the student home page. Students pick a class and get games for its current unit.
+- `teacher.html` makes links for a class, unit and topics.
+- `content/` holds the question bank, one file per unit. See [content/README.md](content/README.md).
+- `games.js` is the list of games, and `games/` holds one page per game.
+- `shared/` holds the site's style, the fonts, the results screen and the code that loads a unit.
+
+## Move a class to its next unit
+Change its number under `CURRENT_UNIT` at the top of `content/courses.js`.
 
 ## Add a game
-1. Copy `games/quick-check.html`, give the copy a new name, and change the questions at the top of its script and the title.
-2. Copy a block in `games.js` and point `page` at the new file.
+1. Copy `games/quick-check.html` and change it. [content/README.md](content/README.md) shows how a game gets its questions.
+2. Add a block for it in `games.js`.
 
 ## Fonts
 Passion One, Figtree, Alfa Slab One and Barlow, all under the SIL Open Font License.

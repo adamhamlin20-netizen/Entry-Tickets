@@ -1,20 +1,20 @@
-// THE LIST OF GAMES. The home page is drawn from this list.
+// THE LIST OF GAMES. The home page and the teacher page are drawn from this list.
 // To add a game: put its page in the games folder, then copy one block below and change it.
-//   subject: "US History", "Human Geography", "Personal Finance" or "All subjects"
+//   needs: what the game can't run without. It shows up only for units that have enough.
+//          Kinds are questions, terms, sorts and events. See content/README.md.
 const GAMES = [
   {
     title: "Timeline Express",
-    subject: "US History",
-    about: "Place ten events from 1869 to 1920 in order on the railroad line.",
+    about: "Put events in order on the railroad line, then explain how two of them connect.",
     minutes: 5,
-    page: "games/timeline-express.html"
+    page: "games/timeline-express.html",
+    needs: { events: 6 }
   },
   {
     title: "Quick Check",
-    subject: "All subjects",
-    about: "Six quick questions, two from each class. This is a sample game for trying out the site.",
-    minutes: 2,
+    about: "Answer up to eight quick questions and see why each answer is right.",
+    minutes: 3,
     page: "games/quick-check.html",
-    sample: true
+    needs: { questions: 5 }
   }
 ];

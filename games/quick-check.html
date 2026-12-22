@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Quick Check</title>
-<meta name="claude:search" content="A sample six-question multiple choice game with questions from US History, Human Geography and Personal Finance. The student answers one question at a time, sees whether it was right, and gets a results screen at the end. Yellow page with a white ticket. Also a warm-up quiz or bell ringer.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="../shared/site.css">
 <style>
@@ -11,40 +10,33 @@
 #game h2{margin-block:8px 20px}#game h2:focus{outline:none}
 .opts{display:grid;gap:10px}.opts button{justify-content:flex-start;text-align:start;font-weight:600}
 .opts button:disabled{cursor:default;opacity:1}.opts .right{border-color:var(--good);box-shadow:inset 0 0 0 2px var(--good)}.opts .wrong{border-color:var(--bad);box-shadow:inset 0 0 0 2px var(--bad)}
-#say{min-height:28px;margin-block:16px;font-weight:700}
+#say{min-height:28px;margin-block:16px 4px;font-weight:700}
 </style></head><body>
-<header class="wrap top"><a href="../index.html">All games</a><span>Sample game</span></header>
+<header class="wrap top"><a href="../index.html" data-home>All games</a><span id="unit"></span></header>
 <main class="wrap"><h1 style="text-align:center">Quick Check</h1><div id="game"></div></main>
+<script src="../content/courses.js"></script>
+<script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
 <script>{
-// ===== QUESTIONS: change these. The FIRST option is the right answer; the page shuffles them. =====
-const QUESTIONS=[
-  {subject:"US History",prompt:"Which amendment abolished slavery in the United States?",options:["13th Amendment","1st Amendment","15th Amendment","19th Amendment"]},
-  {subject:"Human Geography",prompt:"A drought ruins crops, so families leave the area. What is the drought?",options:["A push factor","A pull factor","A trade barrier","A cultural hearth"]},
-  {subject:"Personal Finance",prompt:"Which amount is your pay after taxes and other deductions?",options:["Net pay","Gross pay","Overtime pay","Minimum wage"]},
-  {subject:"US History",prompt:"In what year was the Declaration of Independence adopted?",options:["1776","1607","1787","1865"]},
-  {subject:"Human Geography",prompt:"What does population density measure?",options:["People per unit of land area","Births per year","People who move away","Average age of a country"]},
-  {subject:"Personal Finance",prompt:"You save $100 at 5% simple interest per year. How much do you have after one year?",options:["$105","$100.05","$150","$500"]}
-];
-// ===== End of questions =====
+let QUESTIONS,unit;   // from the question bank: see content/README.md
 const box=document.getElementById("game");let n,answers;
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function ask(focus){
   const q=QUESTIONS[n];
-  box.innerHTML=`<div class="dots" aria-hidden="true">${QUESTIONS.map((_,i)=>`<i class="${i<=n?"on":""}"></i>`).join("")}</div><p>Question ${n+1} of ${QUESTIONS.length}, ${q.subject}</p><h2 tabindex="-1"></h2><div class="opts"></div><p id="say" role="status"></p><button class="main" id="next" hidden>${n+1<QUESTIONS.length?"Next question":"See my results"}</button>`;
+  box.innerHTML=`<div class="dots" aria-hidden="true">${QUESTIONS.map((_,i)=>`<i class="${i<=n?"on":""}"></i>`).join("")}</div><p>Question ${n+1} of ${QUESTIONS.length}</p><h2 tabindex="-1"></h2><div class="opts"></div><p id="say" role="status"></p><p id="why" style="margin-bottom:16px"></p><button class="main" id="next" hidden>${n+1<QUESTIONS.length?"Next question":"See my results"}</button>`;
   const h=box.querySelector("h2"),opts=box.querySelector(".opts"),next=box.querySelector("#next");
   h.textContent=q.prompt;if(focus)h.focus();
   mix(q.options).forEach(o=>{const b=document.createElement("button");b.textContent=o;b.onclick=()=>{
     const right=q.options[0],ok=o===right;
-    answers.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok});
+    answers.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why});
     for(const x of opts.children){x.disabled=true;if(x.textContent===right)x.classList.add("right")}
     if(!ok)b.classList.add("wrong");
-    box.querySelector("#say").textContent=ok?"Correct!":"Not quite. The answer is "+right+".";
+    box.querySelector("#say").textContent=ok?"Correct!":"Not quite.";box.querySelector("#why").textContent=q.why;
     next.hidden=false;next.focus();
   };opts.append(b)});
   next.onclick=()=>{n++;n<QUESTIONS.length?ask(true):done()};
 }
-function done(){box.className="done";EntryTicket.showResults({container:box,gameTitle:"Quick Check",subject:"All subjects",questions:answers,onPlayAgain:start})}
-function start(){box.className="";n=0;answers=[];ask(false)}
-start();
+function done(){box.className="done";EntryTicket.showResults({container:box,gameTitle:"Quick Check",subject:unit.courseName,topic:unit.label,questions:answers,onPlayAgain:start})}
+function start(){box.className="";n=0;answers=[];QUESTIONS=unit.pick("questions",8);ask(false)}
+EntryTicket.loadUnit({needs:{questions:5}}).then(u=>{unit=u;document.getElementById("unit").textContent=u.courseName;start()});
 }</script></body></html>

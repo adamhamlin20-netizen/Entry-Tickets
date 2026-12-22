@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Entry tickets</title>
-<meta name="claude:search" content="Home page of a classroom website of short entry ticket games for high school US History, Human Geography and Personal Finance. Students pick a subject from three large illustrated tickets, choose a game and open its page. Yellow poster look with red, blue and purple tickets. Also a warm-up, bell ringer or quiz game site.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="shared/site.css">
 <style>
@@ -13,8 +12,7 @@
 .stub svg{display:block;width:100%;aspect-ratio:4/3}
 .stub span{font:700 clamp(19px,3.4vw,34px)/1 "Passion One",Impact,sans-serif;padding:14px clamp(10px,2vw,20px) 4px}
 .stub small{font-size:clamp(14px,1.8vw,16px);padding:0 clamp(10px,2vw,20px) 16px}
-.stub[aria-pressed=true]{box-shadow:inset 0 0 0 5px var(--ink)}
-.stub[aria-pressed=true] small::after{content:", showing"}
+.stub[aria-current]{outline:5px solid var(--ink);outline-offset:-5px}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-block:20px 14px}
 #list{display:grid;gap:16px;list-style:none;margin:0;padding:0}
 .game{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) auto;background:var(--paper);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);align-items:stretch}
@@ -28,48 +26,48 @@
 <header class="wrap hero">
 <h1>Entry tickets</h1>
 <p>Pick your class, play a short game, then download your results and turn them in on Canvas.</p>
-<div class="strip" role="group" aria-label="Show games for one class">
-<button class="stub" style="--c:var(--history)" data-s="US History" id="s-history" aria-pressed="false">
+<div class="strip" role="group" aria-label="Classes">
+<a class="stub" style="--c:var(--history)" data-c="us-history" href="index.html">
 <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="a" x2="0" y2="1"><stop stop-color="#f58a5b"/><stop offset="1" stop-color="#ffd08a"/></linearGradient></defs><path fill="url(#a)" d="M0 0h400v300H0z"/><circle cx="306" cy="84" r="38" fill="#fff0c4"/><path fill="#e2705a" d="M0 214q90-44 200-14t200-20v120H0z"/>
 <g fill="#fff6e4"><path d="M196 34h8v20h-8zM182 72q0-20 18-20t18 20z"/><path d="M146 134q0-62 54-62t54 62z"/><path d="M136 134h128v14H136zM144 148h112v34H144zM60 186h280v14H60zM70 200h260v52H70zM48 252h304v14H48z"/></g>
 <g fill="#d9a88c"><path d="M212 74q42 8 42 60h-26q2-40-16-60zM152 154h8v28h-8zM170 154h8v28h-8zM188 154h8v28h-8zM206 154h8v28h-8zM224 154h8v28h-8zM242 154h8v28h-8z"/><path d="M82 208h10v44H82zM104 208h10v44h-10zM126 208h10v44h-10zM148 208h10v44h-10zM242 208h10v44h-10zM264 208h10v44h-10zM286 208h10v44h-10zM308 208h10v44h-10z"/></g><path fill="#7d1524" d="M186 252v-28q0-14 14-14t14 14v28z"/><path fill="#94192b" d="M0 266h400v34H0z"/></svg>
-<span>US History</span><small></small></button>
-<button class="stub" style="--c:var(--geography)" data-s="Human Geography" id="s-geography" aria-pressed="false">
+<span>US History</span><small></small></a>
+<a class="stub" style="--c:var(--geography)" data-c="human-geography" href="index.html">
 <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#5cc2e6"/><stop offset="1" stop-color="#d3f1f2"/></linearGradient></defs><path fill="url(#b)" d="M0 0h400v300H0z"/><path fill="#8fc7d8" d="M0 190l70-76 48 46 62-92 74 98 46-48 100 84v100H0z"/><path fill="#fff" d="M180 68l-26 39 16-6 10 12 12-12 18 8zM70 114l-20 22 14-3 8 8 12-10z"/>
 <path fill="#2d86a8" d="M0 206h400v94H0z"/><g fill="#0f4f70"><path d="M232 122h34v92h-34zM270 92h30v122h-30zM304 138h40v76h-40zM348 112h26v102h-26z"/></g><g fill="#ffd35c"><path d="M240 132h7v9h-7zM252 132h7v9h-7zM240 152h7v9h-7zM252 172h7v9h-7zM277 104h6v9h-6zM287 104h6v9h-6zM277 126h6v9h-6zM287 148h6v9h-6zM312 150h8v9h-8zM328 150h8v9h-8zM312 172h8v9h-8zM355 124h6v9h-6zM355 146h6v9h-6z"/></g>
 <path fill="#e9b04c" d="M0 214q120-22 250 4t150-4v86H0z"/><path fill="#c98a30" d="M0 262q140-34 400 0v38H0z"/><path d="M-10 288q120-10 170-40t96-36" fill="none" stroke="#fff3d6" stroke-width="16"/><g><path fill="#fff6e4" d="M46 178h54v40H46z"/><path fill="#c8283a" d="M36 180l37-32 37 32z"/><path fill="#0f4f70" d="M66 194h15v24H66z"/></g><g><path fill="#fff6e4" d="M126 194h38v28h-38z"/><path fill="#a31d2e" d="M119 196l26-23 26 23z"/><path fill="#0f4f70" d="M139 206h11v16h-11z"/></g></svg>
-<span>Human Geography</span><small></small></button>
-<button class="stub" style="--c:var(--finance)" data-s="Personal Finance" id="s-finance" aria-pressed="false">
+<span>Human Geography</span><small></small></a>
+<a class="stub" style="--c:var(--finance)" data-c="personal-finance" href="index.html">
 <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="c" x2="0" y2="1"><stop stop-color="#c78be0"/><stop offset="1" stop-color="#ffd9cf"/></linearGradient></defs><path fill="url(#c)" d="M0 0h400v300H0z"/><path fill="#8e4aa3" d="M0 244h400v56H0z"/><path fill="#743a88" d="M40 262h330v10H40z"/>
 <g fill="#ef7f9c"><path d="M96 218h26v42H96zM190 218h26v42h-26z"/><ellipse cx="156" cy="172" rx="92" ry="66"/><path d="M222 136h34v46h-34zM182 116l34-24 6 40z"/></g><path fill="#d45f82" d="M68 190q30 42 88 42t88-42q-14 48-88 48t-88-48zM252 146h12v28h-12z"/><circle cx="214" cy="154" r="6" fill="#3a1546"/><path fill="#3a1546" d="M132 110h48v8h-48z"/><path d="M66 164q-24-4-16-22t18-2" fill="none" stroke="#d45f82" stroke-width="7"/>
 <circle cx="156" cy="66" r="29" fill="#ffc72e"/><circle cx="156" cy="66" r="20" fill="#e59d16"/><path fill="#fff0c4" d="M152 53h8v26h-8z"/><g fill="#ffc72e"><path d="M288 226h78v18h-78zM292 204h78v18h-78zM286 182h78v18h-78zM294 160h78v18h-78zM288 138h78v18h-78z"/></g><g fill="#e59d16"><path d="M288 238h78v6h-78zM292 216h78v6h-78zM286 194h78v6h-78zM294 172h78v6h-78zM288 150h78v6h-78z"/></g></svg>
-<span>Personal Finance</span><small></small></button>
+<span>Personal Finance</span><small></small></a>
 </div></header>
-<main class="wrap">
-<div class="head"><h2 id="heading" aria-live="polite">All games</h2><button id="all" hidden>Show all games</button></div>
+<main class="wrap" id="games">
+<div class="head"><div><h2 id="heading">Pick your class to see today’s games</h2><p id="topics"></p></div></div>
 <ul id="list"></ul>
 <noscript><p>These games need JavaScript turned on.</p></noscript>
 </main>
-<footer class="wrap"><p>No account needed. This site does not collect your name or your answers. Your results stay on your device until you turn them in.</p></footer>
+<footer class="wrap"><p>No account needed. This site does not collect your name or your answers. Your results stay on your device until you turn them in.</p><p style="margin-top:10px"><a href="teacher.html">For teachers: make a link for your class</a></p></footer>
+<script src="content/courses.js"></script>
+<script src="shared/unit.js"></script>
 <script src="games.js"></script>
 <script>{
-const colors={"US History":"history","Human Geography":"geography","Personal Finance":"finance"};
-const $=i=>document.getElementById(i), stubs=[...document.querySelectorAll(".stub")];
+const {choice,query,content,enough}=EntryTicket.site,$=i=>document.getElementById(i);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
-const fits=(g,s)=>!s||g.subject===s||g.subject==="All subjects";
-let chosen="";
-function draw(){
-  const games=GAMES.filter(g=>fits(g,chosen));
-  $("heading").textContent=chosen?chosen+" games":"All games";
-  $("all").hidden=!chosen;
-  stubs.forEach(b=>b.setAttribute("aria-pressed",b.dataset.s===chosen));
-  $("list").innerHTML=games.map(g=>`<li><a class="game" style="--c:var(--${colors[g.subject]||"all"})" href="${esc(g.page)}"><b>${esc(g.subject)}</b><div><h3>${esc(g.title)}</h3><p>${esc(g.about)}</p><small>About ${esc(g.minutes)} minutes${g.sample?", sample game":""}</small></div><i class="button main">Play</i></a></li>`).join("")||'<li class="none">No games here yet. Check back soon.</li>';
-}
-stubs.forEach(b=>{
-  const n=GAMES.filter(g=>fits(g,b.dataset.s)).length;
-  b.querySelector("small").textContent=n+(n===1?" game":" games");
-  b.onclick=()=>{chosen=chosen===b.dataset.s?"":b.dataset.s;draw()};
+const color={"us-history":"history","human-geography":"geography","personal-finance":"finance"};
+const at=choice();
+document.querySelectorAll(".stub").forEach(a=>{
+  const c=COURSES.find(c=>c.id===a.dataset.c),mine=at&&at.course===c,u=mine?at.unit:c.units.find(u=>u.id===CURRENT_UNIT[c.id]);
+  a.href="index.html"+query(c.id+"-"+u.id,mine?at.topics:[])+"#games";
+  a.querySelector("small").textContent=u.name;
+  if(mine)a.setAttribute("aria-current","true");
 });
-$("all").onclick=()=>{chosen="";draw();stubs[0].focus()};
-draw();
+if(at)(async()=>{
+  document.title=at.course.name+" entry tickets";
+  $("heading").textContent=at.course.name+", "+at.unit.name;
+  $("topics").textContent=at.topics.map(t=>at.unit.topics[t]).join("; ");
+  const c=await content(at.key,at.topics);
+  $("list").innerHTML=GAMES.filter(g=>enough(c,g.needs)).map(g=>`<li><a class="game" style="--c:var(--${color[at.course.id]})" href="${esc(g.page+query(at.key,at.topics))}"><b>About ${esc(g.minutes)} minutes</b><div><h3>${esc(g.title)}</h3><p>${esc(g.about)}</p></div><i class="button main">Play</i></a></li>`).join("")||'<li class="none">No games are ready for this unit yet. Check with your teacher.</li>';
+})();
 }</script></body></html>
