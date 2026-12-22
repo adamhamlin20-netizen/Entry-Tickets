@@ -1,10 +1,5 @@
 // COURSES, UNITS AND TOPICS. Topic numbers are what questions and links use.
-// WHAT EACH CLASS IS DOING NOW. Change a number here to move that class to another unit.
-const CURRENT_UNIT = {
-  "us-history": 6,
-  "human-geography": 4,
-  "personal-finance": 4
-};
+// The unit each class is on now is in current-units.txt.
 
 const COURSES = [
   {
