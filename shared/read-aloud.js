@@ -12,9 +12,9 @@
   if (!synth || !window.SpeechSynthesisUtterance) return;
 
   var CHOICES = '.opts,.slots,.panel,ul.board';
-  var SKIP = '[aria-hidden=true],[role=img]:not([data-read]),svg:not([data-read]),canvas,script,style,noscript,textarea,input,header,' +
+  var SKIP = '[aria-hidden=true],[role=img]:not([data-read]),svg:not([data-read]),canvas,script,style,noscript,textarea,input,header,time,' +
     '.read-aloud,.keys,.gap,.bar,.acts,.hint,.map:not(.full) .tag,button small,.stop em';
-  var PROGRESS = /^\w+ \d+ of \d+/;   /* "Question 2 of 8" */
+  var PROGRESS = /^(\w+|Second try:) \d+ of \d+/;   /* "Question 2 of 8" */
 
   /* ---- What to read ---- */
   function seen(e) {
