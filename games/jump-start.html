@@ -303,7 +303,7 @@ let last=0,left=0;
 function frame(now){
   requestAnimationFrame(frame);const gone=(now-last)/1000||0,dt=Math.min(.05,gone);last=now;
   if(!bot||$("stage").hidden)return;
-  if(began&&state!=="end"&&state!=="wait"){clock+=gone;if(clock>=LIMIT)timeUp()}
+  if(began&&state!=="end"&&state!=="wait"){clock=EntryTicket.played(began)/1000;if(clock>=LIMIT)timeUp()}
   if(!box.open){left+=dt;while(left>=1/120){left-=1/120;tick(1/120);if(box.open){left=0;break}}}
   const aim=state==="end"&&next===QUESTIONS.length?1:next/QUESTIONS.length*.8;glow+=clamp(aim-glow,-dt,dt*.5);if(aim===1)glow=1;
   const k=1-Math.exp(-dt*7);cam.x+=(bot.x+bot.face*30-cam.x)*k;cam.y+=((bot.on||bot.y>cam.y?Math.min(bot.y,bot.safe.y+60):Math.min(cam.y,bot.y+150))-cam.y)*k;

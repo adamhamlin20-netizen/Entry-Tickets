@@ -26,8 +26,8 @@ const CSS = `.again-card{background:var(--paper);color:var(--ink);border-radius:
 
 function secondTry({ container, questions, startedAt }) {
   const box = typeof container === 'string' ? document.querySelector(container) : container;
-  const list = questions.filter(q => !q.correct && q.retry), ends = +new Date(startedAt) + TICKET_LIMIT * 1000;
-  const left = () => Math.max(0, Math.ceil((ends - Date.now()) / 1000));
+  const list = questions.filter(q => !q.correct && q.retry), began = new Date(startedAt);
+  const left = () => Math.max(0, Math.ceil(TICKET_LIMIT - window.EntryTicket.played(began) / 1000));
   if (!list.length || left() < LEAST) return Promise.resolve(questions);
   return new Promise(finish => {
     let n = 0, timer;

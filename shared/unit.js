@@ -114,5 +114,11 @@ function loadUnit({needs={},sources=false}={}){return new Promise(async done=>{
     pick(kind,n){const old=review[kind]||[],r=share(Math.min(n,c[kind].length+1),old),s=kind==="questions"?pickSources(c.sources,n):[];
       return shuffle([...s,...pick(c[kind],n-r-s.length),...pick(old,r)])},pickSources:n=>pickSources(c.sources,n),reviewShare:share});
 })}
-window.EntryTicket=Object.assign(window.EntryTicket||{},{loadUnit,site:{LISTS,find,choice,query,content,enough,currentUnits,slice,setNumber,screen}});
+// Play time in milliseconds since start. The clock stands still while read aloud is speaking, for up to MOST_PAUSED in a game.
+const MOST_PAUSED=2*60000,readings=[];   // readings: [began, ended] of each read aloud, filled in by read-aloud.js
+function played(start){
+  start=+start;const now=Date.now();
+  return now-start-Math.min(MOST_PAUSED,readings.reduce((sum,[a,b])=>sum+Math.max(0,(b||now)-Math.max(a,start)),0));
+}
+window.EntryTicket=Object.assign(window.EntryTicket||{},{loadUnit,played,readings,site:{LISTS,find,choice,query,content,enough,currentUnits,slice,setNumber,screen}});
 }

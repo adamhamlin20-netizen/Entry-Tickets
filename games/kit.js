@@ -24,8 +24,8 @@ const Kit = {
      Only what was answered is scored, and the ticket says that time ran out. */
   LIMIT: 270,
   clock: { start(stop) {
-    this.stop(); const end = performance.now() + Kit.LIMIT * 1000, face = Kit.$('#clock');
-    const tick = () => { const s = Math.max(0, Math.ceil((end - performance.now()) / 1000));
+    this.stop(); const began = Date.now(), face = Kit.$('#clock');
+    const tick = () => { const s = Math.max(0, Math.ceil(Kit.LIMIT - EntryTicket.played(began) / 1000));
       face.textContent = Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0') + ' left'; face.classList.toggle('low', s <= 60);
       if (!s) { this.stop(); stop(); } };
     this.timer = setInterval(tick, 250); tick();

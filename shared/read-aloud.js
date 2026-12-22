@@ -111,7 +111,10 @@
     if (!heard) watch = setTimeout(function () { stop(); fail(); }, 6000);
     synth.speak(u);
   }
+  /* While it speaks, the game's clock stands still: see played() in unit.js. */
+  var readings = (window.EntryTicket || {}).readings || [], open = null;
   function stop() {
+    if (open) { open[1] = Date.now(); open = null; }
     turn++; queue = []; now = null; unmark(); clearTimeout(watch);
     if (synth.speaking || synth.pending) synth.cancel();
     label();
@@ -139,7 +142,7 @@
   button.addEventListener('click', function () {
     if (now) return stop();
     queue = [].concat.apply([], script().map(split)); scrolled = false;
-    if (queue.length) { if (synth.paused) synth.resume(); step(); label(); }
+    if (queue.length) { if (synth.paused) synth.resume(); readings.push(open = [Date.now(), 0]); step(); label(); }
   });
   function place() {
     var box = openBox();

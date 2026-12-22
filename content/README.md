@@ -57,6 +57,8 @@ Before you commit, run `node tools/check.js`. It checks every file against these
 ## Game length
 No game may take a student longer than 5 to 6 minutes, results screen included. Choose the number of items with that in mind, and have the game end early for a slow player, scoring only what they answered.
 
+The clock pauses while read aloud is speaking, for up to 2 extra minutes in a game. So measure play time with `EntryTicket.played(startedAt)`, in milliseconds, not with `Date.now()`.
+
 ## Second try on missed questions
 Every game gives one more try at what a student missed, and the results show the score on the first try and after the second.
 

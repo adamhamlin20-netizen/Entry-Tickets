@@ -133,7 +133,7 @@ function check(){
   }
   G.wrong.push({key,words:[...p]});
   if(G.wrong.length===WRONG_ALLOWED){
-    if(SECONDS-(Date.now()-G.began)/1000<SECOND_TRY_NEEDS)return finish("wrong");
+    if(SECONDS-EntryTicket.played(G.began)/1000<SECOND_TRY_NEEDS)return finish("wrong");
     G.todo=G.groups.filter(g=>!G.found.includes(g));return secondTry("Out of guesses. Here is a second try.");
   }
   G.say=most===3?"So close. Three of those belong together.":"Not a group. Try a different mix.";
@@ -155,7 +155,7 @@ function checkSecond(p){
   secondTry(ok?"That’s it!":"Not that group.");
 }
 function tick(){
-  const s=Math.max(0,SECONDS-Math.floor((Date.now()-G.began)/1000)),t=$("#time");
+  const s=Math.max(0,SECONDS-Math.floor(EntryTicket.played(G.began)/1000)),t=$("#time");
   t.textContent=clock(s);t.classList.toggle("low",s<=30);
   if(s<=60&&!G.warned){G.warned=true;G.say="One minute left."+(G.goal?" Pick the four words for: "+G.goal.name:"");marks()}
   if(!s)finish("time");
