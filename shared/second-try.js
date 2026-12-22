@@ -31,7 +31,8 @@ function secondTry({ container, questions, startedAt }) {
   if (!list.length || left() < LEAST) return Promise.resolve(questions);
   return new Promise(finish => {
     let n = 0, timer;
-    const time = el('time'), done = () => { clearInterval(timer); box.replaceChildren(); finish(questions); };
+    const time = el('time'); time.dataset.read = '';   // read aloud skips the clock
+    const done = () => { clearInterval(timer); box.replaceChildren(); finish(questions); };
     const tick = () => { const s = left(); time.textContent = Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0') + ' left'; if (!s) done(); };
     function ask() {
       const q = list[n], { options, tried, prompt } = q.retry, right = options[0], last = n + 1 === list.length;
