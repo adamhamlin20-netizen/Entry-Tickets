@@ -46,7 +46,7 @@ addUnit("us-history", 4, {
       options: ["It increased national pride", "It convinced many people to rejoin Britain", "It made people distrust the army", "It ended interest in western land"],
       why: "“The Star-Spangled Banner” was written during the war." },
     { topic: "4.4", prompt: "What did the US gain in the Adams-Onís Treaty of 1819?",
-      options: ["Florida", "Texas", "Oregon", "California"],
+      options: ["Florida", "Texas", "Cuba", "California"],
       why: "Spain gave up Florida, and the two countries set a western border." },
     { topic: "4.4", prompt: "What did Tecumseh try to do in the early 1800s?",
       options: ["Unite Native nations to resist US expansion", "Sell the Ohio Valley to the British Army and move west", "Lead settlers across the Rocky Mountains", "Win US citizenship for Native peoples"],
