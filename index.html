@@ -53,16 +53,17 @@
 <script src="shared/unit.js"></script>
 <script src="games.js"></script>
 <script>{
-const {choice,query,content,enough}=EntryTicket.site,$=i=>document.getElementById(i);
+const {choice,query,content,enough,currentUnits}=EntryTicket.site,$=i=>document.getElementById(i);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
 const color={"us-history":"history","human-geography":"geography","personal-finance":"finance"};
 const at=choice();
-document.querySelectorAll(".stub").forEach(a=>{
-  const c=COURSES.find(c=>c.id===a.dataset.c),mine=at&&at.course===c,u=mine?at.unit:c.units.find(u=>u.id===CURRENT_UNIT[c.id]);
+currentUnits().catch(()=>({})).then(now=>document.querySelectorAll(".stub").forEach(a=>{
+  const c=COURSES.find(c=>c.id===a.dataset.c),mine=at&&at.course===c,u=mine?at.unit:now[c.id];
+  if(!u)return;
   a.href="index.html"+query(c.id+"-"+u.id,mine?at.topics:[])+"#games";
   a.querySelector("small").textContent=u.name;
   if(mine)a.setAttribute("aria-current","true");
-});
+}));
 if(at)(async()=>{
   document.title=at.course.name+" entry tickets";
   $("heading").textContent=at.course.name+", "+at.unit.name;
