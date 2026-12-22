@@ -1,0 +1,24 @@
+@font-face{font-family:"Passion One";src:url(passion-one.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Figtree;src:url(figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffc72e,#20160a);--ink:light-dark(#1d1408,#fff3d6);--soft:light-dark(#4b3608,#dcc79b);
+  --paper:light-dark(#fff,#33261a);--line:light-dark(#1d1408,#8b7450);
+  --history:#c8283a;--geography:#0a6791;--finance:#69307a;--all:light-dark(#1d1408,#5a4733);
+  --good:light-dark(#0a6791,#7fd0f2);--bad:light-dark(#b01f30,#ff9aa5);
+  --et-accent:#c8283a;--et-font:Figtree,system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Passion One",Impact,"Arial Narrow Bold",sans-serif;font-weight:700;line-height:1.02;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,64px)}h2{font-size:34px}h3{font-size:30px}
+p{margin:0;max-width:62ch}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+button,.button{font:700 17px/1.2 Figtree,system-ui,sans-serif;min-height:48px;padding:12px 20px;border-radius:8px;border:2px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.main{background:light-dark(#1d1408,#ffc72e);color:light-dark(#fff,#1d1408);border-color:transparent}
+:focus-visible{outline:4px solid light-dark(#0a6791,#7fd0f2);outline-offset:3px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:14px}
+.top a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
+footer{border-top:2px solid var(--line);margin-top:56px;padding-block:24px 40px;color:var(--soft);font-size:16px}
+@media(prefers-reduced-motion:no-preference){.stub,.game{transition:translate .15s}.stub:hover,.game:hover{translate:0 -4px}}

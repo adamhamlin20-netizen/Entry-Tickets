@@ -1,0 +1,281 @@
+/* Entry ticket results screen.
+   Load this one file on a game page, then call this when the game ends:
+
+   EntryTicket.showResults({
+     container: '#results',            // element or selector; its contents are replaced
+     gameTitle: 'Timeline Express',
+     questions: [{ prompt, studentAnswer, correctAnswer, correct: true, note }],
+     // Everything below is optional
+     subject: 'US History', topic: 'Reconstruction', attempt: 1,
+     score: { earned: 8, possible: 10 },   // otherwise counted from questions
+     startedAt: Date, finishedAt: Date,    // finishedAt is now if left out
+     written: { prompt, answer },
+     askClassWord: true,                   // false hides the class word box
+     onPlayAgain: function () {}
+   });
+
+   Look: set --et-accent and --et-font in the page's CSS.
+   Nothing is sent or stored. The picture is drawn in the student's browser. */
+(function () {
+  'use strict';
+
+  var INK = '#1b1b1f', SOFT = '#55555e', RULE = '#d5d5da';
+
+  var CSS = [
+    ':host{display:block;color-scheme:light}',
+    '*{box-sizing:border-box;min-width:0}',
+    '.card{background:#fff;color:' + INK + ';border-radius:10px;overflow:hidden;font:16px/1.5 var(--et-font,system-ui,sans-serif);max-width:680px;margin:0 auto;text-align:left}',
+    '.top{background:var(--et-accent,#1d4e89);color:var(--on);padding:20px 24px;display:flex;gap:20px;align-items:center;justify-content:space-between}',
+    'h2{margin:0;font-size:26px;line-height:1.15;overflow-wrap:anywhere}.top p{margin:4px 0 0}',
+    '.score{flex:none;font-size:clamp(34px,10vw,44px);line-height:1;font-weight:700;white-space:nowrap}',
+    '.body{padding:20px 24px 24px}',
+    'label{display:block;font-weight:600;margin:0 0 4px}.hint{font-weight:400;color:' + SOFT + '}',
+    'input{width:100%;min-height:46px;font:inherit;font-size:17px;padding:8px 12px;border:2px solid #85858f;border-radius:6px;background:#fff;color:inherit;margin-bottom:14px}',
+    'button{font:inherit;font-weight:700;min-height:48px;padding:10px 20px;border-radius:6px;border:2px solid var(--et-accent,#1d4e89);cursor:pointer;background:#fff;color:' + INK + '}',
+    'button.main{background:var(--et-accent,#1d4e89);color:var(--on);width:100%;font-size:18px}',
+    'button:disabled{opacity:.6;cursor:default}',
+    'input:focus-visible,button:focus-visible{outline:3px solid ' + INK + ';outline-offset:2px}',
+    '.err{color:#a3140c;font-weight:600;margin:0 0 12px}.err:empty{display:none}',
+    '.done{margin-top:18px;padding-top:18px;border-top:1px solid ' + RULE + '}.done ol{padding-left:22px;margin:8px 0 14px}',
+    '.done img{display:block;width:100%;border:1px solid ' + RULE + ';border-radius:4px}',
+    'h3{font-size:18px;margin:26px 0 8px}ul{list-style:none;margin:0;padding:0}',
+    'li.miss{padding:12px 0;border-top:1px solid ' + RULE + '}li.miss p{margin:2px 0;overflow-wrap:anywhere}.q{font-weight:600}',
+    '.again{margin-top:20px}[hidden]{display:none!important}'
+  ].join('');
+
+  function el(tag, attrs, text) {
+    var n = document.createElement(tag);
+    for (var k in attrs || {}) n.setAttribute(k, attrs[k]);
+    if (text != null) n.textContent = text;
+    return n;
+  }
+  function str(v) { return v == null ? '' : String(v).trim(); }
+
+  /* Same code on every file from one finished game, so a renamed copy shows. */
+  function ticketNumber() {
+    var set = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789', b = new Uint8Array(6), s = '';
+    crypto.getRandomValues(b);
+    for (var i = 0; i < 6; i++) s += (i === 3 ? '-' : '') + set[b[i] % set.length];
+    return s;
+  }
+
+  /* Black or white, whichever reads better on the accent colour. */
+  function textOn(color) {
+    var x = document.createElement('canvas').getContext('2d');
+    x.fillStyle = color; x.fillRect(0, 0, 1, 1);
+    var p = x.getImageData(0, 0, 1, 1).data, l = [0, 1, 2].map(function (i) {
+      var c = p[i] / 255; return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+    });
+    return 0.2126 * l[0] + 0.7152 * l[1] + 0.0722 * l[2] > 0.18 ? INK : '#ffffff';
+  }
+
+  function when(d) {
+    return d.toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' }) +
+      ' at ' + d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+  }
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  function fileName(r) {
+    var clean = function (s) { return s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '').slice(0, 40); };
+    var d = r.finishedAt;
+    return [clean(r.gameTitle) || 'Entry-ticket', clean(r.name) || 'Student',
+      d.getFullYear() + '-' + two(d.getMonth() + 1) + '-' + two(d.getDate())].join('_') + '.png';
+  }
+
+  function read(o) {
+    var qs = (o.questions || []).map(function (q) {
+      return { prompt: str(q.prompt), yours: str(q.studentAnswer), right: str(q.correctAnswer), ok: q.correct === true, note: str(q.note) };
+    });
+    var s = o.score || { earned: qs.filter(function (q) { return q.ok; }).length, possible: qs.length };
+    var end = o.finishedAt ? new Date(o.finishedAt) : new Date();
+    var secs = o.startedAt ? Math.round((end - new Date(o.startedAt)) / 1000) : 0;
+    return {
+      gameTitle: str(o.gameTitle) || 'Entry ticket',
+      about: [str(o.subject), str(o.topic)].filter(Boolean).join(': '),
+      attempt: o.attempt, earned: s.earned, possible: s.possible,
+      missed: qs.filter(function (q) { return !q.ok; }),
+      written: o.written && str(o.written.answer) ? { prompt: str(o.written.prompt), answer: str(o.written.answer) } : null,
+      finishedAt: end, ticket: ticketNumber(), name: '', word: '',
+      took: secs > 0 ? (secs >= 60 ? Math.floor(secs / 60) + ' min ' : '') + secs % 60 + ' sec' : ''
+    };
+  }
+
+  /* Draws the results as one tall picture. Run once to measure, once to paint. */
+  function draw(r, look) {
+    var W = 1200, M = 64, cv = document.createElement('canvas'), x = cv.getContext('2d');
+    function font(size, bold) { x.font = (bold ? '700 ' : '400 ') + size + 'px ' + look.font; }
+    function lines(text, width) {
+      var out = [];
+      text.split(/\n/).forEach(function (para) {
+        var line = '';
+        para.split(/\s+/).forEach(function (w) {
+          var next = line ? line + ' ' + w : w;
+          if (x.measureText(next).width <= width) { line = next; return; }
+          if (line) out.push(line);
+          while (x.measureText(w).width > width) {
+            var n = w.length;
+            while (n > 1 && x.measureText(w.slice(0, n)).width > width) n--;
+            out.push(w.slice(0, n)); w = w.slice(n);
+          }
+          line = w;
+        });
+        out.push(line);
+      });
+      return out;
+    }
+    function run(paint) {
+      var y = 0;
+      function text(s, size, bold, color, left, width) {
+        font(size, bold);
+        lines(s, width || W - M - left).forEach(function (l) {
+          y += Math.round(size * 1.35);
+          if (paint) { x.fillStyle = color; x.fillText(l, left, y - Math.round(size * 0.35)); }
+        });
+      }
+      function rule() { if (paint) { x.fillStyle = RULE; x.fillRect(M, y, W - 2 * M, 2); } }
+
+      /* Header band: measure its height first so the colour goes underneath. */
+      var score = r.earned + ' / ' + r.possible;
+      font(104, true);
+      var sw = x.measureText(score).width, tw = W - 2 * M - sw - 40;
+      font(54, true); var h = lines(r.gameTitle, tw).length * 73;
+      font(30); if (r.about) h += lines(r.about, tw).length * 41;
+      h = Math.max(h, 120) + 88;
+      if (paint) {
+        x.fillStyle = look.accent; x.fillRect(0, 0, W, h);
+        x.fillStyle = look.on; font(104, true); x.fillText(score, W - M - sw, h / 2 + 37);
+      }
+      y = 44; text(r.gameTitle, 54, true, look.on, M, tw);
+      if (r.about) text(r.about, 30, false, look.on, M, tw);
+      y = h + 40;
+
+      text(r.name, 52, true, INK, M);
+      y += 8;
+      [['Finished', when(r.finishedAt)], ['Class word', r.word], ['Time taken', r.took],
+       ['Attempt', r.attempt ? String(r.attempt) : ''], ['Ticket number', r.ticket]].forEach(function (f) {
+        if (!f[1]) return;
+        var top = y;
+        text(f[0], 30, false, SOFT, M, 230); var a = y; y = top;
+        text(f[1], 30, true, INK, M + 240); y = Math.max(a, y) + 4;
+      });
+
+      y += 32; rule(); y += 24;
+      text(r.missed.length ? 'Questions missed: ' + r.missed.length : 'No questions missed', 38, true, INK, M);
+      r.missed.forEach(function (q) {
+        y += 24;
+        text(q.prompt, 32, true, INK, M);
+        text('Answered: ' + (q.yours || 'no answer'), 30, false, INK, M);
+        if (q.right) text('Correct answer: ' + q.right, 30, false, INK, M);
+        if (q.note) text(q.note, 27, false, SOFT, M);
+      });
+      if (r.written) {
+        y += 36; rule(); y += 24;
+        text(r.written.prompt || 'Written response', 32, true, INK, M);
+        y += 6; text(r.written.answer, 30, false, INK, M);
+      }
+      return y + 56;
+    }
+    var H = run(false);
+    var k = Math.min(1, 12000 / H);           /* phones refuse very large pictures */
+    cv.width = Math.round(W * k); cv.height = Math.round(H * k);
+    x.scale(k, k);
+    x.fillStyle = '#ffffff'; x.fillRect(0, 0, W, H);
+    run(true);
+    return new Promise(function (ok, no) {
+      cv.toBlob(function (b) { b ? ok(b) : no(new Error('no picture')); }, 'image/png');
+    });
+  }
+
+  /* The only step that saves a file. A page can replace EntryTicket.saveFile. */
+  function saveFile(blob, name) {
+    var url = URL.createObjectURL(blob), a = el('a', { href: url, download: name });
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+    return Promise.resolve();
+  }
+
+  function showResults(o) {
+    var host = typeof o.container === 'string' ? document.querySelector(o.container) : o.container;
+    if (!host) throw new Error('EntryTicket.showResults: container not found');
+    var r = read(o), box = el('div'), root = box.attachShadow({ mode: 'open' });
+    host.textContent = ''; host.appendChild(box);
+    var css = getComputedStyle(box), look = {
+      accent: css.getPropertyValue('--et-accent').trim() || '#1d4e89',
+      font: css.getPropertyValue('--et-font').trim() || 'system-ui, sans-serif'
+    };
+    look.on = textOn(look.accent);
+    box.style.setProperty('--on', look.on);
+    root.appendChild(el('style', null, CSS));
+
+    var card = root.appendChild(el('section', { class: 'card', 'aria-label': 'Your results' }));
+    var top = card.appendChild(el('div', { class: 'top' })), t = top.appendChild(el('div'));
+    t.appendChild(el('h2', null, r.gameTitle));
+    if (r.about) t.appendChild(el('p', null, r.about));
+    top.appendChild(el('div', { class: 'score', 'aria-label': r.earned + ' out of ' + r.possible }, r.earned + ' / ' + r.possible));
+
+    var body = card.appendChild(el('div', { class: 'body' }));
+    var form = body.appendChild(el('form', { novalidate: '' }));
+    form.appendChild(el('label', { for: 'et-name' }, 'Your first and last name'));
+    var name = form.appendChild(el('input', { id: 'et-name', autocomplete: 'off', maxlength: '60', autocapitalize: 'words', spellcheck: 'false', 'aria-describedby': 'et-err' }));
+    var word = null;
+    if (o.askClassWord !== false) {
+      var wl = form.appendChild(el('label', { for: 'et-word' }, 'Class word '));
+      wl.appendChild(el('span', { class: 'hint' }, '(leave blank if your teacher did not give one)'));
+      word = form.appendChild(el('input', { id: 'et-word', autocomplete: 'off', maxlength: '30', autocapitalize: 'none', spellcheck: 'false' }));
+    }
+    var err = form.appendChild(el('p', { class: 'err', id: 'et-err', role: 'alert' }));
+    var go = form.appendChild(el('button', { class: 'main', type: 'submit' }, 'Download my results'));
+
+    var done = body.appendChild(el('div', { class: 'done', role: 'status', hidden: '' }));
+    var shown = null;
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      r.name = name.value.trim().replace(/\s+/g, ' ');
+      r.word = word ? word.value.trim() : '';
+      if (r.name.length < 2) { err.textContent = 'Type your name first.'; name.focus(); return; }
+      err.textContent = ''; go.disabled = true;
+      var file = fileName(r), pic;
+      Promise.all(['400', '700'].map(function (w) {
+        return document.fonts.load(w + ' 30px ' + look.font).catch(function () {});
+      })).then(function () { return draw(r, look); })
+        .then(function (b) { pic = b; return EntryTicket.saveFile(b, file); })
+        .catch(function () { if (!pic) throw new Error('draw'); return 'blocked'; })
+        .then(function (res) {
+          if (shown) URL.revokeObjectURL(shown);
+          shown = URL.createObjectURL(pic);
+          done.textContent = ''; done.hidden = false;
+          done.appendChild(el('strong', null, res === 'blocked' ? 'The file did not save. Use the picture below.' : 'Now turn it in on Canvas'));
+          var ol = done.appendChild(el('ol'));
+          [res === 'blocked' ? 'Press and hold the picture (or right-click it) and save it.' : 'Find ' + file + ' in your Downloads or Files.',
+            'Open this assignment in Canvas and start your submission.',
+            'Choose File Upload, pick the file, and submit.'].forEach(function (s) { ol.appendChild(el('li', null, s)); });
+          if (res !== 'blocked') done.appendChild(el('p', { class: 'hint' }, 'No file? Press and hold this picture (or right-click it) to save it.'));
+          done.appendChild(el('img', { src: shown, alt: 'Picture of your results, the same as the downloaded file' }));
+        })
+        .catch(function () { err.textContent = 'The picture could not be made. Take a screenshot of this page instead.'; })
+        .then(function () { go.disabled = false; });
+    });
+
+    body.appendChild(el('h3', null, r.missed.length ? 'Questions missed: ' + r.missed.length : 'No questions missed'));
+    var ul = body.appendChild(el('ul'));
+    r.missed.forEach(function (q) {
+      var li = ul.appendChild(el('li', { class: 'miss' }));
+      li.appendChild(el('p', { class: 'q' }, q.prompt));
+      li.appendChild(el('p', null, 'You answered: ' + (q.yours || 'no answer')));
+      if (q.right) li.appendChild(el('p', null, 'Correct answer: ' + q.right));
+      if (q.note) li.appendChild(el('p', { class: 'hint' }, q.note));
+    });
+    if (r.written) {
+      body.appendChild(el('h3', null, r.written.prompt || 'Written response'));
+      body.appendChild(el('p', { style: 'white-space:pre-wrap;overflow-wrap:anywhere;margin:0' }, r.written.answer));
+    }
+    if (typeof o.onPlayAgain === 'function') {
+      body.appendChild(el('button', { class: 'again', type: 'button' }, 'Play again')).addEventListener('click', o.onPlayAgain);
+    }
+    return { ticket: r.ticket };
+  }
+
+  var EntryTicket = window.EntryTicket = window.EntryTicket || {};
+  EntryTicket.showResults = showResults;
+  EntryTicket.saveFile = saveFile;
+})();
