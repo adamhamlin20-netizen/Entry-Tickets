@@ -125,7 +125,11 @@ addUnit("human-geography", 4, {
     { topic: "4.10", prompt: "What does the vote by country show that the total for the whole UK hides?",
       source: { image: "uk-2016-vote.svg", alt: "Bar chart of the share voting Leave in the 2016 vote on leaving the European Union. England: 53.4 percent. Wales: 52.5 percent. Northern Ireland: 44.2 percent. Scotland: 38 percent. The whole United Kingdom: 51.9 percent.", credit: "Chart made for this site. Data: House of Commons Library." },
       options: ["The parts of the UK disagreed with each other", "Almost everyone in the UK voted the same way", "Scotland and Northern Ireland did not vote", "Wales had more voters than England"],
-      why: "Changing the scale of analysis reveals a split. Political divisions between regions can act as a centrifugal force." }
+      why: "Changing the scale of analysis reveals a split. Political divisions between regions can act as a centrifugal force." },
+    { topic: "4.6", prompt: "Why did the artist draw this voting district as a monster?",
+      source: { image: "massachusetts-district-1812.jpg", alt: "Drawing from an 1812 newspaper. A voting district in Massachusetts winds around in a long, thin curve. The artist has added wings, claws and a head with sharp teeth, so that it looks like a monster. Town names, such as Salem, Andover and Haverhill, are written along its body.", credit: "Elkanah Tisdale, Boston Gazette, March 26, 1812. Public domain." },
+      options: ["To mock a shape drawn to help one party win", "To show that the area had dangerous animals", "To warn that the coastline was changing", "To celebrate a new national boundary"],
+      why: "Governor Elbridge Gerry signed the law creating the district. His name plus “salamander” gave us the word gerrymander." }
   ],
   terms: [
     {"topic": "4.1", "term": "State", "meaning": "A political unit with land, people, a government and sovereignty"},
