@@ -24,6 +24,7 @@
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
+<script src="../shared/second-try.js"></script>
 <script src="kit.js"></script>
 <script>{
 const {$,el,mix}=Kit, box=$("#game"), COLORS=["#c8283a","#69307a","#a3500b"], TOTAL=10;
@@ -45,18 +46,23 @@ function play(pack){
     n=0;log=[];t0=new Date();tally={};ask();
     Kit.clock.start(()=>{document.removeEventListener("keydown",keyed);Kit.finish(box,"Sorting Office",pack,log,t0,begin,log.length<jobs.length)});
   }
+  // The slot is given away by a miss, so the second try asks for the reason. Wrong choices are reasons for the other slots.
+  function reason(s,item){
+    const wrong=[...new Set(s.items.filter(x=>x.group!==item.group&&x.why!==item.why).map(x=>x.why))];
+    return wrong.length<2?null:{prompt:"“"+item.text+"” belongs in “"+s.groups[item.group]+"”. Why?",options:[item.why,...mix(wrong).slice(0,3)]};
+  }
   function ask(){
     const {s,k,item}=jobs[n],right=s.groups[item.group];let over=false;
     const h=el("h2",{tabIndex:-1,textContent:s.prompt}),say=el("div",{className:"say"}),card=el("div",{className:"parcel",textContent:item.text});say.setAttribute("role","status");
-    const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<jobs.length?"Next parcel":"See my results",onclick(){if(++n<jobs.length)return ask();document.removeEventListener("keydown",keyed);Kit.finish(box,"Sorting Office",pack,log,t0,begin)}});
+    const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<jobs.length?"Next parcel":"Finish",onclick(){if(++n<jobs.length)return ask();document.removeEventListener("keydown",keyed);Kit.finish(box,"Sorting Office",pack,log,t0,begin)}});
     const slots=el("div",{className:"slots"},...s.groups.map((g,i)=>{const c=tally[k+"-"+i]||0,b=el("button",{onclick:()=>send(i)},g,el("small",{textContent:c+" sorted"}));b.style.setProperty("--c",COLORS[i%3]);return b}));
     slots.style.setProperty("--n",s.groups.length);
     function send(i){
       if(over||!s.groups[i])return;over=true;const ok=i===item.group,id=k+"-"+item.group;tally[id]=(tally[id]||0)+1;
-      log.push({prompt:s.prompt+" “"+item.text+"”",studentAnswer:s.groups[i],correctAnswer:right,correct:ok,note:item.why});
+      log.push({prompt:s.prompt+" “"+item.text+"”",studentAnswer:s.groups[i],correctAnswer:right,correct:ok,note:item.why,retry:reason(s,item)});
       [...slots.children].forEach((b,j)=>{b.disabled=true;b.classList.add(j===item.group?"right":"dim")});
       slots.children[item.group].lastChild.textContent=tally[id]+" sorted";
-      Kit.say(say,ok?"Correct!":"Wrong slot. It belongs in "+right+".",item.why);
+      Kit.say(say,ok?"Correct!":"Wrong slot. It belongs in “"+right+"”.",ok||!reason(s,item)?item.why:"Think about why. You get a second try at the end.");
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
     }
     if(keyed)document.removeEventListener("keydown",keyed);

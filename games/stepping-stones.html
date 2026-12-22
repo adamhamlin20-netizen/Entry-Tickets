@@ -16,6 +16,7 @@
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
+<script src="../shared/second-try.js"></script>
 <script src="kit.js"></script>
 <script>{
 const {$,el,mix}=Kit, box=$("#game"), STEPS=6, MAX=8;
@@ -58,13 +59,13 @@ function play(pack){
     const h=el("h2",{tabIndex:-1,textContent:q.prompt}),say=el("div",{className:"say"}),next=el("button",{className:"main",id:"next",hidden:true}),right=q.options[0];
     say.setAttribute("role","status");
     const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
-      const ok=o===right;asked++;log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review});
-      for(const b of opts.children){b.disabled=true;if(b.textContent===right)b.classList.add("right")}
+      const ok=o===right;asked++;log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});
+      for(const b of opts.children){b.disabled=true;if(ok&&b===this)b.classList.add("right")}
       if(ok){at++;hop();place()}else{this.classList.add("wrong");const s=$(`.stone[data-i="${at+1}"]`);s.classList.add("sunk")}
       if(ok&&at===STEPS-1){at=STEPS;setTimeout(()=>{if($("#frog")){hop();place()}},650)}
       const across=at>=STEPS,over=across||asked>=MAX||!pool.length;
-      Kit.say(say,across?"Correct, and you made it across!":ok?"Correct! The frog hops forward.":"Splash! The right answer: "+right,(over&&!across?"You are out of questions, "+(STEPS-at-1)+(STEPS-at-1===1?" stone":" stones")+" short. ":"")+(q.why||""));
-      next.textContent=over?"See my results":"Next stone";next.onclick=()=>{
+      Kit.say(say,across?"Correct, and you made it across!":ok?"Correct! The frog hops forward.":"Splash! Not that one.",(over&&!across?"You are out of questions, "+(STEPS-at-1)+(STEPS-at-1===1?" stone":" stones")+" short. ":"")+(ok?q.why||"":"You get a second try at this question at the end."));
+      next.textContent=over?"Finish":"Next stone";next.onclick=()=>{
         if(over)return Kit.finish(box,"Stepping Stones",pack,log,t0,begin);
         document.querySelectorAll(".sunk").forEach(s=>s.classList.remove("sunk"));choose()};
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
