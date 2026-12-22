@@ -73,7 +73,7 @@ addUnit("us-history", 1, {
       options: ["Many Native peoples saw it as shared, not privately owned", "Europeans believed that land could never be bought or sold", "Many Native peoples measured land only in gold", "Europeans thought that only women should own land"],
       why: "This difference led to misunderstandings and conflict." },
     { topic: "1.6", prompt: "How did some Europeans try to justify taking land and labor from others?",
-      options: ["They claimed to be bringing religion and civilization", "They said that Native leaders had invited them to rule", "They claimed that Spain had settled the land centuries before", "They said that all people had agreed to equal shares"],
+      options: ["They claimed to be bringing religion and civilization", "They claimed that Asian rulers had given them the land", "They claimed that Spain had settled the land centuries before", "They said that all people had agreed to equal shares"],
       why: "Beliefs about race and religion were used to defend conquest and slavery." },
     { topic: "1.6", prompt: "What did Native peoples do to protect their way of life from Europeans?",
       options: ["They used both diplomacy and armed resistance", "They gave up all contact with other nations", "They moved to Spain and Portugal in large numbers", "They joined together under one emperor"],
