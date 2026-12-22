@@ -18,6 +18,13 @@ const GAMES = [
     needs: { questions: 5 }
   },
   {
+    title: "Jump Start",
+    about: "Answer questions to charge your robot, then spend the charge jumping across the rooftops.",
+    minutes: 5,
+    page: "games/jump-start.html",
+    needs: { questions: 5 }
+  },
+  {
     title: "Sorting Office",
     about: "Read the example on each parcel and send it to the right mail slot.",
     minutes: 4,

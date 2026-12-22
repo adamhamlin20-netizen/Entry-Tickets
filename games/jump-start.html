@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Jump Start</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="../shared/site.css">
+<style>
+.stage{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:8px 20px;padding:4px max(16px,env(safe-area-inset-right)) 4px max(16px,env(safe-area-inset-left));font-weight:700}
+.bar a{min-height:44px;display:inline-flex;align-items:center}
+#energy{display:flex;align-items:center;gap:8px}
+#cells{display:flex;gap:3px;padding:4px;border:2px solid var(--ink);border-radius:6px}
+#cells i{width:9px;height:18px;border-radius:2px;background:color-mix(in srgb,var(--ink) 18%,transparent)}#cells i.on{background:var(--ink)}
+#energy.empty #cells{border-color:var(--bad)}
+#play{position:relative;flex:1;min-height:0;background:#12313c}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#help{position:absolute;inset:14px 16px auto;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;pointer-events:none}
+#help button{pointer-events:auto;background:#fff3d6;color:#1d1408;border-color:#1d1408}
+#pads{position:absolute;inset:auto 0 0;display:none;justify-content:space-between;align-items:end;padding:0 max(14px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));pointer-events:none}
+.touch #pads{display:flex}#pads div{display:flex;gap:10px}
+#pads button{pointer-events:auto;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;width:72px;height:72px;padding:0;border-radius:16px;background:#fff3d6e6;color:#1d1408;border-color:#1d1408}
+#pads #jump{width:104px;font-size:20px}#pads button.down{background:#ffc72e}
+#pads svg{width:30px;height:30px;fill:currentColor}
+dialog{width:min(600px,100% - 24px);max-height:calc(100dvh - 24px);overflow:auto;border:0;border-radius:14px;padding:clamp(18px,4vw,32px);background:var(--paper);color:var(--ink);overscroll-behavior:contain}
+dialog::backdrop{background:#0b1d2599}
+dialog h1,dialog h2{margin-bottom:14px}dialog h1:focus,dialog h2:focus{outline:none}
+dialog h2{font-size:clamp(25px,5vw,32px);line-height:1.08}
+dialog p{margin-bottom:12px}dialog .main{width:100%;margin-top:6px}
+.small{font-size:16px;color:var(--soft)}
+.opts{display:grid;gap:10px}.opts button{justify-content:flex-start;text-align:start;font-weight:600;gap:12px}
+.opts button:disabled{cursor:default}.opts b{flex:none}
+.opts .right{border-color:var(--good);box-shadow:inset 0 0 0 2px var(--good)}
+.opts .wrong{border-color:var(--bad);text-decoration:line-through;color:var(--soft)}
+#say{min-height:26px;margin:14px 0 4px;font-weight:700}
+#results{max-width:680px;margin:12px auto 40px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:480px){#where span{display:none}}
+</style></head><body>
+<div class="stage" id="stage">
+  <header class="bar"><a href="../index.html" data-home>All games</a>
+    <div id="energy"><span id="jumps">0 jumps</span><span id="cells" aria-hidden="true"></span></div>
+    <div id="where"></div></header>
+  <main id="play">
+    <canvas id="view" role="img" aria-label="A small robot crossing dark rooftops. Move with the arrow keys and jump with the space bar."></canvas>
+    <div id="help"><button id="bonus" hidden></button><button id="lift" hidden>Take a balloon across</button></div>
+    <div id="pads"><div><button id="left" aria-label="Move left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3v18L4 12z"/></svg></button><button id="right" aria-label="Move right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v18l13-9z"/></svg></button></div><button id="jump">Jump</button></div>
+  </main>
+</div>
+<div id="after" hidden><header class="wrap top"><a href="../index.html" data-home>All games</a><span id="unit"></span></header><main class="wrap"><div id="results"></div></main></div>
+<dialog id="box"></dialog><p class="sr" id="live" role="status"></p>
+<script src="../content/courses.js"></script>
+<script src="../shared/unit.js"></script>
+<script src="../shared/results.js"></script>
+<script>{
+// ---------- Settings you might want to change ----------
+const COUNT=6;            // questions that count on the ticket, one per charging station
+const FIRST_TRY=3;        // jumps for a right answer on the first try
+const LATER_TRY=2;        // jumps when it took more than one try. Every rooftop stretch can be crossed with 2.
+const FALLS_FOR_LIFT=3;   // falls in one stretch before the balloon is offered
+
+const HURRY=4*60;         // seconds. After this the balloon does the crossing, so only questions are left.
+const LIMIT=5.5*60;       // seconds. The game ends here. Only answered questions are scored, and the ticket says time ran out.
+
+// ---------- The rooftops ----------
+// One stretch between two charging stations: [gap, how much higher, width, how it moves]. No width means a station roof.
+const PAD=310,AT=175;
+const STRETCHES=[
+  [[90,0]],
+  [[100,0,170],[100,20]],
+  [[80,75,190],[80,75]],
+  [[65,-10,120,{x:150,time:4.4}],[215,-60]],
+  [[8,0,120,{y:170,time:5}],[120,110]],
+  [[130,50,95],[130,45]]
+];
+const RUN=230,GRAVITY=1800,JUMP=640,AIRJUMP=570,W=30,H=44;
+
+const $=id=>document.getElementById(id),cv=$("view"),g=cv.getContext("2d"),box=$("box");
+const calm=matchMedia("(prefers-reduced-motion:reduce)");
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),plural=(n,w)=>n+" "+w+(n===1?"":"s");
+let unit,QUESTIONS,spare,answers,roofs,stations,bulbs,goal,bot,cam,sparks,energy,next,falls,time,clock,pending,state="wait",attempt=0,began,glow;
+const keys={left:false,right:false,jump:false};let jumpAsked=0;
+
+function build(){
+  roofs=[];stations=[];bulbs=[];let x=-260,y=0;
+  const add=(gap,up,w,move)=>{x+=gap;y-=up;const r={x,y,w,h:move?22:900,bx:x,by:y,dx:0,move,seed:roofs.length*7+3,zone:stations.length};roofs.push(r);x+=w;return r};
+  const station=r=>stations.push({x:r.x+r.w-PAD+AT,y:r.y,roof:roofs.length-1,lift:0});
+  station(add(0,0,260+PAD));
+  const n=QUESTIONS.length,step=(STRETCHES.length-1)/Math.max(1,n-1);
+  for(let i=0;i<n;i++){
+    const from=roofs[roofs.length-1],s=STRETCHES[Math.round(i*step)];let last;
+    bulbs.push({x:from.x+from.w+s[0][0]/2+(s[0][3]?50:0),y:from.y-(i?205:125)});
+    for(const [gap,up,w,move] of s)last=add(gap,up,w||PAD,move);
+    if(i<n-1)station(last);
+  }
+  const last=roofs[roofs.length-1];last.w=620;goal={x:last.x+250,y:last.y,roof:roofs.length-1};
+}
+function reset(){
+  QUESTIONS=unit.pick("questions",COUNT);
+  spare=mix(unit.questions.filter(q=>!QUESTIONS.includes(q)));
+  build();answers=[];sparks=[];energy=0;next=0;falls=0;time=0;clock=0;pending=null;glow=0;attempt++;began=null;
+  bot={x:20,y:0,vx:0,vy:0,face:1,on:roofs[0],safe:roofs[0],safeAt:60,coyote:0,air:true,step:0,squash:0};
+  cam={x:bot.x,y:0};$("stage").hidden=false;$("after").hidden=true;hud();
+}
+const target=()=>stations[next]||goal;
+
+// ---------- Panels ----------
+function panel(html,focus){box.innerHTML=html;if(!box.open)box.showModal();box.scrollTop=0;const f=box.querySelector(focus||"h1,h2");f.focus({preventScroll:true});letGo()}
+box.addEventListener("cancel",e=>e.preventDefault());
+box.addEventListener("keydown",e=>{if(e.key==="Escape")e.preventDefault();
+  const b=!e.repeat&&/^[1-4]$/.test(e.key)&&box.querySelectorAll(".opts button")[e.key-1];if(b&&!b.disabled)b.click()});
+function resume(){box.close();state="run";cv.focus?.()}
+
+function welcome(){
+  state="wait";
+  const touch=document.body.classList.contains("touch");
+  panel(`<h1 tabindex="-1">Jump Start</h1>
+    <p>Your robot has a dead battery. Every jump uses one charge, and you earn charge by answering questions.</p>
+    <p>Right on the first try earns <strong>${FIRST_TRY} jumps</strong>. If it takes more tries you earn <strong>${LATER_TRY}</strong>. Press jump again in the air for a second jump, which reaches the light bulbs.</p>
+    <p>You have five and a half minutes.</p>
+    <p>${touch?"Use the buttons at the bottom to move and jump.":"Move with the arrow keys or A and D. Jump with the space bar."}</p>
+    <button class="main" id="go">Start</button>
+    <p class="small" style="margin:14px 0 0">Can’t play a jumping game? <a id="plain">Quick Check</a> asks the same kind of questions.</p>`);
+  $("plain").href="quick-check.html"+location.search;
+  $("go").onclick=()=>{began=new Date;resume()};
+}
+function ask(bonus){
+  state="ask";pending=null;
+  let q;if(bonus){if(!spare.length)spare=mix(unit.questions.filter(x=>!QUESTIONS.slice(next).includes(x)));q=spare.pop()||QUESTIONS[0]}else q=QUESTIONS[next];
+  let first=null;
+  panel(`<p class="small">${bonus?"Bonus question. It won’t change your score.":`Question ${next+1} of ${QUESTIONS.length}`}</p><h2 tabindex="-1"></h2><div class="opts"></div><p id="say" role="status"></p><p id="why" hidden></p><button class="main" id="on" hidden></button>`);
+  box.querySelector("h2").textContent=q.prompt;const opts=box.querySelector(".opts"),say=$("say");
+  mix(q.options).forEach((o,i)=>{const b=document.createElement("button"),n=document.createElement("b"),t=document.createElement("span");n.textContent=i+1;t.textContent=o;b.append(n,t);
+    b.onclick=()=>{
+      const right=o===q.options[0];first??=o;b.disabled=true;if(!bonus)pending={q,first};
+      if(!right){b.classList.add("wrong");say.textContent="Not that one. Try another answer.";opts.querySelector("button:not(:disabled)").focus();return}
+      const clean=first===o,won=bonus||!clean?LATER_TRY:FIRST_TRY;
+      for(const x of opts.children)x.disabled=true;b.classList.add("right");
+      say.textContent=(clean?"Correct! ":"That’s it. ")+`You earned ${won} jumps.`;$("why").textContent=q.why;$("why").hidden=false;
+      if(!bonus){pending=null;answers.push({prompt:q.prompt,studentAnswer:first,correctAnswer:q.options[0],correct:clean,note:q.why})}
+      const on=$("on");on.hidden=false;on.textContent="Keep going";on.focus();on.scrollIntoView({block:"nearest"});
+      on.onclick=()=>{energy+=won;if(!bonus){next++;falls=0}burst(bot.x,bot.y-24,16);hud();resume()};
+    };opts.append(b)});
+}
+function timeUp(){
+  if(pending)answers.push({prompt:pending.q.prompt,studentAnswer:pending.first,correctAnswer:pending.q.options[0],correct:false,note:pending.q.why});
+  finish(true);
+}
+function finish(late){
+  state="end";if(!late){glow=1;burst(bot.x,bot.y-30,30)}
+  setTimeout(()=>{
+    const right=answers.filter(a=>a.correct).length,lit=bulbs.filter(b=>b.got).length;
+    panel(`<h1 tabindex="-1">${late?"Time’s up!":"The power is back on!"}</h1><p>You got ${right} of ${answers.length} right on the first try and collected ${lit} of ${bulbs.length} light bulbs.</p><p>Your score is the questions, not the bulbs.</p><button class="main" id="done">See my results</button>`);
+    $("done").onclick=()=>{box.close();state="wait";$("stage").hidden=true;$("after").hidden=false;scrollTo(0,0);
+      EntryTicket.showResults({container:$("results"),gameTitle:"Jump Start",subject:unit.courseName,topic:unit.label+(late?" (time ran out)":""),questions:answers,attempt,startedAt:began,finishedAt:new Date,onPlayAgain(){reset();size();welcome()}})};
+  },late?0:calm.matches?500:2000);
+}
+let shown="";
+function hud(){
+  const stuck=state==="run"&&bot.on&&roofs.indexOf(bot.on)<target().roof;
+  const bonus=stuck&&energy===0,lift=stuck&&falls>=FALLS_FOR_LIFT;
+  const secs=Math.max(0,Math.ceil(LIMIT-clock)),k=[energy,next,bonus,lift,secs].join();if(k===shown)return;shown=k;
+  $("jumps").textContent=plural(energy,"jump");$("energy").classList.toggle("empty",!energy);
+  $("cells").innerHTML=Array.from({length:Math.max(5,Math.min(energy,10))},(_,i)=>`<i class="${i<energy?"on":""}"></i>`).join("");
+  $("where").innerHTML=`<span>Answered </span>${next} of ${QUESTIONS.length} · ${Math.floor(secs/60)}:${String(secs%60).padStart(2,"0")}`;
+  if(bonus&&$("bonus").hidden)$("live").textContent="Out of jumps. Answer a bonus question to earn more.";
+  $("bonus").textContent=`Out of jumps. Answer a bonus question${document.body.classList.contains("touch")?"":" (E)"}`;
+  $("bonus").hidden=!bonus;$("lift").hidden=!lift;
+}
+$("bonus").onclick=()=>ask(true);
+const ride=()=>{const t=target();state="lift";bot.ride={x:bot.x,y:bot.y,tx:t.x-70,ty:t.y,t:0};bot.on=null;hud();$("lift").blur()};
+$("lift").onclick=ride;
+
+// ---------- Controls ----------
+const MAP={ArrowLeft:"left",a:"left",A:"left",ArrowRight:"right",d:"right",D:"right",ArrowUp:"jump"," ":"jump",w:"jump",W:"jump"};
+function press(k){if(k==="jump"&&!keys.jump)jumpAsked=.12;keys[k]=true}
+function letGo(){keys.left=keys.right=keys.jump=false;jumpAsked=0;for(const b of $("pads").querySelectorAll("button"))b.classList.remove("down")}
+addEventListener("keydown",e=>{
+  if(state!=="run"||e.ctrlKey||e.metaKey||e.altKey)return;
+  if(e.key===" "&&e.target.closest?.("a,button"))return;
+  if((e.key==="e"||e.key==="E")&&!$("bonus").hidden){e.preventDefault();ask(true);return}
+  const k=MAP[e.key];if(k){e.preventDefault();if(!e.repeat)press(k)}});
+addEventListener("keyup",e=>{const k=MAP[e.key];if(k)keys[k]=false});
+addEventListener("blur",letGo);document.addEventListener("visibilitychange",letGo);
+const useTouch=()=>{if(!document.body.classList.contains("touch")){document.body.classList.add("touch");shown=""}};
+if(matchMedia("(pointer:coarse)").matches)useTouch();
+addEventListener("pointerdown",e=>{if(e.pointerType==="touch")useTouch()},true);
+for(const k of ["left","right","jump"]){const b=$(k);
+  b.addEventListener("pointerdown",e=>{e.preventDefault();b.setPointerCapture(e.pointerId);b.classList.add("down");press(k)});
+  for(const t of ["pointerup","pointercancel","lostpointercapture"])b.addEventListener(t,()=>{b.classList.remove("down");keys[k]=false});
+  b.addEventListener("contextmenu",e=>e.preventDefault())}
+
+// ---------- Movement ----------
+function burst(x,y,n){if(calm.matches)return;for(let i=0;i<n;i++){const a=Math.random()*6.28,s=60+Math.random()*200;sparks.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-80,t:.4+Math.random()*.4})}}
+function place(){for(const r of roofs)if(r.move){const {x=0,y=0,time:T}=r.move,p=(1-Math.cos(time/T*6.283))/2,ox=r.x;r.x=r.bx+x*p;r.y=r.by-y*p;r.dx=r.x-ox}}
+function tick(dt){
+  time+=dt;place();
+  if(state==="lift"){const r=bot.ride;r.t=Math.min(1,r.t+dt/2.2);const p=r.t*r.t*(3-2*r.t);bot.x=r.x+(r.tx-r.x)*p;bot.y=r.y+(r.ty-r.y)*p-Math.sin(p*3.1416)*170;bot.face=1;
+    if(r.t===1){bot.ride=null;bot.vx=bot.vy=0;bot.on=roofs[target().roof];bot.safe=bot.on;bot.safeAt=bot.x-bot.on.x;falls=0;state="run"}return}
+  if(state!=="run"){bot.vx=0;if(bot.on){bot.x+=bot.on.dx;bot.y=bot.on.y}return}
+  const b=bot,want=(keys.right-keys.left)*RUN;
+  b.vx+=clamp(want-b.vx,-2200*dt,2200*dt);if(want)b.face=Math.sign(want);
+  if(b.on)b.x+=b.on.dx;
+  jumpAsked=Math.max(0,jumpAsked-dt);b.coyote=b.on?.1:Math.max(0,b.coyote-dt);
+  if(jumpAsked){
+    const ground=b.coyote>0;
+    if(ground||b.air){
+      if(energy>0){energy--;b.vy=-(ground?JUMP:AIRJUMP);b.air=ground;b.on=null;b.coyote=0;b.squash=-.25;b.cut=true;burst(b.x,b.y,5)}
+      else{b.shake=.35;$("live").textContent="No jumps left."}
+      jumpAsked=0;
+    }
+  }
+  if(b.cut&&!keys.jump&&b.vy<-260){b.vy=-260;b.cut=false}
+  b.vy=Math.min(b.vy+GRAVITY*dt,900);
+  const py=b.y;b.x+=b.vx*dt;
+  // walls of buildings, with a small lift onto an edge that was nearly made
+  for(const r of roofs)if(!r.move&&b.x+W/2>r.x&&b.x-W/2<r.x+r.w&&b.y>r.y+1){
+    if(b.y<r.y+14&&b.vy>=-60){b.y=r.y;b.vy=0}
+    else{b.x=b.x<r.x+r.w/2?r.x-W/2:r.x+r.w+W/2;b.vx=0}}
+  b.x=Math.max(b.x,roofs[0].x+300);
+  const was=b.on;b.y+=b.vy*dt;b.on=null;
+  if(b.vy>=0)for(const r of roofs)if(b.x+W/2>r.x+2&&b.x-W/2<r.x+r.w-2&&(was===r||(py<=r.y+(r.move?8:2)&&b.y>=r.y))){
+    b.y=r.y;if(b.vy>420)b.squash=.3;b.vy=0;b.on=r;b.air=true;b.cut=false;b.safe=r;b.safeAt=clamp(b.x-r.x,26,r.w-26);break}
+  for(const l of bulbs)if(!l.got&&Math.abs(l.x-b.x)<30&&Math.abs(l.y-(b.y-H/2))<40){l.got=true;burst(l.x,l.y,14);$("live").textContent="Light bulb collected."}
+  // a station's barrier stays down until its question is answered
+  const s=stations[next];
+  if(s&&b.x>s.x-34){b.x=s.x-34;b.vx=0;if(b.on){ask(false);return}}
+  if(!s&&b.x>goal.x-30&&b.on){finish();return}
+  if(b.y>b.safe.y+430){falls++;b.x=b.safe.x+b.safeAt;b.y=b.safe.y;b.vx=b.vy=0;b.on=b.safe;b.air=true;b.blink=.8;letGo();$("live").textContent="You fell. Back on the last roof."}
+  if(b.on&&clock>HURRY&&roofs.indexOf(b.on)<target().roof){ride();return}
+  if(b.on)b.step+=Math.abs(b.vx)*dt/15;
+}
+
+// ---------- Drawing ----------
+let vw=800,vh=450,scale=1,dpr=1;
+function size(){const r=$("play").getBoundingClientRect();if(!r.width)return;dpr=Math.min(devicePixelRatio||1,2);cv.width=r.width*dpr;cv.height=r.height*dpr;scale=clamp(Math.min(r.width/560,r.height/430),.5,1.7);vw=r.width/scale;vh=r.height/scale}
+new ResizeObserver(size).observe($("play"));
+const hex=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)),blend=(a,b,t)=>{a=hex(a);b=hex(b);return`rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*t))})`};
+const rnd=n=>{const v=Math.sin(n*127.1)*43758.5;return v-Math.floor(v)};
+const rr=(x,y,w,h,r)=>{g.beginPath();g.roundRect(x,y,w,h,r);g.fill()};
+const INK="#1d1408",LIT="#ffc72e";
+function skyline(far,base,color,lit,size){
+  g.fillStyle=color;const off=calm.matches?0:cam.x*far,first=Math.floor((off-vw)/size);
+  for(let i=first;i<first+vw*2/size+3;i++){const h=60+rnd(i+far*90)*150,x=i*size-off,w=size*(.75+rnd(i*3)*.35);if(x>vw||x+w<0)continue;g.fillStyle=color;g.fillRect(x,base-h,w,h+vh);
+    if(lit>0){g.fillStyle=`rgba(255,199,46,${.55*lit})`;for(let k=0;k<5;k++)if(rnd(i*11+k)<.6)g.fillRect(x+8+(k%2)*(w-26),base-h+14+k*20,8,10)}}
+}
+function draw(dt){
+  const p=glow;g.setTransform(dpr*scale,0,0,dpr*scale,0,0);
+  const sky=g.createLinearGradient(0,0,0,vh);sky.addColorStop(0,blend("#0e2a35","#5fb0bd",p));sky.addColorStop(.75,blend("#24505a","#ffd873",p));sky.addColorStop(1,blend("#2f6068","#ffc72e",p));
+  g.fillStyle=sky;g.fillRect(0,0,vw,vh);
+  if(p<.9){g.fillStyle=`rgba(255,243,214,${.7*(1-p)})`;for(let i=0;i<36;i++)g.fillRect(rnd(i)*vw,rnd(i+50)*vh*.5,i%5?1.6:2.6,i%5?1.6:2.6)}
+  if(p>.05){g.fillStyle=blend("#24505a","#fff3d6",p);g.beginPath();g.arc(vw*.72,vh*(1.02-.62*p),46,0,7);g.fill()}
+  skyline(.12,vh*.66,blend("#1d4450","#d9a94a",p),p*.5,74);
+  skyline(.28,vh*.78,blend("#17363f","#a8782f",p),p,96);
+  const ox=vw*.36-cam.x,oy=vh*.64-cam.y;g.save();g.translate(ox,oy);
+  const L=-ox,R=vw-ox,B=vh-oy;
+  roofs.forEach((r,i)=>{
+    if(r.x>R||r.x+r.w<L)return;
+    const on=r.zone<=next&&(next>0)||glow===1;
+    if(r.move){g.strokeStyle="rgba(255,243,214,.35)";g.lineWidth=3;g.setLineDash([3,9]);g.beginPath();
+      const cx=r.w/2;g.moveTo(r.bx+cx,r.by+11);g.lineTo(r.bx+cx+(r.move.x||0),r.by+11-(r.move.y||0));g.stroke();g.setLineDash([]);
+      g.fillStyle=INK;rr(r.x,r.y,r.w,r.h,5);g.fillStyle="#fff3d6";g.fillRect(r.x+3,r.y,r.w-6,5);
+      g.fillStyle=on?LIT:"#5a4733";for(let k=0;k<4;k++)g.fillRect(r.x+14+k*(r.w-38)/3,r.y+11,10,5);return}
+    g.fillStyle=INK;g.fillRect(r.x,r.y,r.w,B-r.y+5);
+    g.fillStyle="#fff3d6";g.fillRect(r.x-4,r.y,r.w+8,6);
+    const cols=Math.floor((r.w-20)/34),pad=(r.w-cols*34+14)/2;
+    for(let c=0;c<cols;c++){const wx=r.x+pad+c*34;if(wx>R||wx+20<L)continue;for(let k=0,wy=r.y+30;wy<B&&k<14;k++,wy+=44){const v=rnd(r.seed+c*13+k*5);g.fillStyle=on&&v<.72?(v<.2?"#fff3d6":LIT):"#3a2b19";g.fillRect(wx,wy,20,26)}}
+  });
+  stations.forEach((s,i)=>{
+    if(s.x<L-120||s.x>R+60)return;const open=i<next;s.lift+=((open?1:0)-s.lift)*Math.min(1,dt*7);
+    g.fillStyle=INK;g.fillRect(s.x-5,s.y-76,10,76);rr(s.x-21,s.y-122,42,50,7);
+    g.fillStyle=open?LIT:"#fff3d6";rr(s.x-16,s.y-117,32,40,4);
+    g.fillStyle=INK;g.beginPath();[[3,-113],[-9,-95],[-1,-95],[-4,-81],[9,-100],[1,-100]].forEach(([x,y],k)=>g[k?"lineTo":"moveTo"](s.x+x,s.y+y));g.fill();
+    g.save();g.translate(s.x,s.y-40);g.rotate(s.lift*1.45);g.fillStyle="#fff3d6";g.fillRect(-26,-5,26,10);g.fillStyle="#c8283a";g.fillRect(-26,-5,8,10);g.fillRect(-10,-5,8,10);g.restore();
+  });
+  { // the town's main switch
+    const x=goal.x,y=goal.y;if(x<R+100&&x>L-200){g.fillStyle=INK;g.fillRect(x,y-150,110,150);g.beginPath();g.moveTo(x-12,y-150);g.lineTo(x+55,y-196);g.lineTo(x+122,y-150);g.fill();
+      g.fillStyle=glow===1?LIT:"#3a2b19";g.beginPath();g.arc(x+55,y-108,24,0,7);g.fill();g.fillStyle="#fff3d6";rr(x+38,y-66,34,48,5);g.save();g.translate(x+55,y-42);g.rotate(glow===1?.7:-.7);g.fillStyle="#c8283a";rr(-4,-24,8,26,4);g.restore()}
+  }
+  bulbs.forEach((b,i)=>{if(b.got||b.x<L-30||b.x>R+30)return;const y=b.y+(calm.matches?0:Math.sin(time*3+i)*4);
+    g.fillStyle="rgba(255,199,46,.25)";g.beginPath();g.arc(b.x,y,21,0,7);g.fill();g.fillStyle=LIT;g.strokeStyle=INK;g.lineWidth=2;g.beginPath();g.arc(b.x,y-3,11,0,7);g.fill();g.stroke();g.fillStyle="#fff3d6";g.fillRect(b.x-5,y+7,10,8);g.strokeRect(b.x-5,y+7,10,8)});
+  robot(dt);
+  g.fillStyle=LIT;for(const s of sparks){s.t-=dt;s.x+=s.vx*dt;s.y+=s.vy*dt;s.vy+=500*dt;g.fillRect(s.x-2,s.y-2,4,4)}sparks=sparks.filter(s=>s.t>0);
+  g.restore();
+}
+function robot(dt){
+  const b=bot;b.squash*=Math.exp(-dt*10);b.blink=Math.max(0,(b.blink||0)-dt);b.shake=Math.max(0,(b.shake||0)-dt);
+  if(b.blink&&!calm.matches&&Math.floor(b.blink*10)%2)return;
+  g.save();g.translate(b.x+(b.shake&&!calm.matches?Math.sin(b.shake*70)*3:0),b.y);
+  if(b.ride){g.strokeStyle="#fff3d6";g.lineWidth=2;g.beginPath();g.moveTo(0,-46);g.lineTo(0,-78);g.stroke();g.fillStyle="#c8283a";g.strokeStyle=INK;g.beginPath();g.ellipse(0,-108,26,31,0,0,7);g.fill();g.stroke()}
+  g.scale(b.face*(1+b.squash*.6),1-b.squash*.6);
+  g.strokeStyle=INK;g.lineWidth=2.5;g.lineJoin="round";
+  const s=b.on?Math.sin(b.step)*5*(Math.abs(b.vx)>20):6,box=(c,x,y,w,h,r)=>{g.fillStyle=c;g.beginPath();g.roundRect(x,y,w,h,r);g.fill();g.stroke()};
+  box("#fff3d6",-10+s,-10,9,10,2);box("#fff3d6",2-s,-10,9,10,2);          // feet
+  box("#c8283a",-14,-27,28,19,4);                                         // body
+  box("#fff3d6",-16,-45,32,20,6);                                         // head
+  g.beginPath();g.moveTo(0,-45);g.lineTo(-3,-53);g.stroke();g.fillStyle=energy?LIT:"#8b7450";g.beginPath();g.arc(-3,-55,4,0,7);g.fill();g.stroke();
+  g.fillStyle=INK;const tired=!energy&&state!=="end";g.fillRect(1,tired?-35:-39,4,tired?3:8);g.fillRect(9,tired?-35:-39,4,tired?3:8);
+  for(let i=0;i<3;i++){g.fillStyle=i<energy?LIT:INK;g.fillRect(-9+i*7,-22,5,9)}
+  g.restore();
+}
+let last=0,left=0;
+function frame(now){
+  requestAnimationFrame(frame);const gone=(now-last)/1000||0,dt=Math.min(.05,gone);last=now;
+  if(!bot||$("stage").hidden)return;
+  if(began&&state!=="end"&&state!=="wait"){clock+=gone;if(clock>=LIMIT)timeUp()}
+  if(!box.open){left+=dt;while(left>=1/120){left-=1/120;tick(1/120);if(box.open){left=0;break}}}
+  const aim=state==="end"&&next===QUESTIONS.length?1:next/QUESTIONS.length*.8;glow+=clamp(aim-glow,-dt,dt*.5);if(aim===1)glow=1;
+  const k=1-Math.exp(-dt*7);cam.x+=(bot.x+bot.face*30-cam.x)*k;cam.y+=((bot.on||bot.y>cam.y?Math.min(bot.y,bot.safe.y+60):Math.min(cam.y,bot.y+150))-cam.y)*k;
+  hud();draw(dt);
+}
+EntryTicket.loadUnit({needs:{questions:5}}).then(u=>{unit=u;$("unit").textContent=u.courseName;reset();size();welcome();requestAnimationFrame(frame)});
+}</script></body></html>
