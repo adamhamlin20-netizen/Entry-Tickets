@@ -14,9 +14,9 @@ function choice(){
   const q=new URLSearchParams(location.search),at=find(q.get("unit"));
   if(!at)return null;
   const topics=(q.get("topics")||"").split(",").filter(t=>at.unit.topics[t]);
-  return{...at,key:at.course.id+"-"+at.unit.id,topics};
+  return{...at,key:at.course.id+"-"+at.unit.id,topics,review:q.get("review")!=="off"};
 }
-const query=(key,topics)=>"?unit="+key+(topics&&topics.length?"&topics="+topics.join(","):"");
+const query=(key,topics,review=true)=>"?unit="+key+(topics&&topics.length?"&topics="+topics.join(","):"")+(review?"":"&review=off");
 function data(key){
   return cache[key]||=new Promise(done=>{const s=document.createElement("script");
     s.src=root+"content/"+key+".js";s.onload=()=>done(files[key]||{});s.onerror=()=>{delete cache[key];done({})};document.head.append(s)});
@@ -26,11 +26,24 @@ async function content(key,topics){
   for(const k of LISTS)out[k]=(d[k]||[]).filter(x=>!topics||!topics.length||(x.topics||[x.topic]).every(t=>topics.includes(t)));
   return out;
 }
+// Spiral review: questions and terms from units the class has finished, meaning those numbered before this one.
+// Loads the unit just before and two others at random. Each item says which unit it came from in "review".
+async function past(at,now){
+  const done=at.review?at.course.units.filter(u=>u.id<at.unit.id):[],from=[...done.slice(-1),...shuffle(done.slice(0,-1)).slice(0,2)];
+  const all=await Promise.all(from.map(u=>data(at.course.id+"-"+u.id))),out={questions:[],terms:[]},same=s=>s.trim().toLowerCase();
+  for(const[k,f]of[["questions","prompt"],["terms","term"]]){
+    const have=new Set(now[k].map(x=>same(x[f])));
+    all.forEach((d,i)=>(d[k]||[]).forEach(x=>{if(!have.has(same(x[f]))){have.add(same(x[f]));out[k].push({...x,review:from[i].name})}}));
+  }
+  return out;
+}
+// How many of n should be review: about a quarter
+const share=(n,list)=>Math.min(n>1?Math.max(1,Math.floor(n/4)):0,list.length);
 const enough=(c,needs)=>Object.entries(needs||{}).every(([k,n])=>(c[k]||[]).length>=n);
 
-// Up to n items in random order, taking turns between topics so no topic is left out
+// Up to n items in random order, taking turns between topics (or past units) so none is left out
 function pick(list,n){
-  const by={};for(const x of shuffle(list))(by[x.topic||x.topics[0]]||=[]).push(x);
+  const by={};for(const x of shuffle(list))(by[x.review||x.topic||x.topics[0]]||=[]).push(x);
   const piles=shuffle(Object.values(by)),out=[];
   while(out.length<n&&piles.some(p=>p.length))for(const p of piles)if(p.length&&out.length<n)out.push(p.pop());
   return shuffle(out);
@@ -51,12 +64,14 @@ function loadUnit({needs={}}={}){return new Promise(async done=>{
     screen("Which class are you in?","",COURSES.map(c=>{const u=c.units.find(u=>u.id===CURRENT_UNIT[c.id]);return{name:c.name,small:u.name,href:location.pathname+query(c.id+"-"+u.id)}}));
     return;
   }
-  const home=root+"index.html"+query(at.key,at.topics);
+  const home=root+"index.html"+query(at.key,at.topics,at.review);
   document.querySelectorAll("a[data-home]").forEach(a=>{a.href=home});
   const c=await content(at.key,at.topics);
   if(!enough(c,needs)){screen("This game isn’t ready for your unit yet",at.course.name+", "+at.unit.name+", doesn’t have enough questions for it.",[{name:"Pick another game",href:home}]);return}
-  done({...c,course:at.course.id,courseName:at.course.name,unit:at.unit.id,label:at.unit.name,topics:at.topics.length?at.topics:Object.keys(at.unit.topics),
-    topicName:t=>at.unit.topics[t]||"",homeLink:home,pick:(kind,n)=>pick(c[kind],n)});
+  const review=await past(at,c),names=Object.assign({},...at.course.units.map(u=>u.topics));
+  done({...c,review,course:at.course.id,courseName:at.course.name,unit:at.unit.id,label:at.unit.name,topics:at.topics.length?at.topics:Object.keys(at.unit.topics),
+    topicName:t=>names[t]||"",homeLink:home,
+    pick(kind,n){const old=review[kind]||[],r=share(Math.min(n,c[kind].length+1),old);return shuffle([...pick(c[kind],n-r),...pick(old,r)])},reviewShare:share});
 })}
 window.EntryTicket=Object.assign(window.EntryTicket||{},{loadUnit,site:{LISTS,find,choice,query,content,enough}});
 }

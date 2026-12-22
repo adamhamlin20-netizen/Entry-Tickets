@@ -43,15 +43,15 @@ function play(pack){
   $("#unit").textContent=pack.courseName;
   const intro=()=>Kit.intro(box,{title:"Switchboard",scene,steps:["You are the telephone operator. Tap a term, then tap its meaning to connect the call.","Only your first try on each term counts for your score, but keep going until every call is through.","Each round has one wrong number: a meaning that fits none of the terms."],onStart:begin});
   function begin(){
-    const list=Kit.deal(pack.terms,Math.min(pack.terms.length,EACH*ROUNDS));
+    const list=Kit.dealWithReview(pack.terms,Math.min(pack.terms.length,EACH*ROUNDS),pack.review.terms,pack);
     rounds=[];const n=Math.max(1,Math.round(list.length/EACH)),size=Math.ceil(list.length/n);
     for(let i=0;i<list.length;i+=size)rounds.push(list.slice(i,i+size));
     r=0;log=[];t0=new Date();round();
     Kit.clock.start(()=>{const over=log.length===list.length;if(!$("#next:not([hidden])",box))record(rounds[r]);Kit.finish(box,"Switchboard",pack,log,t0,begin,!over)});
   }
-  function record(list){for(const t of list){const g=first.get(t),prompt="What does “"+t.term+"” mean?";log.push(...g?[{prompt,studentAnswer:g.meaning,correctAnswer:t.meaning,correct:g===t}]:[])}}
+  function record(list){for(const t of list){const g=first.get(t),prompt="What does “"+t.term+"” mean?";log.push(...g?[{prompt,studentAnswer:g.meaning,correctAnswer:t.meaning,correct:g===t,review:t.review}]:[])}}
   function round(){
-    const list=rounds[r],spare=mix(pack.terms.filter(t=>!list.includes(t)))[0],meanings=mix(spare?[...list,spare]:list);
+    const list=rounds[r],old=list.filter(t=>t.review),spare=mix(pack.terms.filter(t=>!list.includes(t)))[0],meanings=mix(spare?[...list,spare]:list);
     let held=null,done=0;first=new Map();
     const say=el("div",{className:"say"},"Tap a term to pick up its cable.");say.setAttribute("role","status");
     const next=el("button",{className:"main",id:"next",hidden:true,textContent:r+1<rounds.length?"Next round":"See my results",onclick(){++r<rounds.length?round():Kit.finish(box,"Switchboard",pack,log,t0,begin)}});
@@ -81,7 +81,7 @@ function play(pack){
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
     }
     box.className="board live";
-    box.replaceChildren(el("div",{className:"pad"},el("h2",{tabIndex:-1,textContent:"Connect each term to its meaning"}),el("p",{className:"count",textContent:`Round ${r+1} of ${rounds.length}`}),panel,say,next));
+    box.replaceChildren(el("div",{className:"pad"},el("h2",{tabIndex:-1,textContent:"Connect each term to its meaning"}),el("p",{className:"count",textContent:`Round ${r+1} of ${rounds.length}.`+(old.length?" Review: "+old.map(t=>t.term).join(", ")+".":"")}),panel,say,next));
     watch.disconnect();redraw=draw;watch.observe(panel);
     if(r)$("h2",box).focus({preventScroll:true});box.scrollIntoView({block:"nearest"});
   }

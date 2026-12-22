@@ -36,7 +36,7 @@ function play(pack){
   let list,n,log,t0,keyed=null;
   $("#unit").textContent=pack.courseName;
   const intro=()=>Kit.intro(box,{title:"Crack the Term",scene,steps:["Read the meaning, then pick letters to spell the term and open the safe.",`Each letter that is not in the term sets off an alarm light. At ${LIVES} lights, the safe locks.`,"Stuck? The hint fills in a letter but costs one light."],onStart:begin});
-  function begin(){list=Kit.deal(pack.terms,Math.min(pack.terms.length,HOW_MANY));n=0;log=[];t0=new Date();ask();
+  function begin(){list=Kit.dealWithReview(pack.terms,Math.min(pack.terms.length,HOW_MANY),pack.review.terms,pack);n=0;log=[];t0=new Date();ask();
     Kit.clock.start(()=>{document.removeEventListener("keydown",keyed);Kit.finish(box,"Crack the Term",pack,log,t0,begin,log.length<list.length)})}
   function ask(){
     const t=list[n],plain=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(),got=new Set(),isL=c=>/[A-Z]/.test(plain(c));
@@ -62,7 +62,7 @@ function play(pack){
     function check(msg){draw();if([...need].every(c=>got.has(c)))end(true);else live.textContent=msg+`${LIVES-lit} alarm light${LIVES-lit===1?"":"s"} left.`}
     function end(ok){
       const had=shown();over=true;draw();
-      log.push({prompt:"Which term means: "+t.meaning,studentAnswer:ok?t.term:had.replace(/_/g,"").trim()?had+" (not finished)":"Not finished",correctAnswer:t.term,correct:ok});
+      log.push({prompt:"Which term means: "+t.meaning,studentAnswer:ok?t.term:had.replace(/_/g,"").trim()?had+" (not finished)":"Not finished",correctAnswer:t.term,correct:ok,review:t.review});
       if(ok)box.classList.add("open");keys.hidden=hint.hidden=true;
       Kit.say(live,ok?"The safe is open!":"The alarm went off.",ok?"The term is "+t.term+".":"The term was "+t.term+".");
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
@@ -72,7 +72,7 @@ function play(pack){
     document.addEventListener("keydown",keyed);
     const h=el("h2",{tabIndex:-1,textContent:t.meaning});
     live.textContent=`${LIVES} alarm lights left.`;draw();
-    box.append(el("div",{className:"pad"},el("p",{className:"count",textContent:`Safe ${n+1} of ${list.length}`}),h,slots,keys,live,hint,next));
+    box.append(el("div",{className:"pad"},el("p",{className:"count",textContent:`Safe ${n+1} of ${list.length}.`+Kit.from(t)}),h,slots,keys,live,hint,next));
     h.focus({preventScroll:true});
   }
   intro();

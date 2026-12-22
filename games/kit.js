@@ -5,12 +5,18 @@ const Kit = {
   /* Takes n in random order, taking turns between topics. Items used last time wait until the rest have had a turn. */
   used: new Set(),
   deal(list, n) {
-    const spread = items => { const by = {}; for (const x of Kit.mix(items)) (by[x.topic] ||= []).push(x);
+    const spread = items => { const by = {}; for (const x of Kit.mix(items)) (by[x.review || x.topic] ||= []).push(x);
       const piles = Kit.mix(Object.values(by)), out = []; while (piles.some(p => p.length)) for (const p of piles) if (p.length) out.push(p.pop()); return out; };
     const fresh = spread(list.filter(x => !Kit.used.has(x)));
     if (fresh.length < n) { fresh.push(...spread(list.filter(x => Kit.used.has(x)))); list.forEach(x => Kit.used.delete(x)); }
     const out = fresh.slice(0, n); out.forEach(x => Kit.used.add(x)); return out;
   },
+  /* The same, with about a quarter of the n taken from finished units (pack.review.questions or pack.review.terms). */
+  dealWithReview(list, n, past, pack) {
+    const r = pack.reviewShare(n, past);
+    return Kit.mix([...Kit.deal(list, n - r), ...Kit.deal(past, r)]);
+  },
+  from: x => x.review ? ' Review from ' + x.review + '.' : '',
   /* Makes an element. Text always goes in as text, never as markup. */
   el(tag, props = {}, ...kids) { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter(k => k != null)); return e; },
   say(box, head, why) { box.replaceChildren(Kit.el('b', { textContent: head }), why || ''); },

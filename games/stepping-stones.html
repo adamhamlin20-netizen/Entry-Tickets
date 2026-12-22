@@ -33,31 +33,32 @@ ${Array.from({length:STEPS},(_,i)=>`<g class="stone" data-i="${i}"><ellipse cx="
 <g id="frog"><g id="hop"><ellipse cx="0" cy="1" rx="30" ry="5" fill="#123" opacity=".25"/><path d="M-30-2q-8-26 14-32 10-2 16 6l-6 26z" fill="#2c7a3d"/><path d="M-24-6q0-32 26-38 28-4 32 14 0 16-22 24l-16 5z" fill="#4cab4a"/><path d="M8-6q22-4 26-22-14 8-28 6z" fill="#dcefa2"/><path d="M14-12l6 12h12" fill="none" stroke="#2c7a3d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M-26 0h22" stroke="#2c7a3d" stroke-width="7" stroke-linecap="round"/><circle cx="18" cy="-44" r="10" fill="#4cab4a"/><circle cx="20" cy="-45" r="6.5" fill="#fff"/><circle cx="22" cy="-45" r="3.5" fill="#16240f"/><path d="M16-27q10 3 18-4" fill="none" stroke="#1d5a2b" stroke-width="2.5" stroke-linecap="round"/></g></g></svg>`;
 
 function play(pack){
-  let pool,at,asked,log,t0,panel;
+  let pool,back,at,asked,log,t0,panel;
   $("#unit").textContent=pack.courseName;
   const place=()=>{$("#frog").style.transform=`translate(${sx(at)}px,${sy(at)-(at<0||at>=STEPS?0:7)}px)`};
   const hop=()=>{const h=$("#hop");h.classList.remove("up");h.getBoundingClientRect();h.classList.add("up")};
-  const count=()=>el("p",{className:"count",textContent:`Stone ${at+2} of ${STEPS}. ${MAX-asked} question${MAX-asked===1?"":"s"} left.`});
+  const count=q=>el("p",{className:"count",textContent:`Stone ${at+2} of ${STEPS}. ${MAX-asked} question${MAX-asked===1?"":"s"} left.`+(q?Kit.from(q):"")});
   function intro(){at=-1;Kit.intro(box,{title:"Stepping Stones",scene:scene(),steps:["Choose a topic, then answer its question.","A right answer moves the frog one stone. A wrong answer sinks the stone, so try another.",`Cross all ${STEPS} stones before you run out of ${MAX} questions.`],onStart:begin});place()}
   function begin(){
     // Enough spares to offer a choice of topics each turn
-    pool=Kit.deal(pack.questions,Math.min(pack.questions.length,MAX+6));at=-1;asked=0;log=[];t0=new Date();
+    pool=Kit.deal(pack.questions,Math.min(pack.questions.length,MAX+6));back=Kit.deal(pack.review.questions,Math.min(pack.review.questions.length,6));at=-1;asked=0;log=[];t0=new Date();
     box.className="board";box.innerHTML=scene();panel=el("div",{className:"pad"});box.append(panel);place();choose();
     Kit.clock.start(()=>{Kit.finish(box,"Stepping Stones",pack,log,t0,begin,at<STEPS&&asked<MAX)});
   }
   function choose(){
-    const seen=new Set(),offer=pool.filter(q=>q.topic&&!seen.has(q.topic)&&seen.add(q.topic)).slice(0,3);
-    if(offer.length<2)return ask(pool[0]);
-    const h=el("h2",{tabIndex:-1,textContent:"Which topic is your next stone?"});
+    // The third and sixth questions come from finished units
+    const from=back.length&&(asked===2||asked===5)?back:pool,seen=new Set(),offer=from.filter(q=>q.topic&&!seen.has(q.topic)&&seen.add(q.topic)).slice(0,3);
+    if(offer.length<2)return ask(from[0]);
+    const h=el("h2",{tabIndex:-1,textContent:from===back?"Review stone! Pick a topic from an earlier unit.":"Which topic is your next stone?"});
     panel.replaceChildren(count(),h,el("div",{className:"opts picks"},...offer.map(q=>el("button",{textContent:pack.topicName(q.topic),onclick:()=>ask(q)}))));
     if(asked)h.focus({preventScroll:true});
   }
   function ask(q){
-    pool.splice(pool.indexOf(q),1);
+    const from=q.review?back:pool;from.splice(from.indexOf(q),1);
     const h=el("h2",{tabIndex:-1,textContent:q.prompt}),say=el("div",{className:"say"}),next=el("button",{className:"main",id:"next",hidden:true}),right=q.options[0];
     say.setAttribute("role","status");
     const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
-      const ok=o===right;asked++;log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why});
+      const ok=o===right;asked++;log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review});
       for(const b of opts.children){b.disabled=true;if(b.textContent===right)b.classList.add("right")}
       if(ok){at++;hop();place()}else{this.classList.add("wrong");const s=$(`.stone[data-i="${at+1}"]`);s.classList.add("sunk")}
       if(ok&&at===STEPS-1){at=STEPS;setTimeout(()=>{if($("#frog")){hop();place()}},650)}
@@ -68,7 +69,7 @@ function play(pack){
         document.querySelectorAll(".sunk").forEach(s=>s.classList.remove("sunk"));choose()};
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
     }})));
-    panel.replaceChildren(count(),h,opts,say,next);h.focus({preventScroll:true});
+    panel.replaceChildren(count(q),h,opts,say,next);h.focus({preventScroll:true});
   }
   intro();
 }

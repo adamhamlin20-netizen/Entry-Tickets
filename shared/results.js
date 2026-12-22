@@ -4,7 +4,7 @@
    EntryTicket.showResults({
      container: '#results',            // element or selector; its contents are replaced
      gameTitle: 'Timeline Express',
-     questions: [{ prompt, studentAnswer, correctAnswer, correct: true, note }],
+     questions: [{ prompt, studentAnswer, correctAnswer, correct: true, note, review }],
      // Everything below is optional
      subject: 'US History', topic: 'Reconstruction', attempt: 1,
      score: { earned: 8, possible: 10 },   // otherwise counted from questions
@@ -83,7 +83,7 @@
 
   function read(o) {
     var qs = (o.questions || []).map(function (q) {
-      return { prompt: str(q.prompt), yours: str(q.studentAnswer), right: str(q.correctAnswer), ok: q.correct === true, note: str(q.note) };
+      return { prompt: str(q.prompt), yours: str(q.studentAnswer), right: str(q.correctAnswer), ok: q.correct === true, note: str(q.note), review: str(q.review) };
     });
     var s = o.score || { earned: qs.filter(function (q) { return q.ok; }).length, possible: qs.length };
     var end = o.finishedAt ? new Date(o.finishedAt) : new Date();
@@ -92,6 +92,7 @@
       gameTitle: str(o.gameTitle) || 'Entry ticket',
       about: [str(o.subject), str(o.topic)].filter(Boolean).join(': '),
       attempt: o.attempt, earned: s.earned, possible: s.possible,
+      review: qs.some(function (q) { return q.review; }) ? qs.filter(function (q) { return q.review && q.ok; }).length + ' of ' + qs.filter(function (q) { return q.review; }).length + ' correct' : '',
       missed: qs.filter(function (q) { return !q.ok; }),
       written: o.written && str(o.written.answer) ? { prompt: str(o.written.prompt), answer: str(o.written.answer) } : null,
       finishedAt: end, ticket: ticketNumber(), name: '', word: '',
@@ -150,7 +151,7 @@
 
       text(r.name, 52, true, INK, M);
       y += 8;
-      [['Finished', when(r.finishedAt)], ['Class word', r.word], ['Time taken', r.took],
+      [['Finished', when(r.finishedAt)], ['Class word', r.word], ['Time taken', r.took], ['Review', r.review],
        ['Attempt', r.attempt ? String(r.attempt) : ''], ['Ticket number', r.ticket]].forEach(function (f) {
         if (!f[1]) return;
         var top = y;
@@ -162,6 +163,7 @@
       text(r.missed.length ? 'Questions missed: ' + r.missed.length : 'No questions missed', 38, true, INK, M);
       r.missed.forEach(function (q) {
         y += 24;
+        if (q.review) text('Review from ' + q.review, 27, false, SOFT, M);
         text(q.prompt, 32, true, INK, M);
         text('Answered: ' + (q.yours || 'no answer'), 30, false, INK, M);
         if (q.right) text('Correct answer: ' + q.right, 30, false, INK, M);
@@ -260,6 +262,7 @@
     var ul = body.appendChild(el('ul'));
     r.missed.forEach(function (q) {
       var li = ul.appendChild(el('li', { class: 'miss' }));
+      if (q.review) li.appendChild(el('p', { class: 'hint' }, 'Review from ' + q.review));
       li.appendChild(el('p', { class: 'q' }, q.prompt));
       li.appendChild(el('p', null, 'You answered: ' + (q.yours || 'no answer')));
       if (q.right) li.appendChild(el('p', null, 'Correct answer: ' + q.right));

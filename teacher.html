@@ -20,16 +20,16 @@ fieldset{border:0;padding:0;margin:0}legend{font-weight:700;padding:0}
 </style></head><body>
 <header class="wrap top"><a href="index.html">Student home page</a></header>
 <main class="wrap"><h1>Make a class link</h1>
-<p style="margin-top:10px">Choose what you are teaching, then copy a link into Canvas. Students who use it get questions from that unit only.</p>
+<p style="margin-top:10px">Choose what you are teaching, then copy a link into Canvas. Students who use it get questions from that unit, with a little review mixed in if you want it.</p>
 <div class="two">
 <section class="box"><label class="f">Class<select id="course"></select></label><label class="f">Unit<select id="unit"></select></label>
-<fieldset><legend>Topics</legend><p class="none" style="margin-block:4px 10px">Leave them all unchecked to use the whole unit.</p><div id="topics"></div></fieldset></section>
+<fieldset><legend>Topics</legend><p class="none" style="margin-block:4px 10px">Leave them all unchecked to use the whole unit.</p><div id="topics"></div></fieldset><label class="t" style="margin-top:14px"><input type="checkbox" id="review" checked><span>Mix in review from finished units<small>About a quarter of the questions or terms come from units before this one.</small></span></label></section>
 <section class="box"><h2>Links</h2><div id="links"></div><p id="say" role="status"></p></section>
 </div>
 <section class="box" style="margin-top:24px"><h2>The main student page</h2><p>The <a href="index.html">student home page</a> always uses the unit each class is on now, so one link in Canvas can last all year:</p><ul id="now"></ul>
 <p>To move a class to its next unit, change its number at the top of <a href="https://github.com/adamhamlin20-netizen/Entry-Tickets/edit/main/content/courses.js">this file on GitHub</a>, then choose “Commit changes”. The site updates a few minutes later.</p></section>
 </main>
-<footer class="wrap"><p>Links hold only the class, unit and topics.</p></footer>
+<footer class="wrap"><p>Links hold only the class, unit, topics and review choice.</p></footer>
 <script src="content/courses.js"></script>
 <script src="shared/unit.js"></script>
 <script src="games.js"></script>
@@ -50,12 +50,12 @@ async function topics(){
 }
 async function links(){
   const mine=++turn,key=course().id+"-"+unit().id,on=[...$("topics").querySelectorAll(":checked")].map(x=>x.value),c=await content(key,on);if(mine!==turn)return;
-  const ok=GAMES.filter(g=>enough(c,g.needs)),full=p=>new URL(p+query(key,on),location.href).href;
+  const ok=GAMES.filter(g=>enough(c,g.needs)),full=p=>new URL(p+query(key,on,$("review").checked),location.href).href;
   $("say").textContent="";
   $("links").innerHTML=`<p>${on.length?plural(on.length,"topic"):"Whole unit"}: ${count(c)}</p>`+(ok.length?[{title:"All games for this choice",page:"index.html"},...ok].map((g,i)=>`<div class="l"${i?"":' style="margin-top:14px"'}><b>${esc(g.title)}</b><code>${esc(full(g.page))}</code><button data-u="${esc(full(g.page))}">Copy link</button></div>`).join(""):'<p class="none" style="margin-top:12px">There aren’t enough questions here for any game yet. Try more topics or another unit.</p>');
 }
 $("links").onclick=async e=>{const u=e.target.dataset.u;if(!u)return;
   try{await navigator.clipboard.writeText(u);$("say").textContent="Link copied."}catch{$("say").textContent="Copying is blocked here. Select the link and copy it."}};
-$("course").onchange=units;$("unit").onchange=topics;$("topics").onchange=links;
+$("course").onchange=units;$("unit").onchange=topics;$("topics").onchange=$("review").onchange=links;
 units();
 }</script></body></html>
