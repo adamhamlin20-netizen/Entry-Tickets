@@ -34,7 +34,5 @@ function sourceCard(q,scrollTo){
   const hint=make("span",{className:"hint",textContent:"Tap the picture to make it bigger."});hint.dataset.read="";
   credit.prepend(hint);return make("figure",{className:"source pic"},make("button",{type:"button",className:"zoom",onclick:()=>enlarge(s)},pic),credit);
 }
-// The question's text for the results, with the source named
-const sourcePrompt=q=>q.prompt+(q.source?" (Source: "+q.source.credit.replace(/\.$/,"")+")":"");
-window.EntryTicket=Object.assign(window.EntryTicket||{},{sourceCard,sourcePrompt});
+window.EntryTicket=Object.assign(window.EntryTicket||{},{sourceCard});
 }

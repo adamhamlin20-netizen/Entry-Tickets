@@ -4,7 +4,9 @@
    EntryTicket.showResults({
      container: '#results',            // element or selector; its contents are replaced
      gameTitle: 'Timeline Express',
-     questions: [{ prompt, studentAnswer, correctAnswer, correct: true, note, review }],
+     questions: [{ prompt, studentAnswer, correctAnswer, correct: true, note, review, source,
+                   // optional, for a missed question that was tried again:
+                   secondAnswer, secondCorrect: true, secondPrompt }],
      // Everything below is optional
      subject: 'US History', topic: 'Reconstruction', attempt: 1,
      score: { earned: 8, possible: 10 },   // otherwise counted from questions
@@ -28,6 +30,7 @@
     '.top{background:var(--et-accent,#1d4e89);color:var(--on);padding:20px 24px;display:flex;gap:20px;align-items:center;justify-content:space-between}',
     'h2{margin:0;font-size:26px;line-height:1.15;overflow-wrap:anywhere}.top p{margin:4px 0 0}',
     '.score{flex:none;font-size:clamp(34px,10vw,44px);line-height:1;font-weight:700;white-space:nowrap}',
+    '.two{flex-wrap:wrap;gap:12px 20px}.two>:first-child{flex:1 1 240px}.scores{display:flex;gap:24px}.scores .score{font-size:36px}.scores p{font-size:15px;font-weight:600}',
     '.body{padding:20px 24px 24px}',
     'label{display:block;font-weight:600;margin:0 0 4px}.hint{font-weight:400;color:' + SOFT + '}',
     'input{width:100%;min-height:46px;font:inherit;font-size:17px;padding:8px 12px;border:2px solid #85858f;border-radius:6px;background:#fff;color:inherit;margin-bottom:14px}',
@@ -83,9 +86,12 @@
 
   function read(o) {
     var qs = (o.questions || []).map(function (q) {
-      return { prompt: str(q.prompt), yours: str(q.studentAnswer), right: str(q.correctAnswer), ok: q.correct === true, note: str(q.note), review: str(q.review) };
+      return { prompt: str(q.prompt) + (q.source ? ' (Source: ' + str(q.source.credit).replace(/\.$/, '') + ')' : ''), yours: str(q.studentAnswer), right: str(q.correctAnswer), ok: q.correct === true, note: str(q.note), review: str(q.review),
+        again: q.correct === true ? '' : str(q.secondAnswer), fixed: q.correct !== true && q.secondCorrect === true, asked: str(q.secondPrompt) };
     });
     var s = o.score || { earned: qs.filter(function (q) { return q.ok; }).length, possible: qs.length };
+    var missed = qs.filter(function (q) { return !q.ok; });
+    var retried = missed.filter(function (q) { return q.again; }), fixed = retried.filter(function (q) { return q.fixed; }).length;
     var end = o.finishedAt ? new Date(o.finishedAt) : new Date();
     var secs = o.startedAt ? Math.round((end - new Date(o.startedAt)) / 1000) : 0;
     return {
@@ -93,11 +99,23 @@
       about: [str(o.subject), str(o.topic)].filter(Boolean).join(': '),
       attempt: o.attempt, earned: s.earned, possible: s.possible,
       review: qs.some(function (q) { return q.review; }) ? qs.filter(function (q) { return q.review && q.ok; }).length + ' of ' + qs.filter(function (q) { return q.review; }).length + ' correct' : '',
-      missed: qs.filter(function (q) { return !q.ok; }),
+      missed: missed, after: retried.length ? s.earned + fixed : null,
+      second: !missed.length ? '' : retried.length ? fixed + ' of ' + retried.length + ' right' : 'Not taken',
       written: o.written && str(o.written.answer) ? { prompt: str(o.written.prompt), answer: str(o.written.answer) } : null,
       finishedAt: end, ticket: ticketNumber(), name: '', word: '',
       took: secs > 0 ? (secs >= 60 ? Math.floor(secs / 60) + ' min ' : '') + secs % 60 + ' sec' : ''
     };
+  }
+
+  /* What a missed question says, the same on the screen and in the picture. */
+  function answers(q, who) {
+    var out = [(q.again ? 'First answer: ' : who) + (q.yours || 'no answer')];
+    if (q.again) out.push('Second try' + (q.asked ? ' (' + q.asked + ')' : '') + ': ' + q.again + (q.fixed ? ' (right)' : ' (not right)'));
+    if (q.right && !(q.fixed && q.again === q.right)) out.push('Correct answer: ' + q.right);
+    return out;
+  }
+  function missedTitle(r) {
+    return !r.missed.length ? 'No questions missed' : (r.after == null ? 'Questions missed: ' : 'Missed on the first try: ') + r.missed.length;
   }
 
   /* Draws the results as one tall picture. Run once to measure, once to paint. */
@@ -135,15 +153,25 @@
       function rule() { if (paint) { x.fillStyle = RULE; x.fillRect(M, y, W - 2 * M, 2); } }
 
       /* Header band: measure its height first so the colour goes underneath. */
-      var score = r.earned + ' / ' + r.possible;
-      font(104, true);
-      var sw = x.measureText(score).width, tw = W - 2 * M - sw - 40;
+      var both = r.after != null, size = both ? 76 : 104, scores = [[r.earned + ' / ' + r.possible, 'First try']], sw = 0;
+      if (both) scores.push([r.after + ' / ' + r.possible, 'After second try']);
+      scores.forEach(function (s) {
+        font(size, true); s.w = x.measureText(s[0]).width;
+        if (both) { font(27, true); s.w = Math.max(s.w, x.measureText(s[1]).width); }
+        s.x = sw; sw += s.w + 44;
+      });
+      sw -= 44;
+      var tw = W - 2 * M - sw - 40;
       font(54, true); var h = lines(r.gameTitle, tw).length * 73;
       font(30); if (r.about) h += lines(r.about, tw).length * 41;
       h = Math.max(h, 120) + 88;
       if (paint) {
         x.fillStyle = look.accent; x.fillRect(0, 0, W, h);
-        x.fillStyle = look.on; font(104, true); x.fillText(score, W - M - sw, h / 2 + 37);
+        x.fillStyle = look.on;
+        scores.forEach(function (s) {
+          font(size, true); x.fillText(s[0], W - M - sw + s.x, h / 2 + (both ? 12 : 37));
+          if (both) { font(27, true); x.fillText(s[1], W - M - sw + s.x, h / 2 + 54); }
+        });
       }
       y = 44; text(r.gameTitle, 54, true, look.on, M, tw);
       if (r.about) text(r.about, 30, false, look.on, M, tw);
@@ -152,7 +180,7 @@
       text(r.name, 52, true, INK, M);
       y += 8;
       [['Finished', when(r.finishedAt)], ['Class word', r.word], ['Time taken', r.took], ['Review', r.review],
-       ['Attempt', r.attempt ? String(r.attempt) : ''], ['Ticket number', r.ticket]].forEach(function (f) {
+       ['Attempt', r.attempt ? String(r.attempt) : ''], ['Second try', r.second], ['Ticket number', r.ticket]].forEach(function (f) {
         if (!f[1]) return;
         var top = y;
         text(f[0], 30, false, SOFT, M, 230); var a = y; y = top;
@@ -160,13 +188,12 @@
       });
 
       y += 32; rule(); y += 24;
-      text(r.missed.length ? 'Questions missed: ' + r.missed.length : 'No questions missed', 38, true, INK, M);
+      text(missedTitle(r), 38, true, INK, M);
       r.missed.forEach(function (q) {
         y += 24;
         if (q.review) text('Review from ' + q.review, 27, false, SOFT, M);
         text(q.prompt, 32, true, INK, M);
-        text('Answered: ' + (q.yours || 'no answer'), 30, false, INK, M);
-        if (q.right) text('Correct answer: ' + q.right, 30, false, INK, M);
+        answers(q, 'Answered: ').forEach(function (a) { text(a, 30, false, INK, M); });
         if (q.note) text(q.note, 27, false, SOFT, M);
       });
       if (r.written) {
@@ -212,7 +239,15 @@
     var top = card.appendChild(el('div', { class: 'top' })), t = top.appendChild(el('div'));
     t.appendChild(el('h2', null, r.gameTitle));
     if (r.about) t.appendChild(el('p', null, r.about));
-    top.appendChild(el('div', { class: 'score', 'aria-label': r.earned + ' out of ' + r.possible }, r.earned + ' / ' + r.possible));
+    var mark = function (n) { return el('div', { class: 'score', role: 'img', 'aria-label': n + ' out of ' + r.possible }, n + ' / ' + r.possible); };
+    if (r.after == null) top.appendChild(mark(r.earned));
+    else {
+      top.classList.add('two');
+      var pair = top.appendChild(el('div', { class: 'scores' }));
+      [[r.earned, 'First try'], [r.after, 'After second try']].forEach(function (s) {
+        var d = pair.appendChild(el('div')); d.appendChild(mark(s[0])); d.appendChild(el('p', null, s[1]));
+      });
+    }
 
     var body = card.appendChild(el('div', { class: 'body' }));
     var form = body.appendChild(el('form', { novalidate: '' }));
@@ -258,19 +293,18 @@
         .then(function () { go.disabled = false; });
     });
 
-    body.appendChild(el('h3', null, r.missed.length ? 'Questions missed: ' + r.missed.length : 'No questions missed'));
+    body.appendChild(el('h3', null, missedTitle(r)));
     var ul = body.appendChild(el('ul'));
     r.missed.forEach(function (q) {
       var li = ul.appendChild(el('li', { class: 'miss' }));
       if (q.review) li.appendChild(el('p', { class: 'hint' }, 'Review from ' + q.review));
       li.appendChild(el('p', { class: 'q' }, q.prompt));
-      li.appendChild(el('p', null, 'You answered: ' + (q.yours || 'no answer')));
-      if (q.right) li.appendChild(el('p', null, 'Correct answer: ' + q.right));
+      answers(q, 'You answered: ').forEach(function (a) { li.appendChild(el('p', null, a)); });
       if (q.note) li.appendChild(el('p', { class: 'hint' }, q.note));
     });
     if (r.written) {
       body.appendChild(el('h3', null, r.written.prompt || 'Written response'));
-      body.appendChild(el('p', { style: 'white-space:pre-wrap;overflow-wrap:anywhere;margin:0' }, r.written.answer));
+      body.appendChild(el('p', { 'data-read': '', style: 'white-space:pre-wrap;overflow-wrap:anywhere;margin:0' }, r.written.answer));
     }
     if (typeof o.onPlayAgain === 'function') {
       body.appendChild(el('button', { class: 'again', type: 'button' }, 'Play again')).addEventListener('click', o.onPlayAgain);

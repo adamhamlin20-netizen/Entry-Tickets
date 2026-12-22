@@ -20,7 +20,7 @@ const Kit = {
   /* Makes an element. Text always goes in as text, never as markup. */
   el(tag, props = {}, ...kids) { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter(k => k != null)); return e; },
   say(box, head, why) { box.replaceChildren(Kit.el('b', { textContent: head }), why || ''); },
-  /* Every game ends within LIMIT seconds. When time runs out, stop() is called and should show the results.
+  /* Play ends within LIMIT seconds, and any second try soon after. When time runs out, stop() is called and should show the results.
      Only what was answered is scored, and the ticket says that time ran out. */
   LIMIT: 270,
   clock: { start(stop) {
@@ -36,8 +36,10 @@ const Kit = {
     const go = Kit.el('button', { className: 'main', id: 'begin', textContent: 'Start the game', onclick: onStart });
     box.append(Kit.el('div', { className: 'pad' }, Kit.el('h1', { textContent: title }), Kit.el('ol', {}, ...steps.map(s => Kit.el('li', { textContent: s }))), go));
   },
-  finish(box, title, pack, questions, startedAt, again, ranOut) {
+  /* Offers a second try at missed questions that carry a retry (see ../shared/second-try.js), then shows the results. */
+  async finish(box, title, pack, questions, startedAt, again, ranOut) {
     Kit.clock.stop(); box.className = 'done';
+    questions = await EntryTicket.secondTry({ container: box, questions, startedAt });
     EntryTicket.showResults({ container: box, gameTitle: title, subject: pack.courseName, topic: pack.label + (ranOut ? ' (time ran out)' : ''), questions, startedAt, onPlayAgain: again });
     scrollTo(0, 0);
   }

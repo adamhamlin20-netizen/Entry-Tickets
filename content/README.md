@@ -50,12 +50,20 @@ addUnit("us-history", 6, {
 - `alt` is read aloud and is all that some students get, so say everything needed to answer, without giving the answer away. The credit is on screen too, so it must not give the answer away either.
 - Charts and maps are drawn by `tools/draw-sources.py`. Change them there. Keep photos and cartoons under about 250 KB.
 - A game asks for these questions with `loadUnit({ sources: true })`. Then `unit.pick("questions", n)` mixes in up to 2, because they take longer to read. A game that picks for itself uses `unit.pickSources(n)`. Without `sources: true` a game never gets one.
-- To show one, load `../shared/source.js` and put `EntryTicket.sourceCard(question)` above the prompt. It is `null` when there is no source. In results, use `EntryTicket.sourcePrompt(question)` as the prompt, which adds the credit.
+- To show one, load `../shared/source.js` and put `EntryTicket.sourceCard(question)` above the prompt. It is `null` when there is no source. Pass `source: q.source` in the `questions` list for `showResults`, which names the source beside the question.
 
 Before you commit, run `node tools/check.js`. It checks every file against these rules.
 
 ## Game length
 No game may take a student longer than 5 to 6 minutes, results screen included. Choose the number of items with that in mind, and have the game end early for a slow player, scoring only what they answered.
+
+## Second try on missed questions
+Every game gives one more try at what a student missed, and the results show the score on the first try and after the second.
+
+- After a miss, say only that it was wrong. Don't show the right answer or the reason yet, or the second try is worth nothing.
+- For multiple choice, load `../shared/second-try.js`, give each missed question a `retry` in the list for `showResults`, and pass the list through `EntryTicket.secondTry` first. The top of that file shows how. Games that use `games/kit.js` get this from `Kit.finish`.
+- A game with its own second try sets `secondAnswer` and `secondCorrect` on the question instead.
+- The second try stops 5 minutes 15 seconds after the game began, so end the first round by about 4:30.
 
 ## How a game uses it
 Load these before the game's own script:
@@ -78,6 +86,7 @@ EntryTicket.loadUnit({ needs: { questions: 5 } }).then(unit => {
 ```
 
 - **Spiral review:** `unit.pick("questions", n)` and `unit.pick("terms", n)` take about a quarter of their items from units numbered before this one. Those items have `review` set to that unit's name. Show it beside the question, and pass `review: q.review` in the `questions` list for `showResults`. A game that picks for itself finds past items in `unit.review.questions` and `unit.review.terms`, and `unit.reviewShare(n, list)` says how many to use. Adding `&review=off` to a link turns review off.
+- **Read aloud:** `loadUnit` adds a read aloud button to the page's `<header>`, so a game needs no code for it. It reads what is visible in `<main>`, or in an open `<dialog>`. Put answer buttons in an element with class `opts`, and once a question is answered disable them all and give the right one class `right`. Use `data-read=""` to skip an element, such as one that would give an answer away, and `data-read="words"` to say something else, such as a description of a map. Details: `shared/read-aloud.js`.
 - **Daily tickets:** `&set=12` in the address narrows every list, review included, to that numbered set, so a class gets the same small pool that day and new items next time. `loadUnit` does this, so a game needs nothing extra. `SET` in `shared/unit.js` holds the sizes: keep each at least as big as the most a game uses.
 - `needs` says what the game can't run without. Give the same `needs` in the game's block in `games.js`, so the site offers the game only where there is enough.
 - The page address holds the choice: `games/x.html?unit=us-history-6`, or `?unit=us-history-6&topics=6.2,6.3` for part of a unit.

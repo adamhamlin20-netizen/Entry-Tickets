@@ -108,6 +108,7 @@ function loadUnit({needs={},sources=false}={}){return new Promise(async done=>{
   if(!sources)c.sources=[];
   const set=setNumber(),review=await past(at,c,set),names=Object.assign({},...at.course.units.map(u=>u.topics));
   if(set!==null){for(const k of [...LISTS,"sources"])c[k]=slice(c[k],k,set,at.key);document.querySelectorAll("a[data-home]").forEach(a=>{a.hidden=true})}
+  const voice=document.createElement("script");voice.src=root+"shared/read-aloud.js";document.body.append(voice);   // adds the read aloud button
   done({...c,review,course:at.course.id,courseName:at.course.name,unit:at.unit.id,label:at.unit.name,topics:at.topics.length?at.topics:Object.keys(at.unit.topics),
     topicName:t=>names[t]||"",homeLink:home,
     pick(kind,n){const old=review[kind]||[],r=share(Math.min(n,c[kind].length+1),old),s=kind==="questions"?pickSources(c.sources,n):[];

@@ -20,9 +20,10 @@
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
+<script src="../shared/second-try.js"></script>
 <script src="kit.js"></script>
 <script>{
-const {$,el}=Kit, box=$("#game"), HOW_MANY=5, LIVES=5;
+const {$,el,mix}=Kit, box=$("#game"), HOW_MANY=5, LIVES=5;
 const scene=`<svg class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidYMin slice" role="img" aria-label="A steel safe with a brass dial and five alarm lights"><path fill="#8f1f2f" d="M0 0h640v290H0z"/><path d="M0 0h640v18H0z" fill="#6f1322"/><path fill="#3b1820" d="M0 252h640v38H0z"/><path fill="#6f1322" d="M0 244h640v10H0z"/>
 <g><path fill="#c98a30" d="M34 52h124v92H34z"/><path fill="#f3d9a0" d="M44 62h104v72H44z"/><path fill="#5cc2e6" d="M44 62h104v40H44z"/><path fill="#d98f3a" d="M44 134v-30l30-22 26 22 20-12 28 16v26z"/></g>
 <path fill="#2a0d14" opacity=".4" d="M208 262h252l26-10V50z"/><path fill="#4d6472" d="M186 30h268v226H186z"/><path fill="#7f98a5" d="M186 30h268v10H186zM186 30h10v226h-10z"/><path fill="#2f424d" d="M200 256h34v12h-34zM406 256h34v12h-34z"/>
@@ -40,17 +41,17 @@ function play(pack){
     Kit.clock.start(()=>{document.removeEventListener("keydown",keyed);Kit.finish(box,"Crack the Term",pack,log,t0,begin,log.length<list.length)})}
   function ask(){
     const t=list[n],plain=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(),got=new Set(),isL=c=>/[A-Z]/.test(plain(c));
-    const need=new Set([...plain(t.term)].filter(c=>/[A-Z]/.test(c)));let lit=0,over=false,turn=0;
+    const need=new Set([...plain(t.term)].filter(c=>/[A-Z]/.test(c)));let lit=0,over=false,won=false,turn=0;
     box.className="board";box.innerHTML=scene;
     const slots=el("div",{className:"slots"}),say=el("div",{className:"say"}),live=el("div",{className:"say"});live.setAttribute("role","status");
     const keys=el("div",{className:"keys"},...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map(c=>el("button",{textContent:c,onclick:()=>guess(c)})));
     const hint=el("button",{id:"hint",textContent:"Hint: fill in a letter",onclick(){const c=[...plain(t.term)].find(c=>need.has(c)&&!got.has(c));lamp();if(!over){got.add(c);key(c,true);check("Hint used. ")}}});
-    const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<list.length?"Next safe":"See my results",onclick(){++n<list.length?ask():(document.removeEventListener("keydown",keyed),Kit.finish(box,"Crack the Term",pack,log,t0,begin))}});
+    const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<list.length?"Next safe":"Finish",onclick(){++n<list.length?ask():(document.removeEventListener("keydown",keyed),Kit.finish(box,"Crack the Term",pack,log,t0,begin))}});
     const key=(c,ok)=>{const b=[...keys.children].find(b=>b.textContent===c);b.disabled=true;if(ok)b.classList.add("right")};
     function draw(){
       slots.replaceChildren(...t.term.split(/\s+/).map(w=>el("span",{className:"word"},...[...w].map(c=>{
-        const show=!isL(c)||got.has(plain(c)),i=el("i",{textContent:show||over?c.toUpperCase():""});if(!isL(c))i.className="mark";else if(!show&&over)i.className="miss";return i}))));
-      slots.setAttribute("role","img");slots.setAttribute("aria-label",[...t.term].map(c=>c===" "?"space":!isL(c)||got.has(plain(c))||over?c:"blank").join(", "));
+        const show=!isL(c)||got.has(plain(c)),i=el("i",{textContent:show||won?c.toUpperCase():""});if(!isL(c))i.className="mark";else if(!show&&over)i.className="miss";return i}))));
+      slots.setAttribute("role","img");slots.setAttribute("aria-label",[...t.term].map(c=>c===" "?"space":!isL(c)||got.has(plain(c))||won?c:"blank").join(", "));
     }
     const shown=()=>[...t.term].map(c=>!isL(c)||got.has(plain(c))?c:"_").join("");
     function lamp(){box.querySelectorAll(".lamp")[lit++].classList.add("on");if(lit>=LIVES)end(false)}
@@ -61,10 +62,11 @@ function play(pack){
     }
     function check(msg){draw();if([...need].every(c=>got.has(c)))end(true);else live.textContent=msg+`${LIVES-lit} alarm light${LIVES-lit===1?"":"s"} left.`}
     function end(ok){
-      const had=shown();over=true;draw();
-      log.push({prompt:"Which term means: "+t.meaning,studentAnswer:ok?t.term:had.replace(/_/g,"").trim()?had+" (not finished)":"Not finished",correctAnswer:t.term,correct:ok,review:t.review});
+      const had=shown();over=true;won=ok;draw();
+      log.push({prompt:"Which term means: "+t.meaning,studentAnswer:ok?t.term:had.replace(/_/g,"").trim()?had+" (not finished)":"Not finished",correctAnswer:t.term,correct:ok,review:t.review,
+        retry:{options:[t.term,...mix((t.review?pack.review.terms:pack.terms).filter(x=>x.term!==t.term)).slice(0,3).map(x=>x.term)]}});
       if(ok)box.classList.add("open");keys.hidden=hint.hidden=true;
-      Kit.say(live,ok?"The safe is open!":"The alarm went off.",ok?"The term is "+t.term+".":"The term was "+t.term+".");
+      Kit.say(live,ok?"The safe is open!":"The alarm went off.",ok?"The term is "+t.term+".":"You get a second try at this one at the end.");
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
     }
     if(keyed)document.removeEventListener("keydown",keyed);

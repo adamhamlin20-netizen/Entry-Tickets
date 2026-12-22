@@ -61,7 +61,7 @@ main{padding-bottom:40px}
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
 <script>{
-const SECONDS=270,WRONG_ALLOWED=4;   // 4:30 of play keeps the whole visit under six minutes
+const SECONDS=270,WRONG_ALLOWED=4,SECOND_TRY_NEEDS=30;   // 4:30 of play keeps the whole visit under six minutes
 const box=document.getElementById("game"),$=s=>box.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -69,12 +69,12 @@ const clock=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
 let unit,queue=[],G=null,attempt=0,timer;   // G is the game in progress
 
 const corner=(g,o={})=>`<li class="on">${o.tag?`<p class="tag">${esc(o.tag)}</p>`:""}<h3>${esc(g.name)}</h3><p class="words">${g.words.map((w,i)=>`<span${o.fly?` data-w="${esc(w)}"`:""}>${esc(w)}${i<3?",":""}</span>`).join(" ")}</p>${o.why?`<p>${esc(g.why)}</p>`:""}</li>`;
-const map=()=>`<ul class="map" data-n="${G.found.length}/4" aria-label="Groups found">${[0,1,2,3].map(i=>G.found[i]?corner(G.found[i],{fly:true}):`<li><p class="tag">Not found yet</p></li>`).join("")}</ul>`;
+const map=()=>`<ul class="map" data-n="${G.found.length+G.fixed.length}/4" aria-label="Groups found">${[0,1,2,3].map(i=>[...G.found,...G.fixed][i]?corner([...G.found,...G.fixed][i],{fly:true}):`<li><p class="tag">Not found yet</p></li>`).join("")}</ul>`;
 
 function intro(){
   box.innerHTML=`<div class="side start"><div><h2>Sort sixteen words into four groups</h2>
 <p>Pick four words that belong together, then check them. Some words look like they fit in two groups, but only one answer uses all sixteen.</p>
-<p>You have ${clock(SECONDS)} on the clock. The game ends after ${WRONG_ALLOWED} wrong guesses.</p>
+<p>You have ${clock(SECONDS)} on the clock. After ${WRONG_ALLOWED} wrong guesses, you see the names of the groups you missed and get one more try at each.</p>
 <button class="go">Start</button></div>
 <div><p class="cap">Example group: states that meet at Four Corners</p>
 <ul class="map" data-n="4/4">${["Utah","Colorado","Arizona","New Mexico"].map(w=>`<li class="on"><h3>${w}</h3></li>`).join("")}</ul></div></div>`;
@@ -84,7 +84,7 @@ function start(){
   if(!queue.length)queue=mix(unit.puzzles);
   const p=queue.pop();
   attempt++;
-  G={groups:p.groups,left:mix(p.groups.flatMap(g=>g.words)),picked:[],found:[],wrong:[],began:new Date(),say:"Pick four words that belong together."};
+  G={groups:p.groups,left:mix(p.groups.flatMap(g=>g.words)),picked:[],found:[],wrong:[],todo:null,goal:null,fixed:[],second:new Map(),began:new Date(),say:"Pick four words that belong together."};
   box.innerHTML=`<div class="side"><section aria-label="Words"><div class="bar"><span>Time left <b id="time"></b></span><span id="lives"></span></div>
 <ul class="board" tabindex="-1"></ul><p class="say" role="status"></p>
 <div class="acts"><button class="go" id="check">Check group</button><button id="mix">Shuffle</button><button id="clear">Clear</button></div></section><section id="map" aria-label="Groups"></section></div>`;
@@ -110,18 +110,19 @@ function marks(){
   $(".say").textContent=G.say;
   $("#check").disabled=G.picked.length!==4;$("#clear").disabled=!G.picked.length;
   const left=WRONG_ALLOWED-G.wrong.length;
-  $("#lives").innerHTML=`<span class="long">Wrong guesses left:</span><span class="short">Misses left:</span> ${left}<span class="lives" aria-hidden="true">${[...Array(WRONG_ALLOWED)].map((_,i)=>`<i class="${i<left?"":"lost"}"></i>`).join("")}</span>`;
+  $("#lives").innerHTML=G.goal?"Second try":`<span class="long">Wrong guesses left:</span><span class="short">Misses left:</span> ${left}<span class="lives" aria-hidden="true">${[...Array(WRONG_ALLOWED)].map((_,i)=>`<i class="${i<left?"":"lost"}"></i>`).join("")}</span>`;
 }
 function pick(w){
   const at=G.picked.indexOf(w);
   if(at>=0)G.picked.splice(at,1);
   else if(G.picked.length===4){G.say="You already have four words. Tap one to take it back.";return marks()}
   else G.picked.push(w);
-  G.say=G.picked.length===4?"Four picked. Check your group.":"Pick four words that belong together.";
+  G.say=G.goal?"Pick the four words for: "+G.goal.name:G.picked.length===4?"Four picked. Check your group.":"Pick four words that belong together.";
   marks();
 }
 function check(){
   const p=G.picked,key=[...p].sort().join("|"),most=Math.max(...G.groups.map(g=>g.words.filter(w=>p.includes(w)).length));
+  if(G.goal)return checkSecond(p);
   if(G.wrong.some(w=>w.key===key)){G.say="You already tried those four. Swap at least one word.";return marks()}
   if(most===4){
     const g=G.groups.find(g=>g.words.includes(p[0]));
@@ -131,29 +132,46 @@ function check(){
     fly(draw);$(".board").focus({preventScroll:true});return;
   }
   G.wrong.push({key,words:[...p]});
-  if(G.wrong.length===WRONG_ALLOWED)return finish("wrong");
+  if(G.wrong.length===WRONG_ALLOWED){
+    if(SECONDS-(Date.now()-G.began)/1000<SECOND_TRY_NEEDS)return finish("wrong");
+    G.todo=G.groups.filter(g=>!G.found.includes(g));return secondTry("Out of guesses. Here is a second try.");
+  }
   G.say=most===3?"So close. Three of those belong together.":"Not a group. Try a different mix.";
   marks();
   const b=$(".board");b.classList.remove("no");void b.offsetWidth;b.classList.add("no");
 }
+// The second try: each missed group is named, and the student gets one go at picking its words
+function secondTry(lead){
+  G.picked=[];
+  if(G.todo.length===1&&G.left.length===4){const g=G.todo.pop();G.second.set(g,g.words);G.fixed.push(g);G.left=[]}
+  if(!G.todo.length)return finish("wrong");
+  G.goal=G.todo.shift();G.say=lead+" Pick the four words for: "+G.goal.name;
+  fly(draw);$(".board").focus({preventScroll:true});
+}
+function checkSecond(p){
+  const g=G.goal,ok=g.words.every(w=>p.includes(w));
+  G.second.set(g,[...p]);
+  if(ok){G.fixed.push(g);G.left=G.left.filter(w=>!p.includes(w))}
+  secondTry(ok?"That’s it!":"Not that group.");
+}
 function tick(){
   const s=Math.max(0,SECONDS-Math.floor((Date.now()-G.began)/1000)),t=$("#time");
   t.textContent=clock(s);t.classList.toggle("low",s<=30);
-  if(s<=60&&!G.warned){G.warned=true;G.say="One minute left.";marks()}
+  if(s<=60&&!G.warned){G.warned=true;G.say="One minute left."+(G.goal?" Pick the four words for: "+G.goal.name:"");marks()}
   if(!s)finish("time");
 }
 function finish(how){
   clearInterval(timer);G.ended=new Date();
-  const n=G.found.length,missed=G.groups.filter(g=>!G.found.includes(g));
-  const title=n===4?(G.wrong.length?"You found all four groups":"All four groups, no wrong guesses"):how==="time"?`Time is up. You found ${n} of 4 groups`:`Out of guesses. You found ${n} of 4 groups`;
+  const n=G.found.length,missed=G.groups.filter(g=>!G.found.includes(g)&&!G.fixed.includes(g)),more=G.fixed.length?`, and ${G.fixed.length} more on your second try`:"";
+  const title=n===4?(G.wrong.length?"You found all four groups":"All four groups, no wrong guesses"):how==="time"?`Time is up. You found ${n} of 4 groups${more}`:`${G.second.size?"":"Out of guesses. "}You found ${n} of 4 groups${more}`;
   box.innerHTML=`<div class="end"><div><h2 tabindex="-1">${title}</h2><p>Read why the words go together, then get your results.</p></div><button class="go">See my results</button></div>
-<ul class="map full">${G.found.map(g=>corner(g,{why:true})).join("")}${missed.map(g=>corner(g,{why:true,tag:"You missed this one"})).join("")}</ul>`;
+<ul class="map full">${G.found.map(g=>corner(g,{why:true})).join("")}${G.fixed.map(g=>corner(g,{why:true,tag:"Found on your second try"})).join("")}${missed.map(g=>corner(g,{why:true,tag:"You missed this one"})).join("")}</ul>`;
   $(".go").onclick=results;scrollTo(0,0);$("h2").focus({preventScroll:true});
 }
 function results(){
   const total=G.wrong.length;
   EntryTicket.showResults({container:box,gameTitle:"Four Corners",subject:unit.courseName,topic:unit.label,attempt,startedAt:G.began,finishedAt:G.ended,
-    questions:G.groups.map(g=>{const ok=G.found.includes(g);return{prompt:"Group: "+g.name,studentAnswer:ok?g.words.join(", "):"did not find this group",correctAnswer:g.words.join(", "),correct:ok,note:g.why}}),
+    questions:G.groups.map(g=>{const ok=G.found.includes(g),again=G.second.get(g);return{prompt:"Group: "+g.name,studentAnswer:ok?g.words.join(", "):"did not find this group",correctAnswer:g.words.join(", "),correct:ok,note:g.why,secondAnswer:again?.join(", "),secondCorrect:G.fixed.includes(g)}}),
     written:{prompt:"Wrong guesses: "+total,answer:total?G.wrong.map(w=>w.words.join(", ")).join("\n"):"None"},
     onPlayAgain:start});
   scrollTo(0,0);
