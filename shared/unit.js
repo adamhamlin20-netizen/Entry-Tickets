@@ -1,6 +1,6 @@
 // Finds the unit in the page address and loads its questions. How to use it: content/README.md
 {
-const LISTS=["questions","terms","sorts","events"],root=new URL("..",document.currentScript.src).href,cache={};
+const LISTS=["questions","terms","sorts","events","puzzles"],root=new URL("..",document.currentScript.src).href,cache={};
 const files={};
 window.addUnit=(course,unit,data)=>{files[course+"-"+unit]=data};
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -23,14 +23,14 @@ function data(key){
 }
 async function content(key,topics){
   const d=await data(key),out={};
-  for(const k of LISTS)out[k]=(d[k]||[]).filter(x=>!topics||!topics.length||topics.includes(x.topic));
+  for(const k of LISTS)out[k]=(d[k]||[]).filter(x=>!topics||!topics.length||(x.topics||[x.topic]).every(t=>topics.includes(t)));
   return out;
 }
 const enough=(c,needs)=>Object.entries(needs||{}).every(([k,n])=>(c[k]||[]).length>=n);
 
 // Up to n items in random order, taking turns between topics so no topic is left out
 function pick(list,n){
-  const by={};for(const x of shuffle(list))(by[x.topic]||=[]).push(x);
+  const by={};for(const x of shuffle(list))(by[x.topic||x.topics[0]]||=[]).push(x);
   const piles=shuffle(Object.values(by)),out=[];
   while(out.length<n&&piles.some(p=>p.length))for(const p of piles)if(p.length&&out.length<n)out.push(p.pop());
   return shuffle(out);
@@ -58,5 +58,5 @@ function loadUnit({needs={}}={}){return new Promise(async done=>{
   done({...c,course:at.course.id,courseName:at.course.name,unit:at.unit.id,label:at.unit.name,topics:at.topics.length?at.topics:Object.keys(at.unit.topics),
     topicName:t=>at.unit.topics[t]||"",homeLink:home,pick:(kind,n)=>pick(c[kind],n)});
 })}
-window.EntryTicket=Object.assign(window.EntryTicket||{},{loadUnit,site:{find,choice,query,content,enough}});
+window.EntryTicket=Object.assign(window.EntryTicket||{},{loadUnit,site:{LISTS,find,choice,query,content,enough}});
 }

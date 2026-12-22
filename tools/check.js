@@ -2,7 +2,7 @@
 const fs=require("fs"),path=require("path"),vm=require("vm"),dir=path.join(__dirname,"..","content");
 const box={};vm.createContext(box);
 vm.runInContext(fs.readFileSync(path.join(dir,"courses.js"),"utf8")+";this.COURSES=COURSES;this.CURRENT_UNIT=CURRENT_UNIT",box);
-let bad=0;const LISTS=["questions","terms","sorts","events"];
+let bad=0;const LISTS=["questions","terms","sorts","events","puzzles"];
 const rows=[];
 for(const f of fs.readdirSync(dir).filter(f=>f.endsWith(".js")&&f!=="courses.js").sort()){
   const say=(where,m)=>{bad++;console.log(`${f}: ${where}: ${m}`)};
@@ -15,8 +15,8 @@ for(const f of fs.readdirSync(dir).filter(f=>f.endsWith(".js")&&f!=="courses.js"
   const text=(w,o,k,max)=>{const v=o[k];if(typeof v!=="string"||!v.trim())return say(w,`${k} is missing`);if(v.length>max)say(w,`${k} is ${v.length} characters, the limit is ${max}`);if(/<\/?[a-z]/i.test(v))say(w,`${k} has HTML in it`)};
   const seen={};
   for(const k of LISTS)(d[k]||[]).forEach((o,i)=>{const w=`${k} ${i+1}`;
-    if(!unit.topics[o.topic])say(w,`topic "${o.topic}" is not in this unit`);
-    const key=k+"|"+String(o.event??o.term??o.prompt).toLowerCase();if(seen[key])say(w,"repeats "+seen[key]);seen[key]=w;
+    for(const t of k==="puzzles"?(o.topics?.length?o.topics:[undefined]):[o.topic])if(!unit.topics[t])say(w,`topic "${t}" is not in this unit`);
+    const key=k+"|"+String(o.event??o.term??o.prompt??JSON.stringify(o.groups)).toLowerCase();if(seen[key])say(w,"repeats "+seen[key]);seen[key]=w;
     if(k==="questions"){text(w,o,"prompt",220);text(w,o,"why",320);
       if(!Array.isArray(o.options)||o.options.length!==4||new Set(o.options.map(x=>String(x).trim().toLowerCase())).size!==4)say(w,"needs four different options");
       else o.options.forEach((_,j)=>text(w+" options",o.options,j,120))}
@@ -28,6 +28,10 @@ for(const f of fs.readdirSync(dir).filter(f=>f.endsWith(".js")&&f!=="courses.js"
       g.forEach((_,j)=>text(w+" groups",g,j,40));
       it.forEach((x,j)=>{text(`${w} item ${j+1}`,x,"text",120);text(`${w} item ${j+1}`,x,"why",240);if(!g[x.group])say(`${w} item ${j+1}`,"group is not a position in groups")});
       g.forEach((n,j)=>{if(!it.some(x=>x.group===j))say(w,`nothing goes in "${n}"`)})}
+    if(k==="puzzles"){const g=o.groups||[],all=g.flatMap(x=>x.words||[]).map(x=>String(x).trim().toLowerCase());
+      if(g.length!==4||g.some(x=>x.words?.length!==4))say(w,"needs four groups of four words");
+      if(new Set(all).size!==all.length)say(w,"uses a word twice");
+      g.forEach((x,j)=>{const v=`${w} group ${j+1}`;text(v,x,"name",60);text(v,x,"why",240);(x.words||[]).forEach((_,i)=>text(v+" words",x.words,i,24))})}
     if(k==="events"){text(w,o,"event",140);text(w,o,"why",320);if(!Number.isInteger(o.year))say(w,"year must be a whole number");if(/\b1[4-9]\d\d\b|\b20\d\d\b/.test(o.event))say(w,"event gives away a date")}
   });
   rows.push([f,...LISTS.map(k=>(d[k]||[]).length)]);
