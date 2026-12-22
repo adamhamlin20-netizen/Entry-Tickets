@@ -18,7 +18,8 @@
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
 <script>{
-let QUESTIONS,unit;   // from the question bank: see content/README.md
+const LAST_QUESTION_AFTER=5*60000;   // after five minutes the game ends at the next answer
+let QUESTIONS,unit,began;   // from the question bank: see content/README.md
 const box=document.getElementById("game");let n,answers;
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function ask(focus){
@@ -32,11 +33,12 @@ function ask(focus){
     for(const x of opts.children){x.disabled=true;if(x.textContent===right)x.classList.add("right")}
     if(!ok)b.classList.add("wrong");
     box.querySelector("#say").textContent=ok?"Correct!":"Not quite.";box.querySelector("#why").textContent=q.why;
+    if(Date.now()-began>LAST_QUESTION_AFTER&&n+1<QUESTIONS.length){QUESTIONS.length=n+1;next.textContent="Time is up. See my results"}
     next.hidden=false;next.focus();
   };opts.append(b)});
   next.onclick=()=>{n++;n<QUESTIONS.length?ask(true):done()};
 }
 function done(){box.className="done";EntryTicket.showResults({container:box,gameTitle:"Quick Check",subject:unit.courseName,topic:unit.label,questions:answers,onPlayAgain:start})}
-function start(){box.className="";n=0;answers=[];QUESTIONS=unit.pick("questions",8);ask(false)}
+function start(){began=Date.now();box.className="";n=0;answers=[];QUESTIONS=unit.pick("questions",8);ask(false)}
 EntryTicket.loadUnit({needs:{questions:5}}).then(u=>{unit=u;document.getElementById("unit").textContent=u.courseName;start()});
 }</script></body></html>

@@ -168,6 +168,7 @@ const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const show=id=>{for(const s of ['start','play','write','shared','results','broken'])$(s).hidden=s!==id;scrollTo(0,0)};
+const LAST_TICKET_AFTER=4*60000;   // after four minutes the game moves on to the written question
 let GAME;   // filled in from the question bank at the bottom of this script
 let S=null,attempt=0;   // S holds the game in progress; events are stored by their index in GAME.events
 const E=i=>GAME.events[i];
@@ -199,6 +200,7 @@ function place(k){
   const ok=(k===0||E(L[k-1]).year<=y)&&(k===L.length||E(L[k]).year>=y);
   if(!ok){k=L.findIndex(i=>E(i).year>y);if(k<0)k=L.length;S.missed.push({i:c,said})}
   S.log.push({i:c,said,ok});L.splice(k,0,c);S.marks[c]=ok;S.placed=true;S.ok=ok;
+  if(Date.now()-S.started>LAST_TICKET_AFTER)S.deck.length=S.n+1;
   draw();$('next').focus({preventScroll:true});
   document.querySelector('.new').scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 }
@@ -274,7 +276,7 @@ function boot(d){
   }
 }
 EntryTicket.loadUnit({needs:{events:6}}).then(unit=>{
-  GAME={subject:unit.courseName,topic:unit.label,events:unit.events,ticketsPerGame:10,
+  GAME={subject:unit.courseName,topic:unit.label,events:unit.events,ticketsPerGame:8,
     writtenQuestion:"Pick two events from your timeline. How could the earlier one have helped lead to, or shape, the later one?"};
   boot();$('begin').disabled=false;
 });

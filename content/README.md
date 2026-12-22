@@ -22,18 +22,29 @@ addUnit("us-history", 6, {
   events: [
     // For timelines. Leave the date out of the event text.
     { topic: "6.2", year: 1869, event: "The transcontinental railroad is completed", why: "Short reason." }
+  ],
+  puzzles: [
+    // Sixteen words in four hidden groups, easiest group first. Each word must fit only one group.
+    // A puzzle can mix topics, so it has a topics list. A narrowed link uses it only if every topic is in the link.
+    { topics: ["6.6", "6.7"], groups: [
+      { name: "Labor unions and strikes", words: ["Four", "Short", "Words", "Here"], why: "Short reason." }
+      // and three more groups
+    ] }
   ]
 });
 ```
 
 ## Rules
-- `topic` is required and must be one of that unit's topic numbers in `courses.js`.
+- `topic` (or `topics` for a puzzle) is required and must use that unit's topic numbers in `courses.js`.
 - Text is plain text, with no HTML. Write for high school students reading on a phone: keep prompts under about 160 characters and options under about 80.
 - Make the four options similar in length, so the right one doesn't stand out. Don't use "all of the above".
 - Write original questions. Don't copy questions from AP or NGPF materials.
 - Aim for 5 or more questions in each topic, because a teacher can narrow a link to a few topics.
 
 Before you commit, run `node tools/check.js`. It checks every file against these rules.
+
+## Game length
+No game may take a student longer than 5 to 6 minutes, results screen included. Choose the number of items with that in mind, and have the game end early for a slow player, scoring only what they answered.
 
 ## How a game uses it
 Load these before the game's own script:
@@ -51,7 +62,7 @@ EntryTicket.loadUnit({ needs: { questions: 5 } }).then(unit => {
   unit.courseName;               // "US History", pass as subject to showResults
   unit.label;                    // "Period 6: 1865–1898", pass as topic to showResults
   const ten = unit.pick("questions", 10);   // up to 10, in random order, spread across topics
-  // unit.questions, unit.terms, unit.sorts and unit.events hold everything in the link's unit and topics
+  // unit.questions, unit.terms, unit.sorts, unit.events and unit.puzzles hold everything in the link's unit and topics
 });
 ```
 
