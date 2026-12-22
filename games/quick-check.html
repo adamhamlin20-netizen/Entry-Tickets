@@ -35,7 +35,7 @@ function ask(focus){
     for(const x of opts.children){x.disabled=true;if(ok&&x===b)x.classList.add("right")}
     if(!ok)b.classList.add("wrong");
     box.querySelector("#say").textContent=ok?"Correct!":"Not quite. You get a second try at this one at the end.";box.querySelector("#why").textContent=ok?q.why:"";
-    if(Date.now()-began>LAST_QUESTION_AFTER&&n+1<QUESTIONS.length){QUESTIONS.length=n+1;next.textContent="Time is up. Finish"}
+    if(EntryTicket.played(began)>LAST_QUESTION_AFTER&&n+1<QUESTIONS.length){QUESTIONS.length=n+1;next.textContent="Time is up. Finish"}
     next.hidden=false;next.focus();
   };opts.append(b)});
   next.onclick=()=>{n++;n<QUESTIONS.length?ask(true):done()};

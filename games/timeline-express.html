@@ -204,7 +204,7 @@ function place(k){
   // A ticket missed the first time stays off the track, so its year is still a puzzle on the second try
   if(ok){L.splice(k,0,c);S.marks[c]=true}else if(S.second)settle(c);
   S.placed=true;S.ok=ok;
-  if(Date.now()-S.started>(S.second?LAST_RETRY_AFTER:LAST_TICKET_AFTER))S.deck.length=S.n+1;
+  if(EntryTicket.played(S.started)>(S.second?LAST_RETRY_AFTER:LAST_TICKET_AFTER))S.deck.length=S.n+1;
   draw();$('next').focus({preventScroll:true});
   document.querySelector('.new')?.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 }
@@ -212,7 +212,7 @@ function place(k){
 function settle(c){let k=S.line.findIndex(i=>E(i).year>E(c).year);if(k<0)k=S.line.length;S.line.splice(k,0,c);S.marks[c]=false}
 function next(){
   S.n++;S.placed=false;
-  if(S.n>=S.deck.length&&!S.second&&S.missed.length&&Date.now()-S.started<LAST_RETRY_AFTER){S.second=true;S.deck=S.missed.map(m=>m.i);S.n=0}
+  if(S.n>=S.deck.length&&!S.second&&S.missed.length&&EntryTicket.played(S.started)<LAST_RETRY_AFTER){S.second=true;S.deck=S.missed.map(m=>m.i);S.n=0}
   if(S.n<S.deck.length){draw();scrollTo(0,0);$('thead').focus({preventScroll:true});return}
   for(const m of S.missed)if(!S.line.includes(m.i))settle(m.i);
   if(GAME.writtenQuestion)toWrite();else finish();
