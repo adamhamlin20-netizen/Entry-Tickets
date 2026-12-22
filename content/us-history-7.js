@@ -314,5 +314,13 @@ addUnit("us-history", 7, {
     { topic: "7.12", year: 1942, event: "An executive order leads to the removal of Japanese Americans", why: "About 120,000 people were sent to camps." },
     { topic: "7.13", year: 1944, event: "Allied troops land in Normandy", why: "The invasion opened a western front against Germany." },
     { topic: "7.13", year: 1945, event: "Atomic bombs are dropped on Hiroshima and Nagasaki", why: "Japan surrendered within days of the second bomb." }
+  ],
+  puzzles: [
+    { topics: ["7.4", "7.7", "7.8", "7.10", "7.13"], groups: [
+      { name: "Signs of the 1920s", words: ["Jazz", "Flappers", "Speakeasies", "Model T"], why: "Culture and technology changed quickly during the decade." },
+      { name: "Places of key World War II battles", words: ["Normandy", "Midway", "Stalingrad", "Iwo Jima"], why: "These battles helped turn or end the war." },
+      { name: "New Deal programs and agencies", words: ["CCC", "WPA", "FDIC", "TVA"], why: "They provided jobs, safer banks and electric power." },
+      { name: "Writers who exposed problems", words: ["Tarbell", "Sinclair", "Steffens", "Riis"], why: "Their work built support for reform." }
+    ] }
   ]
 });
