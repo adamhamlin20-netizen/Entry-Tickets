@@ -58,7 +58,7 @@ const LATER_TRY=2;        // jumps when it took more than one try. Every rooftop
 const FALLS_FOR_LIFT=3;   // falls in one stretch before the balloon is offered
 
 const HURRY=4*60;         // seconds. After this the balloon does the crossing, so only questions are left.
-const LIMIT=5.5*60;       // seconds. The game ends here, and questions not reached count as missed.
+const LIMIT=5.5*60;       // seconds. The game ends here. Only answered questions are scored, and the ticket says time ran out.
 
 // ---------- The rooftops ----------
 // One stretch between two charging stations: [gap, how much higher, width, how it moves]. No width means a station roof.
@@ -142,16 +142,16 @@ function ask(bonus){
     };opts.append(b)});
 }
 function timeUp(){
-  for(const q of QUESTIONS.slice(answers.length))answers.push({prompt:q.prompt,studentAnswer:pending?.q===q?pending.first:"Not reached before time ran out",correctAnswer:q.options[0],correct:false,note:q.why});
+  if(pending)answers.push({prompt:pending.q.prompt,studentAnswer:pending.first,correctAnswer:pending.q.options[0],correct:false,note:pending.q.why});
   finish(true);
 }
 function finish(late){
   state="end";if(!late){glow=1;burst(bot.x,bot.y-30,30)}
   setTimeout(()=>{
     const right=answers.filter(a=>a.correct).length,lit=bulbs.filter(b=>b.got).length;
-    panel(`<h1 tabindex="-1">${late?"Time’s up!":"The power is back on!"}</h1><p>You got ${right} of ${QUESTIONS.length} right on the first try and collected ${lit} of ${bulbs.length} light bulbs.</p><p>Your score is the questions, not the bulbs.</p><button class="main" id="done">See my results</button>`);
+    panel(`<h1 tabindex="-1">${late?"Time’s up!":"The power is back on!"}</h1><p>You got ${right} of ${answers.length} right on the first try and collected ${lit} of ${bulbs.length} light bulbs.</p><p>Your score is the questions, not the bulbs.</p><button class="main" id="done">See my results</button>`);
     $("done").onclick=()=>{box.close();state="wait";$("stage").hidden=true;$("after").hidden=false;scrollTo(0,0);
-      EntryTicket.showResults({container:$("results"),gameTitle:"Jump Start",subject:unit.courseName,topic:unit.label,questions:answers,attempt,startedAt:began,finishedAt:new Date,onPlayAgain(){reset();size();welcome()}})};
+      EntryTicket.showResults({container:$("results"),gameTitle:"Jump Start",subject:unit.courseName,topic:unit.label+(late?" (time ran out)":""),questions:answers,attempt,startedAt:began,finishedAt:new Date,onPlayAgain(){reset();size();welcome()}})};
   },late?0:calm.matches?500:2000);
 }
 let shown="";
