@@ -275,9 +275,9 @@ function boot(d){
     if(S.view==='play'){show('play');draw()}else if(S.view==='write')toWrite();else results();
   }
 }
-EntryTicket.loadUnit({needs:{events:6}}).then(unit=>{
-  GAME={subject:unit.courseName,topic:unit.label,events:unit.events,ticketsPerGame:8,
-    writtenQuestion:"Pick two events from your timeline. How could the earlier one have helped lead to, or shape, the later one?"};
+EntryTicket.loadUnit({needs:{events:7}}).then(unit=>{
+  GAME={subject:unit.courseName,topic:unit.label,events:unit.events,ticketsPerGame:6,
+    writtenQuestion:"Pick two events from your timeline. In one sentence, how could the earlier one have helped shape the later one?"};
   boot();$('begin').disabled=false;
 });
 }

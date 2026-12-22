@@ -8,7 +8,7 @@ const GAMES = [
     about: "Put events in order on the railroad line, then explain how two of them connect.",
     minutes: 5,
     page: "games/timeline-express.html",
-    needs: { events: 6 }
+    needs: { events: 7 }
   },
   {
     title: "Quick Check",
