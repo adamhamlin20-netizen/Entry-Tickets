@@ -16,5 +16,12 @@ const GAMES = [
     minutes: 3,
     page: "games/quick-check.html",
     needs: { questions: 5 }
+  },
+  {
+    title: "Four Corners",
+    about: "Sort sixteen words into four hidden groups of four, then see what links them.",
+    minutes: 5,
+    page: "games/four-corners.html",
+    needs: { puzzles: 1 }
   }
 ];

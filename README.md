@@ -16,4 +16,4 @@ Change its number under `CURRENT_UNIT` at the top of `content/courses.js`.
 2. Add a block for it in `games.js`.
 
 ## Fonts
-Passion One, Figtree, Alfa Slab One and Barlow, all under the SIL Open Font License.
+Passion One, Figtree, Alfa Slab One, Barlow and Overpass, all under the SIL Open Font License.
