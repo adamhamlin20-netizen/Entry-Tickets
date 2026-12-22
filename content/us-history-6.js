@@ -523,6 +523,66 @@ addUnit("us-history", 6, {
       { name: "Features of crowded cities", words: ["Tenements", "Streetcars", "Settlement houses", "Political machines"], why: "Fast growth created problems and new ways of dealing with them." },
       { name: "Life in the New South", words: ["Sharecropping", "Cotton mills", "Jim Crow", "Crop liens"], why: "Some industry grew, but farming, debt and segregation shaped daily life." },
       { name: "Federal laws, by short name", words: ["Dawes", "Sherman", "Pendleton", "Interstate Commerce"], why: "They dealt with Native land, trusts, government jobs and railroads." }
+    ] },
+    { topics: ["6.3"], groups: [
+      { name: "Ways to make a living in the West", words: ["Mining", "Ranching", "Farming", "Railroad building"],
+        why: "Migrants moved west hoping for independence, and these jobs drew them to rural areas and boomtowns." },
+      { name: "American Indian nations of the West", words: ["Lakota Sioux", "Nez Perce", "Cheyenne", "Apache"],
+        why: "Each of these nations fought to keep its land and way of life as settlers moved west." },
+      { name: "Conflicts with the US Army", words: ["Little Bighorn", "Wounded Knee", "Red Cloud’s War", "Red River War"],
+        why: "Competition for land led to violence. The government used the army against Native resistance." },
+      { name: "Federal actions against American Indians", words: ["Reservations", "Dawes Act", "Boarding schools", "Broken treaties"],
+        why: "These policies took land, denied tribal sovereignty and pushed American Indians to assimilate." }
+    ] },
+    { topics: ["6.2", "6.4"], groups: [
+      { name: "Problems for farmers on the Plains", words: ["Drought", "Locusts", "Falling crop prices", "High railroad rates"],
+        why: "Farmers grew more than ever, but nature, low prices and shipping costs kept many in debt." },
+      { name: "Ways farmers fought back", words: ["The Grange", "Cooperatives", "Farmers’ Alliances", "Granger laws"],
+        why: "Farmers organized to buy and sell together and to push states to limit railroad rates." },
+      { name: "Farming in the New South", words: ["Sharecropping", "Tenant farming", "Crop liens", "Cotton"],
+        why: "Leaders promised an industrial New South, but most people still farmed, often on land they did not own." },
+      { name: "Laws and grants that gave away public land", words: ["Homestead Act", "Pacific Railway Act", "Morrill Act", "Railroad land grants"],
+        why: "Free or cheap federal land went to settlers, railroads and states that built colleges." }
+    ] },
+    { topics: ["6.5", "6.6", "6.7"], groups: [
+      { name: "New inventions", words: ["Telephone", "Light bulb", "Typewriter", "Phonograph"],
+        why: "New technology changed how people worked, communicated and spent their evenings." },
+      { name: "Leaders of big business", words: ["Carnegie", "Rockefeller", "Vanderbilt", "J. P. Morgan"],
+        why: "They led steel, oil, railroads and banking. Supporters called them captains of industry, and critics called them robber barons." },
+      { name: "Ways to grow a giant company", words: ["Trust", "Holding company", "Vertical integration", "Horizontal integration"],
+        why: "Each one helped a business control more of its industry and limit competition." },
+      { name: "Places and events in labor conflicts", words: ["Haymarket", "Homestead", "Pullman", "Great Railroad Strike"],
+        why: "Homestead was a steel strike and Pullman a railroad car strike. Haymarket was a labor rally in Chicago that turned deadly." }
+    ] },
+    { topics: ["6.7"], groups: [
+      { name: "What workers wanted", words: ["Eight-hour day", "Higher pay", "Safer factories", "Less child labor"],
+        why: "Industrial jobs often meant long hours, low pay and danger, and many children worked too." },
+      { name: "National labor unions", words: ["Knights of Labor", "AFL", "National Labor Union", "American Railway Union"],
+        why: "Workers joined national unions because one worker alone had little power against a large company." },
+      { name: "Ways workers put pressure on owners", words: ["Strike", "Boycott", "Picket line", "Collective bargaining"],
+        why: "Acting together gave workers more power to win better pay and conditions." },
+      { name: "Ways owners fought unions", words: ["Lockout", "Blacklist", "Pinkertons", "Yellow-dog contract"],
+        why: "Owners shut workers out, refused to hire union members, hired guards and made workers promise not to join a union." }
+    ] },
+    { topics: ["6.8", "6.9"], groups: [
+      { name: "Reasons to leave home", words: ["Poverty", "Religious persecution", "Crop failure", "Military draft"],
+        why: "These are push factors. They drove people out of their home countries." },
+      { name: "Homelands of many new immigrants", words: ["Italy", "Poland", "Russia", "China"],
+        why: "In this period many immigrants came from southern and eastern Europe and from Asia." },
+      { name: "Sources of help for newcomers", words: ["Settlement houses", "Mutual aid societies", "Political machines", "Ethnic newspapers"],
+        why: "They offered classes, money, jobs or news. Political machines expected votes in return." },
+      { name: "Signs of hostility to immigrants", words: ["Chinese Exclusion Act", "Nativism", "Literacy test plans", "Anti-Chinese riots"],
+        why: "Nativists wanted to limit immigration, and some used laws or violence to do it." }
+    ] },
+    { topics: ["6.9", "6.10", "6.11", "6.13"], groups: [
+      { name: "Free-time fun in the cities", words: ["Baseball", "Amusement parks", "Vaudeville", "Bicycling"],
+        why: "A growing middle class had more leisure time, which helped consumer culture expand." },
+      { name: "Reform causes", words: ["Women’s suffrage", "Temperance", "Social Gospel", "Settlement houses"],
+        why: "Reformers wanted to fix social problems. Women led much of this work." },
+      { name: "Fights in national politics", words: ["Tariffs", "Gold standard", "Free silver", "Patronage"],
+        why: "The parties argued over trade taxes, what should back the dollar, and who should get government jobs." },
+      { name: "Ideas used to defend great wealth", words: ["Social Darwinism", "Gospel of Wealth", "Laissez-faire", "Survival of the fittest"],
+        why: "They said success was natural, that the rich should give wisely, and that government should stay out of business." }
     ] }
   ]
 });

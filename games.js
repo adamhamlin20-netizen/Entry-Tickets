@@ -44,5 +44,12 @@ const GAMES = [
     minutes: 4,
     page: "games/crack-the-term.html",
     needs: { terms: 5 }
+  },
+  {
+    title: "Four Corners",
+    about: "Sort sixteen words into four hidden groups of four, then see what links them.",
+    minutes: 5,
+    page: "games/four-corners.html",
+    needs: { puzzles: 1 }
   }
 ];

@@ -202,5 +202,57 @@ addUnit("personal-finance", 4, {
         { text: "Won’t say what the total cost is", group: 1, why: "Hidden costs are a warning sign." },
         { text: "Says you must sign right now", group: 1, why: "Pressure keeps you from comparing." }
       ] }
+  ],
+  puzzles: [
+    { topics: ["4.1"], groups: [
+      { name: "Installment credit", words: ["Auto loan", "Mortgage", "Student loan", "Personal loan"],
+        why: "You borrow a set amount and repay it in scheduled payments." },
+      { name: "Revolving credit", words: ["Credit card", "Store card", "Home equity line", "Personal credit line"],
+        why: "You can borrow, repay and borrow again up to a limit." },
+      { name: "Parts of a loan", words: ["Principal", "Interest", "Term", "Monthly payment"],
+        why: "The principal, interest rate and term together decide the monthly payment." },
+      { name: "Things that can be collateral", words: ["House", "Car", "Savings deposit", "Jewelry"],
+        why: "A lender can take collateral if the borrower doesn’t repay." }
+    ] },
+    { topics: ["4.2", "4.3"], groups: [
+      { name: "Smart credit card habits", words: ["Pay on time", "Pay in full", "Check your statement", "Spend below your limit"],
+        why: "These habits help you avoid interest and fees and build good credit." },
+      { name: "Ways to start building credit", words: ["Authorized user", "Secured card", "Student card", "Credit-builder loan"],
+        why: "These are made for people with little or no credit history." },
+      { name: "Found on a card statement", words: ["Balance owed", "Minimum payment", "Due date", "Credit limit"],
+        why: "Your statement tells you what you owe, when to pay and how much you can borrow." },
+      { name: "Kinds of credit card fees (add “fee”)", words: ["Annual", "Late", "Balance transfer", "Foreign transaction"],
+        why: "A card can charge a fee for having it, paying late, moving debt or buying in another country." }
+    ] },
+    { topics: ["4.2", "4.3"], groups: [
+      { name: "Printed on many cards", words: ["Card number", "Security code", "Expiration date", "Cardholder name"],
+        why: "Keep these private, because someone could use them to buy things online." },
+      { name: "Credit card rewards", words: ["Cash back", "Airline miles", "Points", "Sign-up bonus"],
+        why: "Rewards only help if you avoid paying interest to get them." },
+      { name: "Ways to pay without borrowing", words: ["Cash", "Debit card", "Check", "Prepaid card"],
+        why: "The money is already yours, so there is no debt to repay." },
+      { name: "Things that make a card cost more", words: ["Cash advance", "Late payment", "Carrying a balance", "Paying the minimum"],
+        why: "Each one adds interest, fees or both." }
+    ] },
+    { topics: ["4.4", "4.5"], groups: [
+      { name: "Parts of a loan", words: ["Principal", "Interest rate", "Term", "Monthly payment"],
+        why: "These numbers tell you what you borrow, what it costs and how long you pay." },
+      { name: "Ways to pay less for a loan", words: ["Bigger down payment", "Shorter term", "Better credit score", "Extra payments"],
+        why: "Borrowing less, for less time or at a lower rate cuts the interest you pay." },
+      { name: "Part of buying a home", words: ["Closing costs", "Home inspection", "Property taxes", "Mortgage"],
+        why: "A home costs more than its price, so buyers plan for all of these." },
+      { name: "What can happen if you stop paying", words: ["Default", "Repossession", "Foreclosure", "Damaged credit"],
+        why: "A lender can take the car or home, and your credit suffers for years." }
+    ] },
+    { topics: ["4.6"], groups: [
+      { name: "Cheaper ways to handle an emergency", words: ["Emergency fund", "Credit union loan", "Payment plan", "Help from family"],
+        why: "Try these first. They usually cost far less than a payday loan." },
+      { name: "High-cost ways to borrow", words: ["Payday loan", "Title loan", "Pawnshop loan", "Rent-to-own"],
+        why: "They are quick to get, but the fees can equal a very high APR." },
+      { name: "Warning signs in a loan offer", words: ["Pressure to sign now", "Hidden fees", "Blanks in the contract", "Won’t share the APR"],
+        why: "A fair lender explains the full cost in writing and gives you time to think." },
+      { name: "Protections for borrowers", words: ["Truth in Lending Act", "State rate caps", "Military Lending Act", "Fair lending laws"],
+        why: "These rules limit costs, require clear information or ban unfair treatment." }
+    ] }
   ]
 });

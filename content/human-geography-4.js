@@ -136,6 +136,56 @@ addUnit("human-geography", 4, {
   ],
   puzzles: [
     {"topics": ["4.4", "4.5", "4.6", "4.9"], "groups": [{"name": "Types of boundaries", "words": ["Relict", "Geometric", "Antecedent", "Superimposed"], "why": "Each word describes how a border was made or what is left of it."}, {"name": "Supranational organizations", "words": ["NATO", "ASEAN", "European Union", "African Union"], "why": "Countries join these groups to reach shared goals."}, {"name": "Steps in making a boundary", "words": ["Define", "Delimit", "Demarcate", "Administer"], "why": "A border is described, mapped, marked and then managed."}, {"name": "Words about voting districts", "words": ["Packing", "Cracking", "Census", "Gerrymandering"], "why": "The census leads to new districts, and packing and cracking are ways to gerrymander."}]},
-    {"topics": ["4.3", "4.7", "4.8", "4.10"], "groups": [{"name": "Choke points", "words": ["Suez Canal", "Panama Canal", "Strait of Hormuz", "Strait of Malacca"], "why": "Ships must pass through these narrow routes."}, {"name": "Federal states", "words": ["United States", "Germany", "India", "Brazil"], "why": "Each one shares power between national and regional governments."}, {"name": "Regions with independence movements", "words": ["Catalonia", "Scotland", "Quebec", "Basque Country"], "why": "People in each region have pushed for more self-rule or for independence."}, {"name": "Centripetal forces", "words": ["National anthem", "Shared language", "Public holidays", "Fair elections"], "why": "Each one can help unite a country."}]}
+    {"topics": ["4.3", "4.7", "4.8", "4.10"], "groups": [{"name": "Choke points", "words": ["Suez Canal", "Panama Canal", "Strait of Hormuz", "Strait of Malacca"], "why": "Ships must pass through these narrow routes."}, {"name": "Federal states", "words": ["United States", "Germany", "India", "Brazil"], "why": "Each one shares power between national and regional governments."}, {"name": "Regions with independence movements", "words": ["Catalonia", "Scotland", "Quebec", "Basque Country"], "why": "People in each region have pushed for more self-rule or for independence."}, {"name": "Centripetal forces", "words": ["National anthem", "Shared language", "Public holidays", "Fair elections"], "why": "Each one can help unite a country."}]},
+    { topics: ["4.1"], groups: [
+      { name: "What a state needs", words: ["Territory", "Government", "Permanent population", "Sovereignty"],
+        why: "A state has land, people and a government that rules without outside control." },
+      { name: "Types of political entities", words: ["Nation-state", "Multinational state", "Stateless nation", "Autonomous region"],
+        why: "These terms describe how nations (peoples) and states (countries) do or do not line up." },
+      { name: "Countries close to being nation-states", words: ["Japan", "Iceland", "Denmark", "Portugal"],
+        why: "In each one, most people share a single national identity." },
+      { name: "Peoples without their own country", words: ["Kurds", "Basques", "Rohingya", "Catalans"],
+        why: "Each has a shared identity but no independent state." }
+    ] },
+    { topics: ["4.3", "4.4", "4.5"], groups: [
+      { name: "Choke points for world shipping", words: ["Suez Canal", "Panama Canal", "Strait of Hormuz", "Strait of Malacca"],
+        why: "Much of the world’s trade must squeeze through these narrow passages, so controlling them brings power." },
+      { name: "Types of political boundaries", words: ["Relict", "Antecedent", "Superimposed", "Geometric"],
+        why: "Geographers name boundaries by when and how they were made." },
+      { name: "Zones in the Law of the Sea", words: ["Territorial sea", "Contiguous zone", "Exclusive economic zone", "High seas"],
+        why: "A country’s rights shrink with distance from its coast. The high seas belong to no country." },
+      { name: "Steps in making a boundary", words: ["Define", "Delimit", "Demarcate", "Administer"],
+        why: "Put it in words, draw it on a map, mark it on the ground, then manage it." }
+    ] },
+    { topics: ["4.2", "4.4", "4.5", "4.6"], groups: [
+      { name: "Relict boundaries", words: ["Berlin Wall", "Great Wall of China", "Hadrian’s Wall", "Iron Curtain"],
+        why: "They no longer work as borders, but signs of them can still be seen." },
+      { name: "Places with disputed control", words: ["Kashmir", "Crimea", "Western Sahara", "South China Sea"],
+        why: "More than one government claims each of these places." },
+      { name: "Ways powerful states control others", words: ["Colonialism", "Imperialism", "Neocolonialism", "Annexation"],
+        why: "A strong state can rule directly, take land, or use money and pressure." },
+      { name: "Terms about voting districts", words: ["Gerrymandering", "Packing", "Cracking", "Reapportionment"],
+        why: "Seats are shared out after a census, and the way lines are drawn can help one party." }
+    ] },
+    { topics: ["4.7", "4.9"], groups: [
+      { name: "Supranational organizations", words: ["European Union", "African Union", "NATO", "ASEAN"],
+        why: "Member countries work together and accept some limits on what they can do alone." },
+      { name: "Federal states", words: ["Canada", "Brazil", "Mexico", "Australia"],
+        why: "Power is shared between the national government and states or provinces." },
+      { name: "Unitary states", words: ["France", "Japan", "Egypt", "Sweden"],
+        why: "The central government holds most of the power." },
+      { name: "States that broke apart", words: ["Soviet Union", "Yugoslavia", "Czechoslovakia", "Sudan"],
+        why: "Each one lost territory when new countries formed, an extreme result of devolution." }
+    ] },
+    { topics: ["4.8", "4.9", "4.10"], groups: [
+      { name: "Centripetal forces", words: ["National anthem", "Shared language", "Fair elections", "National holiday"],
+        why: "These bring the people of a country together." },
+      { name: "Regions that want more self-rule", words: ["Catalonia", "Scotland", "Quebec", "Flanders"],
+        why: "Many people in each region feel a separate identity and want more power or independence." },
+      { name: "Factors that can lead to devolution", words: ["Ethnic separatism", "Ethnic cleansing", "Terrorism", "Irredentism"],
+        why: "Each one weakens a government’s hold on its people or land." },
+      { name: "Goals of supranationalism", words: ["Shared defense", "Freer trade", "Economies of scale", "Climate action"],
+        why: "Some goals are easier to reach when countries act together." }
+    ] }
   ]
 });
