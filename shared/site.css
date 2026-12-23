@@ -23,4 +23,4 @@ button,.button{font:700 17px/1.2 Figtree,system-ui,sans-serif;min-height:48px;pa
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:14px}
 .top a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
 footer{border-top:2px solid var(--line);margin-top:56px;padding-block:24px 40px;color:var(--soft);font-size:16px}
-@media(prefers-reduced-motion:no-preference){.stub,.game{transition:translate .15s}.stub:hover,.game:hover{translate:0 -4px}}
+@media(prefers-reduced-motion:no-preference){.stub{transition:translate .15s}.stub:hover{translate:0 -4px}}
