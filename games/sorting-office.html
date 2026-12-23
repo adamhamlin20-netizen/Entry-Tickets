@@ -17,6 +17,7 @@
 .slots button::before{content:"";flex:none;width:80%;height:16px;border-radius:8px;background:#0b1c28;box-shadow:0 3px #ffffff59}
 .slots button:disabled{cursor:default}.slots small{margin-top:auto;font-size:14px;font-weight:600}
 .slots .right,.slots .wrong{box-shadow:none}.slots .right{outline:5px solid #fff;outline-offset:-1px}.slots .dim{opacity:.55}
+@media(max-width:560px){.slots{grid-template-columns:1fr;gap:8px}.slots button{flex-direction:row;align-items:center;min-height:52px;padding:10px 14px;text-align:left}.slots button::before{width:34px;height:12px}.slots small{margin:0 0 0 auto;flex:none}}
 .live .main{background:#ffc72e;color:#1d1408}.live :focus-visible{outline-color:#ffc72e}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
@@ -69,7 +70,7 @@ function play(pack){
     keyed=e=>{if(/^[1-3]$/.test(e.key)&&!e.ctrlKey&&!e.metaKey&&!e.altKey)send(e.key-1)};document.addEventListener("keydown",keyed);
     box.className="board live";
     box.replaceChildren(el("div",{className:"pad"},el("p",{className:"count",textContent:`Parcel ${n+1} of ${jobs.length}`}),h,el("div",{className:"belt"},card),slots,say,next));
-    h.focus({preventScroll:true});
+    Kit.toQuestion(h);
   }
   let keyed=null;
   intro();

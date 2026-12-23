@@ -41,7 +41,7 @@ function play(pack){
     const dots=el("div",{className:"dots"},...list.map((_,i)=>el("i",{className:i<=n?"on":""})));dots.setAttribute("aria-hidden","true");
     box.className="board";
     box.replaceChildren(el("div",{className:"pad"},dots,el("p",{className:"count",textContent:`Question ${n+1} of ${list.length}.`+Kit.from(q)}),...(src?[src]:[]),h,opts,say,next));
-    h.focus({preventScroll:true});if(n||src)box.scrollIntoView();
+    h.focus({preventScroll:true});if(src)box.scrollIntoView();else Kit.toQuestion(h);
   }
   Kit.intro(box,{title:"Quick Check",scene:"",steps:[`Answer up to ${HOW_MANY} questions from your unit.`,"Miss one? You get a second try at the end.","Then download your results and turn them in."],onStart:begin});
 }

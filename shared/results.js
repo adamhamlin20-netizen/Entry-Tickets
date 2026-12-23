@@ -288,6 +288,7 @@
             'Open this assignment in Canvas and start your submission.',
             'Choose File Upload, pick the file, and submit.'].forEach(function (s) { ol.appendChild(el('li', null, s)); });
           if (res !== 'blocked') done.appendChild(el('p', { class: 'hint' }, 'No file? Press and hold this picture (or right-click it) to save it.'));
+          if (done.getBoundingClientRect().top > innerHeight - 220) setTimeout(function () { form.querySelector('.main').scrollIntoView({ block: 'start', behavior: 'smooth' }); }, 60);   /* the next steps are in view */
           done.appendChild(el('img', { src: shown, alt: 'Picture of your results, the same as the downloaded file' }));
         })
         .catch(function () { err.textContent = 'The picture could not be made. Take a screenshot of this page instead.'; })

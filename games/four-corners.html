@@ -41,6 +41,8 @@ header span{margin-left:auto;font-weight:700}
 .map:not(.full) li:nth-child(-n+2){padding-bottom:34px}.map:not(.full) li:nth-child(n+3){padding-top:34px}
 .start{align-items:center;padding-block:clamp(8px,4vh,48px)}
 .start div>p{font-size:19px;margin-top:14px;max-width:46ch}.start .cap{font-weight:700;margin:0 0 8px;font-size:17px}.start li:nth-child(n){min-height:120px;justify-content:center;align-items:center;padding:14px}.start h3{font-size:20px}.start button{margin-top:24px;font-size:20px;min-height:56px;padding-inline:36px}
+.start .go{position:sticky;bottom:12px;box-shadow:0 0 0 6px var(--sea)}
+@media(max-height:500px){.acts{position:sticky;bottom:0;background:var(--sea);padding-block:8px;z-index:1}.start{padding-block:0}}
 .end{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;margin-bottom:18px}
 .end p{margin-top:6px}
 main{padding-bottom:40px}
@@ -48,9 +50,8 @@ main{padding-bottom:40px}
 @media(max-width:600px){.board{grid-template-columns:1fr 1fr;gap:6px}.board button{min-height:46px;padding:6px;font-size:16px}
   .say{min-height:44px;padding-block:8px 6px}.full{grid-template-columns:minmax(0,1fr)}.full li:nth-child(n){padding:14px}
   .long{display:none}.short{display:inline}h1{font-size:23px}header{gap:4px 12px;padding-block:4px}header span{font-size:15px}.bar{margin-bottom:6px;font-size:16px}.bar b{font-size:21px}.board button{min-height:44px}
-  .acts{flex-wrap:nowrap;position:sticky;bottom:0;background:var(--sea);padding-block:8px;z-index:1}.acts button{flex:1 1 auto;padding-inline:12px}}
-::view-transition-group(*){animation-duration:.45s;animation-timing-function:cubic-bezier(.3,.8,.3,1)}
-::view-transition-group(root),::view-transition-old(root),::view-transition-new(root){animation-duration:.2s}
+  .acts{flex-wrap:nowrap;position:sticky;bottom:0;background:var(--sea);padding-block:8px;z-index:1}.acts button{flex:1 1 auto;padding-inline:10px}}
+@media(max-width:350px){.acts{gap:6px}.acts button{font-size:15px;padding-inline:8px}}
 @keyframes no{25%{translate:-5px}75%{translate:5px}}
 @media(prefers-reduced-motion:no-preference){.no button[aria-pressed=true]{animation:no .14s 3}}
 </style></head><body>
@@ -94,12 +95,13 @@ function start(){
   $(".board").onclick=e=>{const b=e.target.closest("button");if(b)pick(b.dataset.w)};
   scrollTo(0,0);draw();tick();clearInterval(timer);timer=setInterval(tick,500);$(".board").focus();
 }
-// Moves words smoothly to their new places where the browser can
+// Slides words to their new places
 function fly(change){
-  if(!document.startViewTransition||matchMedia("(prefers-reduced-motion:reduce)").matches)return change();
-  const name=()=>box.querySelectorAll("[data-w]").forEach(e=>{const i=G.groups.flatMap(g=>g.words).indexOf(e.dataset.w);e.style.viewTransitionName="w"+i});
-  name();
-  document.startViewTransition(()=>{change();name()}).finished.finally(()=>box.querySelectorAll("[data-w]").forEach(e=>{e.style.viewTransitionName=""}));
+  const at=new Map([...box.querySelectorAll("[data-w]")].map(e=>[e.dataset.w,e.getBoundingClientRect()]));
+  change();
+  if(!Element.prototype.animate||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  box.querySelectorAll("[data-w]").forEach(e=>{const a=at.get(e.dataset.w),b=e.getBoundingClientRect(),x=a&&a.left-b.left,y=a&&a.top-b.top;
+    if(a&&(x||y))e.animate([{transform:`translate(${x}px,${y}px)`},{transform:"none"}],{duration:400,easing:"cubic-bezier(.3,.8,.3,1)"})});
 }
 function draw(){
   $(".board").innerHTML=G.left.map(w=>`<li><button data-w="${esc(w)}">${esc(w)}</button></li>`).join("");
