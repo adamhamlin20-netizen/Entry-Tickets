@@ -188,5 +188,5 @@ const keep={
   },
   clear(){try{sessionStorage.removeItem(PLACE)}catch{}}
 };
-window.EntryTicket=Object.assign(window.EntryTicket||{},{loadUnit,played,readings,keep,site:{LISTS,find,choice,query,content,enough,unitGames,skillGames,currentUnits,slice,setNumber,screen}});
+window.EntryTicket=Object.assign(window.EntryTicket||{},{loadUnit,played,readings,keep,site:{LISTS,find,choice,query,content,enough,unitGames,skillGames,currentUnits,slice,setNumber,screen,randomFrom}});
 }

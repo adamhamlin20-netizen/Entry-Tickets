@@ -107,7 +107,7 @@
       gameTitle: str(o.gameTitle) || 'Entry ticket',
       about: [str(o.subject), str(o.topic)].filter(Boolean).join(': '),
       attempt: o.attempt, day: dailyDay(), earned: s.earned, possible: s.possible,
-      review: qs.some(function (q) { return q.review; }) ? qs.filter(function (q) { return q.review && q.ok; }).length + ' of ' + qs.filter(function (q) { return q.review; }).length + ' correct' : '',
+      review: qs.some(function (q) { return q.review; }) && !qs.every(function (q) { return q.review; }) ? qs.filter(function (q) { return q.review && q.ok; }).length + ' of ' + qs.filter(function (q) { return q.review; }).length + ' correct' : '',
       count: qs.length, missed: missed, after: retried.length ? s.earned + fixed : null,
       second: !missed.length ? '' : retried.length ? fixed + ' of ' + retried.length + ' right' : 'Not taken',
       written: o.written && str(o.written.answer) ? { prompt: str(o.written.prompt), answer: str(o.written.answer) } : null,
