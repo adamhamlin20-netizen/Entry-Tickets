@@ -24,7 +24,8 @@ dialog{width:min(600px,100% - 24px);max-height:calc(100dvh - 24px);overflow:auto
 dialog::backdrop{background:#0b1d2599}
 dialog h1,dialog h2{margin-bottom:14px}dialog h1:focus,dialog h2:focus{outline:none}
 dialog h2{font-size:clamp(25px,5vw,32px);line-height:1.08}
-dialog p{margin-bottom:12px}dialog .main{width:100%;margin-top:6px}
+dialog p{margin-bottom:12px}dialog .main{width:100%;margin-top:6px;scroll-margin-bottom:14px}#go,#done{position:sticky;bottom:0;z-index:2;box-shadow:0 0 0 6px var(--paper)}
+@media(max-height:420px){dialog{padding-block:14px}dialog h1{font-size:34px;margin-bottom:6px}dialog p{margin-bottom:8px}}
 .small{font-size:16px;color:var(--soft)}
 .opts{display:grid;gap:10px}.opts button{justify-content:flex-start;text-align:start;font-weight:600;gap:12px}
 .opts button:disabled{cursor:default}.opts b{flex:none}

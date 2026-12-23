@@ -55,7 +55,7 @@ function play(pack){
     if(offer.length<2)return ask(from[0]);
     const h=el("h2",{tabIndex:-1,textContent:from===back?"Review stone! Pick a topic from an earlier unit.":"Which topic is your next stone?"});
     panel.replaceChildren(count(),h,el("div",{className:"opts picks"},...offer.map(q=>el("button",{textContent:pack.topicName(q.topic),onclick:()=>ask(q)}))));
-    if(asked)h.focus({preventScroll:true});
+    if(asked)Kit.toQuestion(h);
   }
   function ask(q){
     if(!q.source){const from=q.review?back:pool;from.splice(from.indexOf(q),1)}
@@ -74,7 +74,7 @@ function play(pack){
         document.querySelectorAll(".sunk").forEach(s=>s.classList.remove("sunk"));choose()};
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
     }})));
-    panel.replaceChildren(count(q),...(src?[src]:[]),h,opts,say,next);h.focus({preventScroll:true});if(src)panel.scrollIntoView();
+    panel.replaceChildren(count(q),...(src?[src]:[]),h,opts,say,next);if(src){h.focus({preventScroll:true});panel.scrollIntoView()}else Kit.toQuestion(h);
   }
   intro();
 }

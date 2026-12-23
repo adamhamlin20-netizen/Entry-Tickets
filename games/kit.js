@@ -30,6 +30,12 @@ const Kit = {
       if (!s) { this.stop(); stop(); } };
     this.timer = setInterval(tick, 250); tick();
   }, stop() { clearInterval(this.timer); Kit.$('#clock').textContent = ''; } },
+  /* Moves to a new question: brings it into view when the last one left the page scrolled, or the picture above it fills a short screen. */
+  toQuestion(h) {
+    h.focus({ preventScroll: true });
+    const top = h.closest('.pad')?.querySelector('.count') || h, bar = Kit.$('header')?.getBoundingClientRect().bottom || 0;
+    if (top.getBoundingClientRect().top < Math.max(0, bar) || h.getBoundingClientRect().bottom > innerHeight * .6) { top.style.scrollMarginTop = '8px'; top.scrollIntoView({ block: 'start' }); }
+  },
   /* Opening screen: picture, title, how to play, start button. */
   intro(box, { title, steps, scene, onStart }) {
     box.className = 'board'; box.innerHTML = scene;
