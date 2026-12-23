@@ -24,14 +24,16 @@ const GeoMap={
     const NS="http://www.w3.org/2000/svg",mk=(t,a={},p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p?.append(e);return e};
     const svg=mk("svg",{viewBox:frame.join(" "),class:"geo",role:"group","aria-label":label});
     if(view.sphere)mk("path",{d:view.sphere,class:"sea"},svg);
-    const land=mk("g",{},svg),over=mk("g",{},svg),at={};
+    const land=mk("g",{},svg),over=mk("g",{},svg),at={};let boxes;
     for(const[id,p]of Object.entries(view.places))if(p.d)at[id]=mk("path",{d:p.d,"fill-rule":"evenodd","data-id":id},land);
     box.replaceChildren(svg);
     // Screen pixels for each map unit
     const scale=()=>{const r=svg.getBoundingClientRect();return Math.min(r.width/frame[2],r.height/frame[3])||1};
     return{svg,over,at,mk,scale,view,frame,
-      toScreen(p){const m=svg.getScreenCTM();return[p[0]*m.a+m.e,p[1]*m.d+m.f]},
-      onLand:p=>{const q=svg.createSVGPoint();q.x=p[0];q.y=p[1];return Object.values(at).some(e=>e.isPointInFill(q))},
+      // Gives a function that turns a point on the map into a point on the screen. Ask again after the page scrolls or changes size
+      toScreen(){const m=svg.getScreenCTM();return p=>[p[0]*m.a+m.e,p[1]*m.d+m.f]},
+      // Only shapes whose box holds the point are looked at closely, because that is slow
+      onLand:p=>{boxes||=Object.values(at).map(e=>[e,e.getBBox()]);const q=svg.createSVGPoint();q.x=p[0];q.y=p[1];return boxes.some(([e,b])=>q.x>=b.x&&q.x<=b.x+b.width&&q.y>=b.y&&q.y<=b.y+b.height&&e.isPointInFill(q))},
       /* A name on the map. force: show it even where it is wider than the place */
       name(id,text,cls,force,where){
         const k=scale(),p=view.places[id],c=where||p.c,size=(force?13:12)/k,w=(p.b[2]-p.b[0])*k,h=(p.b[3]-p.b[1])*k;

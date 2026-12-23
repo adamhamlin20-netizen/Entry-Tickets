@@ -142,19 +142,20 @@ const WY=222,pond={
 
 function mount(cv,at=-1){
   const s=new Stage(cv,pond);if(at>=0){s.at=Math.min(at,6);s.h.x=s.cx=SX(s.at);s.h.y=pond.Y(s.at);s.st.forEach((o,i)=>{o.bloom=+(i<=at)})}   // at: the stone the frog is on
-  let line=Promise.resolve(),last=0,slow=0,seen=true;
+  let line=Promise.resolve(),last=0,drawn=0,rest=30,slow=0,seen=true;
   const eye="IntersectionObserver" in window&&new IntersectionObserver(l=>{seen=l[l.length-1].isIntersecting});if(eye)eye.observe(cv);
   const loop=now=>{
     if(!cv.isConnected){if(eye)eye.disconnect();return}
     const gap=now-last;last=now;
     if(calm.matches){for(const w of s.tw.splice(0)){w.f(1);w.r()}s.bits=[];s.rings=[]}
     else if(seen||s.tw.length){
-      // A computer that can't keep up gets a less sharp picture
-      if(gap>30&&gap<200)slow++;else if(slow)slow-=.5;if(slow>40&&s.sharp>1){s.sharp=1;slow=0}
-      s.step(Math.min(.05,gap/1000));
+      // A computer that can't keep up gets a less sharp picture, then fewer of them
+      if(gap>30&&gap<200)slow++;else if(slow)slow-=.5;if(slow>40){if(s.sharp>1)s.sharp=1;else rest=66;slow=0}
+      // Water and sky alone need only half the pictures, which leaves a school computer free for the question
+      if(s.tw.length||s.bits.length||s.rings.length||now-drawn>rest){s.step(Math.min(.07,(now-drawn)/1000));drawn=now}
     }
     requestAnimationFrame(loop)};
-  requestAnimationFrame(now=>{last=now;loop(now)});
+  requestAnimationFrame(now=>{last=drawn=now;loop(now)});
   const redraw=()=>{if(cv.isConnected)s.paint(0);else removeEventListener("resize",redraw)};addEventListener("resize",redraw);
   return{move:right=>line=line.then(()=>s.at<6&&pond.play(s,right)).then(()=>s.paint(0))};
 }
