@@ -6,22 +6,23 @@
 <link rel="stylesheet" href="kit.css">
 <style>
 :root{--et-accent:#69307a}
-.levels{border:0;padding:0;margin:0 0 22px;display:grid;gap:8px;max-width:560px}.levels legend{font-weight:700;padding:0;margin-bottom:8px}
-.levels label{display:flex;gap:12px;align-items:center;min-height:48px;padding:8px 14px;border:2px solid var(--line);border-radius:8px;cursor:pointer}
-.levels input{width:22px;height:22px;margin:0;flex:none;accent-color:#69307a}.levels label:has(:checked){box-shadow:inset 0 0 0 2px var(--line)}
+.levels{border:0;padding:0;margin:0 0 18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:620px}.levels legend{font-weight:700;padding:0;margin-bottom:8px}
+.levels label{display:grid;grid-template-columns:auto 1fr;gap:2px 8px;align-items:center;align-content:start;min-height:48px;padding:10px 12px;line-height:1.25;font-weight:700;border:2px solid var(--line);border-radius:8px;cursor:pointer}
+.levels small{grid-column:1/-1;font-weight:500;font-size:15px}.levels input{width:22px;height:22px;margin:0;flex:none;accent-color:#69307a}.levels label:has(:checked){box-shadow:inset 0 0 0 2px var(--line)}
 .live .pad{padding-top:clamp(14px,2.5vw,24px)}.live h2{margin-bottom:12px}
 .count b{color:var(--ink)}
 /* Bills and coins. Coins keep their true sizes beside each other. */
 .money{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.money svg{display:block;flex:none}.coin{width:calc(var(--d)*var(--s,2.5px));height:calc(var(--d)*var(--s,2.5px))}.bill{width:calc(47*var(--s,2.5px));height:auto}
+.money img,.drawer img{display:block;flex:none}.coin{width:calc(var(--d)*var(--s,3px));height:calc(var(--d)*var(--s,3px))}.bill{width:var(--b,150px);aspect-ratio:2.35;object-fit:cover;border-radius:2px;box-shadow:0 1px 3px #0007}
+.tagged{display:grid;justify-items:center;gap:3px;flex:none}.tagged small{background:#fff;color:#1d1408;border-radius:99px;padding:1px 8px;font-size:14px;font-weight:700}
 .counter{background:#7a4a24;border-radius:10px;padding:16px;min-height:104px;border-bottom:10px solid #54300f;margin-bottom:14px;color:#fff}
 .counter p{font-weight:600}
 .counter .sum{margin-top:10px;font-variant-numeric:tabular-nums}
 .piece{all:unset;box-sizing:border-box;cursor:pointer;min-width:44px;min-height:44px;display:grid;place-items:center;border-radius:8px;position:relative}
 .piece:focus-visible{outline:4px solid #ffc72e;outline-offset:2px}.piece:disabled{cursor:default}
-.drawer{background:#2d2233;border-radius:10px;padding:10px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:14px;--s:2.3px}
+.drawer{background:#2d2233;border-radius:10px;padding:10px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:14px;--s:2.6px;--b:100%}
 .drawer .piece{background:#46364f;padding:8px 4px 6px;gap:4px;min-height:84px;color:#fff;font-weight:700;font-size:15px;text-align:center;width:100%}
-.drawer .piece:not(:disabled):hover{background:#5b4766}.drawer .bill{width:min(100%,108px)}
+.drawer .piece:not(:disabled):hover{background:#5b4766}.drawer .bill{max-width:120px}
 .wallet{background:#3f5a4a;border-radius:10px;padding:16px;gap:16px;margin-bottom:14px}
 .wallet .piece[aria-pressed=true]{background:#ffc72e;box-shadow:0 0 0 5px #ffc72e}
 .wallet .piece[aria-pressed=true]::after{content:"\2713";position:absolute;top:-10px;right:-10px;width:24px;height:24px;border-radius:50%;background:#1d1408;color:#fff;font:700 15px/24px system-ui,sans-serif;text-align:center}
@@ -30,12 +31,15 @@
 .enter{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:4px}
 .enter label{font-weight:700}.enter span{display:flex;align-items:center;gap:6px;font-weight:700;font-size:24px}
 .enter input{width:150px;min-height:52px;font:700 24px/1 Figtree,system-ui,sans-serif;padding:8px 12px;border:2px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
-.acts{display:flex;flex-wrap:wrap;gap:10px}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:0 18px;align-items:start}
-@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}.money,.counter{--s:1.95px}.drawer{--s:1.8px;gap:6px;padding:8px}.drawer .piece{min-height:70px;font-size:14px}.counter{padding:12px;min-height:80px}.slip{max-width:none;padding:4px 0;margin-bottom:8px}.paid{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}.paid .count{margin:0}}
+.acts{display:flex;flex-wrap:wrap;gap:10px}.live .pad>.acts{position:sticky;bottom:0;z-index:2;background:var(--paper);padding-block:8px}
+.credit{max-width:900px;margin:14px auto 24px;font-size:14px;color:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:0 18px;align-items:start}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}.money{--s:2.35px;--b:126px}.drawer{--s:2.3px;gap:6px;padding:8px}.drawer .piece{min-height:70px;font-size:14px}.counter{padding:12px;min-height:80px}.slip{max-width:none;padding:4px 0;margin-bottom:8px}.paid{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}.paid .count{margin:0}.paid .money{--b:112px}.drawer.plain .piece:nth-child(-n+4){grid-column:span 2;min-height:60px}.drawer.plain .bill{max-width:128px}
+.levels label{padding:10px 8px;column-gap:6px;font-size:16px;white-space:nowrap}.levels small{white-space:normal;font-size:14px}.levels input{width:20px;height:20px}}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
 <main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<footer class="wrap" style="border:0;margin-block:0;padding:0"><p class="credit">United States coin images from the United States Mint. Coins are the right size next to each other. Bills are shown smaller than they really are.</p></footer>
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
@@ -47,14 +51,15 @@
 const {$,el}=Kit, box=$("#game"), TITLE="Corner Store";
 const ROUND=["count","change","pay","change","count","change","pay","change"];   // a mix, in this order
 const LEVELS={
-  1:{about:"Amounts under $10, with coin values marked",pieces:[3,5],coins:[25,10,5],bills:[500,100],most:1000,prices:[125,895],step:5},
-  2:{about:"Amounts under $20",pieces:[5,7],coins:[25,10,5,1],bills:[1000,500,100],most:2000,prices:[215,1890],step:1},
-  3:{about:"Amounts up to $100, and trickier payments",pieces:[7,10],coins:[25,10,5,1],bills:[2000,1000,500,100],most:10000,prices:[1115,8890],step:1}
+  1:{about:"Under $10, coins labeled",pieces:[3,5],coins:[25,10,5],bills:[500,100],most:1000,prices:[125,895],step:5},
+  2:{about:"Under $20",pieces:[5,7],coins:[25,10,5,1],bills:[1000,500,100],most:2000,prices:[215,1890],step:1},
+  3:{about:"Up to $100, trickier",pieces:[7,10],coins:[25,10,5,1],bills:[2000,1000,500,100],most:10000,prices:[1115,8890],step:1}
 };
 const GOODS=[["Bottled water",99,229],["Granola bar",119,249],["Bag of chips",149,399],["Bananas",79,199],["Notebook",129,449],["Pack of pens",249,699],["Sandwich",499,999],["Phone charger",899,2499],["Umbrella",999,2299],["Gallon of milk",299,549],["Laundry soap",799,1799],["Headphones",1299,3999],["Sunscreen",699,1499],["Batteries",599,1899],["Birthday card",299,699],["Dog food",1499,4299],["Socks",399,1299],["Shampoo",449,1199]];
 const DRAWER=[2000,1000,500,100,25,10,5,1];
-const COIN={25:["quarter","QUARTER",24.3],10:["dime","DIME",17.9],5:["nickel","NICKEL",21.2],1:["penny","ONE CENT",19]};
-const BILL={100:["one dollar bill","ONE","#dfe6d3","#4c6248"],500:["five dollar bill","FIVE","#e3dcea","#5e4f78"],1000:["ten dollar bill","TEN","#f3e0c4","#8a5a26"],2000:["twenty dollar bill","TWENTY","#d9e8dc","#2f6a4c"],5000:["fifty dollar bill","FIFTY","#e6dcea","#7a3f62"],10000:["one hundred dollar bill","HUNDRED","#d8e5ea","#2c6377"]};
+const COIN={25:["quarter",24.26],10:["dime",17.91],5:["nickel",21.21],1:["penny",19.05]};   // with the real width in millimeters
+const BILL={100:["one dollar bill"],500:["five dollar bill"],1000:["ten dollar bill"],2000:["twenty dollar bill"],5000:["fifty dollar bill"],10000:["one hundred dollar bill"]};
+[...Object.keys(COIN),...Object.keys(BILL)].forEach(v=>{new Image().src="money/"+v+".webp"});   // start to download before the game begins
 let random=Math.random;   // a daily ticket gives the whole class the same numbers, see pack.random in unit.js
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=rand(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
 const rand=(a,b)=>a+Math.floor(random()*(b-a+1)), one=a=>a[rand(0,a.length-1)], total=a=>a.reduce((s,x)=>s+x,0);
@@ -65,18 +70,11 @@ const tally=a=>DRAWER.concat(10000,5000).sort((x,y)=>y-x).map(v=>[a.filter(x=>x=
 const listed=a=>{const t=tally(a).map(([n,v])=>many(n,v));return t.length>1?t.slice(0,-1).join(", ")+" and "+t.at(-1):t[0]};
 const fewest=c=>{const out=[];for(const v of DRAWER)while(c>=v){out.push(v);c-=v}return out};
 
-/* Our own drawings, not copies of real money. */
+/* Pictures of real money, front side. Where they come from and the rules for using them: money/README.md */
 function art(v,marked){
-  const box=document.createElement("div");
-  if(COIN[v]){const[,word,d]=COIN[v],copper=v===1,a=copper?"#c9784a":"#c3c8cd",b=copper?"#8a4320":"#6d757d",hi=copper?"#e6a27a":"#e9ecef",ink=copper?"#3f1a08":"#23292f";
-    const ridges=v===25||v===10?`stroke-dasharray="1.6 1.2"`:"";
-    box.innerHTML=`<svg class="coin" style="--d:${d}" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="${b}"/><circle cx="50" cy="50" r="47" fill="${a}" stroke="${b}" stroke-width="3" ${ridges}/><circle cx="50" cy="50" r="40" fill="${hi}" opacity=".45"/>`+
-    (marked?`<text x="50" y="${50+13}" text-anchor="middle" font-size="38" font-weight="800" fill="${ink}" font-family="Figtree,sans-serif">${v}¢</text>`
-      :`<path fill="${b}" opacity=".6" d="M50 15q13 0 15 14 1 6 5 10-3 2-5 2 1 8-9 8 1 5 9 9H33q7-6 6-13-7-7-5-17 3-13 16-13z"/><path fill="${a}" d="M20 57h60v18H20z"/><text x="50" y="72" text-anchor="middle" textLength="${v===1||v===25?64:v===5?56:44}" lengthAdjust="spacingAndGlyphs" font-size="${v===10?21:17}" font-weight="800" fill="${ink}" font-family="Figtree,sans-serif">${word}</text>`)+`</svg>`;
-  }else{const[,word,paper,ink]=BILL[v],n=v/100;
-    box.innerHTML=`<svg class="bill" viewBox="0 0 188 80" aria-hidden="true"><rect x="1" y="1" width="186" height="78" rx="4" fill="${paper}" stroke="${ink}" stroke-width="2"/><rect x="8" y="8" width="172" height="64" rx="3" fill="none" stroke="${ink}" stroke-width="2.5" stroke-dasharray="5 2"/><circle cx="94" cy="34" r="20" fill="${ink}" opacity=".2"/><circle cx="94" cy="34" r="20" fill="none" stroke="${ink}" stroke-width="2"/><text x="94" y="42" text-anchor="middle" font-size="${n>99?18:23}" font-weight="800" fill="${ink}" font-family="Figtree,sans-serif">$${n}</text><g font-size="19" font-weight="800" fill="${ink}" font-family="Figtree,sans-serif"><text x="14" y="28">${n}</text><text x="174" y="28" text-anchor="end">${n}</text><text x="14" y="67">${n}</text><text x="174" y="67" text-anchor="end">${n}</text></g><text x="94" y="67" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="2" fill="${ink}" font-family="Figtree,sans-serif">${word}</text></svg>`;
-  }
-  return box.firstChild;
+  const coin=COIN[v],img=el("img",{src:"money/"+v+".webp",alt:"",draggable:false,className:coin?"coin":"bill"});
+  if(coin)img.style.setProperty("--d",coin[1]);
+  return coin&&marked?el("span",{className:"tagged"},img,el("small",{textContent:v+"¢"})):img;
 }
 const pile=(a,marked)=>{const m=el("div",{className:"money"},...a.map(v=>art(v,marked)));m.setAttribute("role","img");m.setAttribute("aria-label",listed(a));m.dataset.read=listed(a);return m};
 
@@ -148,9 +146,9 @@ function play(pack){
   const over=ranOut=>{Kit.finish(box,TITLE,{...pack,label:({count:"Counting money",pay:"Paying exact amounts",change:"Making change"}[only]||"Counting money and making change")+", level "+level},log,t0,begin,ranOut)};
   function intro(){
     const steps={count:"Count the money on the counter and type how much it is.",pay:"Pay an exact price with what is in your wallet.",change:"Work the register and count out the right change."};
-    Kit.intro(box,{title:TITLE,scene,steps:[...(only?[steps[only]]:Object.values(steps)),"If you miss one, you get a second try right away."],onStart:begin});
+    Kit.intro(box,{title:TITLE,scene,steps:[only?steps[only]:"Count money, pay exact prices, and make change at the register.","Miss one? You get a second try right away."],onStart:begin});
     if(fixed)return;
-    const set=el("fieldset",{className:"levels"},el("legend",{textContent:"Choose a level"}),...Object.entries(LEVELS).map(([k,L])=>el("label",{},el("input",{type:"radio",name:"level",value:k,checked:+k===level,onchange(){level=+k}}),`Level ${k}: ${L.about}`)));
+    const set=el("fieldset",{className:"levels"},el("legend",{textContent:"Choose a level"}),...Object.entries(LEVELS).map(([k,L])=>el("label",{},el("input",{type:"radio",name:"level",value:k,checked:+k===level,onchange(){level=+k}}),"Level "+k,el("small",{textContent:L.about}))));
     $("#begin").before(set);
   }
   function begin(){
@@ -185,7 +183,7 @@ function play(pack){
         hint.hidden=mine.length>0;sum.textContent=mine.length?running():"";sum.hidden=!sum.textContent;clear.disabled=!mine.length}
       counter.append(hint,row,sum);counter.setAttribute("role","group");counter.setAttribute("aria-label","Change on the counter");
       const live=el("span",{});live.setAttribute("role","status");live.style.cssText="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)";live.dataset.read="";
-      const drawer=el("div",{className:"drawer"},...DRAWER.map(v=>{const b=el("button",{className:"piece",type:"button",onclick(){if(mine.length>=30){live.textContent="The counter is full.";return}mine.push(v);show();if(!tries)say.replaceChildren();live.textContent=mine.length+" on the counter: "+listed(mine)}},art(v,marked),el("span",{textContent:v<100&&!marked?nameOf(v)[0].toUpperCase()+nameOf(v).slice(1):short(v)}));b.setAttribute("aria-label",nameOf(v));return b}));
+      const drawer=el("div",{className:level<3?"drawer":"drawer plain"},...DRAWER.map(v=>{const b=el("button",{className:"piece",type:"button",onclick(){if(mine.length>=30){live.textContent="The counter is full.";return}mine.push(v);show();if(!tries)say.replaceChildren();live.textContent=mine.length+" on the counter: "+listed(mine)}},art(v),level<3?el("span",{textContent:v<100&&!marked?nameOf(v)[0].toUpperCase()+nameOf(v).slice(1):short(v)}):"");b.setAttribute("aria-label",nameOf(v));return b}));
       drawer.setAttribute("role","group");drawer.setAttribute("aria-label","Cash drawer");
       const slip=el("div",{className:"slip"},...receipt(p.price).map(([t,c])=>el("div",{},el("span",{textContent:t}),el("span",{textContent:cash(c)}))),el("div",{className:"tot"},el("span",{textContent:"Total"}),el("span",{textContent:cash(p.price)})));
       slip.dataset.read="The total is "+cash(p.price);
