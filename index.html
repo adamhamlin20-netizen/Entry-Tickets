@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="shared/site.css">
 <style>
-.hero{padding-block:clamp(20px,4vw,44px) 28px}.hero p{font-size:19px;margin-top:10px}
+.hero{padding-block:clamp(20px,4vw,44px) 28px}.hero p{font-size:19px;margin-top:10px}.title{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:26px}
 .stub{all:unset;box-sizing:border-box;cursor:pointer;color:#fff;background:var(--c);display:flex;flex-direction:column;border-radius:14px;overflow:hidden;position:relative}
 .stub+.stub::before{content:"";position:absolute;inset:0 auto 0 -2px;border-left:4px dotted var(--bg)}
@@ -25,7 +25,7 @@ select{-webkit-appearance:none;appearance:none;width:100%;min-height:60px;border
 .strip{grid-template-columns:minmax(0,1fr);gap:0}.stub{display:grid;grid-template-columns:38% minmax(0,1fr);grid-template-rows:1fr 1fr;}.stub svg{grid-row:1/3;height:100%;aspect-ratio:4/3}.stub span{font-size:26px;align-self:end}.strip{grid-auto-rows:1fr}.stub+.stub::before{inset:-2px 0 auto;border-left:0;border-top:4px dotted var(--bg)}}
 </style></head><body>
 <header class="wrap hero">
-<h1>Entry tickets</h1>
+<div class="title"><h1>Entry tickets</h1><span data-font-switch></span></div>
 <p>Find your class and play a game. When you’re done, download your results and turn them in on Canvas.</p>
 <div class="strip" role="group" aria-label="Classes">
 <a class="stub" style="--c:var(--history)" data-c="us-history" href="index.html">

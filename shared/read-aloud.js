@@ -119,22 +119,25 @@
     if (synth.speaking || synth.pending) synth.cancel();
     label();
   }
-  function fail() { text.textContent = 'No voice on this device'; setTimeout(label, 4000); }
+  function fail() { text.textContent = 'No voice on this device'; button.classList.add('note'); setTimeout(label, 4000); }
 
   /* ---- The button ---- */
   var css = document.createElement('style');
   css.textContent = '.read-aloud.read-aloud{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;width:auto;min-height:44px;margin:0;padding:6px 14px;' +
     'font:700 16px/1.2 var(--et-font,system-ui,sans-serif);border:2px solid currentColor;border-radius:999px;background:transparent;color:inherit;box-shadow:none;cursor:pointer}' +
-    '.read-aloud svg{width:20px;height:20px;flex:none;fill:currentColor}dialog>.read-aloud.read-aloud{margin:0 0 14px;display:flex}.read-aloud[hidden]{display:none!important}' +
+    '.read-aloud svg{width:20px;height:20px;flex:none;fill:currentColor}dialog>.read-aloud.read-aloud{margin:0 8px 14px 0;vertical-align:middle}.read-aloud[hidden]{display:none!important}' +
     /* The bar stays in view, so the button and the clock are there when a question is further down the page. */
     'html{scroll-padding-top:72px}header.top{position:sticky;top:0;z-index:5;background:var(--bg);box-shadow:0 0 0 16px var(--bg);clip-path:inset(0 -16px);padding-block:8px}header.top>a{white-space:nowrap;flex:none}' +
-    '@media(max-width:480px){header.top{gap:10px}.read-aloud.read-aloud{padding-inline:10px;gap:6px;font-size:15px}}';
+    '@media(max-width:480px){header.top{gap:5px}.read-aloud.read-aloud{padding-inline:10px;gap:6px;font-size:15px}' +
+    /* No room for words beside the clock on a phone. They stay for screen readers, and a message is still shown. */
+    ':not(dialog)>.read-aloud.read-aloud:not(.note){width:40px;padding:0}:not(dialog)>.read-aloud:not(.note) span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}';
   document.head.append(css);
   var button = document.createElement('button'), text = document.createElement('span');
   button.type = 'button'; button.className = 'read-aloud';
   var ICON = { play: 'M3 9v6h4l5 5V4L7 9zm11.5-1.2v8.4a4.5 4.5 0 0 0 0-8.4zm0-4.6v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z', stop: 'M5 5h14v14H5z' };
   button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path/></svg>'; button.append(text);
   function label() {
+    button.classList.remove('note');
     text.textContent = now ? 'Stop' : 'Read aloud';
     button.querySelector('path').setAttribute('d', now ? ICON.stop : ICON.play);
   }

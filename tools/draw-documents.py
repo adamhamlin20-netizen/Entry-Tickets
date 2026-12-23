@@ -91,3 +91,17 @@ g=9600;save("w2-summary.svg",272,"Wage statement for 2027","Lena Ortiz (simplifi
 BR=[(0,12800,10),(12800,52025,12),(52025,109125,22),(109125,208325,24)]
 tax=lambda x:sum((min(x,b)-a)*r/100 for a,b,r in BR if x>a);print("tax on 20,000:",tax(20000),"on 13,800:",tax(13800))
 save("tax-brackets-2027.svg",284,"Federal income tax rates, 2027","For a single person",table(["This part of taxable income","Is taxed at"],[(f"{d(a)} to {d(b)}",f"{r}%") for a,b,r in BR],(20,330))+[T(20,270,"Higher rates apply above $208,325.",15,fill=SOFT)])
+
+# ---- Budgeting: a month's plan and spending, a lease and the cost of two cars
+rows=[("Rent",950,950),("Utilities, phone",160,175),("Groceries",300,285),("Transportation",240,260),("Eating out, fun",250,410),("Everything else",200,200),("Savings",500,320)];print("budget:",sum(r[1] for r in rows),sum(r[2] for r in rows))
+save("budget-vs-actual.svg",362,"Noah's budget for March","Take-home pay: $2,600",table(["","Planned","Spent"],[(k,d(a),d(b)) for k,a,b in rows],(20,220,350)))
+save("lease-summary.svg",336,"Lease summary: Apartment 4B","August 1, 2027 to July 31, 2028",pairs([("Rent, due on the 1st","$1,200"),("Late fee, after the 5th","$60"),("Security deposit","$1,200"),("Landlord pays","Water and trash"),("Tenant pays","Electricity and internet"),("Fee to leave early","Two months' rent")],98,38)+[T(20,322,"A lease is a contract. Read all of it before you sign.",15,fill=SOFT)])
+rows=[("Loan (48 months)",240,310),("Insurance",130,155),("Gas",90,170),("Repairs",60,85)];print("cars:",sum(r[1] for r in rows),sum(r[2] for r in rows))
+save("car-costs.svg",254,"What two used cars cost","Typical monthly costs",table(["","Compact car","SUV"],[(k,d(a),d(b)) for k,a,b in rows],(20,210,360)))
+
+# ---- Consumer skills: a scam text, a free trial screen and shelf prices
+save("bank-text.svg",262,"Text message","From: 555-0137, not in your contacts",[f'<rect x="20" y="84" width="{W-40}" height="158" rx="16" fill="{PALE}"/>']+[T(38,114+i*28,t) for i,t in enumerate(("JUNIPER BANK ALERT: Your acount is locked.","Confirm your card number and PIN in","30 minutes or it will be closed. Go to","juniperbank-help.example"))]+[T(38,228,"9:42 PM",14,fill=SOFT)])
+save("trial-checkout.svg",350,"StreamBox","Offer ends in 04:59",[T(W/2,112,"Free for 7 days!",28,"middle",weight=700),f'<rect x="28" y="140" width="22" height="22" rx="3" fill="{BAND}"/><path d="M33 151l5 5 9-10" fill="none" stroke="#fff" stroke-width="3"/>',T(62,157,"Add StreamBox Music, $5.99 a month"),
+  f'<rect x="40" y="184" width="{W-80}" height="54" rx="10" fill="{BAND}"/>',T(W/2,218,"Start my free trial",20,"middle","#fff",700),T(W/2,266,"No thanks, I like being bored",15,"middle",SOFT),rule(284),T(W/2,308,"After 7 days, $14.99 a month plus add-ons until you cancel.",14,"middle",SOFT),T(W/2,330,"Cancel by phone only.",14,"middle",SOFT)])
+rows=[("Store brand",16,2.72),("Nutty Joe",16,3.84),("Nutty Joe, on sale",28,5.88),("Nutty Joe, family size",40,7.60)];print("cents an ounce:",[round(p/o*100,2) for _,o,p in rows])
+save("shelf-prices.svg",254,"Peanut butter","Prices on the shelf",table(["","Size","Price"],[(k,f"{o} ounces",money(p)) for k,o,p in rows],(20,230,370)))

@@ -57,6 +57,12 @@ columns("us-homes-tv.svg","American homes with a television","Percent of all hom
 columns("us-troops-vietnam.svg","US troops in Vietnam","Thousands of troops",[("1964",23.3),("1965",184.3),("1966",385.3),("1967",485.6),("1968",536.1),("1969",475.2),("1970",334.6),("1971",156.8),("1972",24.2)],lambda v:f"{v:.0f}")
 columns("us-poverty.svg","Americans living in poverty","Percent of all people",[("1959",22.4),("1964",19.0),("1966",14.7),("1969",12.1),("1973",11.1),("1980",13.0)],lambda v:f"{v:.1f}%")
 columns("us-trust-government.svg","Trust in the federal government","Percent who trusted it always or most of the time",[("1958",73),("1964",77),("1974",36)],lambda v:f"{v}%")
+# US History Period 9
+columns("us-defense-1980s.svg","US spending on defense and veterans","Billions of dollars",[("1976",108.1),("1980",155.2),("1984",253.0),("1988",319.8)],lambda v:f"{v:.0f}")
+columns("us-union-members.svg","Workers who belong to a union","Percent of all workers",[("1983",20.1),("1990",16.0),("2000",13.4),("2010",11.9),("2024",9.9)],lambda v:f"{v:.1f}%")
+columns("us-internet-homes.svg","American homes with internet","Percent of all homes",[("1997",18.0),("2000",41.5),("2003",54.7),("2007",61.7),("2011",71.7)],lambda v:f"{v+1e-9:.0f}%")
+columns("us-foreign-born-share.svg","People in the US born in another country","Percent of the population",[("1960",5.4),("1970",4.7),("1980",6.2),("1990",7.9),("2000",11.1),("2010",12.9)],lambda v:f"{v:.1f}%")
+columns("carbon-dioxide.svg","Carbon dioxide in the air","Parts per million, measured in Hawaii",[("1960",316.9),("1980",338.8),("2000",369.7),("2010",390.1),("2024",424.6)],lambda v:f"{v:.0f}")
 def quotas():
     d=[("Germany",51227),("Great Britain",34007),("Ireland",28567),("Poland",5982),("Italy",3845),("Russia",2248),("Greece",100)];x0,x1,y=130,W-80,84
     p=[T(20,30,"Yearly immigration limits, 1925 to 1927",19,weight=700),T(20,54,"Most people allowed to move to the US each year",15,fill=SOFT)]
@@ -108,6 +114,8 @@ def pairs(name,title,sub,groups,series,h=350,fmt=lambda v:f"{v:.1f}"):  # two co
     save(name,h,p+[f'<path d="M20 {base}H{W-20}" stroke="{SOFT}"/>'])
 pairs("us-stagflation.svg","Inflation and unemployment","Percent",[("1965",1.6,4.5),("1970",5.7,4.9),("1975",9.1,8.5),("1980",13.5,7.1)],((BLUE,"How much prices rose that year"),(ORANGE,"Workers without a job")))
 pairs("black-voter-registration.svg","Black adults registered to vote","Percent in four southern states",[("Mississippi",6.7,59.8),("Alabama",19.3,51.6),("Georgia",27.4,52.6),("Louisiana",31.6,58.9)],((BLUE,"Before the Voting Rights Act of 1965"),(ORANGE,"In 1967")),fmt=lambda v:f"{v:.0f}")
+pairs("us-foreign-born-regions.svg","Where US immigrants were born","Percent of people in the US born in another country",[("1960",75,14.5+1e-9),("1980",39,52.4),("2000",15.8,78.1),("2010",12.1,81.3)],((BLUE,"Europe"),(ORANGE,"Latin America and Asia")),fmt=lambda v:f"{v+.001:.0f}")
+pairs("us-house-seats.svg","Seats in the House of Representatives","Four states",[("Texas",27,38),("Florida",19,28),("New York",34,26),("Ohio",21,15)],((BLUE,"After the 1980 census"),(ORANGE,"After the 2020 census")),fmt=str)
 columns("britain-farm-workers.svg","Workers in farming in Britain","Percent of all workers whose job was farming",[("1522",58),("1700",39),("1759",37),("1801",32),("1851",24)],lambda v:f"{v}%")
 columns("us-farm-workers.svg","Workers in farming in the United States","Percent of all workers whose job was farming",[("1900",41),("1930",21.5),("1945",16),("1970",4),("2000",1.9)],lambda v:f"{v:g}%")
 pairs("wheat-yields.svg","Wheat harvests in India and Mexico","Metric tons grown on each hectare of land",[("1961",.851,1.68),("1980",1.44,3.848),("2000",2.78,4.94),("2014",3.15,5.19)],((BLUE,"India"),(ORANGE,"Mexico")))
@@ -561,6 +569,8 @@ geomap("europe-members.svg","Members of one organization, 2026","",(-30,25,60,75
 # Human Geography Unit 6
 MEGA=((139.7,35.7),(77.1,28.6),(121.5,31.2),(-46.6,-23.5),(-99.1,19.4),(31.2,30),(72.8,19),(116.4,39.9),(90.4,23.7),(135.5,34.7),(-74,40.7),(67,24.9),(-58.4,-34.6),(106.5,29.5),(29,41),(88.4,22.6),(121,14.6),(3.4,6.5),(-43.2,-22.9),(117.2,39.1),(15.3,-4.3),(113.3,23.1),(-118.2,34),(37.6,55.7),(114.1,22.5),(74.3,31.5),(77.6,13),(2.35,48.9),(-74.1,4.7),(106.8,-6.2),(80.3,13.1),(-77,-12),(100.5,13.8))
 geomap("megacities.svg","Megacities in 2018","Each dot is an urban area of more than 10 million people",(-130,-45,155,68),flat(10),[(-124,-40),(150,63)],marks=[lambda P:"".join(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="6" fill="{ORANGE}" stroke="#fff" stroke-width="1.5"/>' for x,y in(P(*q) for q in MEGA))])
+
+geomap("nato-growth.svg","Countries that joined NATO after 1991","Members added from 1999 to 2024",(-30,25,60,75),lcc(12,52,40,62),[(-11,35),(34,34.5),(-12,58),(20,71),(38,60)],on="POL CZE HUN SVK ROU BGR EST LVA LTU SVN HRV ALB MNE MKD FIN SWE".split(),legend="Joined after the Cold War",labels=[(2.4,46.6,"France",13),(9.6,50.6,"Germany",13),(19.3,52,"Poland",13),(-3.6,40,"Spain",13),(36,56.5,"Russia",13),(31,49,"Ukraine",13),(-1.5,52.6,"UK",13)])
 
 # Human Geography Unit 7
 geomap("mercosur.svg","Full members of one trade group, 2026","",(-95,-60,-25,16),flat(-20),[(-88,-56),(-28,13)],on=("ARG","BRA","PRY","URY","BOL"),legend="Full members. Venezuela is suspended.",labels=[(-52,-10,"Brazil"),(-65.5,-35,"Argentina",13),(-64.6,-16.6,"Bolivia",12),(-71.5,-31,"Chile",12)])

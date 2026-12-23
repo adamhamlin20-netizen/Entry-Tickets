@@ -36,6 +36,7 @@ dialog p{margin-bottom:12px}dialog .main{width:100%;margin-top:6px;scroll-margin
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .bar>*{white-space:nowrap}
 @media(max-width:480px){#where span{display:none}.bar{column-gap:10px;font-size:16px}#cells i{width:7px}}
+@media(max-width:760px){.bar>.font-switch{display:none!important}} /* it is in the question box too */
 @media(max-width:380px){.bar{font-size:15px;padding-inline:10px}#cells i{width:5px}}
 </style></head><body>
 <div class="stage" id="stage">
@@ -146,6 +147,7 @@ function ask(bonus){
   mix(q.options).forEach((o,i)=>{const b=document.createElement("button"),n=document.createElement("b"),t=document.createElement("span");n.textContent=i+1;t.textContent=o;b.append(n,t);if(o===first||o===second){b.disabled=true;b.classList.add("wrong")}
     b.onclick=()=>{
       const right=o===q.options[0];if(first===null)first=o;else second??=o;b.disabled=true;if(!bonus)pending={q,first,second};
+      EntryTicket.sound?.(right?"right":"wrong");
       if(!right){save();b.classList.add("wrong");say.textContent="Not that one. Try another answer.";opts.querySelector("button:not(:disabled)").focus();return}
       const clean=first===o,won=bonus||!clean?LATER_TRY:FIRST_TRY;
       for(const x of opts.children)x.disabled=true;b.classList.add("right");
@@ -162,7 +164,7 @@ function timeUp(){
 }
 function finish(late){
   const cut=late&&answers.length<QUESTIONS.length;   // time ran out before every question was answered
-  state="end";if(!late){glow=1;burst(bot.x,bot.y-30,30)}
+  state="end";if(!late){glow=1;EntryTicket.sound?.("power");burst(bot.x,bot.y-30,30)}
   setTimeout(()=>{
     const right=answers.filter(a=>a.correct).length,lit=bulbs.filter(b=>b.got).length;
     panel(`<h1 tabindex="-1">${late?"Time’s up!":"The power is back on!"}</h1><p>You got ${right} of ${answers.length} right on the first try and collected ${lit} of ${bulbs.length} light bulbs.</p><p>Your score comes from the questions, not the bulbs.</p><button class="main" id="done">See my results</button>`);
@@ -184,7 +186,7 @@ function hud(){
   $("bonus").hidden=!bonus;$("lift").hidden=!lift;
 }
 $("bonus").onclick=()=>ask(true);
-const ride=()=>{const t=target();state="lift";bot.ride={x:bot.x,y:bot.y,tx:t.x-70,ty:t.y,t:0};bot.on=null;hud();$("lift").blur()};
+const ride=()=>{EntryTicket.sound?.("whoosh");const t=target();state="lift";bot.ride={x:bot.x,y:bot.y,tx:t.x-70,ty:t.y,t:0};bot.on=null;hud();$("lift").blur()};
 $("lift").onclick=ride;
 
 // ---------- Controls ----------
@@ -221,6 +223,7 @@ function tick(dt){
   if(jumpAsked){
     const ground=b.coyote>0;
     if(ground||b.air){
+      EntryTicket.sound?.(energy>0?"jump":"buzz");
       if(energy>0){energy--;b.vy=-(ground?JUMP:AIRJUMP);b.air=ground;b.on=null;b.coyote=0;b.squash=-.25;b.cut=true;burst(b.x,b.y,5)}
       else{b.shake=.35;$("live").textContent="No jumps left."}
       jumpAsked=0;
@@ -236,13 +239,13 @@ function tick(dt){
   b.x=Math.max(b.x,roofs[0].x+300);
   const was=b.on;b.y+=b.vy*dt;b.on=null;
   if(b.vy>=0)for(const r of roofs)if(b.x+W/2>r.x+2&&b.x-W/2<r.x+r.w-2&&(was===r||(py<=r.y+(r.move?8:2)&&b.y>=r.y))){
-    b.y=r.y;if(b.vy>420)b.squash=.3;b.vy=0;b.on=r;b.air=true;b.cut=false;b.safe=r;b.safeAt=clamp(b.x-r.x,26,r.w-26);break}
-  for(const l of bulbs)if(!l.got&&Math.abs(l.x-b.x)<30&&Math.abs(l.y-(b.y-H/2))<40){l.got=true;burst(l.x,l.y,14);$("live").textContent="Light bulb collected."}
+    b.y=r.y;if(b.vy>420){b.squash=.3;EntryTicket.sound?.("drop")}b.vy=0;b.on=r;b.air=true;b.cut=false;b.safe=r;b.safeAt=clamp(b.x-r.x,26,r.w-26);break}
+  for(const l of bulbs)if(!l.got&&Math.abs(l.x-b.x)<30&&Math.abs(l.y-(b.y-H/2))<40){l.got=true;EntryTicket.sound?.("ding");burst(l.x,l.y,14);$("live").textContent="Light bulb collected."}
   // a station's barrier stays down until its question is answered
   const s=stations[next];
   if(s&&b.x>s.x-34){b.x=s.x-34;b.vx=0;if(b.on){ask(false);return}}
   if(!s&&b.x>goal.x-30&&b.on){finish();return}
-  if(b.y>b.safe.y+430){falls++;b.x=b.safe.x+b.safeAt;b.y=b.safe.y;b.vx=b.vy=0;b.on=b.safe;b.air=true;b.blink=.8;letGo();$("live").textContent="You fell. Back on the last roof."}
+  if(b.y>b.safe.y+430){EntryTicket.sound?.("fall");falls++;b.x=b.safe.x+b.safeAt;b.y=b.safe.y;b.vx=b.vy=0;b.on=b.safe;b.air=true;b.blink=.8;letGo();$("live").textContent="You fell. Back on the last roof."}
   if(b.on&&clock>HURRY&&roofs.indexOf(b.on)<target().roof){ride();return}
   if(b.on)b.step+=Math.abs(b.vx)*dt/15;
 }

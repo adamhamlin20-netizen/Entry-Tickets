@@ -47,6 +47,13 @@ const GAMES = [
     needs: { questions: 8 }
   },
   {
+    title: "Picnic Patrol",
+    about: "Answer questions to earn sprinklers, slingshots and fans, then use them to keep the ants off the picnic.",
+    minutes: 5,
+    page: "games/picnic-patrol.html",
+    needs: { questions: 8 }
+  },
+  {
     title: "Switchboard",
     about: "You’re the telephone operator. Connect each term to its meaning.",
     minutes: 4,
@@ -59,6 +66,13 @@ const GAMES = [
     minutes: 5,
     page: "games/crack-the-term.html",
     needs: { terms: 5 }
+  },
+  {
+    title: "Word Trail",
+    about: "Find the term that goes with each clue by tracing its letters as they wind across a map.",
+    minutes: 5,
+    page: "games/word-trail.html",
+    needs: { terms: 6 }
   },
   {
     title: "Four Corners",

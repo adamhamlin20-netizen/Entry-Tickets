@@ -28,5 +28,10 @@ Map Builder and Road Trip draw the maps in `shared/maps/`, made by `tools/build-
 
 Road Trip paints its map as the car drives (`games/road-map.js`). The ground color, plants and landmark of every state and country are in `shared/maps/scenery.js`: to change a place, edit its line in `STATES`, `COUNTRIES` or `OLD` at the bottom. Earlier US maps use older landmarks, such as a steamboat in place of the Gateway Arch.
 
+## Sounds
+The files in `shared/sounds` are made by `tools/make-sounds.py` from [SFX Kit by Wyzowl](https://github.com/wyzowl/sfx-kit), dedicated to the public domain under CC0. `shared/sound.js` plays them and adds the on and off button. Sounds start off. To have them start on, change `on = false` to `on = true` and `=== 'on'` to `!== 'off'` near the top of that file.
+
 ## Fonts
 Passion One, Figtree, Alfa Slab One, Barlow and Overpass, all under the SIL Open Font License.
+
+The Aa button on every page switches the site to OpenDyslexic, by Abelardo Gonzalez, under the Creative Commons Attribution 3.0 license, based on Bitstream Vera (version 2.001, unchanged). `shared/easy-font.js` swaps it in for each web font a page uses, so a new game gets it without any code as long as it loads its fonts with `@font-face` and loads `shared/unit.js`. Its letters are wider, so check a new game with the button on, on a phone.
