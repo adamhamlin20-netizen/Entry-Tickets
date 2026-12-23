@@ -83,3 +83,18 @@ save("auto-policy.svg",326,"Evergreen Auto Insurance","Policy summary: Sam River
 A,B=(280,6000,.3,9000),(430,1500,.2,6000);print("health plans, worst year:",A[0]*12+A[3],B[0]*12+B[3])
 save("health-plans.svg",254,"Two health plans","What you pay",table(["","Plan A","Plan B"],[(k,f(x),f(y)) for k,f,x,y in zip(("Monthly premium","Yearly deductible","Coinsurance after that","Out-of-pocket maximum"),(d,d,lambda v:f"{v:.0%}",d),A,B)],(20,240,360)))
 c,k=900,520;save("explanation-of-benefits.svg",304,"Clearwater Health Plan","Explanation of benefits. THIS IS NOT A BILL.",pairs([("Service","X-ray, Mesa Hospital"),("Network","In-network"),("Hospital charged",money(c)),("Network discount","−"+money(c-k)),("Allowed amount",money(k)),("Plan paid (80%)","−"+money(k*.8)),("You may owe (20%)",money(k*.2),1)]))
+
+# ---- Taxes: a pay stub, a wage statement and the 2027 brackets for one person (IRS news release IR-2026-133)
+g=25*16;ss,mc,fed,st=round(g*.062,2),round(g*.0145,2),9,11
+save("pay-stub.svg",350,"Bluebird Cafe: weekly pay stub","Lena Ortiz, 25 hours at $16.00",pairs([("Gross pay",money(g),1),("Federal income tax","−"+money(fed)),("Social Security","−"+money(ss)),("Medicare","−"+money(mc)),("State income tax","−"+money(st)),("Net pay",money(g-ss-mc-fed-st),1)],98,34)+[rule(292),T(20,322,"Gross pay so far this year"),T(W-20,322,money(g*7),anchor="end")])
+g=9600;save("w2-summary.svg",272,"Wage statement for 2027","Lena Ortiz (simplified Form W-2)",pairs([("Wages",money(g),1),("Federal income tax withheld",money(310)),("Social Security tax withheld",money(g*.062)),("Medicare tax withheld",money(g*.0145)),("State income tax withheld",money(260))],98,35))
+BR=[(0,12800,10),(12800,52025,12),(52025,109125,22),(109125,208325,24)]
+tax=lambda x:sum((min(x,b)-a)*r/100 for a,b,r in BR if x>a);print("tax on 20,000:",tax(20000),"on 13,800:",tax(13800))
+save("tax-brackets-2027.svg",284,"Federal income tax rates, 2027","For a single person",table(["This part of taxable income","Is taxed at"],[(f"{d(a)} to {d(b)}",f"{r}%") for a,b,r in BR],(20,330))+[T(20,270,"Higher rates apply above $208,325.",15,fill=SOFT)])
+
+# ---- Budgeting: a month's plan and spending, a lease and the cost of two cars
+rows=[("Rent",950,950),("Utilities, phone",160,175),("Groceries",300,285),("Transportation",240,260),("Eating out, fun",250,410),("Everything else",200,200),("Savings",500,320)];print("budget:",sum(r[1] for r in rows),sum(r[2] for r in rows))
+save("budget-vs-actual.svg",362,"Noah's budget for March","Take-home pay: $2,600",table(["","Planned","Spent"],[(k,d(a),d(b)) for k,a,b in rows],(20,220,350)))
+save("lease-summary.svg",336,"Lease summary: Apartment 4B","August 1, 2027 to July 31, 2028",pairs([("Rent, due on the 1st","$1,200"),("Late fee, after the 5th","$60"),("Security deposit","$1,200"),("Landlord pays","Water and trash"),("Tenant pays","Electricity and internet"),("Fee to leave early","Two months' rent")],98,38)+[T(20,322,"A lease is a contract. Read all of it before you sign.",15,fill=SOFT)])
+rows=[("Loan (48 months)",240,310),("Insurance",130,155),("Gas",90,170),("Repairs",60,85)];print("cars:",sum(r[1] for r in rows),sum(r[2] for r in rows))
+save("car-costs.svg",254,"What two used cars cost","Typical monthly costs",table(["","Compact car","SUV"],[(k,d(a),d(b)) for k,a,b in rows],(20,210,360)))

@@ -79,6 +79,8 @@ function play(pack,{m,chosen}){
       const place=missed=>save({here,been,right,picks,missed});
       const opts=el("div",{className:"opts"},...picks.map(i=>el("button",{textContent:name(i),onclick(){
         const ok=right.includes(i);
+        EntryTicket.sound?.(ok?"right":"wrong");
+        if(ok||entry)EntryTicket.sound?.("whoosh",.35);
         if(!entry){entry={prompt:`${cap(the(name(T.from)))} to ${the(name(to))}: which ${kind} ${set.year?`did ${the(name(here))} border in ${set.year}`:`does ${the(name(here))} border`} on the way?`,studentAnswer:name(i),correctAnswer:answer.map(name).join(" or "),correct:ok};log.push(entry);
           if(!ok){this.disabled=true;this.classList.add("tried");this.setAttribute("aria-label",name(i)+". Not right");Kit.say(say,"Not that one.",`${cap(the(name(here)))} ${set.year?"did":"does"} not border ${the(name(i))}. Give it one more try.`);place(i);h.focus({preventScroll:true});map.block();return}}
         else{entry.secondAnswer=name(i);entry.secondCorrect=ok}
@@ -87,6 +89,7 @@ function play(pack,{m,chosen}){
         if(far[here]===1)save();
         if(far[here]>1){map.drive(go);Kit.say(say,...news);ask();h2().focus({preventScroll:true});return}
         // The next border is the finish
+        EntryTicket.sound?.("ding",1);
         map.drive(go,to);
         const last=n+1===trips.length,next=el("button",{className:"main",id:"next",textContent:last?"See my results":"Start the next trip",onclick(){last?end():(n++,trip())}});
         const done=el("h2",{tabIndex:-1,textContent:`You made it to ${the(name(to))}!`});Kit.say(say,...news);say.append(` ${cap(the(name(go)))} ${set.year?"bordered":"borders"} ${the(name(to))}, so you drive right in.`);

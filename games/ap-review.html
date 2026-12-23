@@ -41,7 +41,7 @@ async function load(pack){
   const take=(kind,set)=>{const n=POOL[kind],have=ids.filter(u=>bank[kind][u].length);
     return EntryTicket.exam.turns(course.id,have,(set+1)*n).slice(-n).map(t=>bank[kind][t.unit][t.nth%bank[kind][t.unit].length])};
   pack.deal=()=>{
-    const set=pack.set??Math.floor(Math.random()*500),of=q=>q.source.quote||q.source.image,out=[],seen=new Set();
+    const set=pack.set??Math.floor(Math.random()*500),of=q=>q.source.quote||q.source.text||q.source.image,out=[],seen=new Set();
     for(const q of mix(take("sources",set)))if(out.length<SOURCES&&!out.some(o=>of(o)===of(q))){out.push(q);seen.add(q.prompt)}
     // Take a question from each unit before a second one from any
     const units=new Set(),rest=mix(take("plain",set));
@@ -69,6 +69,7 @@ function play(pack){
     const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<list.length?"Next question":"Finish",onclick(){++n<list.length?ask():finish()}});
     const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
       const ok=o===right;
+      EntryTicket.sound?.(ok?"right":"wrong");
       log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});save();
       for(const b of opts.children)b.disabled=true;
       this.classList.add(ok?"right":"wrong");

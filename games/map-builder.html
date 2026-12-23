@@ -131,11 +131,13 @@ function play(pack,{m,chosen}){
       return open.has(on)?on:near&&d(near)<(view.places[near].water&&!on?40:22)?near:null;
     }
     function light(id){sheet.querySelectorAll(".hot").forEach(e=>e.classList.remove("hot"));if(id){G.at[id]?.classList.add("hot");marks[id]?.classList.add("hot")}}
-    function hold(b){held?.classList.remove("held");held?.setAttribute("aria-pressed","false");held=b;b?.classList.add("held");b?.setAttribute("aria-pressed","true")}
+    function hold(b){held?.classList.remove("held");held?.setAttribute("aria-pressed","false");held=b;if(b)EntryTicket.sound?.("tap");b?.classList.add("held");b?.setAttribute("aria-pressed","true")}
     function drop(b,id){
       const me=b.id_,ok=me===id,n=name(set,me);if(!R.cards.includes(me)||state[me])return;
       const again=R.first.has(me);(again?R.second:R.first).set(me,id);light(null);drops.push([me,id]);save(drops);
+      if(!ok&&!again)EntryTicket.sound?.("wrong");
       if(!ok&&!again){hold(null);b.classList.remove("bad");b.offsetWidth;b.classList.add("bad");Kit.say(say,"Not there.",`Give ${the(n)} one more try.`);if(b.keys_)b.focus();return}
+      EntryTicket.sound?.(ok?"right":"wrong");
       hold(null);last=me;state[me]=ok?again?"late":"ok":"no";open.delete(me);const at=cards.indexOf(b);cards.splice(at,1);b.remove();sure=0;if(!cards.length)finished();draw();
       Kit.say(say,ok?"Right!":"Not there.",ok?`You found ${the(n)}.`:`${the(n).replace(/^t/,"T")} is marked in red.`);
       if(cards.length){if(b.keys_)cards[Math.min(at,cards.length-1)].focus();return}
