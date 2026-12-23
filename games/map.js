@@ -12,7 +12,7 @@ const GeoMap={
   period(m,pack){const ids=m.units?.[pack.unit]||[];const id=ids[Math.floor(pack.random()*ids.length)];return m.sets.filter(s=>s.id===id)},
   mix(a,random){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a},
   /* "the" in front of names that need it */
-  the:n=>/^(United (States|Kingdom|Arab)|Netherlands|Philippines|Democratic Rep|Republic of|Central African|Dominican|Solomon|Louisiana P|Gadsden|Mexican|Texas A|Oregon C|Vermont R|Northwest T|Southwest T|Unorganized|.* Ocean$)/.test(n)?"the "+n:n.replace(/^The /,"the "),
+  the:n=>/^(United (States|Kingdom|Arab)|Netherlands|Gambia|Comoros|Philippines|Democratic Rep|Republic of|Central African|Dominican|Solomon|Louisiana P|Gadsden|Mexican|Texas A|Oregon C|Vermont R|Northwest T|Southwest T|Unorganized|.* Ocean$)/.test(n)?"the "+n:n.replace(/^The /,"the "),
   list:a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" and "+a.at(-1),
   /* The part of the page that holds these places, with a margin */
   frame(view,ids,margin=.07){
