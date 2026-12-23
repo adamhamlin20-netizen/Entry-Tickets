@@ -51,6 +51,12 @@ columns("us-urban-share.svg","Americans living in cities and towns","Percent of 
 columns("us-black-population-south.svg","Black Americans living in the South","Percent of all Black Americans",[("1900",89.7),("1910",89.0),("1920",85.2),("1930",78.7),("1940",77.0)],lambda v:f"{v:.0f}%")
 columns("us-cars.svg","Cars registered in the United States","Millions of cars",[("1910",.458),("1915",2.332),("1920",8.132),("1925",17.481),("1930",23.035)],lambda v:f"{v:.1f}")
 columns("us-unemployment.svg","Unemployment in the United States","Percent of workers without a job",[("1929",3.2),("1931",15.9),("1933",24.9),("1935",20.1),("1937",14.3),("1939",17.2),("1941",9.9),("1943",1.9)],lambda v:f"{v:.0f}%")
+# US History Period 8
+columns("us-births.svg","Births in the United States","For every 1,000 women aged 15 to 44",[("1940",80),("1945",86),("1950",106),("1955",118),("1960",118),("1965",96),("1970",88),("1975",66),("1980",68)])
+columns("us-homes-tv.svg","American homes with a television","Percent of all homes",[("1950",9),("1955",64.5),("1960",87.1),("1965",92.6),("1970",95.3)],lambda v:f"{v+1e-9:.0f}%")
+columns("us-troops-vietnam.svg","US troops in Vietnam","Thousands of troops",[("1964",23.3),("1965",184.3),("1966",385.3),("1967",485.6),("1968",536.1),("1969",475.2),("1970",334.6),("1971",156.8),("1972",24.2)],lambda v:f"{v:.0f}")
+columns("us-poverty.svg","Americans living in poverty","Percent of all people",[("1959",22.4),("1964",19.0),("1966",14.7),("1969",12.1),("1973",11.1),("1980",13.0)],lambda v:f"{v:.1f}%")
+columns("us-trust-government.svg","Trust in the federal government","Percent who trusted it always or most of the time",[("1958",73),("1964",77),("1974",36)],lambda v:f"{v}%")
 def quotas():
     d=[("Germany",51227),("Great Britain",34007),("Ireland",28567),("Poland",5982),("Italy",3845),("Russia",2248),("Greece",100)];x0,x1,y=130,W-80,84
     p=[T(20,30,"Yearly immigration limits, 1925 to 1927",19,weight=700),T(20,54,"Most people allowed to move to the US each year",15,fill=SOFT)]
@@ -92,14 +98,16 @@ def zones():
 zones()
 
 # ---- Farming (Human Geography Unit 5)
-def pairs(name,title,sub,groups,series,h=350):  # two columns for each group; series is ((color, label), (color, label))
+def pairs(name,title,sub,groups,series,h=350,fmt=lambda v:f"{v:.1f}"):  # two columns for each group; series is ((color, label), (color, label))
     top,base=136,h-34;m=max(v for _,*vs in groups for v in vs);n=len(groups);bw=min(48,(W-40)/n/2-8);p=[T(20,30,title,19,weight=700),T(20,54,sub,15,fill=SOFT)]
     for y,(c,t) in zip((68,92),series):p+=[f'<rect x="20" y="{y}" width="14" height="14" rx="3" fill="{c}"/>',T(42,y+12,t,15)]
     for i,(k,*vs) in enumerate(groups):
         cx=20+(W-40)/n*(i+.5)
-        for v,x,(c,_) in zip(vs,(cx-bw-1,cx+1),series):H=(base-top)*v/m;p+=[bar(x,base-H,bw,H,c),T(x+bw/2,base-H-8,f"{v:.1f}",15,"middle",weight=600)]
+        for v,x,(c,_) in zip(vs,(cx-bw-1,cx+1),series):H=(base-top)*v/m;p+=[bar(x,base-H,bw,H,c),T(x+bw/2,base-H-8,fmt(v),15,"middle",weight=600)]
         p.append(T(cx,base+22,k,15,"middle",SOFT))
     save(name,h,p+[f'<path d="M20 {base}H{W-20}" stroke="{SOFT}"/>'])
+pairs("us-stagflation.svg","Inflation and unemployment","Percent",[("1965",1.6,4.5),("1970",5.7,4.9),("1975",9.1,8.5),("1980",13.5,7.1)],((BLUE,"How much prices rose that year"),(ORANGE,"Workers without a job")))
+pairs("black-voter-registration.svg","Black adults registered to vote","Percent in four southern states",[("Mississippi",6.7,59.8),("Alabama",19.3,51.6),("Georgia",27.4,52.6),("Louisiana",31.6,58.9)],((BLUE,"Before the Voting Rights Act of 1965"),(ORANGE,"In 1967")),fmt=lambda v:f"{v:.0f}")
 columns("britain-farm-workers.svg","Workers in farming in Britain","Percent of all workers whose job was farming",[("1522",58),("1700",39),("1759",37),("1801",32),("1851",24)],lambda v:f"{v}%")
 columns("us-farm-workers.svg","Workers in farming in the United States","Percent of all workers whose job was farming",[("1900",41),("1930",21.5),("1945",16),("1970",4),("2000",1.9)],lambda v:f"{v:g}%")
 pairs("wheat-yields.svg","Wheat harvests in India and Mexico","Metric tons grown on each hectare of land",[("1961",.851,1.68),("1980",1.44,3.848),("2000",2.78,4.94),("2014",3.15,5.19)],((BLUE,"India"),(ORANGE,"Mexico")))
@@ -490,3 +498,17 @@ def landings(P):
     for i,((x,y),(_,_,n,w,dx,dy,an)) in enumerate(zip(pts,q)):o+=f'<circle cx="{x:.0f}" cy="{y:.0f}" r="6" fill="{ORANGE}" stroke="#fff" stroke-width="2"/>'+T(x+dx,y+dy,n,15,an,weight=700,extra=HALO)+T(x+dx,y+dy+16,w,14,an,SOFT,extra=HALO)
     return o
 geomap("pacific-landings.svg","US landings in the Pacific, 1942 to 1945","Selected islands, with the month each landing began",(95,-25,180,55),flat(10),[(112,-17),(179.5,45)],on=("JPN",),legend="Japan",labels=[(116.5,31,"China"),(134,-15.6,"Australia"),(122.2,12.5,"Philippines",12)],marks=[landings])
+
+# ---- US History Period 8: how far missiles in Cuba could reach in 1962
+def reach(P):
+    o='<clipPath id="m"><rect y="68" width="480" height="900"/></clipPath><g clip-path="url(#m)">'
+    for nm,c in((2200,BLUE),(1100,ORANGE)):
+        a=math.radians(22.7);b=math.radians(-83.3);d=nm/3440.07;pts=[]
+        for i in range(181):
+            q=math.radians(i*2);la=math.asin(math.sin(a)*math.cos(d)+math.cos(a)*math.sin(d)*math.cos(q));lo=b+math.atan2(math.sin(q)*math.sin(d)*math.cos(a),math.cos(d)-math.sin(a)*math.sin(la));pts.append(P(math.degrees(lo),math.degrees(la)))
+        o+=f'<path d="M{"L".join(f"{x:.1f} {y:.1f}" for x,y in pts)}z" fill="{c}" fill-opacity=".14" stroke="{c}" stroke-width="3"/>'
+    o+='</g>'
+    for lon,lat,n,dx,dy,an in((-80.2,25.8,"Miami",8,5,"start"),(-95.4,29.8,"Houston",0,-9,"middle"),(-77,38.9,"Washington, DC",7,12,"start"),(-74,40.7,"New York",8,1,"start"),(-87.6,41.9,"Chicago",0,-9,"middle"),(-105,39.7,"Denver",0,-9,"middle"),(-118.2,34.1,"Los Angeles",6,-8,"middle"),(-122.3,47.6,"Seattle",2,-9,"middle")):
+        x,y=P(lon,lat);o+=f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{INK}" stroke="#fff" stroke-width="1.5"/>'+T(x+dx,y+dy,n,14,an,weight=600,extra=HALO)
+    x,y=P(-83.3,22.7);return o+T(x+16,y+20,"Cuba",15,"middle",weight=700,extra=HALO)
+geomap("cuba-missile-range.svg","Soviet missiles in Cuba, 1962","Circles: ranges of 1,100 and 2,200 nautical miles",(-170,-5,-30,75),lcc(-92,35,20,50),[(-121,10),(-62,10),(-128,49),(-58,49),(-92,56)],on=("CUB",),fill=INK,marks=[reach])

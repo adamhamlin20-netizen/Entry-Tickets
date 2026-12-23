@@ -26,7 +26,7 @@ select{-webkit-appearance:none;appearance:none;width:100%;min-height:60px;border
 </style></head><body>
 <header class="wrap hero">
 <h1>Entry tickets</h1>
-<p>Pick your class, play a short game, then download your results and turn them in on Canvas.</p>
+<p>Find your class and play a game. When you’re done, download your results and turn them in on Canvas.</p>
 <div class="strip" role="group" aria-label="Classes">
 <a class="stub" style="--c:var(--history)" data-c="us-history" href="index.html">
 <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="a" x2="0" y2="1"><stop stop-color="#f58a5b"/><stop offset="1" stop-color="#ffd08a"/></linearGradient></defs><path fill="url(#a)" d="M0 0h400v300H0z"/><circle cx="306" cy="84" r="38" fill="#fff0c4"/><path fill="#e2705a" d="M0 214q90-44 200-14t200-20v120H0z"/>
@@ -45,13 +45,13 @@ select{-webkit-appearance:none;appearance:none;width:100%;min-height:60px;border
 <span>Personal Finance</span><small></small></a>
 </div></header>
 <main class="wrap" id="games">
-<div class="head"><div><h2 id="heading">Pick your class to see today’s games</h2><p id="topics"></p></div></div>
+<div class="head"><div><h2 id="heading">Pick your class to get started</h2><p id="topics"></p></div></div>
 <div id="today" hidden></div>
 <div id="menu" hidden><label for="pick">Game</label><div class="box"><select id="pick"></select></div></div>
 <div id="game" aria-live="polite"></div>
-<noscript><p>These games need JavaScript turned on.</p></noscript>
+<noscript><p>You need to turn on JavaScript to play these games.</p></noscript>
 </main>
-<footer class="wrap"><p>No account needed. This site does not collect your name or your answers. Your results stay on your device until you turn them in.</p></footer>
+<footer class="wrap"><p>You don’t need an account for this. The site doesn’t collect your name or your answers, so I only see your results once you turn them in.</p></footer>
 <script src="content/courses.js"></script>
 <script src="shared/unit.js"></script>
 <script src="games.js"></script>
@@ -75,15 +75,15 @@ if(at)(async()=>{
   const here=query(at.key,at.topics,at.review),pick=$("pick"),none=t=>`<p class="none">${t}</p>`;
   const c=await content(at.key,at.topics),games=c.failed?[]:unitGames(c),skills=skillGames(at.course),all=[...games,...skills];
   const group=(name,list)=>list.length?`<optgroup label="${name}">${list.map(g=>`<option value="${all.indexOf(g)}">${esc(g.title)}</option>`).join("")}</optgroup>`:"";
-  pick.innerHTML='<option value="">Choose a game</option>'+group("Games for this unit",games)+group("Skills practice, the same all year",skills);
+  pick.innerHTML='<option value="">Pick a game</option>'+group("Games for this unit",games)+group("Skills practice, the same all year",skills);
   $("menu").hidden=!all.length;
   // Today's ticket, when this page shows the unit the class is on now. daily.html works out the game again, so a page left open overnight still opens the right one
   const now=await units,{ticket,today}=EntryTicket.daily,t=!c.failed&&now[at.course.id]===at.unit&&!at.topics.length&&await ticket(at.course,at.unit,today()).catch(()=>null);
   if(t){
-    $("today").innerHTML=`<div class="game" style="--c:var(--${color[at.course.id]})"><b>Today’s ticket</b><div><h3>${esc(t.game.title)}</h3><p>Everyone in your class gets this game today. It takes about ${esc(t.game.minutes)} minutes.</p></div><a class="button main" href="daily.html?class=${at.course.id}" aria-label="Play today’s ticket">Play</a></div>`;
-    $("today").hidden=false;document.querySelector("#menu label").textContent="Or choose a game";
+    $("today").innerHTML=`<div class="game" style="--c:var(--${color[at.course.id]})"><b>Today’s ticket</b><div><h3>${esc(t.game.title)}</h3><p>Everyone in class is playing this one today. It should take you about ${esc(t.game.minutes)} minutes.</p></div><a class="button main" href="daily.html?class=${at.course.id}" aria-label="Play today’s ticket">Play</a></div>`;
+    $("today").hidden=false;document.querySelector("#menu label").textContent="Or pick a different game";
   }
-  const start=c.failed?none('The games for this unit didn’t load. Check your internet connection, then <a href="">try again</a>.'):games.length?"":none("No games are ready for this unit yet. Check with your teacher.");
+  const start=c.failed?none('The games for this unit didn’t load. Check your internet, then <a href="">try again</a>.'):games.length?"":none("I don’t have any games ready for this unit yet. If you see this in class, let me know.");
   const show=()=>{
     const g=all[pick.value||-1];
     $("game").innerHTML=g?`<div class="game" style="--c:var(--${color[at.course.id]})"><b>About ${esc(g.minutes)} minutes</b><div><h3>${esc(g.title)}</h3><p>${esc(g.about)}</p></div><a class="button main" href="${esc(g.page+here)}" aria-label="Play ${esc(g.title)}">Play</a></div>`:start;
