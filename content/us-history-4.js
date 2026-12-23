@@ -271,7 +271,7 @@ addUnit("us-history", 4, {
   events: [
     { topic: "4.2", year: 1803, event: "The US buys the Louisiana Territory from France", why: "The purchase doubled the size of the country." },
     { topic: "4.4", year: 1812, event: "Congress declares war on Great Britain", why: "Impressment and trade limits were among the causes." },
-    { topic: "4.3", year: 1820, event: "Congress admits Missouri as a slave state and Maine as a free state", why: "The Missouri Compromise only eased the conflict for a time." },
+    { topic: "4.3", year: 1820, event: "Congress agrees to admit Missouri as a slave state and Maine as a free state", why: "The Missouri Compromise only eased the conflict for a time." },
     { topic: "4.4", year: 1823, event: "President Monroe warns Europe against new colonies in the Americas", why: "The Monroe Doctrine claimed a leading role for the US in the hemisphere." },
     { topic: "4.5", year: 1825, event: "The Erie Canal opens", why: "It cut shipping costs and helped New York City grow." },
     { topic: "4.7", year: 1828, event: "Andrew Jackson is elected president", why: "More white men could vote than ever before." },

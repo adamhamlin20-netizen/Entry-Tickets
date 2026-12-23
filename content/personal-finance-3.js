@@ -36,7 +36,7 @@ addUnit("personal-finance", 3, {
       why: "More demand than supply pushes the price up." },
     { topic: "3.3", prompt: "What does an index such as the S&P 500 do?",
       options: ["Tracks how a group of stocks is doing", "Sets the price of each stock every day", "Promises investors a yearly profit", "Lends money to large companies"],
-      why: "The S&P 500 follows about 500 large U.S. companies." },
+      why: "The S&P 500 follows about 500 large US companies." },
     { topic: "3.3", prompt: "What is a bull market?",
       options: ["A time when stock prices are rising overall", "A time when stock prices are falling overall", "A market where only farm goods are traded", "A market that is closed for the holidays"],
       why: "A bear market is the opposite: prices have fallen a lot, often by 20% or more." },

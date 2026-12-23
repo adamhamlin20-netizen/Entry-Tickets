@@ -83,7 +83,7 @@ addUnit("personal-finance", 1, {
         { text: "Checking your savings goal first", group: 0, why: "You weighed the choice against your plan." },
         { text: "Buying because the “original price” was high", group: 1, why: "This is anchoring." },
         { text: "Finishing a bad movie because you paid for it", group: 1, why: "This is the sunk cost fallacy." },
-        { text: "Buying a coin because everyone else is", group: 1, why: "This is herd mentality." }
+        { text: "Buying a cryptocurrency because everyone else is", group: 1, why: "This is herd mentality." }
       ] },
     { topic: "1.3", prompt: "Is this a short-term goal or a long-term goal?", groups: ["Short-term", "Long-term"],
       items: [

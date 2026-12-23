@@ -51,17 +51,18 @@ const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
 const course=()=>COURSES.find(c=>c.id===$("course").value),unit=()=>course().units.find(u=>u.id===+$("unit").value);
 const plural=(n,w)=>n+" "+(n===1?w:w+"s");
 const count=(c,t)=>LISTS.map(k=>[c[k].filter(x=>!t||x.topic===t||x.topics?.includes(t)).length,k.slice(0,-1)]).filter(x=>x[0]).map(x=>plural(...x)).join(", ")||"nothing yet";
-let turn=0;
+let turn=0,linkTurn=0;
 $("course").innerHTML=COURSES.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join("");
 $("now").innerHTML=COURSES.map(c=>`<li><b>${esc(c.name)}</b>: ${esc(now[c.id]?.name||"no unit found")}</li>`).join("");
 function units(){$("unit").innerHTML=course().units.map(u=>`<option value="${u.id}"${u===now[course().id]?" selected":""}>${esc(u.name)}${u===now[course().id]?" (now)":""}</option>`).join("");topics()}
 async function topics(){
+  $("topics").innerHTML="";   // so the last unit's topics can't go into a link while the new ones load
   const mine=++turn,u=unit(),c=await content(course().id+"-"+u.id);if(mine!==turn)return;
   $("topics").innerHTML=Object.entries(u.topics).map(([t,n])=>`<label class="t"><input type="checkbox" id="t-${t}" value="${t}"><span>${t} ${esc(n)}<small>${count(c,t)}</small></span></label>`).join("");
   links();
 }
 async function links(){
-  const mine=++turn,key=course().id+"-"+unit().id,on=[...$("topics").querySelectorAll(":checked")].map(x=>x.value),c=await content(key,on);if(mine!==turn)return;
+  const mine=++linkTurn,key=course().id+"-"+unit().id,on=[...$("topics").querySelectorAll(":checked")].map(x=>x.value),c=await content(key,on);if(mine!==linkTurn)return;
   const ok=unitGames(c),full=p=>new URL(p+query(key,on,$("review").checked),location.href).href;
   $("say").textContent="";
   $("links").innerHTML=`<p>${on.length?plural(on.length,"topic"):"Whole unit"}: ${count(c)}</p>`+(ok.length?[{title:"All games for this choice",page:"index.html"},...ok].map((g,i)=>`<div class="l"${i?"":' style="margin-top:14px"'}><b>${esc(g.title)}</b><code>${esc(full(g.page))}</code><button data-u="${esc(full(g.page))}">Copy link</button></div>`).join(""):'<p class="none" style="margin-top:12px">There aren’t enough questions here for any game yet. Try more topics or another unit.</p>');

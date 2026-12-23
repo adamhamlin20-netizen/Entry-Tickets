@@ -32,7 +32,7 @@ function secondTry({ container, questions, startedAt }) {
   return new Promise(finish => {
     let n = 0, timer;
     const time = el('time'); time.dataset.read = '';   // read aloud skips the clock
-    const done = () => { clearInterval(timer); box.replaceChildren(); finish(questions); };
+    const done = () => { clearInterval(timer); document.querySelectorAll('dialog.source-big[open]').forEach(d => d.close()); box.replaceChildren(); finish(questions); };   // an enlarged picture may be open when time runs out
     const tick = () => { const s = left(); time.textContent = Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0') + ' left'; if (!s) done(); };
     function ask() {
       const q = list[n], { options, tried, prompt } = q.retry, right = options[0], last = n + 1 === list.length;
