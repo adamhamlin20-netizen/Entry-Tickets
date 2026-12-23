@@ -148,7 +148,7 @@ h1[tabindex]:focus,h2[tabindex]:focus{outline:0}
 </svg>
 <div class="wrap intro">
 <div><h1>Timeline Express</h1><p id="topic"></p></div>
-<div><ol><li>Read the event on the car the crane is holding.</li><li>Tap the + where it belongs in the train. The earliest event rides behind the engine and the latest is at the back.</li><li>Find out the year. Cars you miss come back once at the end.</li></ol>
+<div><ol><li>Read the event on the car the crane is holding.</li><li>Tap the + where it goes in the train. The earliest event goes right behind the engine, and the latest one goes at the back.</li><li>If you miss a car, you’ll get another shot at it at the end.</li></ol>
 </div>
 </div>
 <div class="wrap startrow"><button class="go" id="begin" disabled>Start the game</button></div>
@@ -293,8 +293,8 @@ function draw(){
   $('bar').style.width=100*done/T+'%';
   run++;$('yard').getAnimations({subtree:true}).forEach(a=>a.cancel());document.querySelectorAll('.star').forEach(e=>e.remove());
   $('ticket').innerHTML=S.placed
-    ?`<div role="status"><p class="verdict">${S.ok?'Correct! It was '+e.year+'.':S.second?'Not quite. It was '+e.year+'.':'Not quite.'}</p><p class="why">${S.ok||S.second?esc(e.why||''):used()<LAST_RETRY_AFTER?'You get a second try with this car at the end.':''}</p></div><button class="go" id="next">${S.n+1<T||!S.second&&S.missed.length?'Next car':'Finish the line'}</button>`
-    :`<div><small>${S.second?'Second try. ':''}Where does this car belong?</small><p class="verdict">Tap a + on the train</p></div>`;
+    ?`<div role="status"><p class="verdict">${S.ok?'Correct! It was '+e.year+'.':S.second?'Not quite. It was '+e.year+'.':'Not quite.'}</p><p class="why">${S.ok||S.second?esc(e.why||''):used()<LAST_RETRY_AFTER?'You’ll get another shot at this car at the end.':''}</p></div><button class="go" id="next">${S.n+1<T||!S.second&&S.missed.length?'Next car':'Finish the line'}</button>`
+    :`<div><small>${S.second?'Second try. ':''}Where does this car go?</small><p class="verdict">Tap a + on the train</p></div>`;
   const off=S.placed&&S.line.includes(c);   // the crane has let go of the car
   $('thead').textContent=e.event;$('hook').className='hook'+(off?' empty':'');
   $('lamp').className='lamp'+(S.placed?S.ok?' g':' r':'');document.querySelector('.stamp').style.opacity=S.placed&&!off?1:0;
@@ -344,18 +344,20 @@ const crane={
   async down(k){
     const s=$('scroll'),b=document.querySelector(`[data-k="${k}"]`).parentElement,off=()=>{const g=b.getBoundingClientRect(),v=s.getBoundingClientRect();return g.left+g.width/2-v.left-v.width/2};
     if(Math.abs(off())>4){s.scrollTo({left:s.scrollLeft+off(),behavior:calm()?'instant':'smooth'});for(let i=0;i<9&&Math.abs(off())>4;i++)await wait(calm()?10:50);s.scrollTo({left:s.scrollLeft+off(),behavior:'instant'})}
+    EntryTicket.sound?.('crane');if(!calm())EntryTicket.sound?.('crane',.5);
     this.puff();await this.roll(k,0,1,430);
     const box=document.querySelector('.hook .box'),car=document.querySelector('.stop .box').getBoundingClientRect(),w=box.getBoundingClientRect();
     const drop=car.top-w.top,size=`scale(${164/w.width},${car.height/w.height})`;box.style.transformOrigin='50% 0';
     also(move(box,[T('none'),T(size)],480));await move($('hook'),[T('none'),T(`translateY(${drop}px)`)],520,'cubic-bezier(.4,0,.3,1)');
     return{box,drop,size};
   },
-  async lower(k){$('lamp').className='lamp'+(S.ok?' g':'');document.querySelector('.stamp').style.opacity=0;await this.down(k);await this.roll(k,1,.95,90)},
+  async lower(k){$('lamp').className='lamp'+(S.ok?' g':'');document.querySelector('.stamp').style.opacity=0;await this.down(k);EntryTicket.sound?.('clank');if(S.ok)EntryTicket.sound?.('right',.2);await this.roll(k,1,.95,90)},
   // A wrong spot: the train backs into the car and knocks it out again
   async bump(k){
     const{box,drop,size}=await this.down(k),at=v=>T(`translateY(${v}px)`);
     await this.roll(k,1,.84,190);
     $('lamp').className='lamp r';this.puff();
+    EntryTicket.sound?.('clank');EntryTicket.sound?.('wrong',.3);
     if(!calm())for(const d of[-84,84]){const e=document.createElement('div');e.className='star';e.style.cssText=`left:calc(50% + ${d}px);bottom:46px`;e.innerHTML=STAR;$('yard').append(e);
       e.animate([{opacity:1,transform:'scale(.2)'},{opacity:1,transform:'scale(1.25) rotate(25deg)',offset:.45},{opacity:0,transform:'scale(1.5) rotate(40deg)'}],520)}
     const engine=document.querySelector('.loco svg');engine.style.transformOrigin='85% 100%';also(move(engine,[T('none'),T('rotate(7deg)'),T('rotate(-2deg)'),T('none')],620,'ease-out'));
@@ -378,7 +380,7 @@ const pan=d=>$('scroll').scrollBy({left:d*Math.max(210,$('scroll').clientWidth*.
 $('earlier').onclick=()=>pan(-1);$('later').onclick=()=>pan(1);
 $('scroll').addEventListener('scroll',()=>{if(!S.busy)pans()},{passive:true});addEventListener('resize',()=>{if(S?.view==='play'&&!S.busy)pans()});
 function toWrite(){
-  S.view='write';save();$('prompt').textContent=GAME.writtenQuestion;$('answer').value=S.written;$('nudge').textContent=S.timeUp?'Time is up for placing cars.':'';S.nudged=0;
+  S.view='write';save();$('prompt').textContent=GAME.writtenQuestion;$('answer').value=S.written;$('nudge').textContent=S.timeUp?'Time’s up for placing cars, but you can still answer this.':'';S.nudged=0;
   $('recap').innerHTML=S.line.map(i=>`<li>${E(i).year}: ${esc(E(i).event)}</li>`).join('');
   show('write');document.querySelector('#write h1').focus({preventScroll:true});
 }
@@ -408,7 +410,7 @@ $('track').onclick=e=>{const b=e.target.closest('button');if(b)place(+b.dataset.
 $('ticket').onclick=e=>{if(e.target.id==='next')next()};
 $('answer').oninput=e=>{S.written=e.target.value.trim();save()};
 $('wform').onsubmit=e=>{e.preventDefault();
-  if(!S.written&&!S.nudged){S.nudged=Date.now();$('nudge').textContent='You have not written anything yet. Press again to skip it.';$('answer').focus();return}
+  if(!S.written&&!S.nudged){S.nudged=Date.now();$('nudge').textContent='You haven’t written anything yet. If you still want to skip it, press the button again.';$('answer').focus();return}
   if(!S.written&&Date.now()-S.nudged<700)return;   // the second half of a double tap
   finish()};
 addEventListener('keydown',e=>{

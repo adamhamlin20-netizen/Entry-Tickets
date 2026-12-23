@@ -13,7 +13,7 @@
 @media(max-height:420px) and (max-width:950px){.side .opts button{font-size:14px;padding-inline:3px}}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
@@ -32,7 +32,7 @@ const scene=`<svg viewBox="0 0 640 290" preserveAspectRatio="xMidYMax slice" rol
 function play(pack,{m,chosen}){
   const {the,mix}=GeoMap,rnd=pack.random,us=pack.course==="us-history";let trips,n,log,t0,title,total;
   $("#unit").textContent=pack.courseName;
-  const intro=()=>Kit.intro(box,{title:"Road Trip",scene,onStart:begin,steps:[`Drive from one ${us?"state":"country"} to another. The flag marks where you are going.`,`At each stop, pick a ${us?"state":"country"} that shares a border with the one you are in.`,"Miss one? You get one more try at the same stop."]});
+  const intro=()=>Kit.intro(box,{title:"Road Trip",scene,onStart:begin,steps:[`Drive from one ${us?"state":"country"} to another. The flag shows where you’re going.`,`At each stop, pick a ${us?"state":"country"} that shares a border with the one you’re in.`,"If you miss one, you get one more try at that stop."]});
   // Regions too small for a trip are left out, in case someone types them into a link
   const roomy=s=>Roads.pairs(m,s).length>2;
   function plan(){
@@ -79,14 +79,17 @@ function play(pack,{m,chosen}){
       const place=missed=>save({here,been,right,picks,missed});
       const opts=el("div",{className:"opts"},...picks.map(i=>el("button",{textContent:name(i),onclick(){
         const ok=right.includes(i);
+        EntryTicket.sound?.(ok?"right":"wrong");
+        if(ok||entry)EntryTicket.sound?.("whoosh",.35);
         if(!entry){entry={prompt:`${cap(the(name(T.from)))} to ${the(name(to))}: which ${kind} ${set.year?`did ${the(name(here))} border in ${set.year}`:`does ${the(name(here))} border`} on the way?`,studentAnswer:name(i),correctAnswer:answer.map(name).join(" or "),correct:ok};log.push(entry);
-          if(!ok){this.disabled=true;this.classList.add("tried");this.setAttribute("aria-label",name(i)+". Not right");Kit.say(say,"Not that one.",`${cap(the(name(here)))} ${set.year?"did":"does"} not border ${the(name(i))}. Try once more.`);place(i);h.focus({preventScroll:true});map.block();return}}
+          if(!ok){this.disabled=true;this.classList.add("tried");this.setAttribute("aria-label",name(i)+". Not right");Kit.say(say,"Not that one.",`${cap(the(name(here)))} ${set.year?"did":"does"} not border ${the(name(i))}. Give it one more try.`);place(i);h.focus({preventScroll:true});map.block();return}}
         else{entry.secondAnswer=name(i);entry.secondCorrect=ok}
         const go=ok?i:right[0];been.push(go);here=go;
-        const news=ok?["Right!",`Welcome to ${the(name(go))}.`]:["Not that one.",`The road goes through ${the(name(go))}, so you are there now.`];
+        const news=ok?["Right!",`Welcome to ${the(name(go))}.`]:["Not that one.",`The road goes through ${the(name(go))}, so that’s where you are now.`];
         if(far[here]===1)save();
         if(far[here]>1){map.drive(go);Kit.say(say,...news);ask();h2().focus({preventScroll:true});return}
         // The next border is the finish
+        EntryTicket.sound?.("ding",1);
         map.drive(go,to);
         const last=n+1===trips.length,next=el("button",{className:"main",id:"next",textContent:last?"See my results":"Start the next trip",onclick(){last?end():(n++,trip())}});
         const done=el("h2",{tabIndex:-1,textContent:`You made it to ${the(name(to))}!`});Kit.say(say,...news);say.append(` ${cap(the(name(go)))} ${set.year?"bordered":"borders"} ${the(name(to))}, so you drive right in.`);

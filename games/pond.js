@@ -57,7 +57,9 @@ class Stage{
   drawBits(c){for(const b of this.bits){c.globalAlpha=clamp((b.life-b.n)*4);oval(c,b.x,b.y,b.r,b.r,b.col)}c.globalAlpha=1}
   drawRings(c,col){for(const r of this.rings){const q=r.n/r.life;c.globalAlpha=(1-q)*.8;c.strokeStyle=col;c.lineWidth=2.5*(1-q)+.5;c.beginPath();c.ellipse(r.x,r.y,(24+q*52)*r.s,(6+q*13)*r.s,0,0,TAU);c.stroke()}c.globalAlpha=1}
   // crouch, fly along an arc, squash on landing
-  async leap(x,y,up,ms,land){const h=this.h,x0=h.x,y0=h.y;
+  async leap(x,y,up,ms,land){
+    if(!calm.matches)window.EntryTicket?.sound?.("hop");
+    const h=this.h,x0=h.x,y0=h.y;
     await this.go(130,q=>{h.sy=1-.2*q;h.sx=1+.12*q},out);
     await this.go(ms,q=>{h.x=lerp(x0,x,q);h.y=lerp(y0,y,q)-4*up*q*(1-q);const a=sin(Math.PI*q);h.air=clamp(a*1.6);h.sx=1+.1*a;h.sy=1-.06*a;h.face=x<x0?-1:1;h.rot=(q-.45)*.9*a*h.face},q=>q);
     h.x=x;h.y=y;h.air=0;h.rot=0;if(land)land();
@@ -127,6 +129,7 @@ const WY=222,pond={
     const ux=h.x,uy=h.y,lo=WY+JIT[k]+14;
     await s.leap(SX(k),this.Y(k),62,460,()=>{s.ring(SX(k),lo,1);s.go(300,q=>o.dip=sin(q*Math.PI)*(1-q))});
     await s.go(300,q=>o.open=q,out);await s.go(180);
+    if(!calm.matches)window.EntryTicket?.sound?.("splash");
     s.splash(SX(k),lo,26,wet);s.ring(SX(k),lo,1.5,1.6);h.swim=lo+2;
     await s.go(300,q=>{o.y=62*q;h.y=lerp(this.Y(k),lo+52,q)},q=>q*q);s.splash(SX(k)-10,lo,14,wet,.7);
     await s.go(280,q=>h.y=lerp(lo+52,lo+22,q),out);h.face=-1;
