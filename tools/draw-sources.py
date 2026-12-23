@@ -330,6 +330,89 @@ def sites():
     save("city-sites.svg",362,p)
 sites()
 
+# ---- Industry and development (Human Geography Unit 7)
+columns("uk-coal-smoke.svg","Carbon dioxide from burning coal in Britain","Millions of metric tons released each year",[("1750",9.3),("1800",31.3),("1850",122.3),("1900",416.7)],lambda v:f"{v:.0f}")
+def sectors():
+    S=((BLUE,"Farming"),(ORANGE,"Industry"),("#8fb996","Services"));p=[T(20,30,"What kinds of jobs do people have?",19,weight=700),T(20,54,"Percent of all workers, 2024",15,fill=SOFT)]
+    for i,(c,t) in enumerate(S):p+=[f'<rect x="{20+i*120}" y="72" width="14" height="14" rx="3" fill="{c}"/>',T(42+i*120,84,t,15)]
+    for i,(k,*v) in enumerate((("Ethiopia",61,6,33),("China",22,32,46),("United States (farming: 2%)",2,19,79))):
+        y=112+i*72;x=20;p.append(T(20,y+14,k,15,weight=600))
+        for (c,_),n in zip(S,v):
+            w=440*n/100;p.append(f'<rect x="{x:.1f}" y="{y+22}" width="{w-2:.1f}" height="32" rx="3" fill="{c}"/>');p.append(T(x+w/2,y+44,f"{n}%",15,"middle","#fff" if c==BLUE else INK,600) if n>9 else T(x+w/2,y+14,f"{n}%",14,"middle" if n>4 else "start",INK,600) if n>4 else "");x+=w
+    save("jobs-by-sector.svg",328,p)
+sectors()
+def weber():
+    p=[T(20,30,"Where should the copper plant go?",19,weight=700),T(20,54,"100 tons of ore make 2 tons of copper",15,fill=SOFT),f'<rect x="20" y="72" width="440" height="210" fill="#f1efe8"/><path d="M70 190H410" stroke="#777" stroke-width="7"/><path d="M70 190H410" stroke="#fff" stroke-width="2" stroke-dasharray="9 7"/>']
+    for x,k in((130,"A"),(240,"B"),(350,"C")):p+=[f'<circle cx="{x}" cy="190" r="16" fill="{ORANGE}" stroke="#fff" stroke-width="3"/>',T(x,196,k,17,"middle",weight=700)]
+    p+=[f'<path d="M44 176l26-44 26 44z" fill="#8a8273"/>',T(70,226,"Mine",16,"middle",weight=700),f'<path d="M384 176v-50h20v50zM408 176v-34h18v34z" fill="{BLUE}"/>',T(410,226,"Customers",16,"middle",weight=700),T(240,262,"300 miles from the mine to the customers",14,"middle",SOFT)]
+    save("copper-plant.svg",296,p)
+weber()
+def harbor():
+    p=[T(20,30,"The trip of one shipping container",19,weight=700)]
+    for i,(n,a,b,c) in enumerate((("1","Factory","Truck carries it 40 miles","#e7e2c8"),("2","Port in Asia","Crane lifts it onto a ship","#cfe3ee"),("3","Port in California","Crane moves it from ship to train","#cfe3ee"),("4","Rail yard in Kansas","Crane moves it from train to truck","#e7e2c8"),("5","Store","Workers unpack the goods","#e7e2c8"))):
+        y=48+i*66;p+=[f'<rect x="20" y="{y}" width="440" height="54" rx="8" fill="{c}"/>',f'<circle cx="50" cy="{y+27}" r="16" fill="{ORANGE}"/>',T(50,y+33,n,17,"middle",weight=700),T(80,y+23,a,16,weight=700),T(80,y+43,b,15)]+([f'<path d="M50 {y+54}v12" stroke="{SOFT}" stroke-width="3"/>'] if i<4 else [])
+    save("container-trip.svg",380,p)
+harbor()
+def table(name,title,head,data,xs,note=None,rowh=42):
+    p=[T(20,30,title,19,weight=700),f'<rect x="20" y="48" width="440" height="58" fill="{BLUE}"/>']
+    for x,t in zip(xs,head):
+        L=t.split("|");p+=[T(x,72+i*20-(0 if len(L)>1 else -10),l,15,"start" if x<60 else "middle","#fff",700) for i,l in enumerate(L)]
+    for i,r in enumerate(data):p+=[f'<rect x="20" y="{106+i*rowh}" width="440" height="{rowh}" fill="{("#fff","#eef4fb")[i%2]}"/>']+[T(x,133+i*rowh,v,16 if x>60 else 15,"start" if x<60 else "middle",weight=600) for x,v in zip(xs,r)]
+    h=106+len(data)*rowh;p.append(f'<rect x="20" y="48" width="440" height="{h-48}" fill="none" stroke="#8a8273"/>')
+    if note:p.append(T(20,h+24,note,13,fill=SOFT))
+    save(name,h+(38 if note else 14),p)
+table("three-countries-hdi.svg","Development in three countries, 2023",("Country","Income per|person (GNI)","Life|expectancy","HDI"),(("Kuwait","$56,612","80 years","0.852"),("Costa Rica","$23,417","81 years","0.833"),("Gabon","$18,854","68 years","0.733")),(32,205,320,415),"HDI runs from 0 to 1. A higher number means more development.")
+def gini():
+    y=84;p=[T(20,30,"How unevenly is income shared?",19,weight=700),T(20,54,"Gini index: a higher number means a bigger gap",15,fill=SOFT)]
+    for i,(k,v) in enumerate((("South Africa",54.1),("Brazil",50.3),("United States",41.8),("Norway",26.5),("Slovakia",23.8))):w=230*v/54.1;p+=[T(130,y+44*i+20,k,15,"end"),f'<path fill="{BLUE}" d="M140 {y+44*i}h{w-4:.1f}q4 0 4 4v20q0 4-4 4H140z"/>',T(148+w,y+44*i+20,f"{v:g}",15,weight=600)]
+    save("income-gap.svg",y+44*5+4,p)
+gini()
+columns("infant-mortality.svg","Deaths before a baby’s first birthday, 2023","Number for every 1,000 babies born",[("Niger",67),("India",25),("Brazil",12),("US",5.5),("Norway",2)],lambda v:f"{v:g}")
+rows("women-in-parliament.svg","Women in national legislatures, 2025","Percent of seats in the lower or only house",[("Rwanda",64),("Mexico",50),("United States",29),("Japan",16),("Nigeria",4)],80)
+def pay():
+    p=[T(20,30,"Typical yearly pay in the United States, 2025",19,weight=700),T(20,54,"People who worked full time all year",15,fill=SOFT)]
+    for i,(k,v,c) in enumerate((("Men",72380,BLUE),("Women",60760,ORANGE))):y=82+i*56;w=300*v/72380;p+=[T(80,y+26,k,16,"end",weight=600),f'<path fill="{c}" d="M90 {y}h{w-4:.1f}q4 0 4 4v32q0 4-4 4H90z"/>',T(98+w,y+26,f"${v:,}",16,weight=600)]
+    save("pay-gap.svg",200,p)
+pay()
+def loan():
+    p=[T(20,30,"How one very small loan was used",19,weight=700)]
+    for i,(a,b) in enumerate((("$200 loan","A bank would not lend so little."),("Sewing machine","She makes school uniforms at home."),("$15 a week in new income","She pays back the loan in five months."),("School fees and a second machine","Her daughters stay in school. She hires a neighbor."))):y=48+i*74;p+=[f'<rect x="20" y="{y}" width="440" height="60" rx="8" fill="{("#fbe3d6","#eef4fb")[i%2]}"/>',T(36,y+25,a,17,weight=700),T(36,y+47,b,15)]+([f'<path d="M240 {y+60}v8m-7 -4l7 8 7-8" fill="none" stroke="{INK}" stroke-width="2.5"/>'] if i<3 else [])
+    save("small-loan.svg",348,p)
+loan()
+def rostow():
+    p=[T(20,30,"One model of economic growth",19,weight=700),f'<path d="M50 60V300H462" stroke="{INK}" stroke-width="2" fill="none"/><path d="M52 292C150 290 190 286 225 262C262 236 280 190 320 150C360 112 410 92 460 84" stroke="{ORANGE}" stroke-width="5" fill="none"/>']
+    for i,(x,y) in enumerate(((90,291),(180,284),(256,238),(330,141),(425,92))):p+=[f'<circle cx="{x}" cy="{y}" r="16" fill="{BLUE}" stroke="#fff" stroke-width="2"/>',T(x,y+6,i+1,17,"middle","#fff",700)]
+    p+=[f'<text transform="translate(36 180) rotate(-90)" text-anchor="middle" font-size="15" fill="{SOFT}">Income per person</text>',T(256,324,"Time",15,"middle",SOFT)]
+    for i,t in enumerate(("1  Traditional society","2  Preconditions for takeoff","3  Takeoff","4  Drive to maturity","5  High mass consumption")):p.append(T(50+(i>2)*215,352+(i%3)*24,t,15))
+    save("growth-stages.svg",416,p)
+rostow()
+def world():
+    p=[T(20,30,"Trade between three groups of countries",19,weight=700)]
+    for y,k,t,c in((52,"Group 1","Banks, new technology, high wages",BLUE),(172,"Group 2","Growing factories, middle incomes","#8fb996"),(292,"Group 3","Mines and farms, low wages",ORANGE)):p+=[f'<rect x="90" y="{y}" width="300" height="60" rx="8" fill="{c}"/>',T(240,y+26,k,17,"middle","#fff" if c==BLUE else INK,700),T(240,y+47,t,15,"middle","#fff" if c==BLUE else INK)]
+    A=lambda d:f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="3"/>'
+    for y in(112,232):p+=[A(f"M150 {y+58}v-50m-6 9l6-10 6 10"),T(164,y+28,"Raw materials" if y>200 else "Cheap goods",14),T(164,y+45,"and cheap labor" if y>200 else "and parts",14),A(f"M320 {y+2}v50m-6-9l6 10 6-10"),T(334,y+36,"Expensive goods",14)]
+    save("trade-groups.svg",368,p)
+world()
+table("two-countries-output.svg","What one worker can make in a day",("Country","Phones","or|bags of coffee"),(("Country A","10","5"),("Country B","2","4")),(32,240,370),"The countries are made up.")
+columns("world-exports.svg","Exports in the world economy","Value of exports, as a percent of the world’s total output",[("1970",12.8),("1990",18.8),("2008",30.7),("2020",26),("2024",29.1)],lambda v:f"{v:.0f}%")
+columns("us-factory-jobs.svg","Factory jobs in the United States","Millions of workers",[("1979",19.6),("1990",17.8),("2000",17.3),("2010",11.5),("2019",12.8)],lambda v:f"{v:g}")
+columns("shenzhen-growth.svg","Population of Shenzhen, China","Millions of people",[("1982",.352),("1990",1.67),("2000",7.01),("2010",10.42),("2020",17.56)],lambda v:f"{v:.1f}")
+def phone():
+    p=[T(20,30,"Who does the work to make one phone?",19,weight=700),T(20,54,"An example, for a phone that sells for $800",15,fill=SOFT)]
+    for i,(a,b,c,w) in enumerate((("Design and marketing","United States and other core countries","$430",430),("Screens, chips and other parts","Japan, South Korea, Taiwan and others","$330",330),("Final assembly","China, India and Vietnam","$40",40))):y=74+i*92;p+=[T(20,y+16,a,16,weight=700),T(20,y+36,b,15,fill=SOFT),f'<path fill="{(BLUE,"#8fb996",ORANGE)[i]}" d="M20 {y+46}h{360*w/430-4:.0f}q4 0 4 4v18q0 4-4 4H20z"/>',T(28+360*w/430,y+64,c,16,weight=600)]
+    save("phone-chain.svg",350,p)
+phone()
+columns("carbon-per-person.svg","Carbon dioxide for each person, 2024","Metric tons from fossil fuels and industry",[("US",14.2),("China",8.7),("India",2.2),("Nigeria",.6)],lambda v:f"{v:g}")
+def denmark():
+    p=[T(20,30,"Electricity in Denmark",19,weight=700),T(20,54,"Percent of all electricity made",15,fill=SOFT)];X=lambda y:60+(y-2000)*15.4;Y=lambda v:300-v*2.2
+    for v in(0,25,50,75,100):p+=[f'<path d="M50 {Y(v)}H440" stroke="{GRID if v else SOFT}"/>',T(44,Y(v)+5,v,13,"end",SOFT)]
+    for c,d,t,ty in((ORANGE,((2000,46),(2002,47),(2004,46),(2006,54),(2008,48),(2010,44),(2012,34),(2014,35),(2016,29),(2018,22),(2020,11),(2022,13),(2024,5)),"Coal",14),(BLUE,((2000,16),(2002,17),(2004,24),(2006,20),(2008,28),(2010,32),(2012,49),(2014,56),(2016,60),(2018,69),(2020,82),(2022,81),(2024,89)),"Renewable sources",-14)):
+        p.append(f'<polyline points="{" ".join(f"{X(y):.0f},{Y(v):.0f}" for y,v in d)}" fill="none" stroke="{c}" stroke-width="4" stroke-linejoin="round"/>')
+        for y,v in(d[0],d[-1]):p+=[f'<circle cx="{X(y):.0f}" cy="{Y(v):.0f}" r="5" fill="{c}"/>',T(X(y)+(4 if y<2010 else 6),Y(v)-11,f"{v:.0f}%",15,"start" if y<2010 else "middle",weight=600,extra=HALO)]
+    p+=[T(X(2015),Y(82),"Renewable",15,"end",weight=700,extra=HALO),T(X(2017),Y(33),"Coal",15,weight=700,extra=HALO)]+[T(X(y),322,y,15,"middle",SOFT) for y in(2000,2008,2016,2024)]
+    save("denmark-electricity.svg",336,p)
+denmark()
+
 # ---- Maps
 feats=[(f["properties"],shape(f["geometry"]).buffer(0)) for f in json.load(open(sys.argv[1]))["features"]]
 # Natural Earth draws Crimea with Russia. Most countries, the US included, count it as Ukraine's.
@@ -386,6 +469,9 @@ geomap("europe-members.svg","Members of one organization, 2026","",(-30,25,60,75
 # Human Geography Unit 6
 MEGA=((139.7,35.7),(77.1,28.6),(121.5,31.2),(-46.6,-23.5),(-99.1,19.4),(31.2,30),(72.8,19),(116.4,39.9),(90.4,23.7),(135.5,34.7),(-74,40.7),(67,24.9),(-58.4,-34.6),(106.5,29.5),(29,41),(88.4,22.6),(121,14.6),(3.4,6.5),(-43.2,-22.9),(117.2,39.1),(15.3,-4.3),(113.3,23.1),(-118.2,34),(37.6,55.7),(114.1,22.5),(74.3,31.5),(77.6,13),(2.35,48.9),(-74.1,4.7),(106.8,-6.2),(80.3,13.1),(-77,-12),(100.5,13.8))
 geomap("megacities.svg","Megacities in 2018","Each dot is an urban area of more than 10 million people",(-130,-45,155,68),flat(10),[(-124,-40),(150,63)],marks=[lambda P:"".join(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="6" fill="{ORANGE}" stroke="#fff" stroke-width="1.5"/>' for x,y in(P(*q) for q in MEGA))])
+
+# Human Geography Unit 7
+geomap("mercosur.svg","Full members of one trade group, 2026","",(-95,-60,-25,16),flat(-20),[(-88,-56),(-28,13)],on=("ARG","BRA","PRY","URY","BOL"),legend="Full members. Venezuela is suspended.",labels=[(-52,-10,"Brazil"),(-65.5,-35,"Argentina",13),(-64.6,-16.6,"Bolivia",12),(-71.5,-31,"Chile",12)])
 
 # ---- US states where women had full voting rights before the 19th Amendment. Drawn from the states file.
 def suffrage():
