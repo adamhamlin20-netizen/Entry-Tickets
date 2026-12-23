@@ -103,13 +103,13 @@ function play(pack,{m,chosen}){
     const spotOf=id=>marks[id]||G.at[id];
     function side_(id){const[x,y]=view.places[id].c,X=(x-frame[0])/frame[2],Y=(y-frame[1])/frame[3];return(Y<.36?"top":Y>.64?"bottom":"middle")+" "+(X<.36?"left":X>.64?"right":"center")}
     function lay(){
-      G.over.replaceChildren();marks={};const k=G.scale(),taken=[...open].map(i=>view.places[i].c);
+      G.over.replaceChildren();marks={};const k=G.scale(),screen=G.toScreen(),box=G.svg.getBoundingClientRect(),taken=[...open].map(i=>view.places[i].c);
       // Places too small to hit get a circle, set where it covers the fewest others
       const small=[...open,...Object.keys(state)].filter(i=>{const p=view.places[i];return p.water||Math.min(p.b[2]-p.b[0],p.b[3]-p.b[1])*k<30&&(p.b[2]-p.b[0])*(p.b[3]-p.b[1])*k*k<1500});
       const rad=15/k,put=[];
       for(const i of small){const p=view.places[i],size=p.water?wet_()/k:rad;let c=p.c;
         if(!p.water){let best=-1e9;for(const d of[34,50,68])for(let a=0;a<16;a++){const q=[p.c[0]+Math.cos(a*Math.PI/8)*d/k,p.c[1]+Math.sin(a*Math.PI/8)*d/k];
-          const m0=G.toScreen(q),box=G.svg.getBoundingClientRect();if(m0[0]<box.left+18||m0[0]>box.right-18||m0[1]<box.top+18||m0[1]>box.bottom-18)continue;
+          const m0=screen(q);if(m0[0]<box.left+18||m0[0]>box.right-18||m0[1]<box.top+18||m0[1]>box.bottom-18)continue;
           const clear=Math.min(...put.map(o=>Math.hypot(o[0]-q[0],o[1]-q[1])*k-34),...taken.filter(o=>o!==p.c).map(o=>Math.hypot(o[0]-q[0],o[1]-q[1])*k-26),12);
           const score=clear*4-d*.35-(G.onLand(q)?14:0);if(score>best){best=score;c=q}}
           put.push(c);const n=Math.hypot(c[0]-p.c[0],c[1]-p.c[1])||1;G.mk("line",{x1:p.c[0],y1:p.c[1],x2:c[0]-(c[0]-p.c[0])/n*size,y2:c[1]-(c[1]-p.c[1])/n*size},G.over);G.mk("circle",{cx:p.c[0],cy:p.c[1],r:2.6/k,class:"dot"},G.over)}
@@ -125,7 +125,7 @@ function play(pack,{m,chosen}){
     R.close=()=>{lift();document.removeEventListener("pointermove",move);document.removeEventListener("pointerup",up);document.removeEventListener("pointercancel",lift)};
     // The waiting place under a point on the screen: a circle first, then the shape, then the closest one within reach
     function spotAt(x,y){
-      const d=id=>{const p=G.toScreen(marks[id]?.at_||view.places[id].c);return Math.hypot(p[0]-x,p[1]-y)},ids=[...open],near=ids.sort((a,b)=>d(a)-d(b))[0];
+      const screen=G.toScreen(),d=id=>{const p=screen(marks[id]?.at_||view.places[id].c);return Math.hypot(p[0]-x,p[1]-y)},ids=[...open],near=ids.sort((a,b)=>d(a)-d(b))[0];
       const ring=ids.filter(i=>marks[i]).sort((a,b)=>d(a)-d(b))[0];if(ring&&d(ring)<=(view.places[ring].water?wet_()+3:24))return ring;
       const on=document.elementsFromPoint(x,y).find(e=>e.dataset?.id&&e.closest(".geo"))?.dataset.id;
       return open.has(on)?on:near&&d(near)<(view.places[near].water&&!on?40:22)?near:null;
