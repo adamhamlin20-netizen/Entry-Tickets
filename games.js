@@ -69,7 +69,7 @@ const GAMES = [
   },
   {
     title: "AP Practice",
-    about: "Read a source, answer three questions about it, then write a short answer like the ones on the AP exam.",
+    about: "Read a source, answer three questions about it, then write a short answer like you will on the AP exam.",
     minutes: 6,
     page: "games/ap-practice.html",
     needs: { sets: 1 }
@@ -92,7 +92,7 @@ const GAMES = [
   },
   {
     title: "AP Review",
-    about: "Answer eight questions from every unit so far, then see what to study first.",
+    about: "Answer eight questions from all the units so far, then see what you should study first.",
     minutes: 5,
     page: "games/ap-review.html",
     courses: ["us-history", "human-geography"],

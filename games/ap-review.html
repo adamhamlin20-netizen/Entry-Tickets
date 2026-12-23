@@ -9,7 +9,7 @@
 .pad h2{margin-block:8px 20px;font:700 clamp(21px,3vw,26px)/1.3 Figtree,system-ui,sans-serif}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/exam.js"></script>
@@ -28,7 +28,7 @@ async function load(pack){
   const course=COURSES.find(c=>c.id===pack.course),asked=(new URLSearchParams(location.search).get("units")||"").split(",").map(Number);
   let units=course.units.filter(u=>asked.includes(u.id));if(!units.length)units=course.units.filter(u=>u.id<=(pack.unit||99));
   const all=await Promise.all(units.map(u=>content(course.id+"-"+u.id)));
-  if(all.some(c=>c.failed||c.setsFailed))return screen("The game didn’t load","Check your internet connection and try again. If it still doesn’t open, tell your teacher.",[{name:"Try again",href:location.href}]);
+  if(all.some(c=>c.failed||c.setsFailed))return screen("The game didn’t load","Check your internet and try again. If it still won’t open, let me know.",[{name:"Try again",href:location.href}]);
   const word=units[0].name.split(" ")[0],ids=units.map(u=>u.id);
   pack.label=units.length===course.units.length?"The whole course":units.length===1?units[0].name:ids.at(-1)-ids[0]===ids.length-1?`${word}s ${ids[0]} to ${ids.at(-1)}`:`${word}s ${ids.join(", ")}`;
   // Every unit's questions in one fixed mixed order. The turns in exam.js walk through them.
@@ -72,7 +72,7 @@ function play(pack){
       log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});save();
       for(const b of opts.children)b.disabled=true;
       this.classList.add(ok?"right":"wrong");
-      Kit.say(say,ok?"Correct!":"Not quite.",ok?q.why:"You get a second try at this one at the end.");
+      Kit.say(say,ok?"Correct!":"Not quite.",ok?q.why:"You’ll get another shot at this one at the end.");
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
     }})));
     const dots=el("div",{className:"dots"},...list.map((_,i)=>el("i",{className:i<=n?"on":""})));dots.setAttribute("aria-hidden","true");
@@ -80,7 +80,7 @@ function play(pack){
     box.replaceChildren(el("div",{className:"pad"},dots,el("p",{className:"count",textContent:`Question ${n+1} of ${list.length}. ${q.review}`}),...(src?[src]:[]),h,opts,say,next));
     h.focus({preventScroll:true});if(src)box.scrollIntoView();else Kit.toQuestion(h);
   }
-  const intro=()=>Kit.intro(box,{title:TITLE,scene:"",steps:[`Answer ${HOW_MANY} questions from all over the course. You see more of the units that count more on the AP exam.`,"Miss one? You get a second try at the end.","Your results tell you what to study first. Download them and turn them in."],onStart:begin});
+  const intro=()=>Kit.intro(box,{title:TITLE,scene:"",steps:[`Answer ${HOW_MANY} questions from all over the course. You’ll see more from the units that count more on the AP exam.`,"If you miss one, you’ll get another shot at it at the end.","Your results will show you what to study first. Download them and turn them in on Canvas."],onStart:begin});
   Kit.open(box,{intro,begin,resume});
 }
 EntryTicket.loadUnit({courses:EntryTicket.exam.courses}).then(load);
