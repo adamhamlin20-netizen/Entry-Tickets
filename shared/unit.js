@@ -162,5 +162,28 @@ function played(start){
   start=+start;const now=Date.now();
   return now-start-Math.min(MOST_PAUSED,readings.reduce((sum,[a,b])=>sum+Math.max(0,(b||now)-Math.max(a,start)),0));
 }
-window.EntryTicket=Object.assign(window.EntryTicket||{},{loadUnit,played,readings,site:{LISTS,find,choice,query,content,enough,unitGames,skillGames,currentUnits,slice,setNumber,screen}});
+
+// Keeps a game's place, so a page that reloads carries on where it was. It is saved only in this browser tab, and never the student's name.
+// It also counts how many times this device has started the same game today. How a game uses it: content/README.md, "Keeping a student's place"
+const nav=performance.getEntriesByType?.("navigation")[0]?.type,reloaded=nav==="reload"||nav==="back_forward"||!!document.wasDiscarded;
+const PLACE="entry ticket "+location.pathname+location.search,PLAYS="entry ticket plays",MINUTE=60000;
+const stored=(where,key,value)=>{try{const s=window[where];return value===undefined?JSON.parse(s.getItem(key)):(s.setItem(key,JSON.stringify(value)),value)}catch{return null}};   // some browsers block storage
+const keep={
+  attempt:0,
+  // Call when a game starts. Returns the start time
+  begin(){
+    const q=new URLSearchParams(location.search);q.delete("day");
+    const day=new Date().toDateString(),game=location.pathname+"?"+q,old=stored("localStorage",PLAYS),n=old?.day===day&&old.n||{};
+    this.attempt=n[game]=Math.max(this.attempt,+n[game]||0)+1;stored("localStorage",PLAYS,{day,n});return new Date();
+  },
+  save(state){stored("sessionStorage",PLACE,{...state,t0:+state.t0,at:Date.now(),attempt:this.attempt,readings})},
+  // What was saved, or null when there is nothing to go back to. Finished results come back only when the page reloads, not when someone opens the game again
+  load(){
+    const s=stored("sessionStorage",PLACE),now=Date.now();
+    if(!s||now-s.at>30*MINUTE||!reloaded&&(s.results||now-s.t0>6*MINUTE))return null;
+    this.attempt=s.attempt||1;readings.push(...(s.readings||[]).map(([a,b])=>[a,b||s.at]));return s;
+  },
+  clear(){try{sessionStorage.removeItem(PLACE)}catch{}}
+};
+window.EntryTicket=Object.assign(window.EntryTicket||{},{loadUnit,played,readings,keep,site:{LISTS,find,choice,query,content,enough,unitGames,skillGames,currentUnits,slice,setNumber,screen}});
 }

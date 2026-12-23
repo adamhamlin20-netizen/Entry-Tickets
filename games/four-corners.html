@@ -67,7 +67,7 @@ const box=document.getElementById("game"),$=s=>box.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const clock=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
-let unit,queue=[],last=null,G=null,attempt=0,timer;   // G is the game in progress
+let unit,queue=[],last=null,G=null,timer;   // G is the game in progress
 
 const corner=(g,o={})=>`<li class="on">${o.tag?`<p class="tag">${esc(o.tag)}</p>`:""}<h3>${esc(g.name)}</h3><p class="words">${g.words.map((w,i)=>`<span${o.fly?` data-w="${esc(w)}"`:""}>${esc(w)}${i<3?",":""}</span>`).join(" ")}</p>${o.why?`<p>${esc(g.why)}</p>`:""}</li>`;
 const map=()=>`<ul class="map" data-n="${G.found.length+G.fixed.length}/4" aria-label="Groups found">${[0,1,2,3].map(i=>[...G.found,...G.fixed][i]?corner([...G.found,...G.fixed][i],{fly:true}):`<li><p class="tag">Not found yet</p></li>`).join("")}</ul>`;
@@ -84,8 +84,20 @@ function intro(){
 function start(){
   if(!queue.length){queue=mix(unit.puzzles);if(queue[queue.length-1]===last)queue.reverse()}   // never the same puzzle twice in a row
   const p=last=queue.pop();
-  attempt++;
-  G={groups:p.groups,left:mix(p.groups.flatMap(g=>g.words)),picked:[],found:[],wrong:[],todo:null,goal:null,fixed:[],second:new Map(),began:new Date(),say:"Pick four words that belong together."};
+  G={groups:p.groups,left:mix(p.groups.flatMap(g=>g.words)),picked:[],found:[],wrong:[],todo:null,goal:null,fixed:[],second:new Map(),began:EntryTicket.keep.begin(),say:"Pick four words that belong together."};
+  play();
+}
+// Groups are saved as positions in G.groups, so they are the same objects again after a reload
+function save(how){
+  const at=g=>g&&G.groups.indexOf(g),all=l=>l&&l.map(at);
+  EntryTicket.keep.save({t0:G.began,game:{...G,how,found:all(G.found),fixed:all(G.fixed),todo:all(G.todo),goal:G.goal?at(G.goal):null,second:[...G.second].map(([g,w])=>[at(g),w])}});
+}
+function resume(s,t0){
+  const g=i=>s.groups[i],all=l=>l&&l.map(g);
+  G={...s,began:new Date(t0),found:all(s.found),fixed:all(s.fixed),todo:all(s.todo),goal:s.goal===null?null:g(s.goal),second:new Map(s.second.map(([i,w])=>[g(i),w]))};
+  if(s.how){G.ended=new Date(s.ended);review(s.how)}else play();
+}
+function play(){
   box.innerHTML=`<div class="side"><section aria-label="Words"><div class="bar"><span>Time left <b id="time"></b></span><span id="lives"></span></div>
 <ul class="board" tabindex="-1"></ul><p class="say" role="status"></p>
 <div class="acts"><button class="go" id="check">Check group</button><button id="mix">Shuffle</button><button id="clear">Clear</button></div></section><section id="map" aria-label="Groups"></section></div>`;
@@ -93,7 +105,7 @@ function start(){
   $("#mix").onclick=()=>{G.left=mix(G.left);fly(draw)};
   $("#clear").onclick=()=>{G.picked=[];marks()};
   $(".board").onclick=e=>{const b=e.target.closest("button");if(b)pick(b.dataset.w)};
-  scrollTo(0,0);draw();tick();clearInterval(timer);timer=setInterval(tick,500);$(".board").focus();
+  scrollTo(0,0);draw();$(".board").focus();clearInterval(timer);timer=setInterval(tick,500);tick();
 }
 // Slides words to their new places
 function fly(change){
@@ -111,7 +123,7 @@ function marks(){
   box.querySelectorAll(".board button").forEach(b=>b.setAttribute("aria-pressed",G.picked.includes(b.dataset.w)));
   $(".say").textContent=G.say;
   $("#check").disabled=G.picked.length!==4;$("#clear").disabled=!G.picked.length;
-  const left=WRONG_ALLOWED-G.wrong.length;
+  save();const left=WRONG_ALLOWED-G.wrong.length;
   $("#lives").innerHTML=G.goal?"Second try":`<span class="long">Wrong guesses left:</span><span class="short">Misses left:</span> ${left}<span class="lives" aria-hidden="true">${[...Array(WRONG_ALLOWED)].map((_,i)=>`<i class="${i<left?"":"lost"}"></i>`).join("")}</span>`;
 }
 function pick(w){
@@ -163,7 +175,9 @@ function tick(){
   if(!s)finish("time");
 }
 function finish(how){
-  clearInterval(timer);G.ended=new Date();G.late=how==="time";
+  clearInterval(timer);G.ended=new Date();G.late=how==="time";save(how);review(how);
+}
+function review(how){
   const n=G.found.length,missed=G.groups.filter(g=>!G.found.includes(g)&&!G.fixed.includes(g)),more=G.fixed.length?`, and ${G.fixed.length} more on your second try`:"";
   const title=n===4?(G.wrong.length?"You found all four groups":"All four groups, no wrong guesses"):how==="time"?`Time is up. You found ${n} of 4 groups${more}`:`${G.second.size?"":"Out of guesses. "}You found ${n} of 4 groups${more}`;
   box.innerHTML=`<div class="end"><div><h2 tabindex="-1">${title}</h2><p>Read why the words go together, then get your results.</p></div><button class="go">See my results</button></div>
@@ -172,11 +186,15 @@ function finish(how){
 }
 function results(){
   const total=G.wrong.length;
-  EntryTicket.showResults({container:box,gameTitle:"Four Corners",subject:unit.courseName,topic:unit.label+(G.late?" (time ran out)":""),attempt,startedAt:G.began,finishedAt:G.ended,
+  EntryTicket.showResults({container:box,gameTitle:"Four Corners",subject:unit.courseName,topic:unit.label+(G.late?" (time ran out)":""),startedAt:G.began,finishedAt:G.ended,
     questions:G.groups.map(g=>{const ok=G.found.includes(g),again=G.second.get(g);return{prompt:"Group: "+g.name,studentAnswer:ok?g.words.join(", "):"did not find this group",correctAnswer:g.words.join(", "),correct:ok,note:g.why,secondAnswer:again?.join(", "),secondCorrect:G.fixed.includes(g)}}),
     written:{prompt:"Wrong guesses: "+total,answer:total?G.wrong.map(w=>w.words.join(", ")).join("\n"):"None"},
     onPlayAgain:start});
   scrollTo(0,0);
 }
-EntryTicket.loadUnit({needs:{puzzles:1}}).then(u=>{unit=u;document.getElementById("unit").textContent=u.courseName;intro()});
+EntryTicket.loadUnit({needs:{puzzles:1}}).then(u=>{unit=u;document.getElementById("unit").textContent=u.courseName;
+  const s=EntryTicket.keep.load();
+  if(s)try{if(s.results)return EntryTicket.showResults({...s.results,container:box,onPlayAgain:start});return resume(s.game,s.t0)}catch(e){console.error(e);clearInterval(timer)}
+  EntryTicket.keep.clear();intro();
+});
 }</script></body></html>

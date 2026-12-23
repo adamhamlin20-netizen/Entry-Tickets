@@ -1,0 +1,59 @@
+# Draws the sample money documents in content/sources for Personal Finance. Run: python3 tools/draw-documents.py
+# Every person, bank and lender in them is made up. The payments, interest and payoff times are worked out here, so they agree with each other.
+import os
+from datetime import date,timedelta
+OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","content","sources")
+INK,SOFT,LINE,BAND,PALE="#191919","#595959","#d5d5d5","#5b2a72","#f4eef7"
+W=480
+def T(x,y,s,size=17,anchor="start",fill=INK,weight=400):
+    return f'<text x="{x}" y="{y}" font-size="{size}" text-anchor="{anchor}" fill="{fill}" font-weight="{weight}">{str(s).replace("&","&amp;")}</text>'
+def money(v):return f"${v:,.2f}"
+def rule(y):return f'<path d="M20 {y}H{W-20}" stroke="{LINE}"/>'
+def save(name,h,title,sub,parts):
+    head=f'<rect width="{W}" height="{h}" fill="#fff"/><rect width="{W}" height="66" fill="{BAND}"/>'+T(20,30,title,21,fill="#fff",weight=700)+T(20,54,sub,15,fill="#fff")
+    open(os.path.join(OUT,name),"w").write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {h}" width="{W}" height="{h}" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">{head}{"".join(parts)}<rect x=".5" y=".5" width="{W-1}" height="{h-1}" fill="none" stroke="{SOFT}"/></svg>\n')
+def pairs(rows,y=94,step=31):   # label on the left, amount on the right. A third value makes the row bold
+    p=[]
+    for i,(k,v,*b) in enumerate(rows):
+        yy=y+i*step;w=700 if b else 400
+        if b:p.append(f'<rect x="8" y="{yy-21}" width="{W-16}" height="{step-1}" rx="4" fill="{PALE}"/>')
+        elif i and len(rows[i-1])<3:p.append(rule(yy-21))
+        p+=[T(20,yy,k,weight=w),T(W-20,yy,v,anchor="end",weight=w)]
+    return p
+def table(heads,rows,xs,y=94,step=36,size=17):
+    p=[T(x,y,h,16,weight=700) for x,h in zip(xs,heads)]
+    for i,r in enumerate(rows):
+        yy=y+step*(i+1);p.append(rule(yy-24));p+=[T(x,yy,v,size) for x,v in zip(xs,r)]
+    return p
+
+# ---- Credit card statement: interest on the average daily balance, then the time to pay it off with only minimum payments
+def statement():
+    apr=.2499;start=date(2027,2,6);moves={date(2027,2,20):-100,date(2027,2,11):42.50,date(2027,2,18):61.25,date(2027,2,27):36.25}
+    b=2400;days=0
+    for i in range(28):b+=moves.get(start+timedelta(i),0);days+=b
+    interest=round(days*apr/365,2);new=round(b+interest,2);least=lambda b:round(max(35,b*.01+b*apr/12),2)
+    left,months,paid=new,0,0
+    while left>0:
+        if months:left=round(left*(1+apr/12),2)
+        p=min(left,least(left));left=round(left-p,2);paid+=p;months+=1
+    print("statement: interest",interest,"new balance",new,"minimum",least(new),"months",months,"paid",round(paid,2))
+    p=pairs([("Balance from last month",money(2400)),("Payment on February 20","−"+money(100)),("New purchases","+"+money(140)),("Interest charged (24.99% APR)","+"+money(interest)),("New balance",money(new),1),("Minimum payment due",money(least(new))),("Payment due date","March 30")])
+    y=304;p+=[f'<rect x="8" y="{y}" width="{W-16}" height="76" rx="4" fill="none" stroke="{INK}" stroke-width="2"/>',T(20,y+24,"Minimum payment warning",16,weight=700),
+      T(20,y+46,"If you pay only the minimum each month, it will take",16),T(20,y+66,f"more than {months//12} years and cost about ${round(paid,-1):,.0f} in total.",16)]
+    save("card-statement.svg",392,"Juniper Bank credit card","Statement for February 6 to March 5",p)
+statement()
+
+# ---- Loans
+def loan(amount,apr,n):r=apr/12;p=round(amount*r/(1-(1+r)**-n),2);return p,round(p*n,2)
+a,b=loan(12000,.06,36),loan(12000,.09,72);print("car loans",a,b)
+save("car-loan-offers.svg",290,"Two offers for the same car","Both loans have a fixed rate",table(["","Offer A","Offer B"],[("Amount borrowed","$12,000","$12,000"),("APR","6%","9%"),("Length","36 months","72 months"),("Monthly payment",money(a[0]),money(b[0])),("Total of payments",money(a[1]),money(b[1]))],(20,210,350)))
+p,t=loan(3000,.12,24);print("disclosure",p,t,"finance charge",round(t-3000,2))
+save("loan-disclosure.svg",270,"What this loan costs","Loan papers from Maple Credit Union",pairs([("APR","12%"),("Finance charge",money(t-3000)),("Amount financed","$3,000.00"),("Total of payments",money(t)),("Payment schedule",f"24 payments of {money(p)}")],98,35))
+print("payday APR",45/300*365/14*100)
+save("payday-loan.svg",268,"QuickDay Cash loan agreement","Get cash today. No credit check.",pairs([("You receive","$300.00"),("Fee","$45.00"),("You owe in 14 days","$345.00"),("APR",f"{45/300*365/14*100:.0f}%"),("Fee to renew for 14 more days","$45.00")],98,35))
+
+# ---- Cards, accounts and a credit report
+save("card-offers.svg",290,"Two credit card offers","Rates and fees",table(["","Campus Card","Summit Card"],[("APR on purchases","19.99%","29.99%"),("First 6 months","19.99%","0%"),("Annual fee","$0","$95"),("Cash back","1%","3%"),("Late fee","Up to $30","Up to $40")],(20,190,335)))
+save("accounts-owed.svg",236,"What Dana owes","Accounts on March 1",table(["Account","Balance","Payments","Backed by"],[("Car loan","$9,800","$310 until 2030","The car"),("Store card","$240","Varies","Nothing"),("Home loan","$182,000","$1,240 until 2054","The house")],(20,118,212,374),94,40,16))
+save("credit-report.svg",300,"Credit report: Maya Torres","Born 2006. Report date: March 1, 2027",table(["Account","Opened","Balance","Payment history"],[("Northside card","2025","$150","On time"),("Valley Auto loan","2019","$8,400","60 days late"),("Student loan","2024","$5,500","Not due yet")],(20,166,240,328),94,40,16)
+  +[T(20,258,"Companies that looked at this report",16,weight=700),T(20,282,"Northside Bank, 2025. Lakeview Apartments, 2026.",16)])

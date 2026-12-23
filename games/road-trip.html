@@ -45,37 +45,46 @@ function play(pack,{m,chosen}){
     return out;
   }
   function begin(){
-    trips=plan();n=0;log=[];t0=new Date();total=trips.reduce((s,t)=>s+t.steps-1,0);title={...pack,label:[...new Set(trips.map(t=>t.set.label||t.set.name))].join(", ")};
-    trip();Kit.clock.start(()=>end(true));
+    trips=plan();n=0;log=[];t0=EntryTicket.keep.begin();run();
+  }
+  // now: the stop the car is at, where it has been and the answers on the screen
+  const save=now=>Kit.save({trips,n:now?n:n+1,log,now},t0);
+  function resume(s,began){({trips,n,log}=s);t0=began;n<trips.length?run(s.now):Kit.finish(box,"Road Trip",named(),log,t0,begin)}
+  const named=()=>({...pack,label:[...new Set(trips.map(t=>t.set.label||t.set.name))].join(", ")});
+  function run(now){
+    total=trips.reduce((s,t)=>s+t.steps-1,0);title=named();
+    trip(now);Kit.clock.start(()=>end(true),t0);
   }
   function end(ranOut){watch.disconnect();Kit.finish(box,"Road Trip",title,log,t0,begin,ranOut&&log.length<total)}
 
-  function trip(){
+  function trip(now){
     const T=trips[n],{set}=T,view=m.views[set.view],P=view.places,to=T.to,far=Roads.steps(m,set,to),name=i=>P[i].n,kind=set.year?"place":us?"state":"country";
     const whole=set.year?set.road:us?Object.keys(m.near):m.sets.find(s=>s.view===set.view&&s.label)?.ask||set.ask;
-    let here=T.from,been=[here];
+    let here=now?.here||T.from,been=now?.been||[here];
     // Show every way there, and a little around it
     const back=Roads.steps(m,set,T.from),way=Object.keys(far).filter(i=>i in back&&far[i]+back[i]<=T.steps+(T.steps<4?1:0));
     const sheet=el("div",{className:"sheet"}),side=el("div",{className:"side"});
     box.className="board live";box.replaceChildren(el("div",{className:"table"},sheet,side));
-    const map=RoadMap.start(sheet,{m,set,whole,from:here,to,around:way});
+    const map=RoadMap.start(sheet,{m,set,whole,from:here,to,around:[...new Set([...way,...been])]});
     const top=()=>el("p",{className:"count",textContent:`Trip ${n+1} of ${trips.length}. ${name(T.from)} to ${name(to)}.`});
     const cap=s=>s[0].toUpperCase()+s.slice(1);
     const say=el("div",{className:"say"});say.setAttribute("role","status");
-    function ask(){
-      const right=mix(Roads.near(m,set,here).filter(i=>far[i]===far[here]-1),rnd).slice(0,2),all=(((set.year?m.nearIn[set.view]:m.near)[here])||[]);
+    function ask(again){
+      const right=again?again.right:mix(Roads.near(m,set,here).filter(i=>far[i]===far[here]-1),rnd).slice(0,2),all=(((set.year?m.nearIn[set.view]:m.near)[here])||[]);
       const away=i=>Math.hypot(P[i].c[0]-P[here].c[0],P[i].c[1]-P[here].c[1]);
       const wrong=whole.filter(i=>P[i]&&i!==here&&i!==to&&!been.includes(i)&&!all.includes(i)&&!Roads.pair(m,here,i)&&!["AK","HI"].includes(i)).sort((a,b)=>away(a)-away(b)).slice(0,8);
-      const picks=mix([...right,...mix(wrong,rnd).slice(0,CHOICES-right.length)],rnd),answer=Roads.near(m,set,here).filter(i=>far[i]===far[here]-1);
+      const picks=again?again.picks:mix([...right,...mix(wrong,rnd).slice(0,CHOICES-right.length)],rnd),answer=Roads.near(m,set,here).filter(i=>far[i]===far[here]-1);
       const h=el("h2",{tabIndex:-1,textContent:set.year?`You are in ${the(name(here))}, ${set.year}. What did it border?`:`You are in ${the(name(here))}. Which ${kind} does it border?`});
-      let entry=null;
+      let entry=again?.missed?log.at(-1):null;
+      const place=missed=>save({here,been,right,picks,missed});
       const opts=el("div",{className:"opts"},...picks.map(i=>el("button",{textContent:name(i),onclick(){
         const ok=right.includes(i);
         if(!entry){entry={prompt:`${cap(the(name(T.from)))} to ${the(name(to))}: which ${kind} ${set.year?`did ${the(name(here))} border in ${set.year}`:`does ${the(name(here))} border`} on the way?`,studentAnswer:name(i),correctAnswer:answer.map(name).join(" or "),correct:ok};log.push(entry);
-          if(!ok){this.disabled=true;this.classList.add("tried");this.setAttribute("aria-label",name(i)+". Not right");Kit.say(say,"Not that one.",`${cap(the(name(here)))} ${set.year?"did":"does"} not border ${the(name(i))}. Try once more.`);h.focus({preventScroll:true});map.block();return}}
+          if(!ok){this.disabled=true;this.classList.add("tried");this.setAttribute("aria-label",name(i)+". Not right");Kit.say(say,"Not that one.",`${cap(the(name(here)))} ${set.year?"did":"does"} not border ${the(name(i))}. Try once more.`);place(i);h.focus({preventScroll:true});map.block();return}}
         else{entry.secondAnswer=name(i);entry.secondCorrect=ok}
         const go=ok?i:right[0];been.push(go);here=go;
         const news=ok?["Right!",`Welcome to ${the(name(go))}.`]:["Not that one.",`The road goes through ${the(name(go))}, so you are there now.`];
+        if(far[here]===1)save();
         if(far[here]>1){map.drive(go);Kit.say(say,...news);ask();h2().focus({preventScroll:true});return}
         // The next border is the finish
         map.drive(go,to);
@@ -83,13 +92,14 @@ function play(pack,{m,chosen}){
         const done=el("h2",{tabIndex:-1,textContent:`You made it to ${the(name(to))}!`});Kit.say(say,...news);say.append(` ${cap(the(name(go)))} ${set.year?"bordered":"borders"} ${the(name(to))}, so you drive right in.`);
         side.replaceChildren(top(),done,say,next);next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
       }})));
-      const h2=()=>$("h2",side);side.replaceChildren(top(),h,say,opts);
+      const h2=()=>$("h2",side);side.replaceChildren(top(),h,say,opts);place(again?.missed);
+      if(again?.missed){const b=opts.children[picks.indexOf(again.missed)];b.disabled=true;b.classList.add("tried");b.setAttribute("aria-label",name(again.missed)+". Not right");Kit.say(say,"One more try.",`${cap(the(name(here)))} ${set.year?"did":"does"} not border ${the(name(again.missed))}.`)}
     }
-    redraw=map.paint;watch.disconnect();watch.observe(sheet);ask();
+    redraw=map.paint;watch.disconnect();watch.observe(sheet);ask(now);
     if(n)$("h2",side).focus({preventScroll:true});box.scrollIntoView({block:"start"});
   }
   let redraw=()=>{};const watch=new ResizeObserver(()=>redraw());
-  intro();["side","wheel","flag","barrier"].forEach(k=>RoadMap.pic(k,()=>{}));   // the car is ready before the first trip
+  Kit.open(box,{intro,begin,resume});["side","wheel","flag","barrier"].forEach(k=>RoadMap.pic(k,()=>{}));   // the car is ready before the first trip
 }
 EntryTicket.loadUnit({courses:["us-history","human-geography"]}).then(async pack=>play(pack,await GeoMap.load(pack)));
 }</script></body></html>

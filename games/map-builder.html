@@ -58,8 +58,14 @@ function play(pack,{m,chosen}){
   }
   const intro=()=>Kit.intro(box,{title:"Map Builder",scene:scene(),onStart:begin,steps:["Drag each name to its place on the map. Or tap a name, then tap its place.","Small places have a circle beside them. Drop the name on the circle.","Miss one? You get one more try. Some places may not have a name."]});
   function begin(){
-    rounds=plan();r=0;log=[];t0=new Date();title={...pack,label:[...new Set(rounds.map(x=>x.set.label||x.set.name))].join(", ")};
-    round();Kit.clock.start(()=>{rounds[r].close?.();record(rounds[r]);end(true)});
+    rounds=plan();r=0;log=[];t0=EntryTicket.keep.begin();run();
+  }
+  // drops: each name dropped on this map, and where
+  const save=drops=>Kit.save({rounds,r,log,drops},t0);
+  function resume(s,began){({rounds,r,log}=s);t0=began;run(s.drops)}
+  function run(drops){
+    title={...pack,label:[...new Set(rounds.map(x=>x.set.label||x.set.name))].join(", ")};
+    round(drops);Kit.clock.start(()=>{rounds[r].close?.();record(rounds[r]);end(true)},t0);
   }
   function end(ranOut){const left=rounds.reduce((n,x)=>n+x.cards.length,0)-log.length;watch.disconnect();rounds.forEach(x=>x.close?.());Kit.finish(box,"Map Builder",title,log,t0,begin,ranOut&&left>0)}
   // Scores the names a student tried in a round. A name left behind by skipping counts as missed; one cut off by the clock doesn't count
@@ -74,8 +80,8 @@ function play(pack,{m,chosen}){
     return n.length?"Next to "+list(n.length>5?n.slice(0,5):n)+(n.length>5?", among others":""):"Marked on the map";
   }
 
-  function round(){
-    const R=rounds[r],{set}=R,view=m.views[set.view],open=new Set([...R.cards,...R.spare]),state={};let held=null,marks={},drag=null,last=null;
+  function round(again=[]){
+    const drops=[],R=rounds[r],{set}=R,view=m.views[set.view],open=new Set([...R.cards,...R.spare]),state={};let held=null,marks={},drag=null,last=null;
     R.first=new Map();R.second=new Map();
     const wet=[...open].some(i=>view.places[i].water),frame=set.view==="world"?wet?[0,-50,view.size[0],view.size[1]+50]:[0,0,...view.size]:GeoMap.frame(view,set.ask,.06);
     const sheet=el("div",{className:"sheet"}),say=el("div",{className:"say"}),more=r+1<rounds.length;
@@ -128,7 +134,7 @@ function play(pack,{m,chosen}){
     function hold(b){held?.classList.remove("held");held?.setAttribute("aria-pressed","false");held=b;b?.classList.add("held");b?.setAttribute("aria-pressed","true")}
     function drop(b,id){
       const me=b.id_,ok=me===id,n=name(set,me);if(!R.cards.includes(me)||state[me])return;
-      const again=R.first.has(me);(again?R.second:R.first).set(me,id);light(null);
+      const again=R.first.has(me);(again?R.second:R.first).set(me,id);light(null);drops.push([me,id]);save(drops);
       if(!ok&&!again){hold(null);b.classList.remove("bad");b.offsetWidth;b.classList.add("bad");Kit.say(say,"Not there.",`Try ${the(n)} one more time.`);if(b.keys_)b.focus();return}
       hold(null);last=me;state[me]=ok?again?"late":"ok":"no";open.delete(me);const at=cards.indexOf(b);cards.splice(at,1);b.remove();sure=0;if(!cards.length)finished();draw();
       Kit.say(say,ok?"Right!":"Not there.",ok?`You found ${the(n)}.`:`${the(n).replace(/^t/,"T")} is marked in red.`);
@@ -166,10 +172,11 @@ function play(pack,{m,chosen}){
       else if(e.key==="Escape"&&held){const b=held;hold(null);b.focus()}
     });
     rounds[r-1]?.close?.();redraw=draw;watch.disconnect();watch.observe(sheet);draw();
+    save(drops);for(const[me,id]of again){const b=cards.find(b=>b.id_===me);if(b)drop(b,id)}
     if(r)h.focus({preventScroll:true});box.scrollIntoView({block:"start"});
   }
   let redraw=()=>{};const watch=new ResizeObserver(()=>{const id=document.activeElement?.closest?.(".geo")&&document.activeElement.dataset.id;redraw();if(id)$(`.geo [data-id="${id}"][tabindex]`)?.focus({preventScroll:true})});
-  intro();
+  Kit.open(box,{intro,begin,resume});
 }
 EntryTicket.loadUnit({courses:["us-history","human-geography"]}).then(async pack=>play(pack,await GeoMap.load(pack)));
 }</script></body></html>

@@ -39,9 +39,15 @@ function play(pack){
   function intro(){at=-1;Kit.intro(box,{title:"Stepping Stones",scene,steps:["Choose a topic, then answer its question.","A right answer moves the frog one stone. On a wrong answer, the stone turns out to be a turtle, so try another.",`Cross all ${STEPS} stones before you run out of ${MAX} questions.`],onStart:begin});Pond.mount($("#pond"))}
   function begin(){
     // Enough spares to offer a choice of topics each turn
-    pool=Kit.deal(pack.questions,Math.min(pack.questions.length,MAX+6));back=Kit.deal(pack.review.questions,Math.min(pack.review.questions.length,6));at=-1;read=pack.pickSources(MAX);asked=0;log=[];t0=new Date();
-    box.className="board";box.innerHTML=scene;pond=Pond.mount($("#pond"));panel=el("div",{className:"pad"});box.append(panel);choose();
-    Kit.clock.start(()=>{Kit.finish(box,"Stepping Stones",pack,log,t0,begin,at<STEPS&&asked<MAX)});
+    pool=Kit.deal(pack.questions,Math.min(pack.questions.length,MAX+6));back=Kit.deal(pack.review.questions,Math.min(pack.review.questions.length,6));at=-1;read=pack.pickSources(MAX);asked=0;log=[];now=null;t0=EntryTicket.keep.begin();run();
+  }
+  let now=null;   // the question on the screen
+  const save=()=>Kit.save({pool,back,read,at,asked,log,now},t0);
+  const finished=()=>at>=STEPS||asked>=MAX||!pool.length;
+  function resume(s,began){({pool,back,read,at,asked,log,now}=s);t0=began;finished()&&!now?Kit.finish(box,"Stepping Stones",pack,log,t0,begin):run()}
+  function run(){
+    box.className="board";box.innerHTML=scene;pond=Pond.mount($("#pond"),at);panel=el("div",{className:"pad"});box.append(panel);now?ask(now):(save(),choose());
+    Kit.clock.start(()=>{Kit.finish(box,"Stepping Stones",pack,log,t0,begin,at<STEPS&&asked<MAX)},t0);
   }
   function choose(){
     // The second and fifth questions have a quote or picture to read, when the unit has them
@@ -54,7 +60,8 @@ function play(pack){
     box.classList.remove("reading");if(asked)show(h);
   }
   function ask(q){
-    if(!q.source){const from=q.review?back:pool;from.splice(from.indexOf(q),1)}
+    if(!q.source&&q!==now){const from=q.review?back:pool;from.splice(from.indexOf(q),1)}
+    now=q;save();
     const src=EntryTicket.sourceCard(q,panel);box.classList.toggle("reading",!!src);
     const h=el("h2",{tabIndex:-1,textContent:q.prompt}),say=el("div",{className:"say"}),next=el("button",{className:"main",id:"next",hidden:true}),right=q.options[0];
     say.setAttribute("role","status");
@@ -63,6 +70,7 @@ function play(pack){
       for(const b of opts.children){b.disabled=true;if(ok&&b===this)b.classList.add("right")}
       if(ok)at++;else this.classList.add("wrong");
       if(ok&&at===STEPS-1)at=STEPS;
+      now=null;save();
       fit();box.classList.remove("reading");pond.move(ok);
       const across=at>=STEPS,over=across||asked>=MAX||!pool.length;
       Kit.say(say,across?"Correct, and you made it across!":ok?"Correct! The frog hops forward.":"Splash! That stone was a turtle.",(over&&!across?"You are out of questions, "+(STEPS-at-1)+(STEPS-at-1===1?" stone":" stones")+" short. ":"")+(ok?q.why||"":"You get a second try at this question at the end."));
@@ -72,7 +80,7 @@ function play(pack){
     }})));
     panel.replaceChildren(count(q),...(src?[src]:[]),h,opts,say,next);if(src){h.focus({preventScroll:true});panel.scrollIntoView()}else show(h);
   }
-  intro();
+  Kit.open(box,{intro,begin,resume});
 }
 EntryTicket.loadUnit({needs:{questions:8},sources:true}).then(play);
 }</script></body></html>

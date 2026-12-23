@@ -23,8 +23,8 @@ const Kit = {
   /* Play ends within LIMIT seconds, and any second try soon after. When time runs out, stop() is called and should show the results.
      Only what was answered is scored, and the ticket says that time ran out. */
   LIMIT: 270,
-  clock: { start(stop) {
-    this.stop(); const began = Date.now(), face = Kit.$('#clock');
+  clock: { start(stop, t0) {
+    this.stop(); const began = +t0, face = Kit.$('#clock');
     const tick = () => { const s = Math.max(0, Math.ceil(Kit.LIMIT - EntryTicket.played(began) / 1000));
       face.textContent = Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0') + ' left'; face.classList.toggle('low', s <= 60);
       if (!s) { this.stop(); stop(); } };
@@ -47,8 +47,22 @@ const Kit = {
   /* Offers a second try at missed questions that carry a retry (see ../shared/second-try.js), then shows the results. */
   async finish(box, title, pack, questions, startedAt, again, ranOut) {
     Kit.clock.stop(); Kit.closePicture(); box.className = 'done';
-    questions = await EntryTicket.secondTry({ container: box, questions, startedAt });
+    const save = () => EntryTicket.keep.save({ t0: startedAt, end: { title, pack: { courseName: pack.courseName, label: pack.label }, questions, ranOut } });
+    save(); questions = await EntryTicket.secondTry({ container: box, questions, startedAt, onAnswer: save });
     EntryTicket.showResults({ container: box, gameTitle: title, subject: pack.courseName, topic: pack.label + (ranOut ? ' (time ran out)' : ''), questions, startedAt, onPlayAgain: again });
     scrollTo(0, 0);
-  }
+  },
+  /* Opens a game: back to where it was if the page has reloaded, otherwise the opening screen.
+     resume(state, t0) gets what the game last passed to Kit.save. begin starts a new game. */
+  open(box, { intro, begin, resume }) {
+    const s = EntryTicket.keep.load();
+    if (s) try {
+      if (s.results) { box.className = 'done'; EntryTicket.showResults({ ...s.results, container: box, onPlayAgain: begin }); return; }
+      if (s.end) { Kit.finish(box, s.end.title, s.end.pack, s.end.questions, new Date(s.t0), begin, s.end.ranOut); return; }
+      if (s.game) { resume(s.game, new Date(s.t0)); return; }
+    } catch (e) { console.error(e); Kit.clock.stop(); }
+    EntryTicket.keep.clear(); intro();
+  },
+  /* Saves a game's place. state is plain data: no functions, Maps or page elements. */
+  save(state, t0) { EntryTicket.keep.save({ game: state, t0 }); }
 };

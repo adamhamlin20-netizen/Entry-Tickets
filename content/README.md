@@ -48,7 +48,7 @@ addUnit("us-history", 6, {
 - Use only public domain or openly licensed material, or charts and maps you draw yourself from data you name. The `credit` says so. This repository is public.
 - Check a quote word for word against a reliable copy. Mark anything left out with an ellipsis. Aim for under 300 characters.
 - `alt` is read aloud and is all that some students get, so say everything needed to answer, without giving the answer away. The credit is on screen too, so it must not give the answer away either.
-- Charts and maps are drawn by `tools/draw-sources.py`. Change them there. Keep photos and cartoons under about 250 KB.
+- Charts and maps are drawn by `tools/draw-sources.py`. Change them there. Sample money documents are drawn by `tools/draw-documents.py`. Keep photos and cartoons under about 250 KB.
 - A game asks for these questions with `loadUnit({ sources: true })`. Then `unit.pick("questions", n)` mixes in up to 2, because they take longer to read. A game that picks for itself uses `unit.pickSources(n)`. Without `sources: true` a game never gets one.
 - To show one, load `../shared/source.js` and put `EntryTicket.sourceCard(question)` above the prompt. It is `null` when there is no source. Pass `source: q.source` in the `questions` list for `showResults`, which names the source beside the question.
 
@@ -58,6 +58,14 @@ Before you commit, run `node tools/check.js`. It checks every file against these
 No game may take a student longer than 5 to 6 minutes, results screen included. Choose the number of items with that in mind, and have the game end early for a slow player, scoring only what they answered.
 
 The clock pauses while read aloud is speaking, for up to 2 extra minutes in a game. So measure play time with `EntryTicket.played(startedAt)`, in milliseconds, not with `Date.now()`.
+
+## Keeping a student's place
+If the page reloads during a game, the game carries on where it was and the clock keeps its start time. `EntryTicket.keep` in `shared/unit.js` does this. It saves to the browser tab only, never a student's name, and works without saving where a school blocks storage.
+
+- Games on `games/kit.js`: `t0 = EntryTicket.keep.begin()` when play starts, `Kit.save(state, t0)` after each answer, `Kit.clock.start(stop, t0)`, and `Kit.open(box, { intro, begin, resume })` in place of showing the opening screen. `state` must be plain data that `JSON.stringify` can copy. `Kit.finish` and `showResults` save the second try and the results themselves.
+- Other games use `keep.begin()`, `keep.save({ t0, game })` and `keep.load()` directly. `games/four-corners.html` is an example.
+- `keep.begin()` also counts how many times this device started the same game today. The results show it as the attempt number.
+- Daily tickets have `&day=` in their address. The results show that day.
 
 ## Second try on missed questions
 Every game gives one more try at what a student missed, and the results show the score on the first try and after the second.

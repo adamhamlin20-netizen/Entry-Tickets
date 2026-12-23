@@ -7,6 +7,7 @@
               tried: 'their first answer',    // optional: shown crossed out, so they can't pick it again
               prompt: 'another wording' }     // optional: asked in place of the question's prompt
    Those are asked once more. The list comes back with secondAnswer and secondCorrect added to each one answered.
+   onAnswer, if given, is called after each answer. A question that already has a secondAnswer is not asked again.
    It goes straight through when nothing can be retried or there is too little time. */
 {
 const TICKET_LIMIT = 315;   // seconds from the start of the game. The second try stops here, which leaves time to download.
@@ -24,9 +25,9 @@ const CSS = `.again-card{background:var(--paper);color:var(--ink);border-radius:
 .again-card #say{min-height:28px;margin-block:16px 4px;font-weight:700}.again-card #why{margin-bottom:16px}
 .again-acts{display:flex;flex-wrap:wrap;gap:10px}.again-acts #next{scroll-margin-bottom:14px}`;
 
-function secondTry({ container, questions, startedAt }) {
+function secondTry({ container, questions, startedAt, onAnswer }) {
   const box = typeof container === 'string' ? document.querySelector(container) : container;
-  const list = questions.filter(q => !q.correct && q.retry), began = new Date(startedAt);
+  const list = questions.filter(q => !q.correct && q.retry && !q.secondAnswer), began = new Date(startedAt);
   const left = () => Math.max(0, Math.ceil(TICKET_LIMIT - window.EntryTicket.played(began) / 1000));
   if (!list.length || left() < LEAST) return Promise.resolve(questions);
   return new Promise(finish => {
@@ -44,7 +45,7 @@ function secondTry({ container, questions, startedAt }) {
       const opts = el('div', { className: 'opts' }, ...mix(options).map(o => {
         const b = el('button', { textContent: o, onclick() {
           const ok = o === right;
-          q.secondAnswer = o; q.secondCorrect = ok; if (prompt) q.secondPrompt = prompt;
+          q.secondAnswer = o; q.secondCorrect = ok; if (prompt) q.secondPrompt = prompt; onAnswer?.();
           for (const x of opts.children) { x.disabled = true; if (x.textContent === right) x.classList.add('right'); }
           if (!ok) b.classList.add('wrong');
           say.textContent = ok ? 'Correct! You got it on your second try.' : 'Not this time. The right answer is marked.';

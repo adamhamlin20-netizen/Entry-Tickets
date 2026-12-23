@@ -154,12 +154,18 @@ function play(pack){
     $("#begin").before(set);
   }
   function begin(){
-    const L=LEVELS[level];n=0;log=[];t0=new Date();let c=0;
+    const L=LEVELS[level];n=0;log=[];t0=EntryTicket.keep.begin();let c=0;
     jobs=ORDER.map(k=>{const trick=level===3&&k==="change"&&c++%2===1;return fresh(()=>make[k](L,trick))});
-    ask();Kit.clock.start(()=>over(log.length<jobs.length));
+    run();
   }
-  function ask(){
-    const p=jobs[n],marked=level===1;let tries=0,first=null,entry=null,mine=[];
+  const save=()=>Kit.save({level,jobs,log},t0);
+  function resume(s,began){
+    ({level,jobs,log}=s);t0=began;const p=log.at(-1),half=p&&!p.correct&&!p.secondAnswer;   // half: the second try is still to come
+    n=log.length-(half?1:0);n<jobs.length?run(half?cents(p.studentAnswer):null):over(false);
+  }
+  function run(tried){save();ask(tried);Kit.clock.start(()=>over(log.length<jobs.length),t0)}
+  function ask(tried){   // tried: a wrong first answer from before the page reloaded
+    const p=jobs[n],marked=level===1;let tries=tried!=null?1:0,first=tried??null,entry=null,mine=[];
     const h=el("h2",{tabIndex:-1,textContent:ASK[p.kind](p)}),say=el("div",{className:"say"});say.setAttribute("role","status");
     const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<jobs.length?"Next customer":"See my results",onclick(){++n<jobs.length?ask():over(false)}});
     const check=el("button",{className:"main",id:"check",textContent:p.kind==="count"?"Check":p.kind==="pay"?"Pay":"Give the change",onclick:()=>answer()});
@@ -201,6 +207,7 @@ function play(pack){
       const ok=c===p.right;tries++;first=c;
       if(tries===1)log.push({prompt:RECORD[p.kind](p),studentAnswer:cash(c),correctAnswer:cash(p.right),correct:ok,note:why(p)});
       else Object.assign(log.at(-1),{secondAnswer:cash(c),secondCorrect:ok});
+      save();
       if(!ok&&tries===1){
         const much=c>p.right?"too much":"too little";
         Kit.say(say,p.kind==="count"?"Not quite. Count it once more.":"Not quite. That is "+much+".",p.kind==="count"?"Start with the largest bills, then the largest coins.":"You have one more try. You can change what you picked.");
@@ -214,9 +221,10 @@ function play(pack){
     }
     box.className="board live";
     box.replaceChildren(el("div",{className:"pad"},el("p",{className:"count",textContent:`Customer ${n+1} of ${jobs.length}`}),h,...parts,say,next));
+    if(tries){check.textContent="Try again";Kit.say(say,"One more try.",`${cash(first)} was not right.`)}
     scrollTo(0,0);h.focus({preventScroll:true});
   }
-  intro();
+  Kit.open(box,{intro,begin,resume});
 }
 EntryTicket.loadUnit({courses:["personal-finance"]}).then(play);
 }</script></body></html>

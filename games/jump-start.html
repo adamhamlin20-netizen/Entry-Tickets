@@ -82,7 +82,7 @@ g.roundRect||=function(x,y,w,h){this.rect(x,y,w,h)};   // Safari before 16
 const calm=matchMedia("(prefers-reduced-motion:reduce)");
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),plural=(n,w)=>n+" "+w+(n===1?"":"s");
-let unit,QUESTIONS,spare,answers,roofs,stations,bulbs,goal,bot,cam,sparks,energy,next,falls,time,clock,pending,state="wait",attempt=0,began,glow;
+let unit,QUESTIONS,spare,answers,roofs,stations,bulbs,goal,bot,cam,sparks,energy,next,falls,time,clock,pending,state="wait",began,glow;
 const keys={left:false,right:false,jump:false};let jumpAsked=0;
 
 function build(){
@@ -99,10 +99,10 @@ function build(){
   }
   const last=roofs[roofs.length-1];last.w=620;goal={x:last.x+250,y:last.y,roof:roofs.length-1};
 }
-function reset(){
-  QUESTIONS=unit.pick("questions",COUNT);
+function reset(same){
+  if(!same)QUESTIONS=unit.pick("questions",COUNT);
   spare=mix(unit.questions.filter(q=>!QUESTIONS.includes(q)));
-  build();answers=[];sparks=[];energy=0;next=0;falls=0;time=0;clock=0;pending=null;glow=0;attempt++;began=null;
+  build();answers=[];sparks=[];energy=0;next=0;falls=0;time=0;clock=0;pending=null;glow=0;began=null;
   bot={x:20,y:0,vx:0,vy:0,face:1,on:roofs[0],safe:roofs[0],safeAt:60,coyote:0,air:true,step:0,squash:0};
   cam={x:bot.x,y:0};$("stage").hidden=false;$("after").hidden=true;hud();
 }
@@ -128,24 +128,31 @@ function welcome(){
     <button class="main" id="go">Start</button>
     <p class="small" style="margin:14px 0 0">Can’t play a jumping game? <a id="plain">Quick Check</a> asks the same kind of questions.</p>`);
   $("plain").href="quick-check.html"+location.search;
-  $("go").onclick=()=>{began=new Date;resume()};
+  $("go").onclick=()=>{began=EntryTicket.keep.begin();resume();save()};
+}
+// Saves the student's place, so a page that reloads carries on from the same rooftop
+function save(){if(began&&state!=="wait"&&state!=="end")EntryTicket.keep.save({t0:began,game:{QUESTIONS,spare,answers,energy,next,falls,pending,got:bulbs.map(b=>!!b.got),roof:roofs.indexOf(bot.safe),at:bot.safeAt}})}
+function comeBack(s,t0){
+  QUESTIONS=s.QUESTIONS;reset(true);({spare,answers,energy,next,falls,pending}=s);bulbs.forEach((b,i)=>b.got=s.got[i]);
+  bot.safe=bot.on=roofs[s.roof];bot.safeAt=s.at;bot.x=bot.safe.x+s.at;bot.y=bot.safe.y;cam={x:bot.x,y:bot.y};began=new Date(t0);state="ask";size();hud();
+  panel(`<h2 tabindex="-1">Welcome back</h2><p>Your game is where you left it, and the clock is still running.</p><button class="main" id="go">Keep going</button>`);$("go").onclick=resume;
 }
 function ask(bonus){
-  state="ask";pending=null;
+  state="ask";const was=pending;pending=null;   // was: this question, half answered before the page reloaded
   let q;if(bonus){if(!spare.length)spare=mix(unit.questions.filter(x=>!QUESTIONS.slice(next).includes(x)));q=spare.pop()||QUESTIONS[0]}else q=QUESTIONS[next];
-  let first=null,second=null;   // the first answer is the score; the second is the second try
+  let first=!bonus&&was?.first||null,second=!bonus&&was?.second||null;if(first)pending=was;   // the first answer is the score; the second is the second try
   panel(`<p class="small">${bonus?"Bonus question. It won’t change your score.":`Question ${next+1} of ${QUESTIONS.length}`}<span id="from"></span></p><h2 tabindex="-1"></h2><div class="opts"></div><p id="say" role="status"></p><p id="why" hidden></p><button class="main" id="on" hidden></button>`);
   box.querySelector("h2").textContent=q.prompt;const src=EntryTicket.sourceCard(q);if(src){box.querySelector("h2").before(src);box.scrollTop=0}if(q.review)$("from").textContent=". Review from "+q.review;const opts=box.querySelector(".opts"),say=$("say");
-  mix(q.options).forEach((o,i)=>{const b=document.createElement("button"),n=document.createElement("b"),t=document.createElement("span");n.textContent=i+1;t.textContent=o;b.append(n,t);
+  mix(q.options).forEach((o,i)=>{const b=document.createElement("button"),n=document.createElement("b"),t=document.createElement("span");n.textContent=i+1;t.textContent=o;b.append(n,t);if(o===first||o===second){b.disabled=true;b.classList.add("wrong")}
     b.onclick=()=>{
       const right=o===q.options[0];if(first===null)first=o;else second??=o;b.disabled=true;if(!bonus)pending={q,first,second};
-      if(!right){b.classList.add("wrong");say.textContent="Not that one. Try another answer.";opts.querySelector("button:not(:disabled)").focus();return}
+      if(!right){save();b.classList.add("wrong");say.textContent="Not that one. Try another answer.";opts.querySelector("button:not(:disabled)").focus();return}
       const clean=first===o,won=bonus||!clean?LATER_TRY:FIRST_TRY;
       for(const x of opts.children)x.disabled=true;b.classList.add("right");
       say.textContent=(clean?"Correct! ":"That’s it. ")+`You earned ${won} jumps.`;$("why").textContent=q.why;$("why").hidden=false;
-      if(!bonus){pending=null;answers.push({prompt:q.prompt,studentAnswer:first,correctAnswer:q.options[0],correct:clean,note:q.why,review:q.review,source:q.source,secondAnswer:second,secondCorrect:second===q.options[0]})}
+      if(!bonus){pending=null;answers.push({prompt:q.prompt,studentAnswer:first,correctAnswer:q.options[0],correct:clean,note:q.why,review:q.review,source:q.source,secondAnswer:second,secondCorrect:second===q.options[0]});energy+=won;next++;falls=0;save();energy-=won;next--}
       const on=$("on");on.hidden=false;on.textContent="Keep going";on.focus();on.scrollIntoView({block:"nearest"});
-      on.onclick=()=>{energy+=won;if(!bonus){next++;falls=0}burst(bot.x,bot.y-24,16);hud();resume()};
+      on.onclick=()=>{energy+=won;if(!bonus){next++;falls=0}burst(bot.x,bot.y-24,16);hud();resume();save()};
     };opts.append(b)});
 }
 function timeUp(){
@@ -160,14 +167,15 @@ function finish(late){
     const right=answers.filter(a=>a.correct).length,lit=bulbs.filter(b=>b.got).length;
     panel(`<h1 tabindex="-1">${late?"Time’s up!":"The power is back on!"}</h1><p>You got ${right} of ${answers.length} right on the first try and collected ${lit} of ${bulbs.length} light bulbs.</p><p>Your score is the questions, not the bulbs.</p><button class="main" id="done">See my results</button>`);
     $("done").onclick=()=>{box.close();state="wait";$("stage").hidden=true;$("after").hidden=false;scrollTo(0,0);
-      EntryTicket.showResults({container:$("results"),gameTitle:"Jump Start",subject:unit.courseName,topic:unit.label+(cut?" (time ran out)":""),questions:answers,attempt,startedAt:began,finishedAt:new Date,onPlayAgain(){reset();size();welcome()}})};
+      EntryTicket.showResults({container:$("results"),gameTitle:"Jump Start",subject:unit.courseName,topic:unit.label+(cut?" (time ran out)":""),questions:answers,startedAt:began,finishedAt:new Date,onPlayAgain:again})};
   },late?0:calm.matches?500:2000);
 }
+const again=()=>{reset();size();welcome()};
 let shown="";
 function hud(){
   const stuck=state==="run"&&bot.on&&roofs.indexOf(bot.on)<target().roof;
   const bonus=stuck&&energy===0,lift=stuck&&falls>=FALLS_FOR_LIFT;
-  const secs=Math.max(0,Math.ceil(LIMIT-clock)),k=[energy,next,bonus,lift,secs].join();if(k===shown)return;shown=k;
+  const secs=Math.max(0,Math.ceil(LIMIT-clock)),k=[energy,next,bonus,lift,secs].join();if(k===shown)return;shown=k;if(state==="run")save();
   $("jumps").textContent=plural(energy,"jump");$("energy").classList.toggle("empty",!energy);
   $("cells").innerHTML=Array.from({length:Math.max(5,Math.min(energy,10))},(_,i)=>`<i class="${i<energy?"on":""}"></i>`).join("");
   $("where").innerHTML=`<span>Answered </span>${next} of ${QUESTIONS.length} · ${Math.floor(secs/60)}:${String(secs%60).padStart(2,"0")}`;
@@ -317,5 +325,11 @@ function frame(now){
   const k=1-Math.exp(-dt*7);cam.x+=(bot.x+bot.face*30-cam.x)*k;cam.y+=((bot.on||bot.y>cam.y?Math.min(bot.y,bot.safe.y+60):Math.min(cam.y,bot.y+150))-cam.y)*k;
   hud();if(!box.open||now-drawn>250){drawn=now;draw(dt)}   // behind a question, a few pictures a second is enough
 }
-EntryTicket.loadUnit({needs:{questions:5},sources:true}).then(u=>{unit=u;$("unit").textContent=u.courseName;reset();size();welcome();requestAnimationFrame(frame)});
+EntryTicket.loadUnit({needs:{questions:5},sources:true}).then(u=>{unit=u;$("unit").textContent=u.courseName;
+  const s=EntryTicket.keep.load();
+  if(s)try{
+    if(s.results){reset();requestAnimationFrame(frame);$("stage").hidden=true;$("after").hidden=false;EntryTicket.showResults({...s.results,container:$("results"),onPlayAgain:again});return}
+    comeBack(s.game,s.t0);requestAnimationFrame(frame);return;
+  }catch(e){console.error(e)}
+  EntryTicket.keep.clear();again();requestAnimationFrame(frame)});
 }</script></body></html>
