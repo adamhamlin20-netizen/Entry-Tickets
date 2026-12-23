@@ -6,14 +6,19 @@ window.addUnit=(course,unit,data)=>{files[course+"-"+unit]=data};
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 
 // A double tap must not press a button on the next screen, such as an answer to the next question. The second tap is dropped
-// when the first one's button is gone and it lands in the same spot. Class "fast" is for places where quick taps are normal.
+// when it lands in the same spot but the first one's button is gone, or has moved away so that another button is there.
+// Class "fast" is for places where quick taps are normal.
 let tap={at:-1e4};
+const control=e=>e.closest?.("button,a,label")||e;
 addEventListener("click",e=>{
   if(!e.detail)return;   // from a keyboard
-  const now=performance.now(),b=tap.on;
-  if(now-tap.at<350&&Math.hypot(e.clientX-tap.x,e.clientY-tap.y)<30&&!(b.isConnected&&b.getClientRects().length)&&!e.target.closest?.(".fast")){e.preventDefault();e.stopPropagation();return}
-  tap={at:now,x:e.clientX,y:e.clientY,on:e.target};
+  const now=performance.now(),b=tap.on,r=b?.isConnected&&b.getClientRects()[0];
+  const away=!r||control(e.target)!==b&&(tap.x<r.left||tap.x>r.right||tap.y<r.top||tap.y>r.bottom);
+  if(now-tap.at<350&&Math.hypot(e.clientX-tap.x,e.clientY-tap.y)<30&&away&&!e.target.closest?.(".fast")){e.preventDefault();e.stopPropagation();return}
+  tap={at:now,x:e.clientX,y:e.clientY,on:control(e.target)};
 },true);
+// Holding Enter repeats it. The repeats must not press the button that gets the focus next.
+addEventListener("keydown",e=>{if(e.repeat&&e.key==="Enter"&&e.target.closest?.("button,a")&&!e.target.closest(".fast"))e.preventDefault()},true);
 
 // "us-history-6" to {course, unit}, or null
 function find(key){

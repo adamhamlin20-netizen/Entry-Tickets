@@ -30,7 +30,7 @@ addUnit("personal-finance", 11, {
     { topic: "11.2", prompt: "Signing up takes one click, but canceling takes a phone call and three forms. Why might a company do this?",
       options: ["To make people give up and keep paying", "To make sure that customers are safe online", "To save its customers time and trouble", "To follow a law about phone calls"],
       why: "Making it hard to leave is a common dark pattern." },
-    { topic: "11.3", prompt: "A $80 jacket is 25% off. What is the sale price?",
+    { topic: "11.3", prompt: "An $80 jacket is 25% off. What is the sale price?",
       options: ["$60", "$55", "$20", "$75"],
       why: "25% of $80 is $20, and $80 - $20 = $60." },
     { topic: "11.3", prompt: "Store A sells shoes for $50 with $8 shipping. Store B sells them for $55 with free shipping. Which costs less?",
