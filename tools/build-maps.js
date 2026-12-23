@@ -40,7 +40,18 @@ const save=(name,data)=>{fs.writeFileSync(path.join(out,name+".js"),`// Made by 
   const shapes={};for(const f of topo.feature(us,{type:"GeometryCollection",geometries:g}).features)shapes[id(f)]=(f.geometry.type==="Polygon"?[f.geometry.coordinates]:f.geometry.coordinates).flat().map(r=>r.slice(0,-1));
   // Washington, D.C. is drawn as part of Maryland
   const dc=topo.feature(us,us.objects.states.geometries.find(x=>x.properties.name==="District of Columbia")).geometry;shapes.MD.push(...(dc.type==="Polygon"?[dc.coordinates]:dc.coordinates).flat().map(r=>r.slice(0,-1)));
-  save("us",{views:{states:{size:[975,610],places:page(shapes,Object.fromEntries(Object.entries(R.states).map(([a,b])=>[b,a])),.8)}},near:near(us,g,id),notNear:R.notNearStates,sets:R.usSets});
+  // Earlier years. Shapes that lie side by side for long enough are neighbors. Ones that barely touch are never asked about
+  const views={},nearIn={},notNear=[...R.notNearStates],sets=[...R.usSets];
+  for(const o of require("./history-maps.js")){
+    const flat=Object.fromEntries(Object.entries(o.shapes).map(([k,mp])=>[k,mp.flat().map(r=>r.slice(0,-1)).filter(r=>area(r)>2.5)]).filter(e=>e[1].length)),v="y"+o.id,ids=Object.keys(flat).filter(k=>k[0]!=="(");
+    views[v]={size:[975,610],places:page(flat,{},.9)};
+    if(!o.growth){const pts=Object.fromEntries(ids.map(k=>[k,flat[k].flatMap(r=>r.flatMap((p,i)=>{const q=r[(i+1)%r.length],n=Math.max(1,Math.round(Math.hypot(q[0]-p[0],q[1]-p[1])/2));return Array.from({length:n},(_,j)=>[p[0]+(q[0]-p[0])*j/n,p[1]+(q[1]-p[1])*j/n])}))]));
+      const n=nearIn[v]={};for(const a of ids)for(const b of ids)if(a<b){const A=views[v].places[a].b,B=views[v].places[b].b;
+        const xs=pts[a].filter(p=>gap(p,flat[b])<.6),len=xs.length?Math.hypot(Math.max(...xs.map(p=>p[0]))-Math.min(...xs.map(p=>p[0])),Math.max(...xs.map(p=>p[1]))-Math.min(...xs.map(p=>p[1]))):0;
+        if(len>=6){(n[a]||=[]).push(b);(n[b]||=[]).push(a)}else if(xs.length)notNear.push([a,b])}}
+    sets.push({id:o.id,name:o.name,label:o.label||o.year+" map",group:"Earlier maps (each shows the end of its year)",view:v,ask:o.ask,...(o.year?{year:o.year,when:o.when,road:ids.filter(k=>!/Spain|Spanish|Mexico$|Republic|Unorganized/.test(k)||/New Mexico/.test(k))}:{growth:true}),show:ids.filter(k=>!o.ask.includes(k))});
+  }
+  save("us",{nearIn,views:{...views,states:{size:[975,610],places:page(shapes,Object.fromEntries(Object.entries(R.states).map(([a,b])=>[b,a])),.8)}},near:near(us,g,id),notNear:[...new Map(notNear.map(x=>[x.join(),x])).values()],hints:R.usHints,units:R.usUnits,sets});
 }
 /* ---- World ---- */
 {

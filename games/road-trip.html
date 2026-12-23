@@ -36,9 +36,9 @@ function play(pack,{m,chosen}){
   const roomy=s=>Roads.pairs(m,s).length>2;
   function plan(){
     const all=us?[{id:"states",name:"The United States",view:"states",ask:Object.keys(m.near)}]:m.sets.filter(s=>["south-america","africa","asia","europe"].includes(s.id)).map(s=>({...s,ends:s.known}));
-    const from=mix(chosen.filter(roomy).length?chosen.filter(roomy):all,rnd),out=[],used=new Set();let stops=0;
+    const old=chosen.length||!us?[]:GeoMap.period(m,pack).filter(roomy),from=chosen.some(roomy)?mix(chosen.filter(roomy),rnd):[...old,...mix(all,rnd)],out=[],used=new Set();let stops=0;
     for(let i=0;out.length<TRIPS&&stops<STOPS;i++){
-      const set=from[i%from.length],can=Roads.pairs(m,set).filter(p=>!set.ends||set.ends.includes(p[0])&&set.ends.includes(p[1])),far=Math.max(...can.map(p=>p[2]));
+      const set=i>=from.length&&old.length?all[0]:from[i%from.length],can=Roads.pairs(m,set).filter(p=>!set.ends||set.ends.includes(p[0])&&set.ends.includes(p[1])),far=Math.max(...can.map(p=>p[2]));
       const good=can.filter(p=>p[2]>=Math.min(4,far)&&p[2]<=5),fresh=good.filter(p=>!used.has(p[0])&&!used.has(p[1])),p=mix(fresh.length?fresh:good.length?good:can,rnd)[0];
       used.add(p[0]).add(p[1]);out.push({set,from:p[0],to:p[1],steps:p[2]});stops+=p[2]-1}
     return out;
@@ -51,7 +51,7 @@ function play(pack,{m,chosen}){
 
   function trip(){
     const T=trips[n],{set}=T,view=m.views[set.view],P=view.places,to=T.to,far=Roads.steps(m,set,to),name=i=>P[i].n,kind=set.year?"place":us?"state":"country";
-    const whole=set.year?set.ask:us?Object.keys(m.near):m.sets.find(s=>s.view===set.view&&s.label)?.ask||set.ask;
+    const whole=set.year?set.road:us?Object.keys(m.near):m.sets.find(s=>s.view===set.view&&s.label)?.ask||set.ask;
     let here=T.from,been=[here];
     // Show every way there, and a little around it
     const back=Roads.steps(m,set,T.from),way=Object.keys(far).filter(i=>i in back&&far[i]+back[i]<=T.steps+(T.steps<4?1:0));

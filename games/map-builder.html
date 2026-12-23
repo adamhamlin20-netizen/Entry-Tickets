@@ -36,11 +36,11 @@ function play(pack,{m,chosen}){
   const {the,list,mix}=GeoMap,rnd=pack.random;let rounds,r,log,t0,title;
   $("#unit").textContent=pack.courseName;
   const name=(set,id)=>m.views[set.view].places[id].n;
-  // With nothing picked: US History gets three regions. Human Geography gets continents and oceans together, then two continents.
+  // With nothing picked: US History gets an earlier map that fits its period, when there is one, and regions of today. Human Geography gets continents and oceans together, then two continents.
   function sets(){
     if(chosen.length)return mix(chosen,rnd);
     const by=id=>m.sets.find(s=>s.id===id);
-    if(pack.course==="us-history")return mix(m.sets.filter(s=>!s.year),rnd);
+    if(pack.course==="us-history")return[...GeoMap.period(m,pack),...mix(m.sets.filter(s=>s.view==="states"),rnd)];
     const world={...by("continents"),name:"Continents and oceans",ask:[...mix(by("continents").ask,rnd).slice(0,4),...mix(by("oceans").ask,rnd).slice(0,3)],open:[...by("continents").ask,...by("oceans").ask]};
     return[world,...mix(m.sets.filter(s=>s.known),rnd)];
   }
@@ -49,7 +49,7 @@ function play(pack,{m,chosen}){
     // One set can fill several rounds, until its names run out
     for(let i=0;out.length<ROUNDS&&n<MOST&&from.some(f=>f.left.length);i++){const f=from[i%from.length];if(!f.left.length)continue;
       const size=f.left.length<=CARDS+2?f.left.length:CARDS,cards=f.left.splice(0,size),others=mix((f.set.open||f.set.ask).filter(x=>!cards.includes(x)),rnd);
-      n+=size;out.push({set:f.set,cards,spare:f.set.open?others:others.slice(0,SPARE),given:f.set.open?[]:others.slice(SPARE)})}
+      n+=size;out.push({set:f.set,cards,spare:f.set.open?others:others.slice(0,SPARE),given:f.set.open?[]:[...others.slice(SPARE),...f.set.show||[]]})}
     return out;
   }
   function scene(){
@@ -70,7 +70,7 @@ function play(pack,{m,chosen}){
   }
   function where(set,id){
     if(m.hints?.[id])return m.hints[id];
-    const v=m.views[set.view].places,near=(set.year?m.nearIn[set.view]:m.near)[id]||[],n=near.filter(x=>v[x]&&!(m.quiet||[]).includes(x)).map(x=>the(v[x].n));
+    const v=m.views[set.view].places,near=(set.view==="states"||!m.nearIn?m.near:m.nearIn[set.view]||{})[id]||[],n=near.filter(x=>v[x]&&x[0]!=="("&&!(m.quiet||[]).includes(x)).map(x=>the(v[x].n));
     return n.length?"Next to "+list(n.length>5?n.slice(0,5):n)+(n.length>5?", among others":""):"Marked on the map";
   }
 
@@ -83,7 +83,7 @@ function play(pack,{m,chosen}){
     const h=el("h2",{tabIndex:-1,textContent:set.year?`Build the map of ${set.year}`:"Put each name in its place"});
     const cards=mix(R.cards,rnd).map(id=>{const b=el("button",{className:"tray-b",textContent:name(set,id)});b.id_=id;b.setAttribute("aria-pressed","false");return b});
     const tray=el("div",{className:"tray panel"},...cards);tray.setAttribute("role","group");tray.setAttribute("aria-label","Names");
-    const side=el("div",{className:"side"},el("p",{className:"count",textContent:`Map ${r+1} of ${rounds.length}. ${set.label||set.name}.`}),h,say,tray,next);
+    const side=el("div",{className:"side"},el("p",{className:"count",textContent:`Map ${r+1} of ${rounds.length}. ${set.year?set.name:set.label||set.name}.`}),h,say,tray,next);
     box.className="board live";box.replaceChildren(el("div",{className:"table"},sheet,side));
     const G=GeoMap.draw(sheet,view,frame,"Map of "+(set.label||set.name));
     // Spots are the places still waiting for a name
