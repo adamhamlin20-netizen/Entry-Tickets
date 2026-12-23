@@ -3,9 +3,9 @@
 {
 const {unitGames,skillGames,query,content}=EntryTicket.site,ZONE="America/Denver",DAY=864e5;
 const START=Date.UTC(2026,7,3);   // a Monday. Changing it changes every day's ticket.
-const ORDER=["timeline-express","sorting-office","crack-the-term","quick-check","stepping-stones","word-trail","four-corners","jump-start","switchboard"];
+const ORDER=["timeline-express","sorting-office","crack-the-term","quick-check","stepping-stones","word-trail","four-corners","jump-start","switchboard","ap-practice"];
 // The daily ticket leaves a game out of units where it would soon repeat itself
-const PLENTY={puzzles:3,events:10};
+const PLENTY={puzzles:3,events:10,sets:3};
 // Every other Friday is a skills game, if the class has any, starting with the first Friday after this Monday
 const SKILLS_FROM=Date.UTC(2027,0,4);
 const name=g=>g.page.replace(/^.*\/|\.html$/g,""),place=g=>(ORDER.indexOf(name(g))+99)%99;   // games not listed go last
@@ -19,9 +19,12 @@ function schoolDay(date,from=START){const n=Math.round((Date.parse(date)-from)/D
 // The school day a date's ticket belongs to. It goes in the game's address so the results can show it
 function ticketDay(date){const d=new Date(date),w=d.getUTCDay();return new Date(+d-(w===6?1:w===0?2:0)*DAY).toISOString().slice(0,10)}
 
+// The spring review link, daily.html?class=us-history&ticket=ap. It needs exam.js
+const reviewTicket=(course,unit,date)=>EntryTicket.exam.ticket(course,unit,schoolDay(date),ticketDay(date));
+
 // The game and set number for a class's unit on a date, or null when the unit has no games
 async function ticket(course,unit,date){
-  const skills=skillGames(course),s=skills.length?Math.max(0,schoolDay(date,SKILLS_FROM)):0,before=Math.floor((s+5)/10);   // skills days before this one
+  const skills=skillGames(course).filter(g=>g.daily!==false),s=skills.length?Math.max(0,schoolDay(date,SKILLS_FROM)):0,before=Math.floor((s+5)/10);   // skills days before this one
   if(s%10===4){const game=skills[(before+COURSES.indexOf(course))%skills.length];return{game,set:before,address:game.page+"?class="+course.id+"&set="+before+"&day="+ticketDay(date)}}
   const key=course.id+"-"+unit.id,c=await content(key),fits=unitGames(c);
   const roomy=fits.filter(g=>Object.keys(g.needs).every(k=>c[k].length>=(PLENTY[k]||0))),games=(roomy.length?roomy:fits).sort((a,b)=>place(a)-place(b));
@@ -33,5 +36,5 @@ async function ticket(course,unit,date){
   const set=Math.max(0,round*games.filter(same).length+games.slice(0,at).filter(same).length);
   return{game,set,address:game.page+query(key)+"&set="+set+"&day="+ticketDay(date)};
 }
-EntryTicket.daily={today,valid,ticket};
+EntryTicket.daily={today,valid,ticket,reviewTicket};
 }

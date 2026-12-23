@@ -29,6 +29,7 @@ tr.today{font-weight:700}h3{font-size:24px;margin:26px 0 8px}details{margin-top:
 <ol><li>Choose “Copy embed code” beside the class above.</li><li>In Canvas, edit the assignment and open the HTML editor, the &lt;/&gt; button under the text box.</li><li>Paste the code and save.</li></ol><p>If the game doesn’t show or the download doesn’t work, use the plain link.</p></details>
 <h3>Coming up</h3><div class="days" id="days" tabindex="0" role="region" aria-label="Daily games"></div>
 <p class="none" style="margin-top:12px">Open a game to try it before class, or to give an absent student that day’s ticket. Weekends keep Friday’s ticket.<span id="fridays" hidden> From January 8, every other Friday is a skills game.</span></p></section>
+<section class="box" style="margin-top:20px"><h2>Class results</h2><p>See a whole class’s scores, and the questions to go over, from the results pictures students turned in on Canvas.</p><p style="margin-top:14px"><a class="button" href="class-results.html">Open class results</a></p></section>
 <h2 style="margin-top:36px">More</h2>
 <details class="box" id="move"><summary>Move a class to another unit</summary><ol><li>Open <a href="https://github.com/adamhamlin20-netizen/Entry-Tickets/edit/main/content/current-units.txt">your unit list on GitHub</a> and sign in if it asks.</li><li>Change the number beside the class.</li><li>Choose “Commit changes”, then “Commit changes” again.</li></ol><p>The daily links and the student home page switch a few minutes later. Come back here to check that the table shows the new unit.</p>
 <h3>Unit numbers</h3><div id="numbers"></div></details>
@@ -36,6 +37,7 @@ tr.today{font-weight:700}h3{font-size:24px;margin:26px 0 8px}details{margin-top:
 <div class="two"><div><label class="f">Class<select id="course"></select></label><label class="f">Unit<select id="unit"></select></label>
 <fieldset><legend>Topics</legend><p class="none" style="margin-block:4px 10px">Leave them all unchecked to use the whole unit.</p><div id="topics"></div></fieldset><label class="t"><input type="checkbox" id="review" checked><span>Mix in review from finished units<small>About a quarter of the questions or terms come from units before this one.</small></span></label></div>
 <div><div id="links"><label class="f">Game<select id="which"></select></label><p id="held" class="none"></p><div id="link"></div></div><p id="say" role="status"></p></div></div></details>
+<details class="box" id="ap"><summary>Get ready for the AP exam</summary><p>Post one of these links when you start reviewing. It opens a new ticket each school day, with questions from every unit up to the one the class is on now. Units that count more on the exam come up more often. Every fourth day has a source and a short answer to write.</p><div id="aplinks" style="margin-top:14px"></div><p id="aptold" role="status"></p><p class="none">To review only some units, choose AP Review under “Make a link for a skills game”.</p></details>
 <details class="box" id="skills" hidden><summary>Make a link for a skills game</summary><p>These games don’t follow your units. Change what a game covers, or leave it alone for a mix.</p>
 <div class="two"><label class="f">Class<select id="scourse"></select></label><label class="f">Game<select id="sgame"></select></label></div><div id="sgames"></div><p id="ssay" role="status"></p></details>
 <details class="box" id="home"><summary>The student home page</summary><p>The <a href="index.html">student home page</a> has today’s ticket and every other game for the unit each class is on now, so one link in Canvas can last all year:</p><ul id="now"></ul></details>
@@ -46,12 +48,13 @@ tr.today{font-weight:700}h3{font-size:24px;margin:26px 0 8px}details{margin-top:
 <script src="shared/maps/choices.js"></script>
 <script src="games.js"></script>
 <script src="shared/daily.js"></script>
+<script src="shared/exam.js"></script>
 <script>(async()=>{
 const {query,content,unitGames,skillGames,LISTS,currentUnits}=EntryTicket.site,{today,ticket}=EntryTicket.daily,now=await currentUnits().catch(()=>({})),$=i=>document.getElementById(i);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
 const course=()=>COURSES.find(c=>c.id===$("course").value),unit=()=>course().units.find(u=>u.id===+$("unit").value);
 const plural=(n,w)=>n+" "+(n===1?w:w+"s");
-const count=(c,t)=>LISTS.map(k=>[c[k].filter(x=>!t||x.topic===t||x.topics?.includes(t)).length,k.slice(0,-1)]).filter(x=>x[0]).map(x=>plural(...x)).join(", ")||"nothing yet";
+const count=(c,t)=>LISTS.map(k=>[c[k].filter(x=>!t||x.topic===t||x.topics?.includes(t)).length,k==="sets"?"AP set":k.slice(0,-1)]).filter(x=>x[0]).map(x=>plural(...x)).join(", ")||"nothing yet";
 let turn=0,linkTurn=0;
 $("course").innerHTML=COURSES.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join("");
 $("now").innerHTML=COURSES.map(c=>`<li><b>${esc(c.name)}</b>: ${esc(now[c.id]?.name||"no unit found")}</li>`).join("");
@@ -97,7 +100,9 @@ const able=COURSES.filter(c=>skillGames(c).length);
 $("skills").hidden=$("fridays").hidden=!able.length;
 if(able.length){$("scourse").innerHTML=able.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join("");$("scourse").onchange=skillMenu;$("sgame").onchange=skills;$("sgames").onchange=skillLink;$("sgames").onclick=copier("ssay");skillMenu()}
 const permanent=c=>new URL("daily.html?class="+c.id,location.href).href;
-$("daily").innerHTML=COURSES.map(c=>`<div class="l"><a href="${esc(permanent(c))}">${esc(c.name)}</a><button data-show="1" data-u="${esc(permanent(c))}" aria-label="Copy the ${esc(c.name)} link">Copy link</button><button data-show="1" data-embed="1" data-u="${esc(embed(permanent(c),c.name+" entry ticket"))}" aria-label="Copy the ${esc(c.name)} embed code">Copy embed code</button></div>`).join("");
+const linkRows=(list,link,kind)=>list.map(c=>`<div class="l"><a href="${esc(link(c))}">${esc(c.name)}</a><button data-show="1" data-u="${esc(link(c))}" aria-label="Copy the ${esc(c.name)} link">Copy link</button><button data-show="1" data-embed="1" data-u="${esc(embed(link(c),c.name+" "+kind))}" aria-label="Copy the ${esc(c.name)} embed code">Copy embed code</button></div>`).join("");
+$("daily").innerHTML=linkRows(COURSES,permanent,"entry ticket");
+$("aplinks").innerHTML=linkRows(COURSES.filter(c=>EntryTicket.exam.courses.includes(c.id)),c=>permanent(c)+"&ticket=ap","AP review ticket");$("aplinks").onclick=copier("aptold");
 $("numbers").innerHTML=COURSES.map(c=>`<div><b>${esc(c.name)}</b><ul>${c.units.map(u=>`<li>${u.id}: ${esc(u.name.replace(/^(Unit|Period) \d+: /,""))}</li>`).join("")}</ul></div>`).join("");
 // The last two school days, today and the next six
 async function days(){

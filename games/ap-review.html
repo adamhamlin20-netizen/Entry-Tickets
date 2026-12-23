@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>AP Review</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../shared/site.css">
+<link rel="stylesheet" href="kit.css">
+<style>
+.dots{display:flex;gap:6px;margin-bottom:20px}.dots i{flex:1;height:8px;border-radius:4px;background:var(--rule)}.dots .on{background:var(--ink)}
+.pad h2{margin-block:8px 20px;font:700 clamp(21px,3vw,26px)/1.3 Figtree,system-ui,sans-serif}
+</style></head><body>
+<header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
+<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
+<script src="../content/courses.js"></script>
+<script src="../shared/unit.js"></script>
+<script src="../shared/exam.js"></script>
+<script src="../shared/results.js"></script>
+<script src="../shared/source.js"></script>
+<script src="../shared/second-try.js"></script>
+<script src="kit.js"></script>
+<script>{
+const {$,el,mix}=Kit, box=$("#game"), TITLE="AP Review", HOW_MANY=8, SOURCES=2;
+// Each numbered ticket takes this many from the long list. It is a few more than a student gets, so neighbors' tickets differ.
+const POOL={plain:10,sources:3};
+const {content,screen,randomFrom}=EntryTicket.site;
+
+// Units come from &units=1,2,3 in the address. Without it, every unit up to the one the class is on now.
+async function load(pack){
+  const course=COURSES.find(c=>c.id===pack.course),asked=(new URLSearchParams(location.search).get("units")||"").split(",").map(Number);
+  let units=course.units.filter(u=>asked.includes(u.id));if(!units.length)units=course.units.filter(u=>u.id<=(pack.unit||99));
+  const all=await Promise.all(units.map(u=>content(course.id+"-"+u.id)));
+  if(all.some(c=>c.failed||c.setsFailed))return screen("The game didn’t load","Check your internet and try again. If it still won’t open, let me know.",[{name:"Try again",href:location.href}]);
+  const word=units[0].name.split(" ")[0],ids=units.map(u=>u.id);
+  pack.label=units.length===course.units.length?"The whole course":units.length===1?units[0].name:ids.at(-1)-ids[0]===ids.length-1?`${word}s ${ids[0]} to ${ids.at(-1)}`:`${word}s ${ids.join(", ")}`;
+  // Every unit's questions in one fixed mixed order. The turns in exam.js walk through them.
+  const bank={plain:{},sources:{}};
+  units.forEach((u,i)=>{
+    const order=(list,k)=>{const r=randomFrom(course.id+u.id+k);return list.map(q=>[r(),{...q,review:u.name}]).sort((a,b)=>a[0]-b[0]).map(p=>p[1])};
+    bank.plain[u.id]=order(all[i].questions,"plain");
+    bank.sources[u.id]=order([...all[i].sources,...all[i].sets.flatMap(s=>s.questions.map(q=>({...q,source:s.source})))],"sources");
+  });
+  const take=(kind,set)=>{const n=POOL[kind],have=ids.filter(u=>bank[kind][u].length);
+    return EntryTicket.exam.turns(course.id,have,(set+1)*n).slice(-n).map(t=>bank[kind][t.unit][t.nth%bank[kind][t.unit].length])};
+  pack.deal=()=>{
+    const set=pack.set??Math.floor(Math.random()*500),of=q=>q.source.quote||q.source.image,out=[],seen=new Set();
+    for(const q of mix(take("sources",set)))if(out.length<SOURCES&&!out.some(o=>of(o)===of(q))){out.push(q);seen.add(q.prompt)}
+    // Take a question from each unit before a second one from any
+    const units=new Set(),rest=mix(take("plain",set));
+    for(const again of[false,true])for(const q of rest)if(out.length<HOW_MANY&&!seen.has(q.prompt)&&(again||!units.has(q.review))){out.push(q);seen.add(q.prompt);units.add(q.review)}
+    return mix(out);
+  };
+  play(pack);
+}
+function play(pack){
+  let list,n,log,t0;
+  $("#unit").textContent=pack.courseName;
+  function begin(){list=pack.deal();n=0;log=[];t0=EntryTicket.keep.begin();list.forEach(q=>{if(q.source?.image)new Image().src="../content/sources/"+q.source.image});run()}
+  function run(){save();ask();Kit.clock.start(()=>finish(log.length<list.length),t0)}
+  const save=()=>Kit.save({list,log},t0);
+  function resume(s,began){({list,log}=s);t0=began;n=log.length;n<list.length?run():finish()}
+  // Units with a miss on the first try, worst first, so students know what to study
+  function finish(ranOut){
+    const by={};for(const q of log){const u=by[q.review]||={all:0,missed:0};u.all++;if(!q.correct)u.missed++}
+    const study=Object.entries(by).filter(([,u])=>u.missed).sort((a,b)=>b[1].missed/b[1].all-a[1].missed/a[1].all||b[1].missed-a[1].missed);
+    Kit.finish(box,TITLE,pack,log,t0,begin,ranOut,study.length?{prompt:"Study these first",answer:study.map(([name,u])=>`${name}. Missed ${u.missed} of ${u.all}.`).join("\n")}:undefined);
+  }
+  function ask(){
+    const q=list[n],right=q.options[0],src=EntryTicket.sourceCard(q,box);
+    const h=el("h2",{tabIndex:-1,textContent:q.prompt}),say=el("div",{className:"say"});say.setAttribute("role","status");
+    const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<list.length?"Next question":"Finish",onclick(){++n<list.length?ask():finish()}});
+    const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
+      const ok=o===right;
+      log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});save();
+      for(const b of opts.children)b.disabled=true;
+      this.classList.add(ok?"right":"wrong");
+      Kit.say(say,ok?"Correct!":"Not quite.",ok?q.why:"You’ll get another shot at this one at the end.");
+      next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
+    }})));
+    const dots=el("div",{className:"dots"},...list.map((_,i)=>el("i",{className:i<=n?"on":""})));dots.setAttribute("aria-hidden","true");
+    box.className="board";
+    box.replaceChildren(el("div",{className:"pad"},dots,el("p",{className:"count",textContent:`Question ${n+1} of ${list.length}. ${q.review}`}),...(src?[src]:[]),h,opts,say,next));
+    h.focus({preventScroll:true});if(src)box.scrollIntoView();else Kit.toQuestion(h);
+  }
+  const intro=()=>Kit.intro(box,{title:TITLE,scene:"",steps:[`Answer ${HOW_MANY} questions from all over the course. You’ll see more from the units that count more on the AP exam.`,"If you miss one, you’ll get another shot at it at the end.","Your results will show you what to study first. Download them and turn them in on Canvas."],onStart:begin});
+  Kit.open(box,{intro,begin,resume});
+}
+EntryTicket.loadUnit({courses:EntryTicket.exam.courses}).then(load);
+}</script></body></html>
