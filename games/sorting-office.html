@@ -89,14 +89,18 @@ function play(pack){
       const a=card.getBoundingClientRect(),size=Math.min(.5,bins[0].offsetWidth*.62/a.width),belt=yard.querySelector(".track").getBoundingClientRect();
       const x=j=>{const r=bins[j].getBoundingClientRect();return r.left+r.width/2-a.left-a.width/2},mid=a.top+a.height/2,onBelt=belt.top-a.height*size/2-mid,inBin=bins[0].getBoundingClientRect().top+8-mid;
       const at=(x,y,r=0)=>({transform:`translate(${x}px,${y}px) rotate(${r}deg) scale(${size})`});
+      EntryTicket.sound?.("whoosh");
       await move(card,[{transform:"none"},at(x(i),onBelt)],360);
       move(hatches[i],[0,80,80,0].map(d=>({transform:`rotate(${d}deg)`})),620);
       await move(card,[at(x(i),onBelt),at(x(i),inBin,4)],360,"cubic-bezier(.5,0,.9,.6)");
+      EntryTicket.sound?.("thud");
       if(i!==item.group){
+        EntryTicket.sound?.("spring",.3);
         mark(i,false);await jolt(i,[0,-6,6,-5,5,0].map(d=>`translateX(${d}px)`),380);
         const p=x(i),q=x(item.group),up=Math.min(130,belt.bottom-belt.top+100);
         await move(card,Array.from({length:15},(_,f)=>{const t=f/14;return at(p+(q-p)*t,inBin-4*up*t*(1-t),4+356*t)}),600,"linear");
         bins[i].lastChild.classList.remove("on");
+        EntryTicket.sound?.("thud");
       }
       card.style.visibility="hidden";jolt(item.group,["none","scale(1.04,.94)","none"],220);
     }
@@ -106,6 +110,7 @@ function play(pack){
       bins.forEach(b=>b.children[1].disabled=true);
       await drop(i);
       if(!card.isConnected||n!==job)return;   // time ran out while the parcel was moving
+      EntryTicket.sound?.(ok?"right":"wrong",.1);
       const bin=bins[item.group];bin.firstChild.append(box3(had));bin.children[1].lastChild.textContent=had+1+" sorted";bin.children[1].classList.add("right");mark(item.group,true);
       Kit.say(say,ok?"Correct!":"Wrong bin. It goes in “"+right+"”.",ok||!reason(s,item)?item.why:"Think about why, because I’ll ask you at the end.");
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
