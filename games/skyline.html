@@ -113,7 +113,7 @@ function play(pack){
     const next=el("button",{className:"main",id:"next",hidden:true,textContent:last?"Look at the whole skyline":"Next building",onclick(){go(last?"ask":"guess")}});
     const opts=el("div",{className:"opts updown"},...["Higher","Lower"].map(o=>{
       const btn=el("button",{onclick(){
-        const ok=o===right;s.lit[s.n]=ok;s.streak=ok?s.streak+1:0;s.best=Math.max(s.best,s.streak);
+        const ok=o===right;EntryTicket.sound?.(ok?"right":"wrong");s.lit[s.n]=ok;s.streak=ok?s.streak+1:0;s.best=Math.max(s.best,s.streak);
         s.log.push({prompt:`${title(g)}: is ${b.name} higher or lower than ${a.name} (${show(g,a)})?`,studentAnswer:o,correctAnswer:right,correct:ok,note:`${b.name}: ${full(g,b)}. ${b.why}`,...(ok?{}:{retry:again(g,a,b)})});
         for(const x of opts.children){x.disabled=true;if(x.dataset.o===right)x.classList.add("right")}
         if(!ok)btn.classList.add("wrong");
@@ -135,7 +135,7 @@ function play(pack){
     const h=el("h2",{tabIndex:-1,textContent:q.prompt}),say=el("div",{className:"say"});say.setAttribute("role","status");
     const next=el("button",{className:"main",id:"next",hidden:true,textContent:last?"Finish":"Next skyline",onclick(){last?end(false):go("read")}});
     const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
-      const ok=o===right;s.streak=ok?s.streak+1:0;s.best=Math.max(s.best,s.streak);
+      const ok=o===right;EntryTicket.sound?.(ok?"right":"wrong");s.streak=ok?s.streak+1:0;s.best=Math.max(s.best,s.streak);
       s.log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,retry:{options:q.options,tried:o}});
       for(const x of opts.children){x.disabled=true;if(ok&&x===this)x.classList.add("right")}
       if(!ok)this.classList.add("wrong");

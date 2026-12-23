@@ -76,3 +76,32 @@ print("job offers, year:",19*40*52,17.5*40*52)
 save("job-offers.svg",320,"Two job offers","Both are full time, 40 hours a week",table(["","Harbor Market","Pine Street Clinic"],[("Hourly pay","$19.00","$17.50"),("Hours a week","40","40"),("Health insurance*","$220","$60"),("401(k) match","None","Up to $1,500"),("Paid days off","5","10")],(20,186,324))+[T(20,304,"*What you pay each month. The match is per year.",14,fill=SOFT)])
 save("sample-resume.svg",380,"Jordan Kim","partyking09@example.com",[T(20,94,"Work",16,weight=700),T(20,120,"Cashier, Elm Street Grocery, 2026 to now"),T(36,146,"Rang up 150 customers per shift",16),T(36,170,"Trained 3 new cashiers",16),T(20,202,"Dishwasher, Corner Diner, summer 2025"),T(36,228,"Did stuff in the kitchen",16),rule(246),
   T(20,272,"Skills",16,weight=700),T(20,298,"Speak Spanish, work well on a team, use spreedsheets",16),rule(314),T(20,338,"Activities",16,weight=700),T(20,362,"Captain of the wrestling team",16)])
+
+# ---- Insurance: a car policy, two health plans and an explanation of benefits
+save("auto-policy.svg",326,"Evergreen Auto Insurance","Policy summary: Sam Rivera, 2018 sedan",[T(20,92,"Harm to other people",15,weight=700)]+pairs([("Injuries, per person","up to $50,000"),("Injuries, per crash","up to $100,000"),("Property damage","up to $25,000")],118)
+  +[T(20,216,"Damage to Sam's car",15,weight=700)]+pairs([("Collision","$1,000 deductible"),("Comprehensive","$250 deductible"),("Premium for 6 months","$780",1)],242))
+A,B=(280,6000,.3,9000),(430,1500,.2,6000);print("health plans, worst year:",A[0]*12+A[3],B[0]*12+B[3])
+save("health-plans.svg",254,"Two health plans","What you pay",table(["","Plan A","Plan B"],[(k,f(x),f(y)) for k,f,x,y in zip(("Monthly premium","Yearly deductible","Coinsurance after that","Out-of-pocket maximum"),(d,d,lambda v:f"{v:.0%}",d),A,B)],(20,240,360)))
+c,k=900,520;save("explanation-of-benefits.svg",304,"Clearwater Health Plan","Explanation of benefits. THIS IS NOT A BILL.",pairs([("Service","X-ray, Mesa Hospital"),("Network","In-network"),("Hospital charged",money(c)),("Network discount","−"+money(c-k)),("Allowed amount",money(k)),("Plan paid (80%)","−"+money(k*.8)),("You may owe (20%)",money(k*.2),1)]))
+
+# ---- Taxes: a pay stub, a wage statement and the 2027 brackets for one person (IRS news release IR-2026-133)
+g=25*16;ss,mc,fed,st=round(g*.062,2),round(g*.0145,2),9,11
+save("pay-stub.svg",350,"Bluebird Cafe: weekly pay stub","Lena Ortiz, 25 hours at $16.00",pairs([("Gross pay",money(g),1),("Federal income tax","−"+money(fed)),("Social Security","−"+money(ss)),("Medicare","−"+money(mc)),("State income tax","−"+money(st)),("Net pay",money(g-ss-mc-fed-st),1)],98,34)+[rule(292),T(20,322,"Gross pay so far this year"),T(W-20,322,money(g*7),anchor="end")])
+g=9600;save("w2-summary.svg",272,"Wage statement for 2027","Lena Ortiz (simplified Form W-2)",pairs([("Wages",money(g),1),("Federal income tax withheld",money(310)),("Social Security tax withheld",money(g*.062)),("Medicare tax withheld",money(g*.0145)),("State income tax withheld",money(260))],98,35))
+BR=[(0,12800,10),(12800,52025,12),(52025,109125,22),(109125,208325,24)]
+tax=lambda x:sum((min(x,b)-a)*r/100 for a,b,r in BR if x>a);print("tax on 20,000:",tax(20000),"on 13,800:",tax(13800))
+save("tax-brackets-2027.svg",284,"Federal income tax rates, 2027","For a single person",table(["This part of taxable income","Is taxed at"],[(f"{d(a)} to {d(b)}",f"{r}%") for a,b,r in BR],(20,330))+[T(20,270,"Higher rates apply above $208,325.",15,fill=SOFT)])
+
+# ---- Budgeting: a month's plan and spending, a lease and the cost of two cars
+rows=[("Rent",950,950),("Utilities, phone",160,175),("Groceries",300,285),("Transportation",240,260),("Eating out, fun",250,410),("Everything else",200,200),("Savings",500,320)];print("budget:",sum(r[1] for r in rows),sum(r[2] for r in rows))
+save("budget-vs-actual.svg",362,"Noah's budget for March","Take-home pay: $2,600",table(["","Planned","Spent"],[(k,d(a),d(b)) for k,a,b in rows],(20,220,350)))
+save("lease-summary.svg",336,"Lease summary: Apartment 4B","August 1, 2027 to July 31, 2028",pairs([("Rent, due on the 1st","$1,200"),("Late fee, after the 5th","$60"),("Security deposit","$1,200"),("Landlord pays","Water and trash"),("Tenant pays","Electricity and internet"),("Fee to leave early","Two months' rent")],98,38)+[T(20,322,"A lease is a contract. Read all of it before you sign.",15,fill=SOFT)])
+rows=[("Loan (48 months)",240,310),("Insurance",130,155),("Gas",90,170),("Repairs",60,85)];print("cars:",sum(r[1] for r in rows),sum(r[2] for r in rows))
+save("car-costs.svg",254,"What two used cars cost","Typical monthly costs",table(["","Compact car","SUV"],[(k,d(a),d(b)) for k,a,b in rows],(20,210,360)))
+
+# ---- Consumer skills: a scam text, a free trial screen and shelf prices
+save("bank-text.svg",262,"Text message","From: 555-0137, not in your contacts",[f'<rect x="20" y="84" width="{W-40}" height="158" rx="16" fill="{PALE}"/>']+[T(38,114+i*28,t) for i,t in enumerate(("JUNIPER BANK ALERT: Your acount is locked.","Confirm your card number and PIN in","30 minutes or it will be closed. Go to","juniperbank-help.example"))]+[T(38,228,"9:42 PM",14,fill=SOFT)])
+save("trial-checkout.svg",350,"StreamBox","Offer ends in 04:59",[T(W/2,112,"Free for 7 days!",28,"middle",weight=700),f'<rect x="28" y="140" width="22" height="22" rx="3" fill="{BAND}"/><path d="M33 151l5 5 9-10" fill="none" stroke="#fff" stroke-width="3"/>',T(62,157,"Add StreamBox Music, $5.99 a month"),
+  f'<rect x="40" y="184" width="{W-80}" height="54" rx="10" fill="{BAND}"/>',T(W/2,218,"Start my free trial",20,"middle","#fff",700),T(W/2,266,"No thanks, I like being bored",15,"middle",SOFT),rule(284),T(W/2,308,"After 7 days, $14.99 a month plus add-ons until you cancel.",14,"middle",SOFT),T(W/2,330,"Cancel by phone only.",14,"middle",SOFT)])
+rows=[("Store brand",16,2.72),("Nutty Joe",16,3.84),("Nutty Joe, on sale",28,5.88),("Nutty Joe, family size",40,7.60)];print("cents an ounce:",[round(p/o*100,2) for _,o,p in rows])
+save("shelf-prices.svg",254,"Peanut butter","Prices on the shelf",table(["","Size","Price"],[(k,f"{o} ounces",money(p)) for k,o,p in rows],(20,230,370)))

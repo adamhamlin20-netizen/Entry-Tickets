@@ -60,7 +60,7 @@ AP Practice (`games/ap-practice.html`) shows one source, three questions about i
 ```js
 addSets("us-history", 6, [{
   topic: "6.12",
-  source: { quote: "...", credit: "..." },            // or an image, as in "Sources". A quote can run to 650 characters
+  source: { quote: "...", credit: "..." },            // or an image, as in "Sources", or text for a situation you wrote yourself. A quote or text can run to 650 characters
   questions: [{ prompt: "...", options: ["Right", "Wrong", "Wrong", "Wrong"], why: "..." }],   // exactly three, in reading order
   write: {
     prompt: "Briefly explain ONE ...",
@@ -134,6 +134,7 @@ EntryTicket.loadUnit({ needs: { questions: 5 } }).then(unit => {
 
 - **Spiral review:** `unit.pick("questions", n)` and `unit.pick("terms", n)` take about a quarter of their items from units numbered before this one. Those items have `review` set to that unit's name. Show it beside the question, and pass `review: q.review` in the `questions` list for `showResults`. A game that picks for itself finds past items in `unit.review.questions` and `unit.review.terms`, and `unit.reviewShare(n, list)` says how many to use. Adding `&review=off` to a link turns review off.
 - **Read aloud:** `loadUnit` adds a read aloud button to the page's `<header>`, so a game needs no code for it. It reads what is visible in `<main>`, or in an open `<dialog>`. Put answer buttons in an element with class `opts`, and once a question is answered disable them all and give the right one class `right`. Use `data-read=""` to skip an element, such as one that would give an answer away, and `data-read="words"` to say something else, such as a description of a map. Details: `shared/read-aloud.js`.
+- **Sounds:** `loadUnit` also adds a button that turns sounds on. They start off. A game plays one with `EntryTicket.sound?.("right")` or `EntryTicket.sound?.("wrong")` when a student answers, and the results screen and `second-try.js` play their own. The other names, such as `tap`, `drop` and `whoosh`, are listed in `shared/sound.js`. Keep the `?.`, and never let a sound be the only sign that something happened.
 - **Skills games** don't follow the unit. They call `loadUnit({ courses: ["us-history"] })`, which loads no questions and gives `course`, `courseName`, `homeLink`, `set` and `random`. Their links say `?class=us-history` in place of a unit. `games.js` explains how to list one and what a teacher can set. The daily ticket gives them every other Friday, so the other days stay on the unit.
 - **Same for everyone:** `unit.random()` works like `Math.random()`, but on a daily ticket it gives every student the same numbers. A game that makes up its own problems must use only this for them.
 - **Daily tickets:** `&set=12` in the address narrows every list, review included, to that numbered set, so a class gets the same small pool that day and new items next time. `loadUnit` does this, so a game needs nothing extra. `SET` in `shared/unit.js` holds the sizes: keep each at least as big as the most a game uses.

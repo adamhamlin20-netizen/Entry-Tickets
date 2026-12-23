@@ -13,70 +13,84 @@
 const GAMES = [
   {
     title: "Timeline Express",
-    about: "Use a crane to put each event in its place in the train, then explain how two of them connect.",
+    about: "Put each event where it goes in the train, then explain how two of them connect.",
     minutes: 5,
     page: "games/timeline-express.html",
     needs: { events: 7 }
   },
   {
     title: "Quick Check",
-    about: "Answer up to eight quick questions and see why each answer is right.",
+    about: "Answer up to eight quick questions and find out why each answer is right.",
     minutes: 4,
     page: "games/quick-check.html",
     needs: { questions: 5 }
   },
   {
     title: "Jump Start",
-    about: "Answer questions to charge your robot, then spend the charge jumping across the rooftops.",
+    about: "Answer questions to charge up your robot, then use that charge to jump across the rooftops.",
     minutes: 5,
     page: "games/jump-start.html",
     needs: { questions: 5 }
   },
   {
     title: "Sorting Office",
-    about: "Read the example on each parcel and drop it into the right bin.",
+    about: "Read what’s on each package and drop it in the right bin.",
     minutes: 5,
     page: "games/sorting-office.html",
     needs: { sorts: 1 }
   },
   {
     title: "Stepping Stones",
-    about: "Pick topics and answer questions to get a frog across the river.",
+    about: "Pick topics and answer questions to get the frog across the pond.",
     minutes: 5,
     page: "games/stepping-stones.html",
     needs: { questions: 8 }
   },
   {
     title: "Switchboard",
-    about: "Play telephone operator and connect each term to its meaning.",
+    about: "You’re the telephone operator. Connect each term to its meaning.",
     minutes: 4,
     page: "games/switchboard.html",
     needs: { terms: 5 }
   },
   {
     title: "Crack the Term",
-    about: "Read a meaning and spell the term to open the safe before the alarm goes off.",
+    about: "Read the meaning, then spell the term to open the safe before the alarm goes off.",
     minutes: 5,
     page: "games/crack-the-term.html",
     needs: { terms: 5 }
   },
   {
+    title: "Word Trail",
+    about: "Find the term that goes with each clue by tracing its letters as they wind across a map.",
+    minutes: 5,
+    page: "games/word-trail.html",
+    needs: { terms: 6 }
+  },
+  {
+    title: "Skyline",
+    about: "Decide if the next number is higher or lower. Get it right and the lights come on in a building as tall as the number.",
+    minutes: 5,
+    page: "games/skyline.html",
+    needs: { figures: 2 }
+  },
+  {
     title: "Four Corners",
-    about: "Sort sixteen words into four hidden groups of four, then see what links them.",
+    about: "Sort sixteen words into four groups of four, then see what ties each group together.",
     minutes: 5,
     page: "games/four-corners.html",
     needs: { puzzles: 1 }
   },
   {
     title: "AP Practice",
-    about: "Read a source, answer three questions about it, then write a short answer like the ones on the AP exam.",
+    about: "Read a source, answer three questions about it, then write a short answer like you will on the AP exam.",
     minutes: 6,
     page: "games/ap-practice.html",
     needs: { sets: 1 }
   },
   {
     title: "Map Builder",
-    about: "Drag states, countries, continents and oceans to their places on a blank map.",
+    about: "Drag states, countries, continents and oceans to where they go on a blank map.",
     minutes: 5,
     page: "games/map-builder.html",
     courses: ["us-history", "human-geography"],
@@ -84,7 +98,7 @@ const GAMES = [
   },
   {
     title: "Road Trip",
-    about: "Drive across the map by naming a neighbor at every stop.",
+    about: "Drive across the map by picking a neighbor at every stop.",
     minutes: 4,
     page: "games/road-trip.html",
     courses: ["us-history", "human-geography"],
@@ -92,7 +106,7 @@ const GAMES = [
   },
   {
     title: "AP Review",
-    about: "Answer eight questions from every unit so far, then see what to study first.",
+    about: "Answer eight questions from all the units so far, then see what you should study first.",
     minutes: 5,
     page: "games/ap-review.html",
     courses: ["us-history", "human-geography"],
@@ -101,7 +115,7 @@ const GAMES = [
   },
   {
     title: "Corner Store",
-    about: "Count money, pay exact prices and make change at the register.",
+    about: "Count money, pay exact prices and make change, just like at a real store.",
     minutes: 5,
     page: "games/corner-store.html",
     courses: ["personal-finance"],
@@ -111,10 +125,10 @@ const GAMES = [
     ]
   },
   {
-    title: "Skyline",
-    about: "Is the next number higher or lower? Every one you get right lights up a building as tall as the number.",
+    title: "Make It to Payday",
+    about: "Make four paychecks last. Pay your bills, handle a credit card and save for surprises.",
     minutes: 5,
-    page: "games/skyline.html",
-    needs: { figures: 2 }
+    page: "games/make-it-to-payday.html",
+    courses: ["personal-finance"]
   }
 ];

@@ -55,8 +55,8 @@ for(const f of fs.readdirSync(apDir).sort()){
   let longest=0,qs=0;const seen=new Set();
   list.forEach((s,i)=>{const w=`set ${i+1}`,src=s.source||{};
     if(!unit.topics[s.topic])say(w,`topic "${s.topic}" is not in this unit`);
-    text(w,src.credit,"credit",200);if(!!src.quote===!!src.image)say(w,"needs either a quote or an image");
-    if(src.quote)text(w,src.quote,"quote",650);if(src.image){text(w,src.alt,"alt",700);used.add(src.image);if(!fs.existsSync(path.join(pics,src.image)))say(w,`${src.image} is not in content/sources`)}
+    text(w,src.credit,"credit",200);if([src.quote,src.text,src.image].filter(Boolean).length!==1)say(w,"needs one of a quote, a text or an image");
+    if(src.text)text(w,src.text,"text",650);if(src.quote)text(w,src.quote,"quote",650);if(src.image){text(w,src.alt,"alt",700);used.add(src.image);if(!fs.existsSync(path.join(pics,src.image)))say(w,`${src.image} is not in content/sources`)}
     if(s.questions?.length!==3)say(w,"needs three questions");
     (s.questions||[]).forEach((q,j)=>{const v=`${w} question ${j+1}`,o=q.options||[];text(v,q.prompt,"prompt",220);text(v,q.why,"why",320);
       if(seen.has(q.prompt))say(v,"repeats a prompt in this file");seen.add(q.prompt);

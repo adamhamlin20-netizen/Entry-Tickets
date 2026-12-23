@@ -21,7 +21,7 @@ h3.lab{font:700 17px/1.4 Figtree,system-ui,sans-serif;margin:0 0 4px}
 @media(min-width:900px){.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;align-items:start}.split .source.source{position:sticky;top:16px;grid-template-columns:minmax(0,1fr);gap:8px;margin:0}.board:has(.split){max-width:1120px}}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
@@ -66,6 +66,7 @@ function play(pack){
     const cross=b=>{b.disabled=true;b.classList.add("tried");b.setAttribute("aria-label",b.textContent+". Your first answer, not right")};
     const opts=el("div",{className:"opts"},...q.order.map(i=>q.options[i]).map(o=>el("button",{textContent:o,onclick(){
       const ok=o===right,first=s.tried??o;
+      EntryTicket.sound?.(ok?"right":"wrong");
       if(!ok&&s.tried===null){s.tried=o;save();cross(this);Kit.say(say,"Not quite.","Look back at the source and take a second try.");return}
       s.log.push({prompt:q.prompt,studentAnswer:first,correctAnswer:right,correct:first===right,note:q.why,source:s.set.source,...(first===right?{}:{secondAnswer:o,secondCorrect:ok})});
       s.tried=null;save();
@@ -83,10 +84,10 @@ function play(pack){
     const fixing=s.first!==null,h=el("h2",{tabIndex:-1,textContent:s.set.write.prompt}),say=el("p",{className:"hint"});say.setAttribute("role","status");
     const area=el("textarea",{id:"answer",value:s.answer,maxLength:900,oninput(){s.answer=this.value;save();say.textContent=""}});area.setAttribute("aria-label","Your answer");
     const go=el("button",{className:"main",id:"check",textContent:fixing?"I fixed it":"Check my answer",onclick(){
-      if(words(s.answer)<5){say.textContent="Write at least one full sentence first.";area.focus();return}
+      if(words(s.answer)<5){say.textContent="I need at least one full sentence from you first.";area.focus();return}
       s.step="check";save();check();
     }});
-    draw("Short answer"+(s.late?". Time was up on the questions.":""),3,h,el("p",{className:"hint",textContent:fixing?"Add what was missing.":"Two or three full sentences is plenty. Name something specific, then explain it."}),
+    draw("Short answer"+(s.late?". Time was up on the questions.":""),3,h,el("p",{className:"hint",textContent:fixing?"Go back and add what was missing.":"Two or three full sentences is plenty. Name something specific, then explain it to me."}),
       ...(fixing?[el("ul",{className:"need"},...s.set.write.earns.filter((_,i)=>!s.ticks[i]).map(t=>el("li",{textContent:t})))]:[]),area,say,go);
     show(h);
   }
@@ -97,7 +98,7 @@ function play(pack){
     const ticks=w.earns.map((t,i)=>el("label",{className:"tick"},el("input",{type:"checkbox",checked:!!s.ticks[i],onchange(){s.ticks[i]=this.checked;save();ready()}}),el("span",{textContent:t})));
     const go=el("button",{className:"main",id:"next",textContent:"See a sample answer",onclick(){s.step="example";save();example()}});ready();
     draw("Check your own work",3,h,el("p",{className:"hint",textContent:w.prompt}),el("p",{className:"mine",textContent:s.answer}),
-      el("fieldset",{},el("legend",{textContent:"Check each one your answer really does"}),...ticks),el("div",{className:"acts"},go,fix));
+      el("fieldset",{},el("legend",{textContent:"Check off each one your answer really does. Be honest with yourself."}),...ticks),el("div",{className:"acts"},go,fix));
     show(h);
   }
   function example(){
@@ -112,7 +113,7 @@ function play(pack){
     Kit.finish(box,TITLE,pack,s.log,t0,begin,ranOut,{prompt:"Short answer: "+w.prompt,answer});
   }
   function resume(was,began){s=was;t0=began;if(s.step==="ask"&&s.log.length===s.set.questions.length)s.step="write";run()}
-  const intro=()=>Kit.intro(box,{title:TITLE,scene:"",steps:["Read one source, then answer three questions about it. Miss one? You get a second try right away.","Write a short answer, two or three sentences, just like on the AP exam.","Check your own answer against what earns the point, then download your results and turn them in."],onStart:begin});
+  const intro=()=>Kit.intro(box,{title:TITLE,scene:"",steps:["Read the source, then answer three questions about it. If you miss one, you get a second try right away.","Write a short answer, two or three sentences, just like you will on the AP exam.","Check your answer against what earns the point, then download your results and turn them in on Canvas."],onStart:begin});
   Kit.open(box,{intro,begin,resume});
 }
 EntryTicket.loadUnit({needs:{sets:1}}).then(play);
