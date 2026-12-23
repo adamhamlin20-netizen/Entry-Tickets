@@ -65,5 +65,16 @@ const GAMES = [
     minutes: 5,
     page: "games/four-corners.html",
     needs: { puzzles: 1 }
+  },
+  {
+    title: "Corner Store",
+    about: "Count money, pay exact prices and make change at the register.",
+    minutes: 5,
+    page: "games/corner-store.html",
+    courses: ["personal-finance"],
+    options: [
+      { key: "level", label: "Level", choices: [["", "Students choose"], ["1", "Level 1: under $10, coin values marked"], ["2", "Level 2: under $20"], ["3", "Level 3: up to $100"]] },
+      { key: "play", label: "Practice", choices: [["", "A mix of all three"], ["count", "Counting money"], ["pay", "Paying exact amounts"], ["change", "Making change"]] }
+    ]
   }
 ];

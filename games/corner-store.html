@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Corner Store</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../shared/site.css">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--et-accent:#69307a}
+.levels{border:0;padding:0;margin:0 0 22px;display:grid;gap:8px;max-width:560px}.levels legend{font-weight:700;padding:0;margin-bottom:8px}
+.levels label{display:flex;gap:12px;align-items:center;min-height:48px;padding:8px 14px;border:2px solid var(--line);border-radius:8px;cursor:pointer}
+.levels input{width:22px;height:22px;margin:0;flex:none;accent-color:#69307a}.levels label:has(:checked){box-shadow:inset 0 0 0 2px var(--line)}
+.live .pad{padding-top:clamp(14px,2.5vw,24px)}.live h2{margin-bottom:12px}
+.count b{color:var(--ink)}
+/* Bills and coins. Coins keep their true sizes beside each other. */
+.money{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.money svg{display:block;flex:none}.coin{width:calc(var(--d)*var(--s,2.5px));height:calc(var(--d)*var(--s,2.5px))}.bill{width:calc(47*var(--s,2.5px));height:auto}
+.counter{background:#7a4a24;border-radius:10px;padding:16px;min-height:104px;border-bottom:10px solid #54300f;margin-bottom:14px;color:#fff}
+.counter p{font-weight:600}
+.counter .sum{margin-top:10px;font-variant-numeric:tabular-nums}
+.piece{all:unset;box-sizing:border-box;cursor:pointer;min-width:44px;min-height:44px;display:grid;place-items:center;border-radius:8px;position:relative}
+.piece:focus-visible{outline:4px solid #ffc72e;outline-offset:2px}.piece:disabled{cursor:default}
+.drawer{background:#2d2233;border-radius:10px;padding:10px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:14px;--s:2.3px}
+.drawer .piece{background:#46364f;padding:8px 4px 6px;gap:4px;min-height:84px;color:#fff;font-weight:700;font-size:15px;text-align:center;width:100%}
+.drawer .piece:not(:disabled):hover{background:#5b4766}.drawer .bill{width:min(100%,108px)}
+.wallet{background:#3f5a4a;border-radius:10px;padding:16px;gap:16px;margin-bottom:14px}
+.wallet .piece[aria-pressed=true]{background:#ffc72e;box-shadow:0 0 0 5px #ffc72e}
+.wallet .piece[aria-pressed=true]::after{content:"\2713";position:absolute;top:-10px;right:-10px;width:24px;height:24px;border-radius:50%;background:#1d1408;color:#fff;font:700 15px/24px system-ui,sans-serif;text-align:center}
+.slip{background:#fff;color:#1d1408;padding:12px 16px;border-radius:4px;max-width:340px;margin-bottom:14px;font-variant-numeric:tabular-nums}
+.slip div{display:flex;justify-content:space-between;gap:16px}.slip .tot{border-top:2px dashed #8b7450;margin-top:8px;padding-top:8px;font-weight:700;font-size:21px}
+.enter{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:4px}
+.enter label{font-weight:700}.enter span{display:flex;align-items:center;gap:6px;font-weight:700;font-size:24px}
+.enter input{width:150px;min-height:52px;font:700 24px/1 Figtree,system-ui,sans-serif;padding:8px 12px;border:2px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:0 18px;align-items:start}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}.money,.counter{--s:1.95px}.drawer{--s:1.8px;gap:6px;padding:8px}.drawer .piece{min-height:70px;font-size:14px}.counter{padding:12px;min-height:80px}.slip{max-width:none;padding:4px 0;margin-bottom:8px}.paid{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}.paid .count{margin:0}}
+</style></head><body>
+<header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
+<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<script src="../content/courses.js"></script>
+<script src="../shared/unit.js"></script>
+<script src="../shared/results.js"></script>
+<script src="../shared/second-try.js"></script>
+<script src="kit.js"></script>
+<script>{
+/* Every amount in this game is a whole number of cents, so there is no rounding.
+   Settings a link can carry: &level=1, 2 or 3, and &play=count, pay or change. Without them students pick the level and get a mix. A daily ticket uses level 2. */
+const {$,el}=Kit, box=$("#game"), TITLE="Corner Store";
+const ROUND=["count","change","pay","change","count","change","pay","change"];   // a mix, in this order
+const LEVELS={
+  1:{about:"Amounts under $10, with coin values marked",pieces:[3,5],coins:[25,10,5],bills:[500,100],most:1000,prices:[125,895],step:5},
+  2:{about:"Amounts under $20",pieces:[5,7],coins:[25,10,5,1],bills:[1000,500,100],most:2000,prices:[215,1890],step:1},
+  3:{about:"Amounts up to $100, and trickier payments",pieces:[7,10],coins:[25,10,5,1],bills:[2000,1000,500,100],most:10000,prices:[1115,8890],step:1}
+};
+const GOODS=[["Bottled water",99,229],["Granola bar",119,249],["Bag of chips",149,399],["Bananas",79,199],["Notebook",129,449],["Pack of pens",249,699],["Sandwich",499,999],["Phone charger",899,2499],["Umbrella",999,2299],["Gallon of milk",299,549],["Laundry soap",799,1799],["Headphones",1299,3999],["Sunscreen",699,1499],["Batteries",599,1899],["Birthday card",299,699],["Dog food",1499,4299],["Socks",399,1299],["Shampoo",449,1199]];
+const DRAWER=[2000,1000,500,100,25,10,5,1];
+const COIN={25:["quarter","QUARTER",24.3],10:["dime","DIME",17.9],5:["nickel","NICKEL",21.2],1:["penny","ONE CENT",19]};
+const BILL={100:["one dollar bill","ONE","#dfe6d3","#4c6248"],500:["five dollar bill","FIVE","#e3dcea","#5e4f78"],1000:["ten dollar bill","TEN","#f3e0c4","#8a5a26"],2000:["twenty dollar bill","TWENTY","#d9e8dc","#2f6a4c"],5000:["fifty dollar bill","FIFTY","#e6dcea","#7a3f62"],10000:["one hundred dollar bill","HUNDRED","#d8e5ea","#2c6377"]};
+let random=Math.random;   // a daily ticket gives the whole class the same numbers, see pack.random in unit.js
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=rand(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+const rand=(a,b)=>a+Math.floor(random()*(b-a+1)), one=a=>a[rand(0,a.length-1)], total=a=>a.reduce((s,x)=>s+x,0);
+const cash=c=>"$"+Math.floor(c/100).toLocaleString("en-US")+"."+String(c%100).padStart(2,"0");
+const short=v=>v<100?v+"¢":"$"+v/100;
+const nameOf=v=>(COIN[v]||BILL[v])[0], many=(n,v)=>{const s=nameOf(v);return n+" "+(n===1?s:s==="penny"?"pennies":s+"s")};
+const tally=a=>DRAWER.concat(10000,5000).sort((x,y)=>y-x).map(v=>[a.filter(x=>x===v).length,v]).filter(x=>x[0]);
+const listed=a=>{const t=tally(a).map(([n,v])=>many(n,v));return t.length>1?t.slice(0,-1).join(", ")+" and "+t.at(-1):t[0]};
+const fewest=c=>{const out=[];for(const v of DRAWER)while(c>=v){out.push(v);c-=v}return out};
+
+/* Our own drawings, not copies of real money. */
+function art(v,marked){
+  const box=document.createElement("div");
+  if(COIN[v]){const[,word,d]=COIN[v],copper=v===1,a=copper?"#c9784a":"#c3c8cd",b=copper?"#8a4320":"#6d757d",hi=copper?"#e6a27a":"#e9ecef",ink=copper?"#3f1a08":"#23292f";
+    const ridges=v===25||v===10?`stroke-dasharray="1.6 1.2"`:"";
+    box.innerHTML=`<svg class="coin" style="--d:${d}" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="${b}"/><circle cx="50" cy="50" r="47" fill="${a}" stroke="${b}" stroke-width="3" ${ridges}/><circle cx="50" cy="50" r="40" fill="${hi}" opacity=".45"/>`+
+    (marked?`<text x="50" y="${50+13}" text-anchor="middle" font-size="38" font-weight="800" fill="${ink}" font-family="Figtree,sans-serif">${v}¢</text>`
+      :`<path fill="${b}" opacity=".6" d="M50 15q13 0 15 14 1 6 5 10-3 2-5 2 1 8-9 8 1 5 9 9H33q7-6 6-13-7-7-5-17 3-13 16-13z"/><path fill="${a}" d="M20 57h60v18H20z"/><text x="50" y="72" text-anchor="middle" textLength="${v===1||v===25?64:v===5?56:44}" lengthAdjust="spacingAndGlyphs" font-size="${v===10?21:17}" font-weight="800" fill="${ink}" font-family="Figtree,sans-serif">${word}</text>`)+`</svg>`;
+  }else{const[,word,paper,ink]=BILL[v],n=v/100;
+    box.innerHTML=`<svg class="bill" viewBox="0 0 188 80" aria-hidden="true"><rect x="1" y="1" width="186" height="78" rx="4" fill="${paper}" stroke="${ink}" stroke-width="2"/><rect x="8" y="8" width="172" height="64" rx="3" fill="none" stroke="${ink}" stroke-width="2.5" stroke-dasharray="5 2"/><circle cx="94" cy="34" r="20" fill="${ink}" opacity=".2"/><circle cx="94" cy="34" r="20" fill="none" stroke="${ink}" stroke-width="2"/><text x="94" y="42" text-anchor="middle" font-size="${n>99?18:23}" font-weight="800" fill="${ink}" font-family="Figtree,sans-serif">$${n}</text><g font-size="19" font-weight="800" fill="${ink}" font-family="Figtree,sans-serif"><text x="14" y="28">${n}</text><text x="174" y="28" text-anchor="end">${n}</text><text x="14" y="67">${n}</text><text x="174" y="67" text-anchor="end">${n}</text></g><text x="94" y="67" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="2" fill="${ink}" font-family="Figtree,sans-serif">${word}</text></svg>`;
+  }
+  return box.firstChild;
+}
+const pile=(a,marked)=>{const m=el("div",{className:"money"},...a.map(v=>art(v,marked)));m.setAttribute("role","img");m.setAttribute("aria-label",listed(a));m.dataset.read=listed(a);return m};
+
+/* ---- Making problems ---- */
+const seen=new Set();
+const fresh=make=>{let p;for(let i=0;i<40;i++){p=make();if(!seen.has(p.kind+p.right+"/"+(p.paid||"")))break}seen.add(p.kind+p.right+"/"+(p.paid||""));return p};
+function handful(L,n){   // n pieces within the level's limit, with at least one bill and two coins
+  for(;;){const coins=rand(2,Math.max(2,n-2)),out=[one(L.bills)];while(out.length<n-coins)out.push(one(L.bills));while(out.length<n)out.push(one(L.coins));if(total(out)<L.most)return out}
+}
+const make={
+  count(L){const a=handful(L,rand(...L.pieces));return{kind:"count",money:mix(a),right:total(a)}},
+  pay(L){   // some of the wallet makes the price exactly, and the rest is extra
+    const need=handful(L,rand(...L.pieces)-1),extra=[one(L.bills),one(L.coins),one(L.coins)];
+    return{kind:"pay",need,wallet:[...need,...extra].sort((a,b)=>b-a),right:total(need)};
+  },
+  change(L,trick){
+    let price,paid,given;
+    do price=rand(L.prices[0]/L.step,L.prices[1]/L.step)*L.step;while(price%100===0||trick&&(price%100>60||price%500<100));
+    if(trick){   // pays with a bill and the odd cents, to get only bills back
+      const b=[1000,2000,5000,10000].find(b=>b>=price);given=[b,...fewest(price%100)];
+    }else{const fits=[500,1000,2000,5000,10000].filter(b=>b>price);given=[fits.length>1&&fits[1]<=2000&&random()<.35?fits[1]:fits[0]]}
+    paid=total(given);return{kind:"change",price,given,paid,right:paid-price};
+  }
+};
+function receipt(c){   // one to three items that add up to the price
+  const split=mix(GOODS).find(([,a,b])=>c>=a&&c<=b);if(split)return[[split[0],c]];
+  for(let i=0;i<300;i++){const[x,y,z]=mix(GOODS),p=rand(x[1],x[2]),left=c-p;if(left>=y[1]&&left<=y[2])return[[x[0],p],[y[0],left]];
+    const q=rand(y[1],y[2]),r=left-q;if(r>=z[1]&&r<=z[2])return[[x[0],p],[y[0],q],[z[0],r]]}
+  return[["Groceries",c]];
+}
+/* ---- Showing how it works out ---- */
+function countUp(p){   // the cashier's way: from the price up to what was paid
+  if((p.paid-p.price)%100===0&&p.given.length>1)return`The coins cover the ${p.price%100}¢, so count up in dollars from ${cash(p.price)} to ${cash(p.paid)}. That is ${cash(p.right)}.`;
+  let at=p.price;const steps=[];
+  for(const [n,v] of tally(fewest(p.right)).reverse()){at+=n*v;steps.push(`${many(n,v)} makes ${cash(at)}`.replace(/^(?!1 )(.*) makes/,"$1 make"))}
+  return`Count up from ${cash(p.price)}: ${steps.join(", ")}. That is ${cash(p.right)} in change.`;
+}
+function why(p){
+  if(p.kind==="change")return countUp(p);
+  if(p.kind==="pay")return`One way to pay ${cash(p.right)}: ${listed(p.need)}.`;
+  const bills=p.money.filter(v=>v>=100),coins=p.money.filter(v=>v<100);
+  return`${listed(bills)}: ${cash(total(bills))}. ${listed(coins)}: ${total(coins)<100?total(coins)+"¢":cash(total(coins))}. Together that is ${cash(p.right)}.`;
+}
+const ASK={count:()=>"How much money is on the counter?",pay:p=>`Pay exactly ${cash(p.right)} from your wallet.`,change:p=>`The customer pays with ${cash(p.paid)}. Count out the change.`};
+const RECORD={count:p=>"How much money is this? "+listed(p.money),pay:p=>`Pay exactly ${cash(p.right)} from a wallet with ${listed(p.wallet)}`,change:p=>`The total is ${cash(p.price)}. The customer pays with ${cash(p.paid)}. How much change?`};
+
+/* "7.55", "$7.55", "7" and "55¢" to cents, or null */
+function cents(s){
+  s=s.replace(/[\s,$]/g,"");let m=/^(\d{1,4})(¢|c|cents)$/i.exec(s);if(m)return+m[1];
+  m=/^(\d{0,5})(?:\.(\d{0,2}))?$/.exec(s);return m&&/\d/.test(s)?+(m[1]||0)*100+ +((m[2]||"")+"00").slice(0,2):null;
+}
+const scene=`<svg class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A corner store counter with a cash register, a fruit stand and shelves of groceries"><path fill="#f3b27a" d="M0 0h640v290H0z"/><path fill="#ffd9a8" d="M0 58h640v132H0z"/>
+<g>${Array.from({length:16},(_,i)=>`<path fill="${i%2?"#fff6e4":"#c8283a"}" d="M${i*40} 0h40v44a20 20 0 0 1-40 0z"/>`).join("")}</g>
+<g fill="#a8622c"><path d="M30 128h220v9H30zM30 186h220v9H30zM400 128h212v9H400z"/></g>
+<g><path fill="#0a6791" d="M42 88h26v40H42z"/><path fill="#5cb2d6" d="M42 98h26v14H42z"/><path fill="#69307a" d="M76 82h30v46H76z"/><path fill="#ffc72e" d="M76 94h30v16H76z"/><path fill="#2f7a4c" d="M116 94h22v34h-22zM144 94h22v34h-22z"/><path fill="#fff6e4" d="M116 104h22v12h-22zM144 104h22v12h-22z"/><path fill="#c8283a" d="M176 86h32v42h-32z"/><circle cx="192" cy="106" r="10" fill="#fff6e4"/><path fill="#e07a2c" d="M216 98h24v30h-24z"/>
+<path fill="#c8283a" d="M44 152h24v34H44z"/><path fill="#fff6e4" d="M80 142h20v44H80zM84 134h12v10H84z"/><path fill="#0a6791" d="M80 156h20v12H80zM84 130h12v6H84z"/><path fill="#ffc72e" d="M112 150h36v36h-36z"/><path fill="#69307a" d="M160 144h28v42h-28zM196 156h38v30h-38z"/></g>
+<g><path fill="#2f7a4c" d="M412 92h20v36h-20zM438 92h20v36h-20z"/><path fill="#ffc72e" d="M468 84h32v44h-32z"/><path fill="#0a6791" d="M508 96h40v32h-40z"/><path fill="#c8283a" d="M558 86h22v42h-22zM586 86h16v42h-16z"/></g>
+<g><path fill="#8a4f1f" d="M440 196h170v34H440z"/><g fill="#e07a2c"><circle cx="462" cy="192" r="15"/><circle cx="490" cy="190" r="15"/><circle cx="476" cy="172" r="15"/></g><g fill="#c8283a"><circle cx="526" cy="191" r="14"/><circle cx="553" cy="192" r="14"/><circle cx="580" cy="191" r="14"/><circle cx="540" cy="172" r="14"/><circle cx="567" cy="172" r="14"/></g></g>
+<path fill="#7a4a24" d="M0 228h640v62H0z"/><path fill="#a8693a" d="M0 220h640v14H0z"/>
+<g><path fill="#2d2233" d="M262 188h136v34H262z"/><path fill="#46364f" d="M272 120h116l10 68H262z"/><path fill="#8fd0e8" d="M288 98h84v30h-84z"/><path fill="#2d2233" d="M284 94h92v6h-92z"/><text x="330" y="121" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="20" fill="#0d3550">$7.35</text><g fill="#fff6e4"><path d="M286 138h16v10h-16zM308 138h16v10h-16zM330 138h16v10h-16zM284 154h16v10h-16zM307 154h16v10h-16zM330 154h16v10h-16zM282 170h16v10h-16zM306 170h16v10h-16zM330 170h16v10h-16z"/></g><path fill="#ffc72e" d="M354 138h22v26h-22z"/><path fill="#2f7a4c" d="M355 170h24v10h-24z"/><path fill="#1a121f" d="M318 200h24v6h-24z"/></g>
+<g fill="#ffc72e" stroke="#b97e0b" stroke-width="2"><ellipse cx="216" cy="218" rx="18" ry="6"/><ellipse cx="214" cy="210" rx="18" ry="6"/><ellipse cx="217" cy="202" rx="18" ry="6"/></g></svg>`;
+
+function play(pack){
+  random=pack.random;
+  const q=new URLSearchParams(location.search),fixed=LEVELS[q.get("level")]?+q.get("level"):pack.set!=null?2:0,only=make[q.get("play")]?q.get("play"):"";
+  const ORDER=only?ROUND.map(()=>only):ROUND;
+  let level=fixed||2,log,t0,n,jobs;
+  $("#unit").textContent=pack.courseName;
+  const over=ranOut=>{Kit.finish(box,TITLE,{...pack,label:({count:"Counting money",pay:"Paying exact amounts",change:"Making change"}[only]||"Counting money and making change")+", level "+level},log,t0,begin,ranOut)};
+  function intro(){
+    const steps={count:"Count the money on the counter and type how much it is.",pay:"Pay an exact price with what is in your wallet.",change:"Work the register and count out the right change."};
+    Kit.intro(box,{title:TITLE,scene,steps:[...(only?[steps[only]]:Object.values(steps)),"If you miss one, you get a second try right away."],onStart:begin});
+    if(fixed)return;
+    const set=el("fieldset",{className:"levels"},el("legend",{textContent:"Choose a level"}),...Object.entries(LEVELS).map(([k,L])=>el("label",{},el("input",{type:"radio",name:"level",value:k,checked:+k===level,onchange(){level=+k}}),`Level ${k}: ${L.about}`)));
+    $("#begin").before(set);
+  }
+  function begin(){
+    const L=LEVELS[level];n=0;log=[];t0=new Date();let c=0;
+    jobs=ORDER.map(k=>{const trick=level===3&&k==="change"&&c++%2===1;return fresh(()=>make[k](L,trick))});
+    ask();Kit.clock.start(()=>over(log.length<jobs.length));
+  }
+  function ask(){
+    const p=jobs[n],marked=level===1;let tries=0,entry=null,mine=[];
+    const h=el("h2",{tabIndex:-1,textContent:ASK[p.kind](p)}),say=el("div",{className:"say"});say.setAttribute("role","status");
+    const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<jobs.length?"Next customer":"See my results",onclick(){++n<jobs.length?ask():over(false)}});
+    const check=el("button",{className:"main",id:"check",textContent:p.kind==="count"?"Check":p.kind==="pay"?"Pay":"Give the change",onclick:()=>answer()});
+    const parts=[],acts=el("div",{className:"acts"},check);let lock=()=>{};
+    const running=()=>marked?"So far: "+cash(total(mine)):"";
+    if(p.kind==="count"){
+      const input=el("input",{id:"amount",inputMode:"decimal",autocomplete:"off",maxLength:9,placeholder:"0.00"});
+      const form=el("form",{className:"enter",onsubmit(e){e.preventDefault();if(!check.disabled)answer()}},el("label",{htmlFor:"amount",textContent:"Total"}),el("span",{},"$",input));
+      form.append(acts);
+      entry=()=>{const c=cents(input.value);if(c===null){Kit.say(say,"Type an amount, such as 7.55.");input.focus()}return c};
+      lock=()=>{input.disabled=true};parts.push(el("div",{className:"counter"},pile(p.money,marked)),form);check.type="submit";check.onclick=null;
+      p.again=()=>{input.focus();input.select()};
+    }else if(p.kind==="pay"){
+      const sum=el("p",{className:"sum"});sum.style.fontWeight=700;sum.style.marginBottom="10px";sum.hidden=!marked;
+      const w=el("div",{className:"wallet money"},...p.wallet.map(v=>{const b=el("button",{className:"piece",type:"button",onclick(){const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);mine=[...w.children].filter(x=>x.getAttribute("aria-pressed")==="true").map(x=>x.v);sum.textContent=running();if(!tries)say.replaceChildren()}},art(v,marked));b.v=v;b.setAttribute("aria-pressed","false");b.setAttribute("aria-label",nameOf(v));return b}));
+      w.setAttribute("role","group");w.setAttribute("aria-label","Your wallet");sum.textContent=running();
+      entry=()=>{if(!mine.length){Kit.say(say,"Tap the bills and coins you want to use first.");return null}return total(mine)};
+      lock=()=>{for(const b of w.children)b.disabled=true};parts.push(el("p",{className:"count",textContent:"Tap money to pick it up. Tap again to put it back."}),w,sum,acts);
+    }else{
+      const counter=el("div",{className:"counter"}),row=el("div",{className:"money"}),hint=el("p",{textContent:"Tap money in the drawer to put it here."}),sum=el("p",{className:"sum"});
+      const clear=el("button",{id:"clear",type:"button",textContent:"Clear",onclick(){mine=[];show()}});
+      function show(){row.replaceChildren(...mine.map((v,i)=>{const b=el("button",{className:"piece",type:"button",onclick(){mine.splice(i,1);show();(row.children[Math.min(i,mine.length-1)]||h).focus({preventScroll:true})}},art(v,marked));b.setAttribute("aria-label","Take back the "+nameOf(v));return b}));
+        hint.hidden=mine.length>0;sum.textContent=mine.length?running():"";sum.hidden=!sum.textContent;clear.disabled=!mine.length}
+      counter.append(hint,row,sum);counter.setAttribute("role","group");counter.setAttribute("aria-label","Change on the counter");
+      const live=el("span",{});live.setAttribute("role","status");live.style.cssText="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)";live.dataset.read="";
+      const drawer=el("div",{className:"drawer"},...DRAWER.map(v=>{const b=el("button",{className:"piece",type:"button",onclick(){if(mine.length>=30){live.textContent="The counter is full.";return}mine.push(v);show();if(!tries)say.replaceChildren();live.textContent=mine.length+" on the counter: "+listed(mine)}},art(v,marked),el("span",{textContent:v<100&&!marked?nameOf(v)[0].toUpperCase()+nameOf(v).slice(1):short(v)}));b.setAttribute("aria-label",nameOf(v));return b}));
+      drawer.setAttribute("role","group");drawer.setAttribute("aria-label","Cash drawer");
+      const slip=el("div",{className:"slip"},...receipt(p.price).map(([t,c])=>el("div",{},el("span",{textContent:t}),el("span",{textContent:cash(c)}))),el("div",{className:"tot"},el("span",{textContent:"Total"}),el("span",{textContent:cash(p.price)})));
+      slip.dataset.read="The total is "+cash(p.price);
+      const paidWith=el("div",{className:"paid"},el("p",{className:"count",textContent:"The customer hands you:"}),pile(p.given,marked));paidWith.style.marginBottom="14px";
+      entry=()=>{if(!mine.length){Kit.say(say,"Put the change on the counter first.");return null}return total(mine)};
+      lock=()=>{for(const b of [...drawer.children,...row.children,clear])b.disabled=true};
+      acts.append(clear);show();parts.push(el("div",{className:"two"},el("div",{},slip,paidWith),el("div",{},drawer,counter)),live,acts);
+    }
+    function answer(){
+      const c=entry();if(c===null)return;const ok=c===p.right;tries++;
+      if(tries===1)log.push({prompt:RECORD[p.kind](p),studentAnswer:cash(c),correctAnswer:cash(p.right),correct:ok,note:why(p)});
+      else Object.assign(log.at(-1),{secondAnswer:cash(c),secondCorrect:ok});
+      if(!ok&&tries===1){
+        const much=c>p.right?"too much":"too little";
+        Kit.say(say,p.kind==="count"?"Not quite. Count it once more.":"Not quite. That is "+much+".",p.kind==="count"?"Start with the largest bills, then the largest coins.":"You have one more try. You can change what you picked.");
+        check.textContent="Try again";p.again?.();say.scrollIntoView({block:"nearest"});return;
+      }
+      lock();check.disabled=true;acts.hidden=true;
+      const best=p.kind==="change"?fewest(p.right).length:0;
+      Kit.say(say,ok?(tries===1?"Correct!":"Correct! You got it on your second try."):`Not this time. ${p.kind==="count"?"It is":p.kind==="pay"?"The price is":"The change is"} ${cash(p.right)}, and you ${p.kind==="count"?"typed":"gave"} ${cash(c)}.`,
+        ok&&best&&mine.length>best?`You used ${mine.length} pieces. The fewest is ${best}: ${listed(fewest(p.right))}.`:why(p));
+      next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
+    }
+    box.className="board live";
+    box.replaceChildren(el("div",{className:"pad"},el("p",{className:"count",textContent:`Customer ${n+1} of ${jobs.length}`}),h,...parts,say,next));
+    scrollTo(0,0);h.focus({preventScroll:true});
+  }
+  intro();
+}
+EntryTicket.loadUnit({courses:["personal-finance"]}).then(play);
+}</script></body></html>
