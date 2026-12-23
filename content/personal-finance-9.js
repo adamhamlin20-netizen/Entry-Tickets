@@ -146,7 +146,7 @@ addUnit("personal-finance", 9, {
     { topic: "9.3", prompt: "When do you use this form: when you start a job, or when you file taxes?", groups: ["Starting a job", "Filing taxes"],
       items: [
         { text: "Form W-4", group: 0, why: "It sets your withholding." },
-        { text: "Form I-9", group: 0, why: "It shows you can work in the U.S." },
+        { text: "Form I-9", group: 0, why: "It shows you can work in the US." },
         { text: "Direct deposit form", group: 0, why: "It tells your employer where to send your pay." },
         { text: "Form W-2", group: 1, why: "It shows what you earned and paid." },
         { text: "Form 1040", group: 1, why: "This is the federal income tax return." },
