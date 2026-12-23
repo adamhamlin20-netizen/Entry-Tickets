@@ -42,8 +42,8 @@
   css.textContent = '.sound-switch.sound-switch{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;width:auto;min-height:44px;margin:0;padding:6px 14px;' +
     'font:700 16px/1.2 var(--et-font,system-ui,sans-serif);border:2px solid currentColor;border-radius:999px;background:transparent;color:inherit;box-shadow:none;cursor:pointer}' +
     '.sound-switch svg{width:20px;height:20px;flex:none;fill:currentColor}.sound-switch .off{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}.sound-switch[aria-pressed=true] .off{display:none}' +
-    'dialog>.sound-switch.sound-switch{float:right;margin:0 0 10px 10px}' +
-    '@media(max-width:760px){.sound-switch.sound-switch{padding:0;width:44px}.sound-switch span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}' +
+    'dialog>.sound-switch.sound-switch{margin:0 0 14px 8px;vertical-align:middle}' +
+    '@media(max-width:1000px){.sound-switch.sound-switch{padding:0;width:44px}.sound-switch span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}' +
     '@media(max-width:480px){.sound-switch.sound-switch{width:40px;min-height:40px}.sound-switch.tight{display:none}}';
   document.head.append(css);
   var button = document.createElement('button'); button.type = 'button'; button.className = 'sound-switch';
@@ -64,10 +64,9 @@
     var home = document.querySelector('dialog[open]:not(.source-big)') || [].find.call(document.querySelectorAll('[data-read-aloud],header'), seen);
     if (!home) return;
     button.classList.toggle('tight', home.classList.contains('bar'));   // Jump Start's bar is full on phones. The button is in its question box there.
-    if (home.matches('dialog')) { if (button.parentNode !== home) home.prepend(button); return; }
     var others = home.querySelectorAll(':scope>.read-aloud,:scope>.font-switch'), last = others[others.length - 1];
     if (last) { if (last.nextSibling !== button) last.after(button); }
-    else if (button.parentNode !== home) home.insertBefore(button, home.hasAttribute('data-read-aloud') ? null : home.children[1] || null);
+    else if (button.parentNode !== home) home.insertBefore(button, home.matches('dialog') ? home.firstChild : home.matches('header') ? home.children[1] || null : null);
   }
   var due = 0;
   new MutationObserver(function () { if (!due) due = setTimeout(function () { due = 0; place(); }, 30); })
