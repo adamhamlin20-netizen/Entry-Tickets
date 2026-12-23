@@ -67,6 +67,22 @@ const GAMES = [
     needs: { puzzles: 1 }
   },
   {
+    title: "Map Builder",
+    about: "Drag states, countries, continents and oceans to their places on a blank map.",
+    minutes: 5,
+    page: "games/map-builder.html",
+    courses: ["us-history", "human-geography"],
+    options: [{ key: "places", label: "Places", many: true, hint: "Pick one or more. Leave them all unchecked for a mix.", choices: (window.MAP_CHOICES || {}).builder || {} }]
+  },
+  {
+    title: "Road Trip",
+    about: "Drive across the map by naming a neighbor at every stop.",
+    minutes: 4,
+    page: "games/road-trip.html",
+    courses: ["us-history", "human-geography"],
+    options: [{ key: "places", label: "Places", many: true, hint: "Pick one or more. Leave them all unchecked for a mix.", choices: (window.MAP_CHOICES || {}).road || {} }]
+  },
+  {
     title: "Corner Store",
     about: "Count money, pay exact prices and make change at the register.",
     minutes: 5,
