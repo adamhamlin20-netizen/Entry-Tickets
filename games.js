@@ -68,6 +68,13 @@ const GAMES = [
     needs: { terms: 5 }
   },
   {
+    title: "Word Trail",
+    about: "Find the term that goes with each clue by tracing its letters as they wind across a map.",
+    minutes: 5,
+    page: "games/word-trail.html",
+    needs: { terms: 6 }
+  },
+  {
     title: "Four Corners",
     about: "Sort sixteen words into four groups of four, then see what ties each group together.",
     minutes: 5,
