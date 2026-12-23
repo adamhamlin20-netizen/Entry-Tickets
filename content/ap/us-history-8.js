@@ -44,9 +44,9 @@ addSets("us-history", 8, [
   },
   {
     topic: "8.4",
-    source: { image: "us-births.svg", alt: "Column chart of babies born in the United States, in millions. 1940: 2.6. 1950: 3.6. 1957: 4.3. 1960: 4.3. 1970: 3.7.", credit: "Chart made for this site. Data: National Center for Health Statistics." },
+    source: { image: "us-births.svg", alt: "Column chart titled Births in the United States, for every 1,000 women aged 15 to 44. 1940: 80. 1945: 86. 1950: 106. 1955: 118. 1960: 118. 1965: 96. 1970: 88. 1975: 66. 1980: 68.", credit: "Chart made for this site. Data: National Center for Health Statistics." },
     questions: [
-      { prompt: "Which best explains the change from 1940 to 1957?", options: ["Strong wages and cheap home loans after World War II", "A rise in the average age at which people married", "A drop in jobs that kept families on their farms", "A large increase in immigration from Europe"], why: "Good jobs and the GI Bill let many young couples marry early, buy homes and have children." },
+      { prompt: "Which best explains the change from 1940 to 1955?", options: ["Strong wages and cheap home loans after World War II", "A rise in the average age at which people married", "A drop in jobs that kept families on their farms", "A large increase in immigration from Europe"], why: "Good jobs and the GI Bill let many young couples marry early, buy homes and have children." },
       { prompt: "Which effect did this change have in the 1950s?", options: ["Suburbs and new schools grew quickly", "Cities in the Northeast gained the most people", "Most women took full-time factory jobs", "The federal government cut highway spending"], why: "Growing families moved to new suburbs, which needed houses, roads and schools." },
       { prompt: "How did this generation shape the 1960s?", options: ["Its size fed a large youth culture and student protests", "It was too young to be drafted for the war in Vietnam", "It led most of the marches for civil rights in the 1950s", "It voted to end the Great Society in the 1964 election"], why: "By the late 1960s, millions of baby boomers were in college. Many joined antiwar protests or the counterculture." }
     ],

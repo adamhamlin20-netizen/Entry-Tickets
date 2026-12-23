@@ -16,7 +16,7 @@ addSets("us-history", 9, [
   },
   {
     topic: "9.5",
-    source: { image: "us-foreign-born.svg", alt: "Column chart of the percent of people in the United States who were born in another country. 1960: 5.4. 1970: 4.7. 1980: 6.2. 1990: 7.9. 2000: 11.1. 2010: 12.9.", credit: "Chart made for this site. Data: US Census Bureau." },
+    source: { image: "ap-us-foreign-born.svg", alt: "Column chart of the percent of people in the United States who were born in another country. 1960: 5.4. 1970: 4.7. 1980: 6.2. 1990: 7.9. 2000: 11.1. 2010: 12.9.", credit: "Chart made for this site. Data: US Census Bureau." },
     questions: [
       { prompt: "What does the chart show about the years after 1970?", options: ["The share of immigrants rose in every decade", "The share of immigrants fell until 1990", "Most people in the US were born in other countries", "The number of immigrants stayed about the same"], why: "The share went from 4.7 percent in 1970 to 12.9 percent in 2010." },
       { prompt: "Which law best explains the change after 1970?", options: ["The Immigration and Nationality Act of 1965", "The Immigration Act of 1924", "The Chinese Exclusion Act of 1882", "The Civil Rights Act of 1964"], why: "The 1965 law ended the old quotas by national origin and gave places to family members and skilled workers." },
@@ -30,7 +30,7 @@ addSets("us-history", 9, [
   },
   {
     topic: "9.4",
-    source: { image: "us-union-members.svg", alt: "Column chart of the percent of US workers who belong to a union. 1983: 20.1. 2000: 13.5. 2010: 11.9. 2023: 10.", credit: "Chart made for this site. Data: US Bureau of Labor Statistics." },
+    source: { image: "ap-us-union-members.svg", alt: "Column chart of the percent of US workers who belong to a union. 1983: 20.1. 2000: 13.5. 2010: 11.9. 2023: 10.", credit: "Chart made for this site. Data: US Bureau of Labor Statistics." },
     questions: [
       { prompt: "Which change in the economy best explains the trend in the chart?", options: ["Manufacturing jobs were lost while service jobs grew", "Farming became the largest source of new jobs", "The government made joining a union illegal", "Most workers moved from service jobs to factories"], why: "Unions were strongest in factories. Those jobs moved overseas or were replaced by machines, and few service workers were in unions." },
       { prompt: "Which event of the 1980s weakened unions?", options: ["Reagan’s firing of striking air traffic controllers", "The Supreme Court’s approval of the Wagner Act", "The founding of the Congress of Industrial Organizations", "The start of the Pullman Strike in Chicago"], why: "In 1981 Reagan fired more than 11,000 controllers who refused to end a strike. It made other unions more careful about striking." },
