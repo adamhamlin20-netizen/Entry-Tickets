@@ -18,7 +18,8 @@
    });
 
    Look: set --et-accent and --et-font in the page's CSS.
-   Nothing is sent or stored. The picture is drawn in the student's browser. */
+   Nothing is sent or stored. The picture is drawn in the student's browser.
+   The picture file also holds the results as text, which class-results.html reads. See "inside" below. */
 (function () {
   'use strict';
 
@@ -100,17 +101,23 @@
     var s = o.score || { earned: qs.filter(function (q) { return q.ok; }).length, possible: qs.length };
     var missed = qs.filter(function (q) { return !q.ok; });
     var retried = missed.filter(function (q) { return q.again; }), fixed = retried.filter(function (q) { return q.fixed; }).length;
-    var end = o.finishedAt ? new Date(o.finishedAt) : new Date();
+    var params = new URLSearchParams(location.search), end = o.finishedAt ? new Date(o.finishedAt) : new Date();
     var secs = o.startedAt ? Math.round((end - new Date(o.startedAt)) / 1000) : 0;
     return {
       gameTitle: str(o.gameTitle) || 'Entry ticket',
       about: [str(o.subject), str(o.topic)].filter(Boolean).join(': '),
       attempt: o.attempt, day: dailyDay(), earned: s.earned, possible: s.possible,
-      review: qs.some(function (q) { return q.review; }) ? qs.filter(function (q) { return q.review && q.ok; }).length + ' of ' + qs.filter(function (q) { return q.review; }).length + ' correct' : '',
+      review: qs.some(function (q) { return q.review; }) && !qs.every(function (q) { return q.review; }) ? qs.filter(function (q) { return q.review && q.ok; }).length + ' of ' + qs.filter(function (q) { return q.review; }).length + ' correct' : '',
       count: qs.length, missed: missed, after: retried.length ? s.earned + fixed : null,
       second: !missed.length ? '' : retried.length ? fixed + ' of ' + retried.length + ' right' : 'Not taken',
       written: o.written && str(o.written.answer) ? { prompt: str(o.written.prompt), answer: str(o.written.answer) } : null,
       finishedAt: end, ticket: o.ticket || ticketNumber(), name: '', word: '',
+      inside: {
+        v: 1, game: str(o.gameTitle) || 'Entry ticket', subject: str(o.subject), topic: str(o.topic), unit: params.get('unit') || params.get('class') || '',
+        day: dailyDay() ? params.get('day') : '', at: end.toISOString(), secs: Math.max(0, secs), attempt: o.attempt || 0, earned: s.earned, possible: s.possible, after: retried.length ? s.earned + fixed : null,
+        questions: qs.map(function (q) { return { prompt: q.prompt, answer: q.yours, right: q.right, ok: q.ok, review: q.review || undefined, second: q.again || undefined, fixed: q.fixed || undefined }; }),
+        written: o.written ? { prompt: str(o.written.prompt), answer: str(o.written.answer) } : undefined
+      },
       took: secs > 0 ? (secs >= 60 ? Math.floor(secs / 60) + ' min ' : '') + secs % 60 + ' sec' : ''
     };
   }
@@ -222,6 +229,17 @@
     });
   }
 
+  /* Adds the results to the PNG as text, in a chunk that picture viewers skip. shared/class-results.js reads it back.
+     Change v in "inside" if its shape changes in a way that file can't read. */
+  function withData(blob, r) {
+    var text = JSON.stringify(Object.assign({ name: r.name, word: r.word, ticket: r.ticket }, r.inside));
+    var body = new TextEncoder().encode('iTXtentry-ticket\0\0\0\0\0' + text), crc = -1;
+    for (var i = 0; i < body.length; i++) { crc ^= body[i]; for (var k = 0; k < 8; k++) crc = crc >>> 1 ^ (crc & 1 ? 0xEDB88320 : 0); }
+    var num = function (n) { var b = new DataView(new ArrayBuffer(4)); b.setUint32(0, n); return b; };
+    var end = blob.size - 12;   /* the last chunk, IEND, is 12 bytes */
+    return new Blob([blob.slice(0, end), num(body.length - 4), body, num(~crc >>> 0), blob.slice(end)], { type: 'image/png' });
+  }
+
   /* The only step that saves a file. A page can replace EntryTicket.saveFile. */
   function saveFile(blob, name) {
     var url = URL.createObjectURL(blob), a = el('a', { href: url, download: name });
@@ -289,7 +307,7 @@
       Promise.all(['400', '700'].map(function (w) {
         return document.fonts.load(w + ' 30px ' + look.font).catch(function () {});
       })).then(function () { return draw(r, look); })
-        .then(function (b) { pic = b; return EntryTicket.saveFile(b, file); })
+        .then(function (b) { try { b = withData(b, r); } catch (e) { console.error(e); } pic = b; return EntryTicket.saveFile(b, file); })
         .catch(function () { if (!pic) throw new Error('draw'); return 'blocked'; })
         .then(function (res) {
           if (shown) URL.revokeObjectURL(shown);

@@ -57,3 +57,10 @@ save("card-offers.svg",290,"Two credit card offers","Rates and fees",table(["","
 save("accounts-owed.svg",236,"What Dana owes","Accounts on March 1",table(["Account","Balance","Payments","Backed by"],[("Car loan","$9,800","$310 until 2030","The car"),("Store card","$240","Varies","Nothing"),("Home loan","$182,000","$1,240 until 2054","The house")],(20,118,212,374),94,40,16))
 save("credit-report.svg",300,"Credit report: Maya Torres","Born 2006. Report date: March 1, 2027",table(["Account","Opened","Balance","Payment history"],[("Northside card","2025","$150","On time"),("Valley Auto loan","2019","$8,400","60 days late"),("Student loan","2024","$5,500","Not due yet")],(20,166,240,328),94,40,16)
   +[T(20,258,"Companies that looked at this report",16,weight=700),T(20,282,"Northside Bank, 2025. Lakeview Apartments, 2026.",16)])
+
+# ---- College: two aid offers and a student loan bill
+a,b=(28000,9000,5500,2500),(52000,34000,5500,0);d=lambda v:f"${v:,}"
+save("aid-offers.svg",326,"Two college aid offers","Costs and aid for one school year",table(["","Ridgeway State","Linden College"],
+  [(k,d(x),d(y)) for k,x,y in zip(("Cost of attendance","Grants, scholarships","Federal loans","Work-study"),a,b)]+[("Total aid offered",d(sum(a[1:])),d(sum(b[1:]))),("Left to pay",d(a[0]-sum(a[1:])),d(b[0]-sum(b[1:])))],(20,200,336)))
+p,t=loan(20000,.06,120);i=20000*.06/12;print("student loan",p,t,"interest",i,"to balance",round(p-i,2))
+save("student-loan-bill.svg",318,"Beacon Loan Servicing","Your monthly student loan bill",pairs([("Loan balance",money(20000)),("Interest rate","6%, fixed"),("Payment due April 5",money(p),1),("Part that goes to interest",money(i)),("Part that goes to the balance",money(p-i)),("Repayment plan","120 payments"),("Total of all payments",f"about ${t:,.0f}")])+[T(20,306,"Sign up for automatic payments and get 0.25% off your rate.",15,weight=700)])

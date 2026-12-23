@@ -10,15 +10,17 @@
 <script src="shared/unit.js"></script>
 <script src="games.js"></script>
 <script src="shared/daily.js"></script>
+<script src="shared/exam.js"></script>
 <script>(async()=>{
-// daily.html?class=us-history opens today's game. Add &date=2026-12-22 for another day.
-const {currentUnits,screen}=EntryTicket.site,{today,valid,ticket}=EntryTicket.daily,q=new URLSearchParams(location.search);
+// daily.html?class=us-history opens today's game. Add &date=2026-12-22 for another day, or &ticket=ap for AP review.
+const {currentUnits,screen}=EntryTicket.site,{today,valid,ticket,reviewTicket}=EntryTicket.daily,q=new URLSearchParams(location.search);
 const course=COURSES.find(c=>c.id===q.get("class"));
 if(!course)return screen("Which class are you in?","",COURSES.map(c=>({name:c.name,href:"daily.html?class="+c.id})));
 const again=[{name:"Try again",href:location.href}],stop=()=>screen("Today’s ticket didn’t open","Check your internet and try again. If it still won’t open, let me know.",again);
 try{
   const unit=(await currentUnits())[course.id];if(!unit)return stop();
-  const t=await ticket(course,unit,valid(q.get("date"))?q.get("date"):today());
+  const date=valid(q.get("date"))?q.get("date"):today();
+  const t=q.get("ticket")==="ap"&&await reviewTicket(course,unit,date)||await ticket(course,unit,date);
   t?location.replace(t.address):stop();
 }catch{stop()}
 })()</script></body></html>
