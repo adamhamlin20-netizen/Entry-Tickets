@@ -58,7 +58,9 @@ function play(pack,{m,chosen}){
     const frame=GeoMap.frame(view,way,.12),sheet=el("div",{className:"sheet"}),side=el("div",{className:"side"});
     box.className="board live";box.replaceChildren(el("div",{className:"table"},sheet,side));
     const G=GeoMap.draw(sheet,view,frame,"Map");let car;
-    function lay(){
+    // A map that can't be redrawn must not stop the trip
+    function lay(){try{paint()}catch(e){console.error(e)}}
+    function paint(){
       const k=G.scale(),was=been.length>1?P[been.at(-2)].c:P[here].c;G.over.replaceChildren();
       for(const id in G.at)G.at[id].setAttribute("class",id===here?"here":id===to?"end":been.includes(id)?"been":whole.includes(id)?"on":"");
       if(been.length>1)for(const c of["road","road dash"])G.mk("polyline",{class:c,points:been.map(i=>P[i].c.join(",")).join(" ")},G.over);

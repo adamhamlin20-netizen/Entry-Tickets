@@ -35,7 +35,8 @@ const known={africa:C("Egypt, Libya, Algeria, Morocco, Nigeria, Ghana, Ethiopia,
   southamerica:C("Brazil, Argentina, Chile, Peru, Bolivia, Colombia, Venezuela, Ecuador, Paraguay, Uruguay")};
 const slug=s=>s.toLowerCase().replace(/\(.*\)/,"").replace(/^the /,"").trim().replace(/[^a-z]+/g,"-");
 const group={africa:"Africa",asia:"Asia",europe:"Europe",northamerica:"North America",southamerica:"South America"};
-const oceans={"Pacific Ocean":[-142,8],"Atlantic Ocean":[-35,27],"Indian Ocean":[78,-22],"Southern Ocean":[-35,-65],"Arctic Ocean":[-10,82]};
+// Where each ocean's circle goes: longitude, latitude and a nudge in map units, picked to stay off the land
+const oceans={"Pacific Ocean":[-142,8],"Atlantic Ocean":[-35,27],"Indian Ocean":[78,-22],"Southern Ocean":[38,-56],"Arctic Ocean":[2,84,-24]};
 const continents=C("North America, South America, Europe, Africa, Asia, Australia, Antarctica");
 const worldSets=[{id:"continents",name:"Continents",group:"The world",view:"world",ask:continents},{id:"oceans",name:"Oceans",group:"The world",view:"world",ask:Object.keys(oceans)},
   ...Object.entries(group).flatMap(([v,g])=>{const rs=Object.entries(regions).filter(r=>r[1][0]===v),own=v==="northamerica"?["Canada","United States"]:v==="southamerica"?C("Brazil, Argentina, Chile, Peru, Bolivia, Colombia, Venezuela, Ecuador, Paraguay, Uruguay, Guyana, Suriname"):[];
