@@ -54,6 +54,24 @@ addUnit("us-history", 6, {
 
 Before you commit, run `node tools/check.js`. It checks every file against these rules.
 
+## AP practice sets
+AP Practice (`games/ap-practice.html`) shows one source, three questions about it and a short answer that students check themselves. Its sets are in `content/ap/`, one file per unit with the same name as the unit file, so they can be edited apart from the rest. A unit's sets are used only when `courses.js` lists its number in that course's `sets`.
+
+```js
+addSets("us-history", 6, [{
+  topic: "6.12",
+  source: { quote: "...", credit: "..." },            // or an image, as in "Sources". A quote can run to 650 characters
+  questions: [{ prompt: "...", options: ["Right", "Wrong", "Wrong", "Wrong"], why: "..." }],   // exactly three, in reading order
+  write: {
+    prompt: "Briefly explain ONE ...",
+    earns: ["Names a specific ...", "Explains how ..."],   // the two things a student checks for, each starting with a verb
+    example: "A sample answer of two or three sentences."
+  }
+}]);
+```
+
+Aim for at least three sets in a unit, or the daily ticket leaves the game out. The questions stop 3:00 after the start and the writing at 5:15.
+
 ## Game length
 No game may take a student longer than 5 to 6 minutes, results screen included. Choose the number of items with that in mind, and have the game end early for a slow player, scoring only what they answered.
 

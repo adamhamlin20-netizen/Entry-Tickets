@@ -73,12 +73,12 @@ let only="";   // the one ticket in these files, if there is just one. Typed sco
 const ticketOf=({data:d})=>d.typed?only||"Scores you typed":[d.day&&dayName(d.day),d.game,d.subject].filter(Boolean).join(", ");
 const last=r=>plain(r.canvas||r.data.name.split(" ").reverse().join(" "));
 function notes(r,all){
-  const d=r.data,out=[],words=plain(d.name).split(/[^\p{L}]+/u).filter(w=>w.length>1);
-  const same=d.ticket?all.filter(x=>x!==r&&x.data.ticket===d.ticket):[],word=most(all.map(x=>plain(x.data.word)));
+  const mates=all.filter(x=>ticketOf(x)===ticketOf(r)),d=r.data,out=[],words=plain(d.name).split(/[^\p{L}]+/u).filter(w=>w.length>1);
+  const same=d.ticket?all.filter(x=>x!==r&&x.data.ticket===d.ticket):[],word=most(mates.map(x=>plain(x.data.word)));
   if(same.length)out.push("Same ticket number as the one from "+same.map(x=>x.canvas?"“"+x.canvas+"” on Canvas":x.data.name).join(" and ")+", so one may be a copy");
   if(r.canvas&&words.length&&/[a-z]/.test(words.join(""))&&!words.some(w=>plain(r.canvas).includes(w)))out.push("Turned in by “"+r.canvas+"” on Canvas");
   if(word&&!d.typed&&plain(d.word)!==word)out.push(d.word?"Class word: “"+d.word+"”":"No class word");
-  if(all.filter(x=>r.who&&x.who===r.who).length>1)out.push("Turned in more than one result");
+  if(mates.filter(x=>r.who&&x.who===r.who).length>1)out.push("Turned in more than one result");
   if(r.late)out.push("Late on Canvas");
   if(d.cut)out.push("Time ran out");
   if(d.attempt>1)out.push("Attempt "+d.attempt);
@@ -113,7 +113,7 @@ function topics(list,find){
   $("topics").hidden=!all.length;$("topics").innerHTML=`<h2>By topic</h2><p class="soft">Right on the first try, lowest first. A topic with only a few answers doesn’t tell you much.</p><div class="grid">`+all.map(([t,g])=>`<div><b>${esc(t)}</b>${meter(g.good/g.asked)}<p>${pct(g.good/g.asked)} of ${count(g.asked,"answer")}</p></div>`).join("")+"</div>";
 }
 function wrote(list){
-  const by=new Map();for(const r of list){const w=r.data.written;if(w&&!/^Wrong guesses/.test(w.prompt))by.set(w.prompt,[...by.get(w.prompt)||[],[r.data.name,w.answer]])}
+  const by=new Map();for(const r of list){const w=r.data.written;if(w&&!/^(Wrong guesses|Study these first)/.test(w.prompt))by.set(w.prompt,[...by.get(w.prompt)||[],[r.data.name,w.answer]])}
   $("wrote").hidden=!by.size;$("wrote").innerHTML=`<h2>Written answers</h2>`+[...by].map(([p,a])=>`<h3 style="font:700 18px/1.35 Figtree,system-ui,sans-serif">${esc(p)}</h3>`+a.map(([n,t])=>`<div class="q"><p style="white-space:pre-wrap">${$("hide").checked?"":`<b>${esc(n)}:</b> `}${esc(t)}</p></div>`).join("")).join("");
 }
 const SORTS={name:["Last name",(a,b)=>last(a).localeCompare(last(b))],low:["Lowest score",(a,b)=>a.data.earned/(a.data.possible||1)-b.data.earned/(b.data.possible||1)],fast:["Shortest time",(a,b)=>(a.data.secs||1e9)-(b.data.secs||1e9)]};

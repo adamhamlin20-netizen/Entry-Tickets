@@ -6,7 +6,7 @@ A plain website of short games. There is nothing to install or build. GitHub Pag
 - `daily.html` sends a class to today’s game.
 - `teacher.html` has the daily links and makes links for a class, unit and topics.
 - `class-results.html` reads the results pictures a class turned in, or the ZIP file of them from Canvas, and shows scores and missed questions. It runs in the teacher’s browser and sends nothing. `shared/results.js` puts the results in each picture as text, and `shared/class-results.js` reads them.
-- `content/` holds the question bank, one file per unit. See [content/README.md](content/README.md).
+- `content/` holds the question bank, one file per unit. See [content/README.md](content/README.md). `content/ap/` holds the AP practice sets.
 - `games.js` is the list of games, and `games/` holds one page per game.
 - `shared/` holds the site's style, the fonts, the results screen and the code that loads a unit.
 
@@ -15,6 +15,9 @@ Change its number in `content/current-units.txt`. The home page and the daily li
 
 ## Daily links
 `daily.html?class=us-history` opens a different game each school day, the same one for the whole class, with the next set of questions from the class's current unit. `shared/daily.js` picks the game and set by the date in Denver, and `shared/unit.js` cuts the set. Weekends keep Friday's ticket.
+
+## AP review links
+`daily.html?class=us-history&ticket=ap` (or `human-geography`) opens a new review ticket each school day, drawn from every unit up to the class's current one. `shared/exam.js` holds each unit's share of the AP exam and gives units their turns. Every fourth day opens AP Practice instead of AP Review.
 
 ## Add a game
 1. Copy `games/quick-check.html` and change it. [content/README.md](content/README.md) shows how a game gets its questions.

@@ -80,12 +80,14 @@ async function read(files,progress=()=>{}){
 // Which topic a question is about. Results don't say, so the question is looked up in the question bank.
 async function topicFinder(rows){
   const {find,content}=EntryTicket.site,keys=new Set(),map=new Map();
-  for(const{data:d}of rows){const at=find(d.unit);if(!at)continue;keys.add(at.course.id+"-"+at.unit.id);
-    for(const q of d.questions){const u=q.review&&at.course.units.find(u=>u.name===q.review);if(u)keys.add(at.course.id+"-"+u.id)}}
+  for(const{data:d}of rows){const at=find(d.unit),course=at?.course||COURSES.find(c=>c.id===d.unit);if(!course)continue;   // AP Review and skills games name only the class
+    if(at)keys.add(course.id+"-"+at.unit.id);
+    for(const q of d.questions){const u=q.review&&course.units.find(u=>u.name===q.review);if(u)keys.add(course.id+"-"+u.id)}}
   await Promise.all([...keys].map(async k=>{
     const{course}=find(k),c=await content(k),names=Object.assign({},...course.units.map(u=>u.topics));
     const add=(prompt,t)=>{if(t&&names[t]&&!map.has(prompt))map.set(prompt,t+" "+names[t])};
     for(const q of[...c.questions,...c.sources])add(q.prompt,q.topic);
+    for(const s of c.sets||[])for(const q of s.questions)add(q.prompt,q.topic||s.topic);
     for(const t of c.terms){add("Which term means: "+t.meaning,t.topic);add("What does “"+t.term+"” mean?",t.topic)}
     for(const e of c.events)add(e.event,e.topic);
     for(const s of c.sorts)for(const i of s.items)add(s.prompt+" “"+i.text+"”",i.topic||s.topic);
