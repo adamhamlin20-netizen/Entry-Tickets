@@ -25,7 +25,7 @@
 @media(max-width:640px){.board.live{border-width:5px}.col{gap:7px}.col button{padding-block:7px}.panel{grid-template-columns:minmax(0,42fr) minmax(0,8fr) minmax(0,50fr)}.terms button{font-size:13.5px;padding-inline:8px 32px}.terms button::after{right:5px}}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
@@ -45,7 +45,7 @@ ${[["M136 78C150 190 262 190 274 122",0],["M228 166C250 226 400 220 412 78",1],[
 function play(pack){
   let rounds,r,log,t0,first,second;
   $("#unit").textContent=pack.courseName;
-  const intro=()=>Kit.intro(box,{title:"Switchboard",scene,steps:["You are the telephone operator. Tap a term, then tap its meaning to connect the call.","Miss one? Try again. Your results show your score on the first try and after a second try.","Each round has one wrong number: a meaning that fits none of the terms."],onStart:begin});
+  const intro=()=>Kit.intro(box,{title:"Switchboard",scene,steps:["You’re the telephone operator. Tap a term, then tap its meaning to connect the call.","If you miss one, try it again. Your results will show how you did on your first try and your second try.","Watch out for the wrong number. Each round has one meaning that doesn’t go with any of the terms."],onStart:begin});
   function begin(){
     const list=Kit.dealWithReview(pack.terms,Math.min(pack.terms.length,EACH*ROUNDS),pack.review.terms,pack);
     rounds=[];const n=Math.max(1,Math.round(list.length/EACH)),size=Math.ceil(list.length/n);
@@ -86,7 +86,7 @@ function play(pack){
       EntryTicket.sound?.("plug");
       EntryTicket.sound?.(ok?"right":"wrong",.1);
       if(!first.has(a.t))first.set(a.t,m.t);else if(!second.has(a.t))second.set(a.t,m.t);
-      if(!ok){save();[a,m].forEach(x=>{x.classList.remove("bad");x.offsetWidth;x.classList.add("bad")});Kit.say(say,"Wrong number.","That meaning does not fit “"+a.t.term+"”. Try another connection.");return}
+      if(!ok){save();[a,m].forEach(x=>{x.classList.remove("bad");x.offsetWidth;x.classList.add("bad")});Kit.say(say,"Wrong number.","That meaning doesn’t go with “"+a.t.term+"”. Try a different one.");return}
       join(a,m);draw();
       if(done<list.length){save();return Kit.say(say,"Connected!",(list.length-done)+(list.length-done===1?" call":" calls")+" to go.")}
       record(list);save();

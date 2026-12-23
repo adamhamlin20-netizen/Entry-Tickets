@@ -289,7 +289,7 @@
     var word = null;
     if (o.askClassWord !== false) {
       var wl = form.appendChild(el('label', { for: 'et-word' }, 'Class word '));
-      wl.appendChild(el('span', { class: 'hint' }, '(leave blank if your teacher did not give one)'));
+      wl.appendChild(el('span', { class: 'hint' }, '(leave this blank if I didn’t give you one)'));
       word = form.appendChild(el('input', { id: 'et-word', autocomplete: 'off', maxlength: '30', autocapitalize: 'none', spellcheck: 'false' }));
     }
     var err = form.appendChild(el('p', { class: 'err', id: 'et-err', role: 'alert' }));
@@ -302,7 +302,7 @@
       e.preventDefault();
       r.name = name.value.trim().replace(/\s+/g, ' ');
       r.word = word ? word.value.trim() : '';
-      if (r.name.length < 2) { err.textContent = 'Type your name first.'; name.focus(); return; }
+      if (r.name.length < 2) { err.textContent = 'Put your name in first so I know these are yours.'; name.focus(); return; }
       err.textContent = ''; go.disabled = true;
       var file = fileName(r), pic;
       Promise.all(['400', '700'].map(function (w) {
@@ -314,16 +314,16 @@
           if (shown) URL.revokeObjectURL(shown);
           shown = URL.createObjectURL(pic);
           done.textContent = ''; done.hidden = false;
-          done.appendChild(el('strong', null, res === 'blocked' ? 'The file did not save. Use the picture below.' : 'Now turn it in on Canvas'));
+          done.appendChild(el('strong', null, res === 'blocked' ? 'The file didn’t save, but you can still use the picture below.' : 'Now turn it in on Canvas'));
           var ol = done.appendChild(el('ol'));
-          [res === 'blocked' ? 'Press and hold the picture (or right-click it) and save it.' : 'Find ' + file + ' in your Downloads or Files.',
-            'Open this assignment in Canvas and start your submission.',
-            'Choose File Upload, pick the file, and submit.'].forEach(function (s) { ol.appendChild(el('li', null, s)); });
-          if (res !== 'blocked') done.appendChild(el('p', { class: 'hint' }, 'No file? Press and hold this picture (or right-click it) to save it.'));
+          [res === 'blocked' ? 'Press and hold the picture (or right-click it), then save it.' : 'Look for ' + file + ' in your Downloads or Files.',
+            'Go to this assignment in Canvas and start your submission.',
+            'Choose File Upload, pick that file, and submit it.'].forEach(function (s) { ol.appendChild(el('li', null, s)); });
+          if (res !== 'blocked') done.appendChild(el('p', { class: 'hint' }, 'Can’t find the file? Press and hold this picture (or right-click it) to save it.'));
           if (done.getBoundingClientRect().top > innerHeight - 220) setTimeout(function () { form.querySelector('.main').scrollIntoView({ block: 'start', behavior: 'smooth' }); }, 60);   /* the next steps are in view */
           done.appendChild(el('img', { src: shown, alt: 'Picture of your results, the same as the downloaded file' }));
         })
-        .catch(function () { err.textContent = 'The picture could not be made. Take a screenshot of this page instead.'; })
+        .catch(function () { err.textContent = 'The download didn’t work. Take a screenshot of this page and turn that in instead.'; })
         .then(function () { go.disabled = false; });
     });
 

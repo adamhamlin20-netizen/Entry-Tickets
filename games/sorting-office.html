@@ -31,7 +31,7 @@
 .live .main{background:#ffc72e;color:#1d1408}.live :focus-visible{outline-color:#ffc72e}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
@@ -40,7 +40,7 @@
 <script>{
 const {$,el,mix}=Kit, box=$("#game"), COLORS=["#c8283a","#69307a","#a3500b"], TOTAL=10;
 const parcel=(x,y,w,h)=>`<path fill="#e3b878" d="M${x} ${y}h${w}v${h}h-${w}z"/><path fill="#c3924f" d="M${x} ${y+h-9}h${w}v9h-${w}z"/><path fill="#c99550" d="M${x+w*.44} ${y}h${w*.12}v${h}h-${w*.12}z"/><path fill="#c8283a" d="M${x+w-24} ${y+8}h15v18h-15z"/>`;
-const scene=`<svg class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Parcels on a belt in front of three colored bins"><path fill="#5cb2d6" d="M0 0h640v290H0z"/><path fill="#8fd0e8" d="M0 0h640v26H0z"/><path fill="#164f74" d="M0 200h640v90H0z"/>
+const scene=`<svg class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Packages on a belt in front of three colored bins"><path fill="#5cb2d6" d="M0 0h640v290H0z"/><path fill="#8fd0e8" d="M0 0h640v26H0z"/><path fill="#164f74" d="M0 200h640v90H0z"/>
 <path fill="#61798a" d="M0 92h640v16H0z"/><path d="M0 100h640" stroke="#8fa7b3" stroke-width="9" stroke-dasharray="22 5"/>
 ${COLORS.map((c,i)=>{const x=64+i*180;return `<path fill="${i===1?"#0d3550":"#ffc72e"}" d="M${x+22} 91h108v18h-108z"/>`}).join("")}<path fill="#ffc72e" d="M266 92l16-4 28 82-16 5z"/>
 ${parcel(36,28,118,64)}${parcel(476,36,92,56)}<g transform="rotate(9 334 142)">${parcel(306,118,72,46)}</g>
@@ -52,7 +52,7 @@ const move=(e,frames,duration,easing="ease-in-out")=>{let a;try{a=e.animate(fram
 function play(pack){
   let jobs,n,log,t0,tally;   // tally counts the parcels already in each bin
   $("#unit").textContent=pack.courseName;
-  const intro=()=>Kit.intro(box,{title:"Sorting Office",scene,steps:["Read the parcel on the belt.","Tap the bin where it belongs. You can also press 1, 2, or 3.","You get one try with each parcel, so read carefully."],onStart:begin});
+  const intro=()=>Kit.intro(box,{title:"Sorting Office",scene,steps:["Read the package on the belt.","Tap the bin where it goes. You can also press 1, 2, or 3.","You only get one try with each package, so make sure you read it carefully."],onStart:begin});
   function begin(){
     // Two different sorts when the unit has them, otherwise one
     const sets=Kit.deal(pack.sorts,Math.min(2,pack.sorts.length));
@@ -73,7 +73,7 @@ function play(pack){
   function ask(){
     const {s,k,item}=jobs[n],right=s.groups[item.group];let over=false;
     const h=el("h2",{tabIndex:-1,textContent:s.prompt}),say=el("div",{className:"say"}),card=el("div",{className:"parcel",textContent:item.text});say.setAttribute("role","status");
-    const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<jobs.length?"Next parcel":"Finish",onclick(){if(++n<jobs.length)return ask();document.removeEventListener("keydown",keyed);Kit.finish(box,"Sorting Office",pack,log,t0,begin)}});
+    const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<jobs.length?"Next package":"Finish",onclick(){if(++n<jobs.length)return ask();document.removeEventListener("keydown",keyed);Kit.finish(box,"Sorting Office",pack,log,t0,begin)}});
     const box3=j=>el("i",{style:`left:${2+j%3*33}%;bottom:${27+Math.min(3,j/3|0)*13}px;rotate:${[-5,3,-2,6,-4][j%5]}deg`});
     const bins=s.groups.map((g,i)=>{
       const c=tally[k+"-"+i]||0,b=el("div",{className:"bin"},el("div",{className:"pile"},...Array.from({length:c},(_,j)=>box3(j))),el("button",{onclick:()=>send(i)},el("span",{textContent:g}),el("small",{textContent:c+" sorted"})),el("span",{className:"mark"}));
@@ -112,13 +112,13 @@ function play(pack){
       if(!card.isConnected||n!==job)return;   // time ran out while the parcel was moving
       EntryTicket.sound?.(ok?"right":"wrong",.1);
       const bin=bins[item.group];bin.firstChild.append(box3(had));bin.children[1].lastChild.textContent=had+1+" sorted";bin.children[1].classList.add("right");mark(item.group,true);
-      Kit.say(say,ok?"Correct!":"Wrong bin. It belongs in “"+right+"”.",ok||!reason(s,item)?item.why:"Think about why. You get a second try at the end.");
+      Kit.say(say,ok?"Correct!":"Wrong bin. It goes in “"+right+"”.",ok||!reason(s,item)?item.why:"Think about why, because I’ll ask you at the end.");
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
     }
     if(keyed)document.removeEventListener("keydown",keyed);
     keyed=e=>{if(/^[1-3]$/.test(e.key)&&!e.ctrlKey&&!e.metaKey&&!e.altKey)send(e.key-1)};document.addEventListener("keydown",keyed);
     box.className="board live";
-    box.replaceChildren(el("div",{className:"pad"},el("p",{className:"count",textContent:`Parcel ${n+1} of ${jobs.length}`}),h,yard,say,next));
+    box.replaceChildren(el("div",{className:"pad"},el("p",{className:"count",textContent:`Package ${n+1} of ${jobs.length}`}),h,yard,say,next));
     Kit.toQuestion(h);
   }
   let keyed=null;

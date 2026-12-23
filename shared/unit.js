@@ -116,7 +116,7 @@ function screen(title,text,links){
     if(l.small){const s=document.createElement("span");s.textContent=l.small;s.style.cssText="display:block;font-weight:400;font-size:16px";a.append(s)}card.append(a)}
   box.append(card);document.body.append(box);h.focus();
 }
-const retry=()=>screen("The game didn’t load","Check your internet connection and try again. If it still doesn’t open, tell your teacher.",[{name:"Try again",href:location.href}]);
+const retry=()=>screen("The game didn’t load","Check your internet and try again. If it still won’t open, let me know.",[{name:"Try again",href:location.href}]);
 // The random numbers a game should use: the same for everyone on a daily ticket, new each time otherwise
 function randomFrom(seed){
   if(seed===null)return Math.random;
@@ -131,7 +131,7 @@ async function loadSkill(courses){
   const course=at?at.course:COURSES.find(c=>c.id===q.get("class"))||(mine.length===1?mine[0]:null);
   if(!course){screen("Which class are you in?","",mine.map(c=>({name:c.name,href:location.pathname+"?class="+c.id})));return null}
   const unit=at?at.unit:(await currentUnits().catch(()=>({})))[course.id],home=root+"index.html"+(unit?query(course.id+"-"+unit.id,at?.topics,at?.review):"");
-  if(!mine.includes(course)){screen("This game is for another class",`It is made for ${mine.map(c=>c.name).join(" and ")}.`,[{name:"Pick another game",href:home}]);return null}
+  if(!mine.includes(course)){screen("This game is for another class",`I made this one for ${mine.map(c=>c.name).join(" and ")}.`,[{name:"Pick another game",href:home}]);return null}
   const set=setNumber();
   document.querySelectorAll("a[data-home]").forEach(a=>{a.href=home;a.hidden=set!==null});
   readAloud();
@@ -149,7 +149,7 @@ function loadUnit({needs={},sources=false,courses}={}){return new Promise(async 
   document.querySelectorAll("a[data-home]").forEach(a=>{a.href=home});
   const set=setNumber(),from=pastUnits(at,set),c=await content(at.key,at.topics);
   if(c.failed||needs.sets&&c.setsFailed)return retry();
-  if(!enough(c,needs)){screen("This game isn’t ready for your unit yet",at.course.name+", "+at.unit.name+", doesn’t have enough questions for it.",[{name:"Pick another game",href:home}]);return}
+  if(!enough(c,needs)){screen("This game isn’t ready for your unit yet","I don’t have enough questions for it in "+at.course.name+", "+at.unit.name+".",[{name:"Pick another game",href:home}]);return}
   if(!sources)c.sources=[];
   const review=await past(at,c,set,from),names=Object.assign({},...at.course.units.map(u=>u.topics));
   if(set!==null){for(const k of [...LISTS,"sources"])c[k]=slice(c[k],k,set,at.key);document.querySelectorAll("a[data-home]").forEach(a=>{a.hidden=true})}

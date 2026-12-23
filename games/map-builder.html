@@ -22,7 +22,7 @@
 .side .on{margin-top:14px}.side .skip{background:none;color:var(--soft);font-size:16px;min-height:44px;padding:8px 14px}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
@@ -56,7 +56,7 @@ function play(pack,{m,chosen}){
     const v=m.views[pack.course==="us-history"?"states":"africa"],c=["#f2b544","#7cc47f","#e58a6b","#8fb7e0","#c9a0dc"];
     return`<svg viewBox="${pack.course==="us-history"?"-260 -20 1500 640":"-560 -20 1880 840"}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A map being put together" style="background:#a9d6de">${Object.values(v.places).filter(p=>p.d).map((p,i)=>`<path d="${p.d}" fill-rule="evenodd" fill="${i%3===1?"#fffdf4":c[i%5]}" stroke="#3d3a30" stroke-width="2"/>`).join("")}</svg>`;
   }
-  const intro=()=>Kit.intro(box,{title:"Map Builder",scene:scene(),onStart:begin,steps:["Drag each name to its place on the map. Or tap a name, then tap its place.","Small places have a circle beside them. Drop the name on the circle.","Miss one? You get one more try. Some places may not have a name."]});
+  const intro=()=>Kit.intro(box,{title:"Map Builder",scene:scene(),onStart:begin,steps:["Drag each name to where it goes on the map. You can also tap a name, then tap its place.","The really small places have a circle next to them. Drop the name on the circle.","If you miss one, you get one more try. Some places might not get a name, and that’s okay."]});
   function begin(){
     rounds=plan();r=0;log=[];t0=EntryTicket.keep.begin();run();
   }
@@ -88,11 +88,11 @@ function play(pack,{m,chosen}){
     // The way on is always there, as a plain skip button until every name is placed
     let ready=false,sure=0;   // sure: when the first press on skip came. A double tap doesn't count as two presses
     const next=el("button",{className:"on skip",id:"skip",textContent:more?"Skip to the next map":"Skip to my results",onclick(){
-      const n=cards.length,at=performance.now();if(n&&sure&&at-sure<600)return;if(n&&!sure){sure=at;Kit.say(say,`${n} name${n>1?"s are":" is"} left.`,`${n>1?"They":"It"} will count as missed. Press the button again to skip.`);return}
+      const n=cards.length,at=performance.now();if(n&&sure&&at-sure<600)return;if(n&&!sure){sure=at;Kit.say(say,`${n} name${n>1?"s are":" is"} left.`,`${n>1?"They’ll":"It’ll"} count as missed. If you still want to skip, press the button again.`);return}
       record(R,true);++r<rounds.length?round():end()}});
     function finished(){if(ready)return;ready=true;next.className="main on";next.id="next";next.textContent=more?"Next map":"See my results"}
-    say.setAttribute("role","status");Kit.say(say,"",r?"":"Drag a name to the map, or tap it first.");
-    const h=el("h2",{tabIndex:-1,textContent:set.year?`Build the map of ${set.year}`:"Put each name in its place"});
+    say.setAttribute("role","status");Kit.say(say,"",r?"":"Drag a name to the map, or tap the name and then its place.");
+    const h=el("h2",{tabIndex:-1,textContent:set.year?`Build the map of ${set.year}`:"Put each name where it goes"});
     const cards=mix(R.cards,rnd).map(id=>{const b=el("button",{className:"tray-b",textContent:name(set,id)});b.id_=id;b.setAttribute("aria-pressed","false");return b});
     const tray=el("div",{className:"tray panel"},...cards);tray.setAttribute("role","group");tray.setAttribute("aria-label","Names");
     const side=el("div",{className:"side"},el("p",{className:"count",textContent:`Map ${r+1} of ${rounds.length}. ${set.year?set.name:set.label||set.name}.`}),h,say,tray,next);
@@ -136,7 +136,7 @@ function play(pack,{m,chosen}){
       const me=b.id_,ok=me===id,n=name(set,me);if(!R.cards.includes(me)||state[me])return;
       const again=R.first.has(me);(again?R.second:R.first).set(me,id);light(null);drops.push([me,id]);save(drops);
       if(!ok&&!again)EntryTicket.sound?.("wrong");
-      if(!ok&&!again){hold(null);b.classList.remove("bad");b.offsetWidth;b.classList.add("bad");Kit.say(say,"Not there.",`Try ${the(n)} one more time.`);if(b.keys_)b.focus();return}
+      if(!ok&&!again){hold(null);b.classList.remove("bad");b.offsetWidth;b.classList.add("bad");Kit.say(say,"Not there.",`Give ${the(n)} one more try.`);if(b.keys_)b.focus();return}
       EntryTicket.sound?.(ok?"right":"wrong");
       hold(null);last=me;state[me]=ok?again?"late":"ok":"no";open.delete(me);const at=cards.indexOf(b);cards.splice(at,1);b.remove();sure=0;if(!cards.length)finished();draw();
       Kit.say(say,ok?"Right!":"Not there.",ok?`You found ${the(n)}.`:`${the(n).replace(/^t/,"T")} is marked in red.`);
@@ -153,14 +153,14 @@ function play(pack,{m,chosen}){
     }
     function lift(){if(!drag)return;drag.ghost?.remove();drag.b.classList.remove("away");light(null);drag=null}
     function up(e){if(!drag||e.pointerId!==drag.id)return;const{b,ghost,at}=drag;lift();if(!ghost)return;skip=performance.now();const id=spotAt(...at);
-      if(id)drop(b,id);else Kit.say(say,"","Drop the name on a white place that is still empty.")}
+      if(id)drop(b,id);else Kit.say(say,"","Drop the name on a white place that’s still empty.")}
     let skip=-1e4;
     for(const b of cards){
       b.onpointerdown=e=>{if(e.button||drag)return;drag={b,id:e.pointerId,x:e.clientX,y:e.clientY};b.releasePointerCapture?.(e.pointerId)};
       b.onclick=e=>{if(performance.now()-skip<300)return;b.keys_=e.detail===0;if(held===b){hold(null);return}hold(b);Kit.say(say,"",`Now ${b.keys_?"use the arrow keys to find":"tap"} the place for ${the(b.textContent)}.`);if(b.keys_)focusSpot([...open][0])};
     }
     document.addEventListener("pointermove",move,{passive:false});document.addEventListener("pointerup",up);document.addEventListener("pointercancel",lift);
-    G.svg.addEventListener("click",e=>{if(!cards.length){Kit.say(say,"This map is done.",`Press “${next.textContent}” to go on.`);return}const id=spotAt(e.clientX,e.clientY);if(!held){if(id)Kit.say(say,"","Pick a name first.");return}if(id)drop(held,id);else Kit.say(say,"","Tap a white place that is still empty.")});
+    G.svg.addEventListener("click",e=>{if(!cards.length){Kit.say(say,"This map is done.",`Press “${next.textContent}” to go on.`);return}const id=spotAt(e.clientX,e.clientY);if(!held){if(id)Kit.say(say,"","Pick a name first.");return}if(id)drop(held,id);else Kit.say(say,"","Tap a white place that’s still empty.")});
     G.svg.addEventListener("pointermove",e=>{if(e.pointerType==="mouse"&&!drag)light(held?spotAt(e.clientX,e.clientY):null)});G.svg.addEventListener("pointerleave",()=>{if(!drag)light(null)});
     function focusSpot(id){for(const i of open)spotOf(i).setAttribute("tabindex",i===id?0:-1);spotOf(id).focus({preventScroll:true});light(id)}
     G.svg.addEventListener("focusin",e=>{const id=e.target.dataset?.id;if(id&&open.has(id)&&e.target.matches(":focus-visible"))light(id)});
