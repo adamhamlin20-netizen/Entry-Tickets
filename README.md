@@ -20,7 +20,7 @@ Change its number in `content/current-units.txt`. The home page and the daily li
 2. Add a block for it in `games.js`.
 
 ## Maps
-Map Builder and Road Trip draw the maps in `shared/maps/`, made by `tools/build-maps.js` from US Census Bureau and Natural Earth outlines, both public domain. The regions and the places in them are in `tools/map-regions.js`.
+Map Builder and Road Trip draw the maps in `shared/maps/`, made by `tools/build-maps.js` from US Census Bureau and Natural Earth outlines, both public domain. The regions and the places in them are in `tools/map-regions.js`. The earlier US maps are in `tools/history-maps.js`, each showing the end of its year. Borders on rivers and mountain crests are close, not exact, and the 1803 map uses the line with New Spain that was only settled in 1819.
 
 ## Fonts
 Passion One, Figtree, Alfa Slab One, Barlow and Overpass, all under the SIL Open Font License.

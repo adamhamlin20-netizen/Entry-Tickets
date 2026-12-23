@@ -117,7 +117,7 @@ async function loadSkill(courses){
   const set=setNumber();
   document.querySelectorAll("a[data-home]").forEach(a=>{a.href=home;a.hidden=set!==null});
   readAloud();
-  return{course:course.id,courseName:course.name,homeLink:home,set,random:randomFrom(set===null?null:course.id+set)};
+  return{course:course.id,courseName:course.name,unit:unit?.id,homeLink:home,set,random:randomFrom(set===null?null:course.id+set)};
 }
 function loadUnit({needs={},sources=false,courses}={}){return new Promise(async done=>{
   if(courses){const pack=await loadSkill(courses);if(pack)done(pack);return}
