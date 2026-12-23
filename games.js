@@ -4,6 +4,7 @@
 //          Kinds are questions, terms, sorts, events, puzzles and sets. See content/README.md.
 // A skills game doesn't follow the unit. Leave out needs and give it these instead:
 //   courses: ["us-history"]   the classes it is for. It shows under "Skills practice" for every unit.
+//   daily: false              keeps it out of the daily ticket
 //   options: what a teacher can set in the link maker. Each one adds &key=value to the game's link.
 //     { key: "level", label: "Level", choices: [["", "A mix"], ["1", "Level 1"]] }        a menu, first one is the default
 //     { key: "places", label: "Places", many: true, choices: [...] }                     checkboxes, joined with commas
@@ -88,6 +89,15 @@ const GAMES = [
     page: "games/road-trip.html",
     courses: ["us-history", "human-geography"],
     options: [{ key: "places", label: "Places", many: true, hint: "Pick one or more. Leave them all unchecked for a mix.", choices: (window.MAP_CHOICES || {}).road || {} }]
+  },
+  {
+    title: "AP Review",
+    about: "Answer eight questions from every unit so far, then see what to study first.",
+    minutes: 5,
+    page: "games/ap-review.html",
+    courses: ["us-history", "human-geography"],
+    daily: false,
+    options: [{ key: "units", label: "Units", many: true, hint: "Pick the units to review. Leave them all unchecked for every unit up to the one the class is on now.", choices: Object.fromEntries(COURSES.map(c => [c.id, c.units.map(u => [String(u.id), u.name])])) }]
   },
   {
     title: "Corner Store",

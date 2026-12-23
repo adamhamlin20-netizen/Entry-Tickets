@@ -15,6 +15,9 @@ Change its number in `content/current-units.txt`. The home page and the daily li
 ## Daily links
 `daily.html?class=us-history` opens a different game each school day, the same one for the whole class, with the next set of questions from the class's current unit. `shared/daily.js` picks the game and set by the date in Denver, and `shared/unit.js` cuts the set. Weekends keep Friday's ticket.
 
+## AP review links
+`daily.html?class=us-history&ticket=ap` (or `human-geography`) opens a new review ticket each school day, drawn from every unit up to the class's current one. `shared/exam.js` holds each unit's share of the AP exam and gives units their turns. Every fourth day opens AP Practice instead of AP Review.
+
 ## Add a game
 1. Copy `games/quick-check.html` and change it. [content/README.md](content/README.md) shows how a game gets its questions.
 2. Add a block for it in `games.js`.
