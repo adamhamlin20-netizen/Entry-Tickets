@@ -5,7 +5,7 @@ A plain website of short games. There is nothing to install or build. GitHub Pag
 - `index.html` is the student home page. Students pick a class and get games for its current unit.
 - `daily.html` sends a class to today’s game.
 - `teacher.html` has the daily links and makes links for a class, unit and topics.
-- `content/` holds the question bank, one file per unit. See [content/README.md](content/README.md).
+- `content/` holds the question bank, one file per unit. See [content/README.md](content/README.md). `content/ap/` holds the AP practice sets.
 - `games.js` is the list of games, and `games/` holds one page per game.
 - `shared/` holds the site's style, the fonts, the results screen and the code that loads a unit.
 

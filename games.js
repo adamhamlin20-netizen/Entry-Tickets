@@ -1,7 +1,7 @@
 // THE LIST OF GAMES. The home page and the teacher page are drawn from this list.
 // To add a game: put its page in the games folder, then copy one block below and change it.
 //   needs: what the game can't run without. It shows up only for units that have enough.
-//          Kinds are questions, terms, sorts and events. See content/README.md.
+//          Kinds are questions, terms, sorts, events, puzzles and sets. See content/README.md.
 // A skills game doesn't follow the unit. Leave out needs and give it these instead:
 //   courses: ["us-history"]   the classes it is for. It shows under "Skills practice" for every unit.
 //   options: what a teacher can set in the link maker. Each one adds &key=value to the game's link.
@@ -65,6 +65,13 @@ const GAMES = [
     minutes: 5,
     page: "games/four-corners.html",
     needs: { puzzles: 1 }
+  },
+  {
+    title: "AP Practice",
+    about: "Read a source, answer three questions about it, then write a short answer like the ones on the AP exam.",
+    minutes: 6,
+    page: "games/ap-practice.html",
+    needs: { sets: 1 }
   },
   {
     title: "Map Builder",
