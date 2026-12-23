@@ -1,0 +1,12 @@
+/* Look of the maps in Map Builder and Road Trip */
+.board.live{max-width:1080px;overflow:clip}
+.geo{display:block;width:100%;height:100%;background:#a9d6de;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.geo .sea{fill:#a9d6de}.geo path[data-id]{fill:#d8d0bb;stroke:#8d8468;stroke-width:1;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.geo .name{text-anchor:middle;font-family:Figtree,system-ui,sans-serif;font-weight:600;fill:#4a4230;pointer-events:none;paint-order:stroke;stroke:#ffffffb0;stroke-linejoin:round}
+.geo .name.strong{font-weight:800;fill:#14110a;stroke:#fff}
+.table{display:grid;grid-template-columns:minmax(0,1fr)}
+.sheet{height:clamp(200px,41svh,440px);position:relative}
+.side{padding:12px clamp(12px,2.4vw,22px) 18px}
+.side h2{font-size:clamp(21px,3vw,28px);line-height:1.12;margin:0 0 8px;text-wrap:pretty}.side h2:focus{outline:none}
+.side .count{margin-bottom:4px}.side .say{margin-block:0 10px;min-height:26px}.side .say b{display:inline;font-size:17px}.side .say b::after{content:" "}
+@media(min-width:900px),(orientation:landscape) and (min-width:640px){.table{grid-template-columns:minmax(0,1.75fr) minmax(250px,1fr)}.sheet{height:clamp(200px,100svh - 84px,680px);position:sticky;top:64px}.side{padding:18px 20px;align-self:center}}

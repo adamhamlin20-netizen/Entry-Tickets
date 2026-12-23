@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Road Trip</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../shared/site.css">
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="map.css">
+<style>
+.geo path.on{fill:#fbe9b0;stroke:#6b6146}.geo path.been{fill:#f6b26b}.geo path.here{fill:#ff8f3f;stroke:#14110a;stroke-width:2}.geo path.end{fill:#8cc9f0;stroke:#14110a;stroke-width:2}
+.geo .road{fill:none;stroke:#14110a;stroke-width:6;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}.geo .dash{stroke:#ffd84d;stroke-width:1.6;stroke-dasharray:6 6}
+.side .opts{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.side .opts button{justify-content:center;text-align:center;padding:9px 8px;font-size:16px;min-height:50px}
+.side .opts .tried{text-decoration:line-through;color:var(--soft);border-style:dashed}
+#car{transition:transform .6s cubic-bezier(.4,0,.3,1)}
+</style></head><body>
+<header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
+<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<script src="../content/courses.js"></script>
+<script src="../shared/unit.js"></script>
+<script src="../shared/results.js"></script>
+<script src="../shared/second-try.js"></script>
+<script src="../shared/maps/roads.js"></script>
+<script src="kit.js"></script>
+<script src="map.js"></script>
+<script>{
+const {$,el}=Kit, box=$("#game"), STOPS=10, TRIPS=4, CHOICES=6;   // questions to aim for, most trips, answers to pick from
+const CAR=`<path d="M-15 4v-6l5-1 5-7h11l6 7 4 1v6z" fill="#c8283a" stroke="#14110a" stroke-width="1.5" stroke-linejoin="round"/><path d="M-6-3l3-5h4v5zM3-8h3l4 5H3z" fill="#d9f0f5"/><circle cx="-8" cy="5" r="4" fill="#14110a"/><circle cx="9" cy="5" r="4" fill="#14110a"/><circle cx="-8" cy="5" r="1.5" fill="#ddd"/><circle cx="9" cy="5" r="1.5" fill="#ddd"/>`;
+const FLAG=`<path d="M0 0v-26" stroke="#14110a" stroke-width="3" stroke-linecap="round"/><path d="M1-26h19l-5 6 5 6H1z" fill="#c8283a" stroke="#14110a" stroke-width="1.5" stroke-linejoin="round"/>`;
+const scene=`<svg viewBox="0 0 640 290" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A red car on a road through the hills"><path fill="#ffd9a0" d="M0 0h640v290H0z"/><circle cx="488" cy="78" r="36" fill="#fff6d6"/><path fill="#d98a6a" d="M0 150l70-60 60 40 90-84 84 92 70-48 90 62 96-70 80 56v80H0z"/><path fill="#fff6e4" d="M220 46l-26 26 14-2 12 10 12-10 14 4z"/><path fill="#8dae6a" d="M0 168q160-50 330-14t310-10v146H0z"/><path fill="#6f9455" d="M0 214q190-34 360 2t280-14v88H0z"/>
+<path fill="#4a4a50" d="M-10 268q180-30 330-18t330-22v52H-10z"/><path d="M-10 276q180-24 330-12t330-18" fill="none" stroke="#ffd84d" stroke-width="5" stroke-dasharray="26 20"/><g transform="translate(228 236) scale(3.4)">${CAR}</g><path d="M470 226v-86" stroke="#6b4a2c" stroke-width="8"/><path fill="#2f7a4f" d="M410 106h122v44H410z" stroke="#fff" stroke-width="4"/><path d="M430 128h76m-16-12 16 12-16 12" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><g fill="#3f6b3c"><path d="M76 214l26-60 26 60zM118 220l22-50 22 50zM574 204l24-56 24 56z"/></g></svg>`;
+
+function play(pack,{m,chosen}){
+  const {the,mix}=GeoMap,rnd=pack.random,us=pack.course==="us-history";let trips,n,log,t0,title,total;
+  $("#unit").textContent=pack.courseName;
+  const intro=()=>Kit.intro(box,{title:"Road Trip",scene,onStart:begin,steps:[`Drive from one ${us?"state":"country"} to another. The flag marks where you are going.`,`At each stop, pick a ${us?"state":"country"} that shares a border with the one you are in.`,"Miss one? You get one more try at the same stop."]});
+  // Regions too small for a trip are left out, in case someone types them into a link
+  const roomy=s=>Roads.pairs(m,s).length>2;
+  function plan(){
+    const all=us?[{id:"states",name:"The United States",view:"states",ask:Object.keys(m.near)}]:m.sets.filter(s=>["south-america","africa","asia","europe"].includes(s.id)).map(s=>({...s,ends:s.known}));
+    const from=mix(chosen.filter(roomy).length?chosen.filter(roomy):all,rnd),out=[],used=new Set();let stops=0;
+    for(let i=0;out.length<TRIPS&&stops<STOPS;i++){
+      const set=from[i%from.length],can=Roads.pairs(m,set).filter(p=>!set.ends||set.ends.includes(p[0])&&set.ends.includes(p[1])),far=Math.max(...can.map(p=>p[2]));
+      const good=can.filter(p=>p[2]>=Math.min(4,far)&&p[2]<=5),fresh=good.filter(p=>!used.has(p[0])&&!used.has(p[1])),p=mix(fresh.length?fresh:good.length?good:can,rnd)[0];
+      used.add(p[0]).add(p[1]);out.push({set,from:p[0],to:p[1],steps:p[2]});stops+=p[2]-1}
+    return out;
+  }
+  function begin(){
+    trips=plan();n=0;log=[];t0=new Date();total=trips.reduce((s,t)=>s+t.steps-1,0);title={...pack,label:[...new Set(trips.map(t=>t.set.label||t.set.name))].join(", ")};
+    trip();Kit.clock.start(()=>end(true));
+  }
+  function end(ranOut){watch.disconnect();Kit.finish(box,"Road Trip",title,log,t0,begin,ranOut&&log.length<total)}
+
+  function trip(){
+    const T=trips[n],{set}=T,view=m.views[set.view],P=view.places,to=T.to,far=Roads.steps(m,set,to),name=i=>P[i].n,kind=set.year?"place":us?"state":"country";
+    const whole=set.year?set.ask:us?Object.keys(m.near):m.sets.find(s=>s.view===set.view&&s.label)?.ask||set.ask;
+    let here=T.from,been=[here];
+    // Show every way there, and a little around it
+    const back=Roads.steps(m,set,T.from),way=Object.keys(far).filter(i=>i in back&&far[i]+back[i]<=T.steps+(T.steps<4?1:0));
+    const frame=GeoMap.frame(view,way,.12),sheet=el("div",{className:"sheet"}),side=el("div",{className:"side"});
+    box.className="board live";box.replaceChildren(el("div",{className:"table"},sheet,side));
+    const G=GeoMap.draw(sheet,view,frame,"Map");let car;
+    function lay(){
+      const k=G.scale(),was=been.length>1?P[been.at(-2)].c:P[here].c;G.over.replaceChildren();
+      for(const id in G.at)G.at[id].setAttribute("class",id===here?"here":id===to?"end":been.includes(id)?"been":whole.includes(id)?"on":"");
+      if(been.length>1)for(const c of["road","road dash"])G.mk("polyline",{class:c,points:been.map(i=>P[i].c.join(",")).join(" ")},G.over);
+      for(const id of new Set([to,...been]))G.name(id,name(id),"strong",true,[P[id].c[0],P[id].c[1]+(id===here?21:id===to?13:14)/k]);
+      const f=G.mk("g",{transform:`translate(${P[to].c}) scale(${1/k})`},G.over);f.innerHTML=FLAG;
+      if(here!==to||true){car=G.mk("g",{},G.over);car.innerHTML=`<g transform="scale(${1.15/k})">${CAR}</g>`;car.style.transform=`translate(${lay.moved?was[0]:P[here].c[0]}px,${lay.moved?was[1]:P[here].c[1]}px)`;car.id="car";if(lay.moved){car.getBoundingClientRect();car.style.transform=`translate(${P[here].c[0]}px,${P[here].c[1]}px)`;lay.moved=false}}
+      G.svg.setAttribute("aria-label",`Map. You are in ${the(name(here))}. The flag is in ${the(name(to))}.`);
+    }
+    const top=()=>el("p",{className:"count",textContent:`Trip ${n+1} of ${trips.length}. ${name(T.from)} to ${name(to)}.`});
+    const cap=s=>s[0].toUpperCase()+s.slice(1);
+    const say=el("div",{className:"say"});say.setAttribute("role","status");
+    function ask(){
+      const right=mix(Roads.near(m,set,here).filter(i=>far[i]===far[here]-1),rnd).slice(0,2),all=(((set.year?m.nearIn[set.view]:m.near)[here])||[]);
+      const away=i=>Math.hypot(P[i].c[0]-P[here].c[0],P[i].c[1]-P[here].c[1]);
+      const wrong=whole.filter(i=>P[i]&&i!==here&&i!==to&&!been.includes(i)&&!all.includes(i)&&!Roads.pair(m,here,i)&&!["AK","HI"].includes(i)).sort((a,b)=>away(a)-away(b)).slice(0,8);
+      const picks=mix([...right,...mix(wrong,rnd).slice(0,CHOICES-right.length)],rnd),answer=Roads.near(m,set,here).filter(i=>far[i]===far[here]-1);
+      const h=el("h2",{tabIndex:-1,textContent:set.year?`You are in ${the(name(here))}, ${set.year}. What did it border?`:`You are in ${the(name(here))}. Which ${kind} does it border?`});
+      let entry=null;
+      const opts=el("div",{className:"opts"},...picks.map(i=>el("button",{textContent:name(i),onclick(){
+        const ok=right.includes(i);
+        if(!entry){entry={prompt:`${cap(the(name(T.from)))} to ${the(name(to))}: which ${kind} ${set.year?`did ${the(name(here))} border in ${set.year}`:`does ${the(name(here))} border`} on the way?`,studentAnswer:name(i),correctAnswer:answer.map(name).join(" or "),correct:ok};log.push(entry);
+          if(!ok){this.disabled=true;this.classList.add("tried");this.setAttribute("aria-label",name(i)+". Not right");Kit.say(say,"Not that one.",`${cap(the(name(here)))} ${set.year?"did":"does"} not border ${the(name(i))}. Try once more.`);h.focus({preventScroll:true});return}}
+        else{entry.secondAnswer=name(i);entry.secondCorrect=ok}
+        const go=ok?i:right[0];been.push(go);here=go;lay.moved=true;
+        const news=ok?["Right!",`Welcome to ${the(name(go))}.`]:["Not that one.",`The road goes through ${the(name(go))}, so you are there now.`];
+        lay();
+        if(far[here]>1){Kit.say(say,...news);ask();h2().focus({preventScroll:true});return}
+        // The next border is the finish
+        been.push(to);here=to;lay.moved=true;setTimeout(()=>{if(sheet.isConnected)lay()},650);
+        const last=n+1===trips.length,next=el("button",{className:"main",id:"next",textContent:last?"See my results":"Start the next trip",onclick(){last?end():(n++,trip())}});
+        const done=el("h2",{tabIndex:-1,textContent:`You made it to ${the(name(to))}!`});Kit.say(say,...news);say.append(` ${cap(the(name(go)))} ${set.year?"bordered":"borders"} ${the(name(to))}, so you drive right in.`);
+        side.replaceChildren(top(),done,say,next);next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
+      }})));
+      const h2=()=>$("h2",side);side.replaceChildren(top(),h,say,opts);
+    }
+    redraw=lay;watch.disconnect();watch.observe(sheet);lay();ask();
+    if(n)$("h2",side).focus({preventScroll:true});box.scrollIntoView({block:"start"});
+  }
+  let redraw=()=>{};const watch=new ResizeObserver(()=>redraw());
+  intro();
+}
+EntryTicket.loadUnit({courses:["us-history","human-geography"]}).then(async pack=>play(pack,await GeoMap.load(pack)));
+}</script></body></html>

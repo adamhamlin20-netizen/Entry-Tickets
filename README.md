@@ -19,5 +19,8 @@ Change its number in `content/current-units.txt`. The home page and the daily li
 1. Copy `games/quick-check.html` and change it. [content/README.md](content/README.md) shows how a game gets its questions.
 2. Add a block for it in `games.js`.
 
+## Maps
+Map Builder and Road Trip draw the maps in `shared/maps/`, made by `tools/build-maps.js` from US Census Bureau and Natural Earth outlines, both public domain. The regions and the places in them are in `tools/map-regions.js`.
+
 ## Fonts
 Passion One, Figtree, Alfa Slab One, Barlow and Overpass, all under the SIL Open Font License.
