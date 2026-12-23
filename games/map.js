@@ -4,7 +4,7 @@ const GeoMap={
   async load(pack){
     const name=pack.course==="us-history"?"us":"world";
     await new Promise((ok,no)=>{const s=document.createElement("script");s.src="../shared/maps/"+name+".js";s.onload=ok;s.onerror=no;document.head.append(s)}).catch(()=>{
-      EntryTicket.site.screen("The game didn’t load","Check your internet connection and try again. If it still doesn’t open, tell your teacher.",[{name:"Try again",href:location.href}]);return new Promise(()=>{})});
+      EntryTicket.site.screen("The game didn’t load","Check your internet and try again. If it still won’t open, let me know.",[{name:"Try again",href:location.href}]);return new Promise(()=>{})});
     const m=MAPS[name],ids=(new URLSearchParams(location.search).get("places")||"").split(",");
     return{m,chosen:m.sets.filter(s=>ids.includes(s.id))};
   },

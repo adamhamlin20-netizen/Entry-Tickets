@@ -9,7 +9,7 @@
 .pad h2{margin-block:8px 20px;font:700 clamp(21px,3vw,26px)/1.3 Figtree,system-ui,sans-serif}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
@@ -40,7 +40,7 @@ function play(pack){
       log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});save();
       for(const b of opts.children)b.disabled=true;
       this.classList.add(ok?"right":"wrong");
-      Kit.say(say,ok?"Correct!":"Not quite.",ok?q.why:"You get a second try at this one at the end.");
+      Kit.say(say,ok?"Correct!":"Not quite.",ok?q.why:"You’ll get another shot at this one at the end.");
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
     }})));
     const dots=el("div",{className:"dots"},...list.map((_,i)=>el("i",{className:i<=n?"on":""})));dots.setAttribute("aria-hidden","true");
@@ -48,7 +48,7 @@ function play(pack){
     box.replaceChildren(el("div",{className:"pad"},dots,el("p",{className:"count",textContent:`Question ${n+1} of ${list.length}.`+Kit.from(q)}),...(src?[src]:[]),h,opts,say,next));
     h.focus({preventScroll:true});if(src)box.scrollIntoView();else Kit.toQuestion(h);
   }
-  const intro=()=>Kit.intro(box,{title:"Quick Check",scene:"",steps:[`Answer up to ${HOW_MANY} questions from your unit.`,"Miss one? You get a second try at the end.","Then download your results and turn them in."],onStart:begin});
+  const intro=()=>Kit.intro(box,{title:"Quick Check",scene:"",steps:[`Answer up to ${HOW_MANY} questions about what we’ve been learning.`,"If you miss one, you’ll get another shot at it at the end.","When you’re done, download your results and turn them in on Canvas."],onStart:begin});
   Kit.open(box,{intro,begin,resume});
 }
 EntryTicket.loadUnit({needs:{questions:5},sources:true}).then(play);
