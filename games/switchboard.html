@@ -81,8 +81,11 @@ function play(pack){
     function join(a,m){links.push([a,m,COLORS[done%COLORS.length]]);done++;wired.push(all.indexOf(a.t));[a,m].forEach(x=>{x.classList.add("set");x.setAttribute("aria-disabled","true")})}
     function tap(b){
       if(b.classList.contains("set"))return;
+      if(!held)EntryTicket.sound?.("tap");
       if(!held||held.kind===b.kind){const same=held===b;hold(same?null:b);say.textContent=same?"Tap a term to pick up its cable.":b.kind==="term"?"Now tap the meaning of “"+b.t.term+"”.":"Now tap the term it describes.";return}
       const a=b.kind==="term"?b:held,m=b.kind==="term"?held:b,ok=a.t===m.t;hold(null);
+      EntryTicket.sound?.("plug");
+      EntryTicket.sound?.(ok?"right":"wrong",.1);
       if(!first.has(a.t))first.set(a.t,m.t);else if(!second.has(a.t))second.set(a.t,m.t);
       if(!ok){save();[a,m].forEach(x=>{x.classList.remove("bad");x.offsetWidth;x.classList.add("bad")});Kit.say(say,"Wrong number.","That meaning doesn’t go with “"+a.t.term+"”. Try a different one.");return}
       join(a,m);draw();

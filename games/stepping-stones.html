@@ -68,6 +68,7 @@ function play(pack){
     const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
       const ok=o===right;asked++;log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});
       for(const b of opts.children){b.disabled=true;if(ok&&b===this)b.classList.add("right")}
+      EntryTicket.sound?.(ok?"right":"wrong");
       if(ok)at++;else this.classList.add("wrong");
       if(ok&&at===STEPS-1)at=STEPS;
       now=null;save();

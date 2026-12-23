@@ -91,3 +91,10 @@ g=9600;save("w2-summary.svg",272,"Wage statement for 2027","Lena Ortiz (simplifi
 BR=[(0,12800,10),(12800,52025,12),(52025,109125,22),(109125,208325,24)]
 tax=lambda x:sum((min(x,b)-a)*r/100 for a,b,r in BR if x>a);print("tax on 20,000:",tax(20000),"on 13,800:",tax(13800))
 save("tax-brackets-2027.svg",284,"Federal income tax rates, 2027","For a single person",table(["This part of taxable income","Is taxed at"],[(f"{d(a)} to {d(b)}",f"{r}%") for a,b,r in BR],(20,330))+[T(20,270,"Higher rates apply above $208,325.",15,fill=SOFT)])
+
+# ---- Budgeting: a month's plan and spending, a lease and the cost of two cars
+rows=[("Rent",950,950),("Utilities, phone",160,175),("Groceries",300,285),("Transportation",240,260),("Eating out, fun",250,410),("Everything else",200,200),("Savings",500,320)];print("budget:",sum(r[1] for r in rows),sum(r[2] for r in rows))
+save("budget-vs-actual.svg",362,"Noah's budget for March","Take-home pay: $2,600",table(["","Planned","Spent"],[(k,d(a),d(b)) for k,a,b in rows],(20,220,350)))
+save("lease-summary.svg",336,"Lease summary: Apartment 4B","August 1, 2027 to July 31, 2028",pairs([("Rent, due on the 1st","$1,200"),("Late fee, after the 5th","$60"),("Security deposit","$1,200"),("Landlord pays","Water and trash"),("Tenant pays","Electricity and internet"),("Fee to leave early","Two months' rent")],98,38)+[T(20,322,"A lease is a contract. Read all of it before you sign.",15,fill=SOFT)])
+rows=[("Loan (48 months)",240,310),("Insurance",130,155),("Gas",90,170),("Repairs",60,85)];print("cars:",sum(r[1] for r in rows),sum(r[2] for r in rows))
+save("car-costs.svg",254,"What two used cars cost","Typical monthly costs",table(["","Compact car","SUV"],[(k,d(a),d(b)) for k,a,b in rows],(20,210,360)))

@@ -251,6 +251,7 @@
   }
 
   function showResults(o) {
+    if (EntryTicket.sound) EntryTicket.sound('finish', .2);
     var host = typeof o.container === 'string' ? document.querySelector(o.container) : o.container;
     if (!host) throw new Error('EntryTicket.showResults: container not found');
     var keep = window.EntryTicket.keep;
