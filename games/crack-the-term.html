@@ -16,7 +16,7 @@
 @media(max-width:640px){.keys{grid-template-columns:repeat(7,minmax(0,1fr))}}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
@@ -36,7 +36,7 @@ const scene=`<svg class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidY
 function play(pack){
   let list,n,log,t0,keyed=null;
   $("#unit").textContent=pack.courseName;
-  const intro=()=>Kit.intro(box,{title:"Crack the Term",scene,steps:["Read the meaning, then pick letters to spell the term and open the safe.",`Each letter that is not in the term sets off an alarm light. At ${LIVES} lights, the safe locks.`,"Stuck? The hint fills in a letter but costs one light. You can’t use it on your last light."],onStart:begin});
+  const intro=()=>Kit.intro(box,{title:"Crack the Term",scene,steps:["Read the meaning, then pick letters to spell the term and open the safe.",`Every letter that isn’t in the term sets off an alarm light. If you get to ${LIVES} lights, the safe locks.`,"If you’re stuck, use the hint. It fills in a letter, but it costs you a light, and you can’t use it on your last one."],onStart:begin});
   function begin(){list=Kit.dealWithReview(pack.terms,Math.min(pack.terms.length,HOW_MANY),pack.review.terms,pack);n=0;log=[];t0=EntryTicket.keep.begin();run()}
   // now: what the student has pressed for this term, "?" for a hint
   function resume(s,began){({list,log}=s);t0=began;n=log.length;n<list.length?run(s.now):Kit.finish(box,"Crack the Term",pack,log,t0,begin)}
@@ -71,7 +71,7 @@ function play(pack){
       log.push({prompt:"Which term means: "+t.meaning,studentAnswer:ok?t.term:had.replace(/_/g,"").trim()?had+" (not finished)":"Not finished",correctAnswer:t.term,correct:ok,review:t.review,
         retry:{options:[t.term,...[...t.review?mix(pack.review.terms):[],...mix(pack.terms)].filter(x=>x.term!==t.term).slice(0,3).map(x=>x.term)]}});now.length=0;save();
       if(ok)box.classList.add("open");keys.hidden=hint.hidden=true;
-      Kit.say(live,ok?"The safe is open!":"The alarm went off.",ok?"The term is "+t.term+".":"You get a second try at this one at the end.");
+      Kit.say(live,ok?"The safe is open!":"The alarm went off.",ok?"The term is "+t.term+".":"You’ll get another shot at this one at the end.");
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
     }
     if(keyed)document.removeEventListener("keydown",keyed);
