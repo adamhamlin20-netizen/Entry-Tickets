@@ -13,7 +13,7 @@
 .right{border-color:var(--good)!important;box-shadow:inset 0 0 0 2px var(--good)}.wrong{border-color:var(--bad)!important;box-shadow:inset 0 0 0 2px var(--bad)}
 .say{margin-block:16px}.say b{display:block;font-size:19px}.say:empty{display:none}
 /* Short screens: Chromebooks, small phones and phones held sideways */
-@media(max-height:700px){.board>svg:not(#river){max-height:24vh}.pad h1{font-size:clamp(32px,6vw,44px)}.pad ol{margin:10px 0 16px}}
+@media(max-height:700px){.board>svg{max-height:24vh}.pad h1{font-size:clamp(32px,6vw,44px)}.pad ol{margin:10px 0 16px}}
 @media(max-height:420px){.board>svg{display:none}.pad{padding-block:14px}}
 /* Start stays in view, however long the steps are, unless there is something to choose above it */
 .board:not(:has(.levels)) #begin{position:sticky;bottom:12px;z-index:2;box-shadow:0 0 0 6px var(--paper)}
