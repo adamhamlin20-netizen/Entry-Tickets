@@ -12,7 +12,7 @@
 const GAMES = [
   {
     title: "Timeline Express",
-    about: "Put events in order on the railroad line, then explain how two of them connect.",
+    about: "Use a crane to put each event in its place in the train, then explain how two of them connect.",
     minutes: 5,
     page: "games/timeline-express.html",
     needs: { events: 7 }
