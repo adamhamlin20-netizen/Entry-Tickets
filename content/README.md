@@ -60,7 +60,7 @@ AP Practice (`games/ap-practice.html`) shows one source, three questions about i
 ```js
 addSets("us-history", 6, [{
   topic: "6.12",
-  source: { quote: "...", credit: "..." },            // or an image, as in "Sources". A quote can run to 650 characters
+  source: { quote: "...", credit: "..." },            // or an image, as in "Sources", or text for a situation you wrote yourself. A quote or text can run to 650 characters
   questions: [{ prompt: "...", options: ["Right", "Wrong", "Wrong", "Wrong"], why: "..." }],   // exactly three, in reading order
   write: {
     prompt: "Briefly explain ONE ...",
