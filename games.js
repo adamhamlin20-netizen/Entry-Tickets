@@ -47,6 +47,13 @@ const GAMES = [
     needs: { questions: 8 }
   },
   {
+    title: "Picnic Patrol",
+    about: "Answer questions to earn sprinklers, slingshots and fans, then use them to keep the ants off the picnic.",
+    minutes: 5,
+    page: "games/picnic-patrol.html",
+    needs: { questions: 8 }
+  },
+  {
     title: "Switchboard",
     about: "Play telephone operator and connect each term to its meaning.",
     minutes: 4,
