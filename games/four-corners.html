@@ -57,7 +57,7 @@ main{padding-bottom:40px}
 </style></head><body>
 <header><a href="../index.html" data-home>All games</a><h1>Four Corners</h1><span id="unit"></span></header>
 <main id="game"></main>
-<noscript><p style="padding:16px">This game needs JavaScript turned on.</p></noscript>
+<noscript><p style="padding:16px">You need to turn on JavaScript to play this game.</p></noscript>
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
@@ -74,8 +74,8 @@ const map=()=>`<ul class="map" data-n="${G.found.length+G.fixed.length}/4" aria-
 
 function intro(){
   box.innerHTML=`<div class="side start"><div><h2>Sort sixteen words into four groups</h2>
-<p>Pick four words that belong together, then check them. Some words look like they fit in two groups, but only one answer uses all sixteen.</p>
-<p>You have ${clock(SECONDS)} on the clock. After ${WRONG_ALLOWED} wrong guesses, you see the names of the groups you missed and get one more try at each.</p>
+<p>Pick four words that go together, then check them. Be careful, because some words look like they fit in two groups. There’s only one way to use all sixteen.</p>
+<p>You have ${clock(SECONDS)} on the clock. If you get to ${WRONG_ALLOWED} wrong guesses, I’ll show you the names of the groups you missed, and you get one more try at each one.</p>
 <button class="go">Start</button></div>
 <div><p class="cap">Example group: states that meet at Four Corners</p>
 <ul class="map" data-n="4/4">${["Utah","Colorado","Arizona","New Mexico"].map(w=>`<li class="on"><h3>${w}</h3></li>`).join("")}</ul></div></div>`;
@@ -84,7 +84,7 @@ function intro(){
 function start(){
   if(!queue.length){queue=mix(unit.puzzles);if(queue[queue.length-1]===last)queue.reverse()}   // never the same puzzle twice in a row
   const p=last=queue.pop();
-  G={groups:p.groups,left:mix(p.groups.flatMap(g=>g.words)),picked:[],found:[],wrong:[],todo:null,goal:null,fixed:[],second:new Map(),began:EntryTicket.keep.begin(),say:"Pick four words that belong together."};
+  G={groups:p.groups,left:mix(p.groups.flatMap(g=>g.words)),picked:[],found:[],wrong:[],todo:null,goal:null,fixed:[],second:new Map(),began:EntryTicket.keep.begin(),say:"Pick four words that go together."};
   play();
 }
 // Groups are saved as positions in G.groups, so they are the same objects again after a reload
@@ -129,15 +129,15 @@ function marks(){
 function pick(w){
   const at=G.picked.indexOf(w);
   if(at>=0)G.picked.splice(at,1);
-  else if(G.picked.length===4){G.say="You already have four words. Tap one to take it back.";return marks()}
+  else if(G.picked.length===4){G.say="You already have four words. Tap one to put it back.";return marks()}
   else G.picked.push(w);
-  G.say=G.goal?"Pick the four words for: "+G.goal.name:G.picked.length===4?"Four picked. Check your group.":"Pick four words that belong together.";
+  G.say=G.goal?"Pick the four words for: "+G.goal.name:G.picked.length===4?"That’s four. Go ahead and check your group.":"Pick four words that go together.";
   marks();
 }
 function check(){
   const p=G.picked,key=[...p].sort().join("|"),most=Math.max(...G.groups.map(g=>g.words.filter(w=>p.includes(w)).length));
   if(G.goal)return checkSecond(p);
-  if(G.wrong.some(w=>w.key===key)){G.say="You already tried those four. Swap at least one word.";return marks()}
+  if(G.wrong.some(w=>w.key===key)){G.say="You already tried those four. Switch out at least one word.";return marks()}
   if(most===4){
     const g=G.groups.find(g=>g.words.includes(p[0]));
     G.found.push(g);G.left=G.left.filter(w=>!p.includes(w));G.picked=[];
@@ -148,9 +148,9 @@ function check(){
   G.wrong.push({key,words:[...p]});
   if(G.wrong.length===WRONG_ALLOWED){
     if(SECONDS-EntryTicket.played(G.began)/1000<SECOND_TRY_NEEDS)return finish("wrong");
-    G.todo=G.groups.filter(g=>!G.found.includes(g));return secondTry("Out of guesses. Here is a second try.");
+    G.todo=G.groups.filter(g=>!G.found.includes(g));return secondTry("You’re out of guesses, but here’s a second try.");
   }
-  G.say=most===3?"So close. Three of those belong together.":"Not a group. Try a different mix.";
+  G.say=most===3?"So close! Three of those go together.":"Not a group. Try a different mix.";
   marks();
   const b=$(".board");b.classList.remove("no");void b.offsetWidth;b.classList.add("no");
 }
@@ -180,7 +180,7 @@ function finish(how){
 function review(how){
   const n=G.found.length,missed=G.groups.filter(g=>!G.found.includes(g)&&!G.fixed.includes(g)),more=G.fixed.length?`, and ${G.fixed.length} more on your second try`:"";
   const title=n===4?(G.wrong.length?"You found all four groups":"All four groups, no wrong guesses"):how==="time"?`Time is up. You found ${n} of 4 groups${more}`:`${G.second.size?"":"Out of guesses. "}You found ${n} of 4 groups${more}`;
-  box.innerHTML=`<div class="end"><div><h2 tabindex="-1">${title}</h2><p>Read why the words go together, then get your results.</p></div><button class="go">See my results</button></div>
+  box.innerHTML=`<div class="end"><div><h2 tabindex="-1">${title}</h2><p>Take a look at why the words go together, then get your results.</p></div><button class="go">See my results</button></div>
 <ul class="map full">${G.found.map(g=>corner(g,{why:true})).join("")}${G.fixed.map(g=>corner(g,{why:true,tag:"Found on your second try"})).join("")}${missed.map(g=>corner(g,{why:true,tag:"You missed this one"})).join("")}</ul>`;
   $(".go").onclick=results;scrollTo(0,0);$("h2").focus({preventScroll:true});
 }
