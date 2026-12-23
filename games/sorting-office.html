@@ -7,17 +7,27 @@
 <style>
 :root{--et-accent:#0a6791}
 .board.live{background:#164f74;color:#fff}.live .count{color:#cfe8f5}
-.belt{position:relative;background:#0d3550;border-radius:10px;padding:22px 16px 34px;margin-bottom:18px;overflow:hidden}
-.belt::after{content:"";position:absolute;inset:auto 0 0;height:20px;background:repeating-linear-gradient(90deg,#8fa7b3 0 22px,#61798a 22px 26px);border-top:4px solid #061f30}
-.parcel{position:relative;max-width:520px;min-height:128px;margin:0 auto;padding:22px 84px 22px 22px;background:linear-gradient(90deg,#0000 47%,#c9955033 47% 53%,#0000 53%),#e3b878;color:#2b1a08;border-radius:5px;box-shadow:inset 0 -9px #c3924f;font-weight:700;font-size:clamp(18px,2.8vw,22px);line-height:1.3;display:flex;align-items:center;overflow-wrap:anywhere;animation:slide .4s}
-.parcel::after{content:"";position:absolute;top:14px;right:14px;width:46px;height:54px;background:radial-gradient(circle at 50% 42%,#ffc72e 0 11px,#c8283a 12px);outline:3px dotted #fff3d6;outline-offset:-1px}
+.yard{position:relative;background:linear-gradient(#5cb2d6,#8fd0e8);border-radius:10px;padding:16px clamp(6px,1.6vw,14px) 14px;overflow:hidden}
+.yard::after{content:"";position:absolute;inset:auto 0 0;height:64px;background:#0d3550}
+.hold{position:relative;z-index:2;display:flex;align-items:end;justify-content:center;min-height:112px}
+.parcel{position:relative;width:min(100%,460px);min-height:104px;padding:16px 74px 22px 18px;background:linear-gradient(90deg,#0000 47%,#c9955033 47% 53%,#0000 53%),#e3b878;color:#2b1a08;border-radius:5px;box-shadow:inset 0 -9px #c3924f;font-weight:700;font-size:clamp(17px,2.6vw,21px);line-height:1.3;display:flex;align-items:center;overflow-wrap:anywhere;animation:slide .4s}
+.parcel::after{content:"";position:absolute;top:13px;right:13px;width:42px;height:50px;background:radial-gradient(circle at 50% 42%,#ffc72e 0 10px,#c8283a 11px);outline:3px dotted #fff3d6;outline-offset:-1px}
 @keyframes slide{from{transform:translateX(-70%);opacity:0}}
-.slots{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:12px}
-.slots button{flex-direction:column;justify-content:flex-start;gap:14px;background:var(--c);color:#fff;border:0;border-radius:12px;padding:18px 10px 14px;font-size:clamp(15px,2.4vw,20px);text-align:center;overflow-wrap:anywhere;min-height:132px}
-.slots button::before{content:"";flex:none;width:80%;height:16px;border-radius:8px;background:#0b1c28;box-shadow:0 3px #ffffff59}
-.slots button:disabled{cursor:default}.slots small{margin-top:auto;font-size:14px;font-weight:600}
-.slots .right,.slots .wrong{box-shadow:none}.slots .right{outline:5px solid #fff;outline-offset:-1px}.slots .dim{opacity:.55}
-@media(max-width:560px){.slots{grid-template-columns:1fr;gap:8px}.slots button{flex-direction:row;align-items:center;min-height:52px;padding:10px 14px;text-align:left}.slots button::before{width:34px;height:12px}.slots small{margin:0 0 0 auto;flex:none}}
+.track,.bins{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:clamp(8px,1.6vw,14px)}
+.track{height:14px;margin-inline:-14px;padding-inline:14px;background:repeating-linear-gradient(90deg,#8fa7b3 0 16px,#61798a 16px 20px)}
+.track i{background:#0d3550;margin-inline:12%}.track b{display:block;height:100%;background:#ffc72e;transform-origin:0 50%}
+.bins{padding-top:78px;position:relative;z-index:3;pointer-events:none}
+.bin{position:relative;display:grid;pointer-events:auto}
+.bin button{position:relative;z-index:3;flex-direction:column;justify-content:flex-start;gap:8px;background:var(--c);color:#fff;border:0;border-top:9px solid color-mix(in srgb,var(--c),#fff 30%);border-radius:5px 5px 16px 16px;padding:12px 6px 10px;font-size:clamp(14px,2.3vw,19px);text-align:center;overflow-wrap:break-word;hyphens:auto;min-height:112px}
+.bin button:disabled{cursor:default}.bin small{margin-top:auto;font-size:14px;font-weight:600}
+.pile{position:absolute;z-index:1;inset:-22px 4% auto;height:60px;background:#12242f;border-radius:4px 4px 0 0}
+.pile i{position:absolute;width:30%;height:24px;background:linear-gradient(90deg,#0000 44%,#c99550 44% 58%,#0000 58%),#e3b878;box-shadow:inset 0 -4px #c3924f}
+.mark{position:absolute;z-index:4;left:50%;top:-74px;width:40px;height:40px;margin-left:-20px;border-radius:50%;background:#fff;color:#0a6791;font:700 26px/40px Figtree,system-ui,sans-serif;text-align:center;opacity:0}
+.mark.x{color:#b01f30}.mark.on{opacity:1}
+.bin button span{max-width:100%}
+@media(max-width:640px){.yard{margin-inline:-12px;padding-inline:5px}.bins.three button{font-size:13px;padding-inline:2px}.track,.bins{gap:6px}}
+.bin .right{border-color:color-mix(in srgb,var(--c),#fff 30%)!important;box-shadow:none;outline:4px solid #fff;outline-offset:-1px}
+@media(max-height:420px){.yard{padding-top:8px}.hold,.parcel{min-height:58px}.parcel{padding-block:8px 14px}.parcel::after{top:7px;width:30px;height:36px;background-size:100% 100%}.bins{padding-top:42px}.bin button{min-height:64px;gap:2px;padding-block:6px}.mark{top:-42px;width:32px;height:32px;margin-left:-16px;font-size:20px;line-height:32px}}
 .live .main{background:#ffc72e;color:#1d1408}.live :focus-visible{outline-color:#ffc72e}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
@@ -30,16 +40,18 @@
 <script>{
 const {$,el,mix}=Kit, box=$("#game"), COLORS=["#c8283a","#69307a","#a3500b"], TOTAL=10;
 const parcel=(x,y,w,h)=>`<path fill="#e3b878" d="M${x} ${y}h${w}v${h}h-${w}z"/><path fill="#c3924f" d="M${x} ${y+h-9}h${w}v9h-${w}z"/><path fill="#c99550" d="M${x+w*.44} ${y}h${w*.12}v${h}h-${w*.12}z"/><path fill="#c8283a" d="M${x+w-24} ${y+8}h15v18h-15z"/>`;
-const scene=`<svg class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Parcels on a belt in front of three colored mail slots"><path fill="#5cb2d6" d="M0 0h640v290H0z"/><path fill="#8fd0e8" d="M0 0h640v26H0z"/><path fill="#164f74" d="M0 200h640v90H0z"/>
-${COLORS.map((c,i)=>{const x=64+i*180;return `<path fill="#0d3550" opacity=".35" d="M${x+10} 58h152v148H${x+10}z"/><path fill="${c}" d="M${x} 66q0-20 20-20h112q20 0 20 20v134H${x}z"/><path fill="#fff" opacity=".22" d="M${x} 66q0-20 20-20h112q20 0 20 20v4H${x}z"/><rect x="${x+22}" y="86" width="108" height="20" rx="10" fill="#0b1c28"/><path fill="#fff3d6" d="M${x+30} 128h92v28H${x+30}z"/><path d="M${x+42} 138h68M${x+42} 147h44" stroke="#164f74" stroke-width="4"/>`}).join("")}
-<path fill="#fff3d6" d="M298 100l46-18 14 24-46 14z"/><path fill="#c8283a" d="M334 88l9-4 5 9-9 3z"/>
-${parcel(52,180,118,68)}${parcel(224,164,92,84)}${parcel(380,188,136,60)}
-<path fill="#061f30" d="M0 248h640v6H0z"/><path fill="#8fa7b3" d="M0 254h640v18H0z"/><path d="M0 263h640" stroke="#61798a" stroke-width="18" stroke-dasharray="4 26"/></svg>`;
+const scene=`<svg class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Parcels on a belt in front of three colored bins"><path fill="#5cb2d6" d="M0 0h640v290H0z"/><path fill="#8fd0e8" d="M0 0h640v26H0z"/><path fill="#164f74" d="M0 200h640v90H0z"/>
+<path fill="#61798a" d="M0 92h640v16H0z"/><path d="M0 100h640" stroke="#8fa7b3" stroke-width="9" stroke-dasharray="22 5"/>
+${COLORS.map((c,i)=>{const x=64+i*180;return `<path fill="${i===1?"#0d3550":"#ffc72e"}" d="M${x+22} 91h108v18h-108z"/>`}).join("")}<path fill="#ffc72e" d="M266 92l16-4 28 82-16 5z"/>
+${parcel(36,28,118,64)}${parcel(476,36,92,56)}<g transform="rotate(9 334 142)">${parcel(306,118,72,46)}</g>
+${COLORS.map((c,i)=>{const x=64+i*180;return `<path fill="#12242f" d="M${x} 172h152v60H${x}z"/>${parcel(x+14,160,54,34)}${i===1?"":parcel(x+76,166,58,30)}<path fill="${c}" d="M${x-4} 186h160l-10 90H${x+6}z"/><path fill="#fff" opacity=".3" d="M${x-4} 186h160v8H${x-4}z"/><path fill="#fff3d6" d="M${x+30} 214h92v30H${x+30}z"/><path d="M${x+42} 225h68M${x+42} 235h44" stroke="#164f74" stroke-width="4"/>`}).join("")}</svg>`;
+const still=()=>matchMedia("(prefers-reduced-motion:reduce)").matches, wait=ms=>new Promise(r=>setTimeout(r,ms));
+const move=(e,frames,duration,easing="ease-in-out")=>e.animate(frames,{duration,easing,fill:"forwards"}).finished.catch(()=>{});
 
 function play(pack){
-  let jobs,n,log,t0,tally;
+  let jobs,n,log,t0,tally;   // tally counts the parcels already in each bin
   $("#unit").textContent=pack.courseName;
-  const intro=()=>Kit.intro(box,{title:"Sorting Office",scene,steps:["Read the parcel on the belt.","Tap the slot where it belongs. You can also press 1, 2, or 3.","You get one try with each parcel, so read carefully."],onStart:begin});
+  const intro=()=>Kit.intro(box,{title:"Sorting Office",scene,steps:["Read the parcel on the belt.","Tap the bin where it belongs. You can also press 1, 2, or 3.","You get one try with each parcel, so read carefully."],onStart:begin});
   function begin(){
     // Two different sorts when the unit has them, otherwise one
     const sets=Kit.deal(pack.sorts,Math.min(2,pack.sorts.length));
@@ -47,7 +59,7 @@ function play(pack){
     n=0;log=[];t0=new Date();tally={};ask();
     Kit.clock.start(()=>{document.removeEventListener("keydown",keyed);Kit.finish(box,"Sorting Office",pack,log,t0,begin,log.length<jobs.length)});
   }
-  // The slot is given away by a miss, so the second try asks for the reason. Wrong choices are reasons for the other slots.
+  // The bin is given away by a miss, so the second try asks for the reason. Wrong choices are reasons for the other bins.
   function reason(s,item){
     const wrong=[...new Set(s.items.filter(x=>x.group!==item.group&&x.why!==item.why).map(x=>x.why))];
     return wrong.length<2?null:{prompt:"“"+item.text+"” belongs in “"+s.groups[item.group]+"”. Why?",options:[item.why,...mix(wrong).slice(0,3)]};
@@ -56,20 +68,46 @@ function play(pack){
     const {s,k,item}=jobs[n],right=s.groups[item.group];let over=false;
     const h=el("h2",{tabIndex:-1,textContent:s.prompt}),say=el("div",{className:"say"}),card=el("div",{className:"parcel",textContent:item.text});say.setAttribute("role","status");
     const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<jobs.length?"Next parcel":"Finish",onclick(){if(++n<jobs.length)return ask();document.removeEventListener("keydown",keyed);Kit.finish(box,"Sorting Office",pack,log,t0,begin)}});
-    const slots=el("div",{className:"slots"},...s.groups.map((g,i)=>{const c=tally[k+"-"+i]||0,b=el("button",{onclick:()=>send(i)},g,el("small",{textContent:c+" sorted"}));b.style.setProperty("--c",COLORS[i%3]);return b}));
-    slots.style.setProperty("--n",s.groups.length);
-    function send(i){
-      if(over||!s.groups[i])return;over=true;const ok=i===item.group,id=k+"-"+item.group;tally[id]=(tally[id]||0)+1;
+    const box3=j=>el("i",{style:`left:${2+j%3*33}%;bottom:${27+Math.min(3,j/3|0)*13}px;rotate:${[-5,3,-2,6,-4][j%5]}deg`});
+    const bins=s.groups.map((g,i)=>{
+      const c=tally[k+"-"+i]||0,b=el("div",{className:"bin"},el("div",{className:"pile"},...Array.from({length:c},(_,j)=>box3(j))),el("button",{onclick:()=>send(i)},el("span",{textContent:g}),el("small",{textContent:c+" sorted"})),el("span",{className:"mark"}));
+      b.lastChild.setAttribute("aria-hidden","true");b.style.setProperty("--c",COLORS[i%3]);return b});
+    const hatches=bins.map(()=>el("b")),yard=el("div",{className:"yard"},el("div",{className:"hold"},card),el("div",{className:"track"},...hatches.map(h=>el("i",{},h))),el("div",{className:"bins slots"},...bins));
+    yard.style.setProperty("--n",bins.length);if(bins.length>2)yard.lastChild.classList.add("three");
+    const mark=(i,ok)=>{const m=bins[i].lastChild;m.textContent=ok?"✓":"✕";m.className="mark on"+(ok?"":" x")};
+    const jolt=(i,frames,ms)=>move(bins[i],frames.map(transform=>({transform})),ms);
+    // Drops the parcel into the bin picked. A wrong bin springs it over to the right one.
+    async function drop(i){
+      if(still()){if(i!==item.group){mark(i,false);await wait(700)}card.style.visibility="hidden";return}
+      card.style.animation="none";
+      const a=card.getBoundingClientRect(),size=Math.min(.5,bins[0].offsetWidth*.62/a.width),belt=yard.querySelector(".track").getBoundingClientRect();
+      const x=j=>{const r=bins[j].getBoundingClientRect();return r.left+r.width/2-a.left-a.width/2},mid=a.top+a.height/2,onBelt=belt.top-a.height*size/2-mid,inBin=bins[0].getBoundingClientRect().top+8-mid;
+      const at=(x,y,r=0)=>({transform:`translate(${x}px,${y}px) rotate(${r}deg) scale(${size})`});
+      await move(card,[{transform:"none"},at(x(i),onBelt)],360);
+      move(hatches[i],[0,80,80,0].map(d=>({transform:`rotate(${d}deg)`})),620);
+      await move(card,[at(x(i),onBelt),at(x(i),inBin,4)],360,"cubic-bezier(.5,0,.9,.6)");
+      if(i!==item.group){
+        mark(i,false);await jolt(i,[0,-6,6,-5,5,0].map(d=>`translateX(${d}px)`),380);
+        const p=x(i),q=x(item.group),up=Math.min(130,belt.bottom-belt.top+100);
+        await move(card,Array.from({length:15},(_,f)=>{const t=f/14;return at(p+(q-p)*t,inBin-4*up*t*(1-t),4+356*t)}),600,"linear");
+        bins[i].lastChild.classList.remove("on");
+      }
+      card.style.visibility="hidden";jolt(item.group,["none","scale(1.04,.94)","none"],220);
+    }
+    async function send(i){
+      if(over||!s.groups[i])return;over=true;const ok=i===item.group,id=k+"-"+item.group,had=tally[id]||0,job=n;tally[id]=had+1;
       log.push({prompt:s.prompt+" “"+item.text+"”",studentAnswer:s.groups[i],correctAnswer:right,correct:ok,note:item.why,retry:reason(s,item)});
-      [...slots.children].forEach((b,j)=>{b.disabled=true;b.classList.add(j===item.group?"right":"dim")});
-      slots.children[item.group].lastChild.textContent=tally[id]+" sorted";
-      Kit.say(say,ok?"Correct!":"Wrong slot. It belongs in “"+right+"”.",ok||!reason(s,item)?item.why:"Think about why. You get a second try at the end.");
+      bins.forEach(b=>b.children[1].disabled=true);
+      await drop(i);
+      if(!card.isConnected||n!==job)return;   // time ran out while the parcel was moving
+      const bin=bins[item.group];bin.firstChild.append(box3(had));bin.children[1].lastChild.textContent=had+1+" sorted";bin.children[1].classList.add("right");mark(item.group,true);
+      Kit.say(say,ok?"Correct!":"Wrong bin. It belongs in “"+right+"”.",ok||!reason(s,item)?item.why:"Think about why. You get a second try at the end.");
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
     }
     if(keyed)document.removeEventListener("keydown",keyed);
     keyed=e=>{if(/^[1-3]$/.test(e.key)&&!e.ctrlKey&&!e.metaKey&&!e.altKey)send(e.key-1)};document.addEventListener("keydown",keyed);
     box.className="board live";
-    box.replaceChildren(el("div",{className:"pad"},el("p",{className:"count",textContent:`Parcel ${n+1} of ${jobs.length}`}),h,el("div",{className:"belt"},card),slots,say,next));
+    box.replaceChildren(el("div",{className:"pad"},el("p",{className:"count",textContent:`Parcel ${n+1} of ${jobs.length}`}),h,yard,say,next));
     Kit.toQuestion(h);
   }
   let keyed=null;
