@@ -66,7 +66,7 @@ addUnit("us-history", 5, {
     { topic: "5.5", prompt: "How did defenders of slavery argue for it in the 1850s?",
       options: ["They falsely called it good for everyone involved", "They said that it would soon end on its own", "They said the Constitution had banned it", "They claimed most Northerners wanted it back"],
       why: "They used racist claims and argued that states’ rights protected slavery." },
-    { topic: "5.6", prompt: "What did the Kansas-Nebraska Act of 1854 allow?",
+    { topic: "5.6", prompt: "What did the Kansas-Nebraska Act of 1854 decide?",
       options: ["Settlers would vote on whether to permit slavery", "Slavery would be banned in both territories", "Both territories would become free states at once", "American Indians would govern both territories"],
       why: "This idea was called popular sovereignty. It led to the violence known as “Bleeding Kansas”." },
     { topic: "5.6", prompt: "What did the Supreme Court rule in Dred Scott v. Sandford (1857)?",

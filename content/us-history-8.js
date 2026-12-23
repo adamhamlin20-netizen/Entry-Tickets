@@ -12,7 +12,7 @@ addUnit("us-history", 8, {
     { topic: "8.2", prompt: "What did the Marshall Plan do?",
       options: ["It sent aid to rebuild Western Europe", "It divided Korea into two countries", "It created the first nuclear submarines", "It set up the state of Israel"],
       why: "Leaders hoped stronger economies would resist communism." },
-    { topic: "8.2", prompt: "What was the purpose of NATO when it formed in 1949?",
+    { topic: "8.2", prompt: "What did the treaty that created NATO in 1949 say?",
       options: ["Members would defend one another if attacked", "Members would share one currency and one army", "Members would give up nuclear weapons", "Members would control the price of oil"],
       why: "The US joined Canada and Western European nations in the alliance." },
     { topic: "8.2", prompt: "How did the Korean War end in 1953?",
@@ -278,7 +278,7 @@ addUnit("us-history", 8, {
         { text: "Sending ground troops in 1965", group: 0, why: "Over 500,000 Americans were there by 1968." },
         { text: "Vietnamization", group: 1, why: "South Vietnamese troops took over the fighting." },
         { text: "The Paris Peace Accords", group: 1, why: "The 1973 agreement led to US withdrawal." },
-        { text: "The War Powers Act", group: 1, why: "Congress limited future military action without its approval." }
+        { text: "Congress cutting off money for combat in 1973", group: 1, why: "The law barred US combat there after August 15, 1973." }
       ] },
     { topic: "8.10", prompt: "Match each action to the type of strategy it used", groups: ["Direct action", "Courts and laws"],
       items: [
