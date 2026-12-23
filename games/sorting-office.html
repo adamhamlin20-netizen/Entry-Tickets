@@ -27,6 +27,7 @@
 .bin button span{max-width:100%}
 @media(max-width:640px){.yard{margin-inline:-12px;padding-inline:5px}.bins.three button{font-size:13px;padding-inline:2px}.track,.bins{gap:6px}}
 .bin .right{border-color:color-mix(in srgb,var(--c),#fff 30%)!important;box-shadow:none;outline:4px solid #fff;outline-offset:-1px}
+@media(max-height:420px){.yard{padding-top:8px}.hold,.parcel{min-height:58px}.parcel{padding-block:8px 14px}.parcel::after{top:7px;width:30px;height:36px;background-size:100% 100%}.bins{padding-top:42px}.bin button{min-height:64px;gap:2px;padding-block:6px}.mark{top:-42px;width:32px;height:32px;margin-left:-16px;font-size:20px;line-height:32px}}
 .live .main{background:#ffc72e;color:#1d1408}.live :focus-visible{outline-color:#ffc72e}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
@@ -107,7 +108,7 @@ function play(pack){
     keyed=e=>{if(/^[1-3]$/.test(e.key)&&!e.ctrlKey&&!e.metaKey&&!e.altKey)send(e.key-1)};document.addEventListener("keydown",keyed);
     box.className="board live";
     box.replaceChildren(el("div",{className:"pad"},el("p",{className:"count",textContent:`Parcel ${n+1} of ${jobs.length}`}),h,yard,say,next));
-    h.focus({preventScroll:true});
+    Kit.toQuestion(h);
   }
   let keyed=null;
   intro();
