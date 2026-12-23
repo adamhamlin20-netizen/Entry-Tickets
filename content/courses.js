@@ -3,7 +3,7 @@
 
 const COURSES = [
   {
-    id: "us-history", name: "US History", sets: [6],   // sets: the units with AP practice sets in content/ap
+    id: "us-history", name: "US History", sets: [6, 7, 8, 9],   // sets: the units with AP practice sets in content/ap
     source: "AP U.S. History Course and Exam Description, effective Fall 2026",
     units: [
       { id: 1, name: "Period 1: 1491–1607", topics: {

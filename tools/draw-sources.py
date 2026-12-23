@@ -51,6 +51,9 @@ columns("us-urban-share.svg","Americans living in cities and towns","Percent of 
 columns("us-black-population-south.svg","Black Americans living in the South","Percent of all Black Americans",[("1900",89.7),("1910",89.0),("1920",85.2),("1930",78.7),("1940",77.0)],lambda v:f"{v:.0f}%")
 columns("us-cars.svg","Cars registered in the United States","Millions of cars",[("1910",.458),("1915",2.332),("1920",8.132),("1925",17.481),("1930",23.035)],lambda v:f"{v:.1f}")
 columns("us-unemployment.svg","Unemployment in the United States","Percent of workers without a job",[("1929",3.2),("1931",15.9),("1933",24.9),("1935",20.1),("1937",14.3),("1939",17.2),("1941",9.9),("1943",1.9)],lambda v:f"{v:.0f}%")
+columns("us-births.svg","Babies born in the United States","Millions of births",[("1940",2.56),("1950",3.63),("1957",4.30),("1960",4.26),("1970",3.73)],lambda v:f"{v:.1f}")
+columns("us-foreign-born.svg","People in the US born in another country","Percent of the US population",[("1960",5.4),("1970",4.7),("1980",6.2),("1990",7.9),("2000",11.1),("2010",12.9)],lambda v:f"{v}%")
+columns("us-union-members.svg","US workers who belong to a union","Percent of people paid by an employer",[("1983",20.1),("2000",13.5),("2010",11.9),("2023",10.0)],lambda v:f"{v}%")
 def quotas():
     d=[("Germany",51227),("Great Britain",34007),("Ireland",28567),("Poland",5982),("Italy",3845),("Russia",2248),("Greece",100)];x0,x1,y=130,W-80,84
     p=[T(20,30,"Yearly immigration limits, 1925 to 1927",19,weight=700),T(20,54,"Most people allowed to move to the US each year",15,fill=SOFT)]
