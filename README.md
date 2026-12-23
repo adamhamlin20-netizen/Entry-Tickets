@@ -5,6 +5,7 @@ A plain website of short games. There is nothing to install or build. GitHub Pag
 - `index.html` is the student home page. Students pick a class and get games for its current unit.
 - `daily.html` sends a class to today’s game.
 - `teacher.html` has the daily links and makes links for a class, unit and topics.
+- `class-results.html` reads the results pictures a class turned in, or the ZIP file of them from Canvas, and shows scores and missed questions. It runs in the teacher’s browser and sends nothing. `shared/results.js` puts the results in each picture as text, and `shared/class-results.js` reads them.
 - `content/` holds the question bank, one file per unit. See [content/README.md](content/README.md).
 - `games.js` is the list of games, and `games/` holds one page per game.
 - `shared/` holds the site's style, the fonts, the results screen and the code that loads a unit.
