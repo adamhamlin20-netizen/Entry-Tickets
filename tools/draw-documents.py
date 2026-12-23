@@ -110,3 +110,16 @@ save("shelf-prices.svg",254,"Peanut butter","Prices on the shelf",table(["","Siz
 rows=[("Clothes",85),("Fast food",70),("Video games",45),("Trip savings",20),("Movie with family",14),("Animal shelter gift",6)];print("spending:",sum(v for _,v in rows))
 save("spending-and-values.svg",424,"Ellie's values and spending","Last month she spent $240",[T(20,92,"What matters most to me",15,weight=700)]+[T(20,118+i*26,t) for i,t in enumerate(("1. Saving for the class trip","2. Time with family","3. Helping animals"))]+[T(20,212,"What I spent",15,weight=700)]+pairs([(k,d(v)) for k,v in rows],240,33))
 save("laptop-choices.svg",286,"Which used laptop?","Must-haves: under $400, battery at least 7 hours",table(["","Laptop A","Laptop B","Laptop C"],[("Price","$280","$350","$420"),("Sale sign","None","None","“Was $600!”"),("Battery","5 hours","8 hours","11 hours"),("Warranty","None","90 days","1 year")],(20,124,238,352),98,40))
+
+# ---- Banking: a checking account that goes below zero, three savings accounts and why some people have no account (real data)
+b=120;out=[["Start","","","$120.00"]];fees=0
+for day,what,v in (("May 2","Paycheck",310),("May 5","Phone bill",-65),("May 9","Groceries",-82.4),("May 10","Cash, other bank's ATM",-40),("May 10","ATM fee",-3.5),("May 12","Rent",-250),("May 12","Overdraft fee",-35),("May 16","Paycheck",310)):
+    b=round(b+v,2);fees+=v if "fee" in what else 0;out.append([day,what,("+" if v>0 else "−")+money(abs(v)),("−" if b<0 else "")+money(abs(b))])
+print("bank fees:",fees,"end:",b)
+save("bank-activity.svg",392,"Omar's checking account","Activity in May",table(["Date","What","Amount","Balance"],out,(20,90,280,380),94,32,16))
+save("savings-offers.svg",236,"Three savings accounts","What each one offers",table(["","APY","Monthly fee","Branches"],[("Main Street Bank","0.05%","$5*","Yes"),("Harbor Online Bank","3.50%","None","Online only"),("Valley Credit Union","1.00%","None","Yes")],(20,192,268,374),94,32,16)+[T(20,222,"*If your balance is under $300",14,fill=SOFT)])
+WHY=[("Not enough money to keep in an account",40.2),("Don't trust banks",39.1),("Want to keep finances private",37.5),("Past problems with banking or credit",20.5)]   # FDIC household survey, 2025
+p=[]
+for i,(k,v) in enumerate(WHY):
+    y=94+i*52;w=round(v/40.2*340);p+=[T(20,y,k,16),f'<rect x="20" y="{y+7}" width="{w}" height="20" rx="2" fill="{BAND}"/>',T(28+w,y+23,f"{v}%",16,weight=700)]
+save("unbanked-reasons.svg",338,"Why some people have no bank account","US, 2025. About 4.1% of households had none.",p+[T(20,322,"Households could give more than one reason.",15,fill=SOFT)])
