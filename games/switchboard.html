@@ -6,7 +6,8 @@
 <link rel="stylesheet" href="kit.css">
 <style>
 :root{--et-accent:#7a2e1d}
-.board.live{background:#4a2617;color:#fff3d6;border:clamp(8px,1.6vw,16px) solid #6d3b22;border-radius:18px}
+.board>.scene{height:clamp(130px,24vh,200px);max-height:none}
+.board.live{--grain:repeating-linear-gradient(91deg,#0000 0 9px,#1b0d0626 9px 11px,#0000 11px 26px,#ffd9a00d 26px 29px,#0000 29px 47px);background:var(--grain),#4a2617;color:#fff3d6;border:clamp(8px,1.6vw,16px) solid #6d3b22;border-radius:18px;box-shadow:inset 0 0 0 2px #2c140a,0 0 0 2px #2c140a}
 .board.live .pad{padding:clamp(12px,2.6vw,26px)}.live .count,.live .say{color:#ffe3b0}
 .panel{position:relative;display:grid;grid-template-columns:minmax(0,38fr) minmax(0,9fr) minmax(0,53fr);margin-top:14px}
 .panel svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
@@ -15,14 +16,16 @@
 .terms button{hyphens:auto;overflow-wrap:anywhere;padding-right:38px;font-weight:700}.means button{padding-left:38px;font-weight:500}
 .col button::after{content:"";position:absolute;top:50%;translate:0 -50%;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle,#1b0d06 0 34%,#d9a441 37% 78%,#8a5a17 80%)}
 .terms button::after{right:8px}.means button::after{left:8px}
-.col button.held{background:#ffc72e;box-shadow:0 0 0 4px #fff}.col button.set{background:#d9c39a;cursor:default}
+.col button{box-shadow:0 3px 0 #1b0d0680}.col button.held{background:#ffc72e;box-shadow:0 0 0 4px #fff}.col button.set{background:#ffe08a;box-shadow:0 0 0 2px #ffc72e,0 0 16px #ffc72e80;cursor:default}
+/* Brass line numbers. They are drawn by the style sheet so a term's button holds only the term */
+.terms{counter-reset:line}.terms button::before{counter-increment:line;content:counter(line);content:counter(line)/"";flex:none;width:30px;height:30px;margin:-3px 11px -3px 0;border-radius:50%;display:grid;place-items:center;font:700 16px/1 Figtree,system-ui,sans-serif;background:radial-gradient(circle at 35% 30%,#ffe9b0,#d9a441 60%,#a8741f);box-shadow:inset 0 0 0 2px #8a5a17;color:#26130a}
 .col button.bad{animation:shake .35s}@keyframes shake{25%{translate:-5px}75%{translate:5px}}
 .col button{scroll-margin:76px 0 96px}
 .live :focus-visible{outline-color:#7fd0f2}
-.live .main{background:#ffc72e;color:#26130a}.live .say{min-height:56px;margin-block:6px;padding-block:8px;position:sticky;bottom:0;background:#4a2617;z-index:1}
+.live .main{background:#ffc72e;color:#26130a}.live .say{min-height:56px;margin-block:6px;padding-block:8px;position:sticky;bottom:0;background:var(--grain),#4a2617;z-index:1}
 @media(max-height:420px){.live .say{min-height:0;margin-block:4px;padding-block:4px;font-size:15px;line-height:1.25}.live .say b{display:inline;font-size:15px}.live .say b::after{content:" "}}
 @media(max-height:300px){.live .say{position:static}}
-@media(max-width:640px){.board.live{border-width:5px}.col{gap:7px}.col button{padding-block:7px}.panel{grid-template-columns:minmax(0,42fr) minmax(0,8fr) minmax(0,50fr)}.terms button{font-size:13.5px;padding-inline:8px 32px}.terms button::after{right:5px}
+@media(max-width:640px){.terms button::before{display:none}.board.live{border-width:5px}.col{gap:7px}.col button{padding-block:7px}.panel{grid-template-columns:minmax(0,42fr) minmax(0,8fr) minmax(0,50fr)}.terms button{font-size:13.5px;padding-inline:8px 32px}.terms button::after{right:5px}
 .easy-font .panel{grid-template-columns:minmax(0,47fr) minmax(0,5fr) minmax(0,48fr)}.easy-font .terms button{font-size:13px;padding-inline:6px 26px}.easy-font .means button{padding-inline:28px 6px}.easy-font .terms button::after{right:3px}.easy-font .means button::after{left:3px}}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
@@ -34,14 +37,19 @@
 <script src="kit.js"></script>
 <script>{
 const {$,el,mix}=Kit, box=$("#game"), COLORS=["#ff6b57","#5cc2e6","#ffc72e","#d08be8","#ff9f43"], EACH=5, ROUNDS=2;
-const jack=(x,y)=>`<circle cx="${x}" cy="${y}" r="11" fill="#d9a441"/><circle cx="${x}" cy="${y}" r="5" fill="#1b0d06"/>`;
-const cable=(d,c)=>`<path d="${d}" fill="none" stroke="#1b0d06" stroke-width="13" opacity=".35" transform="translate(4 7)"/><path d="${d}" fill="none" stroke="${c}" stroke-width="10" stroke-linecap="round"/>`;
-const scene=`<svg class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A wooden telephone switchboard with colored cables"><path fill="#f0b35a" d="M0 0h640v290H0z"/><path fill="#d98f3a" d="M0 236h640v54H0z"/>
-<path fill="#6d3b22" d="M78 22h484v232H78z"/><path fill="#8a4d2c" d="M78 22h484v14H78z"/><path fill="#3a1d11" d="M98 48h444v150H98z"/><path fill="#8a4d2c" d="M58 214h524v34H58z"/><path fill="#5a2f1a" d="M58 240h524v14H58z"/>
-${[78,122,166].map(y=>Array.from({length:9},(_,i)=>jack(136+i*46,y)).join("")).join("")}
-${[["M136 78C150 190 262 190 274 122",0],["M228 166C250 226 400 220 412 78",1],["M320 78C330 170 446 200 458 166",3],["M366 122C390 226 490 210 504 122",2]].map(([d,c])=>cable(d,COLORS[c])).join("")}
-<g><path d="M150 228h30M210 228h30M270 228h30M330 228h30M390 228h30M450 228h30" stroke="#d9a441" stroke-width="9" stroke-linecap="round"/></g>
-<path d="M590 60q38 40 0 84" fill="none" stroke="#26130a" stroke-width="9"/><rect x="574" y="46" width="24" height="36" rx="9" fill="#26130a"/><rect x="574" y="124" width="24" height="36" rx="9" fill="#26130a"/></svg>`;
+const jack=(x,y)=>`<circle cx="${x}" cy="${y}" r="8" fill="#d9a441"/><circle cx="${x}" cy="${y}" r="3.6" fill="#1b0d06"/>`;
+const cable=(d,c,w=10)=>`<path d="${d}" fill="none" stroke="#1b0d06" stroke-width="${w+3}" opacity=".35" transform="translate(${w*.4} ${w*.7})"/><path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#fff" stroke-width="${w*.2}" opacity=".45" stroke-linecap="round" transform="translate(0 ${-w*.22})"/>`;
+const plug=(x,y)=>`<circle cx="${x}" cy="${y}" r="9" fill="#26130a"/><circle cx="${x}" cy="${y}" r="5" fill="#d9a441"/><circle cx="${x-1.5}" cy="${y-1.5}" r="1.8" fill="#ffe9b0"/>`;
+const art=(name,x,y,size)=>`<image href="art/${name}.svg" x="${x}" y="${y}" width="${size}" height="${size}"/>`;
+const pole=x=>`<path fill="#5a2f1a" d="M${x-4} 44h8v130h-8zM${x-24} 54h48v6h-48z"/><path fill="#fff3d6" d="M${x-22} 47h6v7h-6zM${x+16} 47h6v7h-6z"/>`;
+// The middle of the picture shows on every screen. Phones cut off the sides, short screens the top and bottom
+const scene=`<svg class="scene" viewBox="0 0 900 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A wooden telephone switchboard with colored cables. Telephone wires run from it to houses and shops"><path fill="#ffd98a" d="M0 0h900v200H0z"/><circle cx="640" cy="66" r="30" fill="#fff0c4"/><path fill="#f0b35a" d="M0 128q110-54 240-12t230-6q130-46 250-4t180-14v108H0z"/><path fill="#d98f3a" d="M0 164h900v36H0z"/>
+<path d="M-10 60Q50 78 116 48M148 48Q230 82 320 52M580 52Q670 82 752 48M784 48Q850 78 910 60" fill="none" stroke="#26130a" stroke-width="2.5"/>${pole(132)}${pole(768)}
+${art("house-with-garden",28,96,78)}${art("houses",172,98,76)}${art("telephone",262,122,46)}${art("post-office",594,94,80)}${art("office-building",688,112,58)}${art("farmer",800,108,66)}
+<path fill="#6d3b22" d="M322 28h256v136H322z"/><path fill="#8a4d2c" d="M322 28h256v7H322z"/><path fill="#3a1d11" d="M332 42h236v86H332z"/><path fill="#8a4d2c" d="M310 140h280v24H310z"/><path fill="#5a2f1a" d="M310 160h280v10H310z"/><path fill="#5a2f1a" d="M326 170h14v16h-14zM560 170h14v16h-14z"/>
+${[58,85,112].map(y=>Array.from({length:9},(_,i)=>jack(350+i*25,y)).join("")).join("")}
+${[["M350 58C360 120 418 120 425 85",0],["M400 112C412 148 490 146 500 58",1],["M450 58C456 110 516 128 525 112",3],["M475 85C488 146 540 138 550 85",2]].map(([d,c])=>cable(d,COLORS[c],6)).join("")}
+<path d="M348 149h16M380 149h16M412 149h16M444 149h16M476 149h16M508 149h16M540 149h16" stroke="#d9a441" stroke-width="6" stroke-linecap="round"/></svg>`;
 
 function play(pack){
   let rounds,r,log,t0,first,second;
@@ -73,11 +81,15 @@ function play(pack){
     const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("aria-hidden","true");
     const panel=el("div",{className:"panel"},terms,means,svg),links=[];
     function draw(){
-      const o=panel.getBoundingClientRect();
-      svg.innerHTML=links.map(([a,b,c])=>{const p=a.getBoundingClientRect(),q=b.getBoundingClientRect(),x1=p.right-o.left-(innerWidth>640?19:16),y1=p.top+p.height/2-o.top,x2=q.left-o.left+19,y2=q.top+q.height/2-o.top,m=(x1+x2)/2,s=Math.min(34,Math.abs(y2-y1)*.2+14);
-        return cable(`M${x1} ${y1}C${m} ${y1+s} ${m} ${y2+s} ${x2} ${y2}`,c)}).join("");
+      if(!panel.isConnected)return;
+      const o=panel.getBoundingClientRect(),end=b=>{const p=b.getBoundingClientRect(),y=p.top+p.height/2-o.top;c=getComputedStyle(b,"::after");return b.kind==="term"?[p.right-o.left-parseFloat(c.right)-11,y]:[p.left-o.left+parseFloat(c.left)+11,y]};
+      svg.innerHTML=links.map(([a,b,c])=>{const[x1,y1]=end(a),[x2,y2]=end(b),m=(x1+x2)/2,s=Math.min(34,Math.abs(y2-y1)*.2+14);
+        return cable(`M${x1} ${y1}C${m} ${y1+s} ${m} ${y2+s} ${x2} ${y2}`,c)+plug(x1,y1)+plug(x2,y2)}).join("");
+      if(held){   // the cable in the student's hand hangs in the gap
+        const[x,y]=end(held),d=(held.kind==="term"?1:-1)*((panel.children[1].getBoundingClientRect().left-terms.getBoundingClientRect().right)/2+16),far=x+d*1.05;
+        svg.innerHTML+=cable(`M${x} ${y}Q${far} ${y-8} ${far} ${y+30}`,COLORS[done%COLORS.length])+plug(x,y)+`<path d="M${far} ${y+32}v14" stroke="#26130a" stroke-width="12" stroke-linecap="round"/><path d="M${far} ${y+48}v9" stroke="#d9a441" stroke-width="6" stroke-linecap="round"/>`}
     }
-    function hold(b){if(held){held.classList.remove("held");held.setAttribute("aria-pressed","false")}held=b;if(b){b.classList.add("held");b.setAttribute("aria-pressed","true")}}
+    function hold(b){if(held){held.classList.remove("held");held.setAttribute("aria-pressed","false")}held=b;if(b){b.classList.add("held");b.setAttribute("aria-pressed","true")}draw()}
     function join(a,m){links.push([a,m,COLORS[done%COLORS.length]]);done++;wired.push(all.indexOf(a.t));[a,m].forEach(x=>{x.classList.add("set");x.setAttribute("aria-disabled","true")})}
     function tap(b){
       if(b.classList.contains("set"))return;
