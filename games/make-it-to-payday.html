@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Make It to Payday</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../shared/site.css">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--et-accent:#69307a}
+.live{background:#17525c;color:#fff;overflow:visible}
+.live .pad{padding:clamp(14px,2.4vw,26px)}
+.live .count{color:#cfe6e6}.live h2{margin-bottom:6px}.live .story{margin-bottom:14px;max-width:none}
+.live :focus-visible{outline-color:#ffc72e}
+.table{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:18px;align-items:start}
+/* Bills are slips of paper, light in both color themes */
+.bills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.slip,.bills .slip{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:2px 10px;align-items:start;align-content:start;background:#fffaf0;color:#1d1408;border:0;border-radius:4px;padding:11px 12px;font-weight:500;font-size:15px;line-height:1.3;text-align:start;box-shadow:0 2px 0 #0b343b}
+.slip svg{width:30px;height:30px;grid-row:1/3}
+.slip b{font-size:17px}.slip .cost{justify-self:end;font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}.slip .what{grid-column:2/-1;grid-row:2}
+.bills button.slip:hover{background:#fff}.slip[aria-pressed=true]{background:#e9dfc6}
+/* A paid bill shows its stamp in place of the small print */
+.stamp{grid-column:2/-1;grid-row:2;justify-self:start;font:700 16px/1 "Passion One",Impact,sans-serif;letter-spacing:.06em;color:#b01f30;border:2px solid;border-radius:4px;padding:2px 6px 0;margin:0 0 0 2px;rotate:-4deg;visibility:hidden}
+[aria-pressed=true]>.what{visibility:hidden}[aria-pressed=true]>.stamp{visibility:visible;animation:stamp .18s ease-in}
+@keyframes stamp{from{scale:1.9;opacity:0}}
+.cardbill{grid-column:1/-1}.pays{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:8px}
+.pays button{display:grid;justify-items:center;align-content:center;justify-content:stretch;gap:1px;min-height:52px;padding:5px 4px;background:#fff;color:#1d1408;border:2px solid #1d1408;font-size:15px;line-height:1.2;text-align:center}
+.pays button b{font-size:18px;font-variant-numeric:tabular-nums}.pays button[aria-pressed=true]{background:#69307a;color:#fff}
+/* The rainy day jar */
+.jar{display:grid;gap:8px;justify-items:center;text-align:center;position:sticky;top:78px}
+.jar>svg{width:min(150px,100%);height:auto}.jar .in{transition:transform .35s}.jar p{line-height:1.3}
+.jar .left{font:700 34px/1 "Passion One",Impact,sans-serif;font-variant-numeric:tabular-nums}
+.jar .main{width:100%;background:#ffc72e;color:#1d1408;border:0}
+.live #next{background:#ffc72e;color:#1d1408;border:0}
+.warn{background:#fff;color:#1d1408;border-radius:6px;padding:8px 10px;font-weight:700;font-size:15px}.warn:empty{display:none}
+/* How the month went */
+.days{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:5px;max-width:620px;margin:4px 0 16px}
+.days i{font:700 12px/20px Figtree,system-ui,sans-serif;color:#1d1408;text-align:center;border-radius:3px;background:#ffc72e;animation:day .12s calc(var(--n)*45ms) both}.days .hit{background:#ff8f7a;outline:3px solid #fff}
+@keyframes day{from{background:#2d6d77;color:#cfe6e6}}
+.after{animation:rise .3s var(--wait,0s) both}@keyframes rise{from{opacity:0;translate:0 10px}}
+.hitbox{display:flex;gap:14px;align-items:center;background:#fffaf0;color:#1d1408;border-radius:6px;padding:12px 14px;margin-bottom:14px}.hitbox svg{width:46px;height:46px;flex:none}.hitbox b{display:block;font-size:19px}
+.marks{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}.pad .marks li{margin:0;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start}
+.marks svg{width:30px;height:30px}.marks b{display:block}
+.sums{display:flex;flex-wrap:wrap;gap:4px 26px;margin:0 0 16px;border-top:2px solid #3d7680;padding-top:12px}.sums p{font-weight:600}.sums b{font-size:20px;font-variant-numeric:tabular-nums}
+@media(min-width:1100px){.board.live{max-width:1080px}.table .bills{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.bills{grid-template-columns:minmax(0,1fr);gap:7px}.bills .slip{padding:9px 11px}.pays button{font-size:14px}}
+@media(max-width:380px){.pays{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Small and short screens: the jar becomes a bar that stays at the bottom */
+@media(max-width:700px),(max-height:420px){
+.table{grid-template-columns:minmax(0,1fr);gap:10px}
+.jar{top:auto;bottom:0;z-index:3;margin:0 calc(-1*clamp(14px,2.4vw,26px)) calc(-1*clamp(14px,2.4vw,26px));padding:9px 12px;background:#0d3d45;grid-template-columns:34px minmax(0,1fr) auto;text-align:start;justify-items:start;align-items:center;gap:4px 10px;border-radius:0 0 14px 14px}
+.jar>svg{width:34px}.jar .left{font-size:27px}.jar .main{width:auto;padding-inline:16px}.jar .words{font-size:14px}.jar .warn{grid-column:1/-1;order:-1;width:100%}
+html{scroll-padding-bottom:100px}}
+@media(max-height:420px){.jar{padding-block:5px}.jar>svg{width:26px}.jar .left{font-size:22px}}
+</style></head><body>
+<header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
+<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<script src="../content/courses.js"></script>
+<script src="../shared/unit.js"></script>
+<script src="../shared/results.js"></script>
+<script src="../shared/second-try.js"></script>
+<script src="kit.js"></script>
+<script>{
+/* Four months of paychecks. Each month a student picks what to pay, and whatever is left goes in the rainy day jar.
+   Then a surprise cost comes. The jar pays for it, and what the jar can't cover goes on the credit card.
+   Each month is graded on three choices: needs, the credit card, and extras against savings. All amounts are whole dollars.
+   ROOM below is what is left of each paycheck after needs and the card bill. It is set so that a student who makes good choices
+   can always pay the card in full and reach the goal, with room for an extra in months 1, 2 and 4. */
+const {$,el}=Kit, box=$("#game"), TITLE="Make It to Payday";
+const START=150, GOAL=300, ROOM=[240,280,80,250], MONTHS=ROOM.length;
+const RATE=.02, LEAST=35, LATE=30;   // 24% a year is about 2% a month. LEAST is the smallest minimum payment, LATE the card's late fee
+const cash=n=>"$"+n.toLocaleString("en-US");
+
+/* ---- What a month can hold. Change prices and wording here ---- */
+// gone: what happens when a need isn't paid. fee: what that costs. The bill itself comes back next month.
+const NEEDS={
+  rent:{name:"Rent",what:"Your share of the apartment.",icon:"house",fee:50,gone:"Your landlord added a $50 late fee"},
+  power:{name:"Power and heat",what:"They’ll shut it off if you don’t.",icon:"bolt",fee:10,gone:"The power company added a $10 late fee"},
+  phone:{name:"Phone plan",what:"Work texts you your shifts.",icon:"phone",fee:10,gone:"The phone company added a $10 late fee"},
+  insurance:{name:"Car insurance",what:"The law says you need it to drive.",icon:"car",fee:40,gone:"Your insurance lapsed, and it costs $40 to restart"},
+  bus:{name:"Bus pass",what:"Your ride to work.",icon:"bus",fee:40,gone:"You spent $40 on rides to work"}
+};
+const ONCE=[
+  {id:"shoes",name:"Non-slip shoes",what:"You can’t work your shifts without them.",cost:60,icon:"shoe",fee:50,gone:"You were sent home and lost $50 in pay"},
+  {id:"dentist",name:"Dentist",what:"You have a cavity that hurts.",cost:90,icon:"tooth",fee:60,gone:"The cavity got worse and will cost $60 more"},
+  {id:"inhaler",name:"Inhaler refill",what:"Your asthma medicine runs out this week.",cost:45,icon:"medicine",fee:40,gone:"You paid $40 for an urgent refill"}
+];
+const LIVES=[
+  {job:"a coffee shop",bills:{rent:720,power:85,phone:40,insurance:125},groceries:"Groceries and gas"},
+  {job:"a warehouse",bills:{rent:810,power:95,phone:35,bus:70},groceries:"Groceries"},
+  {job:"an animal clinic",bills:{rent:760,power:75,phone:45,insurance:135},groceries:"Groceries and gas"}
+];
+const SMALL=[
+  {id:"concert",name:"Concert ticket",what:"All your friends are going.",cost:60,icon:"ticket"},
+  {id:"pizza",name:"Pizza delivery",what:"It’s been a long week.",cost:40,icon:"pizza"},
+  {id:"stream",name:"Streaming bundle",what:"Three services, one price.",cost:35,icon:"screen"},
+  {id:"bowling",name:"Bowling night",what:"Games, shoes and snacks.",cost:45,icon:"ball"}
+];
+const BIG=[
+  {id:"sneakers",name:"New sneakers",what:"40% off, this weekend only.",cost:110,icon:"shoe"},
+  {id:"headphones",name:"Headphones",what:"Nicer than the pair you have.",cost:130,icon:"headphones"},
+  {id:"game",name:"Video game",what:"It just came out today.",cost:95,icon:"pad"},
+  {id:"jacket",name:"New jacket",what:"Your old one still fits.",cost:120,icon:"shirt"},
+  {id:"upgrade",name:"Phone upgrade",what:"Yours works, but this is newer.",cost:140,icon:"phone"}
+];
+// One surprise a month, each under the $300 goal. car: only for someone who drives
+const SURPRISES=[
+  [{name:"Cracked phone screen",cost:175,icon:"phone"},{name:"Broken glasses",cost:185,icon:"glasses"},{name:"Flat tire",cost:165,icon:"car",car:1}],
+  [{name:"Lost house key",cost:55,icon:"key"},{name:"Clinic visit for strep throat",cost:60,icon:"medicine"},{name:"Parking ticket",cost:50,icon:"car",car:1}],
+  [{name:"Ripped winter coat",cost:135,icon:"shirt"},{name:"Bus ticket home for a family emergency",cost:145,icon:"bus"},{name:"Dead car battery",cost:155,icon:"car",car:1}],
+  [{name:"Laptop repair",cost:255,icon:"screen"},{name:"Emergency room bill",cost:280,icon:"medicine"},{name:"Worn-out brakes",cost:270,icon:"car",car:1}]
+];
+const STORY=[l=>`You just moved out, and you work at ${l.job}.`,()=>"You picked up extra shifts, so this check is bigger.",()=>"Work was slow and your hours got cut. This check is smaller.",()=>"Your full hours are back."];
+
+/* ---- Pictures ---- */
+const ICON={
+  house:'<path fill="#c8283a" d="M12 2 1 12h22z"/><path fill="#e0a45c" d="M4 11h16v11H4z"/><path fill="#5c3413" d="M10 15h4v7h-4z"/>',
+  bolt:'<circle cx="12" cy="12" r="11" fill="#0a6791"/><path fill="#ffc72e" d="M14 2 6 13h5l-2 9 9-12h-6z"/>',
+  phone:'<rect x="6" y="1" width="12" height="22" rx="2.5" fill="#1d1408"/><path fill="#5cb2d6" d="M8 4h8v14H8z"/><circle cx="12" cy="20.500" r="1.200" fill="#fff"/>',
+  car:'<path fill="#c8283a" d="M2 17v-5l3-1 2.500-5h9L20 11l2.500 1.500V17z"/><path fill="#bfe3f1" d="M8.500 7.500h3V11H7zM13 7.500h2.700L17.500 11H13z"/><circle cx="7" cy="17.500" r="3" fill="#1d1408"/><circle cx="17.500" cy="17.500" r="3" fill="#1d1408"/>',
+  bus:'<rect x="2" y="4" width="20" height="14" rx="2" fill="#2f7a4c"/><path fill="#d7eef6" d="M4 7h4v5H4zM10 7h4v5h-4zM16 7h4v5h-4z"/><circle cx="7" cy="19" r="2.500" fill="#1d1408"/><circle cx="17" cy="19" r="2.500" fill="#1d1408"/>',
+  shoe:'<path fill="#69307a" d="M2 8c3 2 5 1 6-1l6 5c2 1.500 8 1 8 5v1H2z"/><path fill="#1d1408" d="M2 17h20v3H2z"/><path stroke="#fff" stroke-width="1.300" d="m9.500 11 2-2M12 13l2-2"/>',
+  tooth:'<circle cx="12" cy="12" r="11" fill="#0a6791"/><path fill="#fff" d="M12 7c2-2 6-1 6 3 0 3-1.500 9-3 9s-1-5-3-5-1.500 5-3 5-3-6-3-9c0-4 4-5 6-3z"/>',
+  medicine:'<rect x="2" y="5" width="20" height="16" rx="2" fill="#c8283a"/><path fill="none" stroke="#1d1408" stroke-width="2" d="M8 5V2h8v3"/><path fill="#fff" d="M10 8h4v3h3v4h-3v3h-4v-3H7v-4h3z"/>',
+  ticket:'<path fill="#e07a2c" d="M1 6h22v4a2 2 0 0 0 0 4v4H1v-4a2 2 0 0 0 0-4z"/><path stroke="#fff" stroke-width="1.500" stroke-dasharray="2 2" d="M16 6v12"/><path fill="#fff" d="M4 10h9v1.500H4zM4 13h6v1.500H4z"/>',
+  pizza:'<path fill="#a8622c" d="M1 6c7-5 15-5 22 0l-1.500 3h-19z"/><path fill="#ffc72e" d="M3 8c6-3 12-3 18 0l-9 15z"/><g fill="#c8283a"><circle cx="9" cy="11" r="2"/><circle cx="15" cy="11" r="2"/><circle cx="12" cy="16" r="1.800"/></g>',
+  screen:'<path fill="#1d1408" d="M2 4h20v14H2z"/><path fill="#5cb2d6" d="M4 6h16v10H4z"/><path fill="#1d1408" d="M7 20h10v2H7z"/><path fill="#fff" d="m10 8 5 3-5 3z"/>',
+  ball:'<circle cx="12" cy="12" r="11" fill="#0a6791"/><g fill="#1d1408"><circle cx="11" cy="6.500" r="1.500"/><circle cx="15.500" cy="8" r="1.500"/><circle cx="12" cy="10.500" r="1.500"/></g>',
+  headphones:'<path fill="none" stroke="#1d1408" stroke-width="2.500" d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="2" y="13" width="6" height="9" rx="2" fill="#69307a"/><rect x="16" y="13" width="6" height="9" rx="2" fill="#69307a"/>',
+  pad:'<path fill="#1d1408" d="M6 6h12c4 0 6 13 3 13-2 0-3-4-5-4H8c-2 0-3 4-5 4-3 0-1-13 3-13z"/><path fill="#fff" d="M7 8h2v2h2v2H9v2H7v-2H5v-2h2z"/><circle cx="16" cy="9" r="1.400" fill="#ffc72e"/><circle cx="18" cy="12" r="1.400" fill="#ff8f7a"/>',
+  shirt:'<path fill="#2f7a4c" d="m8 2-7 5 3 5 2-1v11h12V11l2 1 3-5-7-5c-2 3-6 3-8 0z"/><path stroke="#fff" stroke-width="1.300" d="M12 5v17"/>',
+  glasses:'<g fill="#d7eef6" stroke="#1d1408" stroke-width="2"><circle cx="6" cy="13" r="4.500"/><circle cx="18" cy="13" r="4.500"/><path fill="none" d="M10.500 12c1-1 2-1 3 0"/></g><path stroke="#c8283a" stroke-width="1.500" d="m16 10 2 3-1 1 2 3"/>',
+  key:'<circle cx="7" cy="12" r="5" fill="none" stroke="#b97e0b" stroke-width="3"/><path fill="#b97e0b" d="M11 10.500h12v3h-2V17h-3v-3.500h-7z"/>',
+  card:'<rect x="1" y="4" width="22" height="16" rx="2.500" fill="#69307a"/><path fill="#1d1408" d="M1 8h22v3.500H1z"/><path fill="#ffc72e" d="M4 14h5v3H4z"/>',
+  yes:'<circle cx="12" cy="12" r="12" fill="#fff"/><path fill="none" stroke="#17525c" stroke-width="3.500" d="m6 12.500 4 4 8-9"/>',
+  no:'<circle cx="12" cy="12" r="12" fill="#ff8f7a"/><path fill="none" stroke="#1d1408" stroke-width="3.500" d="m7 7 10 10M17 7 7 17"/>'
+};
+const draw=(html,box="0 0 24 24")=>{const t=document.createElement("template");t.innerHTML=`<svg viewBox="${box}" aria-hidden="true">${html}</svg>`;return t.content.firstChild};
+const icon=k=>draw(ICON[k]);
+// The jar's money moves up and down behind the glass. The line is the goal, at half the jar.
+const jarArt=()=>draw(`<defs><clipPath id="glass"><path d="M22 34h76c10 8 14 14 14 26v66c0 10-6 16-16 16H24c-10 0-16-6-16-16V60c0-12 4-18 14-26z"/></clipPath></defs><path fill="#d7eef6" fill-opacity=".22" d="M22 34h76c10 8 14 14 14 26v66c0 10-6 16-16 16H24c-10 0-16-6-16-16V60c0-12 4-18 14-26z"/>
+<g clip-path="url(#glass)"><g class="in"><path fill="#4d9a63" d="M0 40h120v110H0z"/><g fill="#8fd0a0"><path d="M10 44h44v20H10zM62 50h46v20H62zM20 72h46v20H20zM74 78h40v20H74zM6 100h44v20H6zM58 106h46v20H58z"/></g><g fill="#2f7a4c"><circle cx="32" cy="54" r="6"/><circle cx="85" cy="60" r="6"/><circle cx="43" cy="82" r="6"/><circle cx="94" cy="88" r="6"/><circle cx="28" cy="110" r="6"/><circle cx="81" cy="116" r="6"/></g></g></g>
+<path fill="none" stroke="#fff" stroke-width="4" d="M22 34h76c10 8 14 14 14 26v66c0 10-6 16-16 16H24c-10 0-16-6-16-16V60c0-12 4-18 14-26z"/><path fill="#ffc72e" d="M18 16h84v16H18z"/><path stroke="#ffc72e" stroke-width="4" stroke-dasharray="8 5" d="M8 91h104"/>`,"0 0 120 150");
+const scene=`<svg viewBox="0 0 640 290" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A kitchen table with bills, a paycheck and a jar of money, under a calendar with payday circled"><path fill="#f6d9a6" d="M0 0h640v290H0z"/><path fill="#ecc88b" d="M0 0h40v290H0zM80 0h40v290H80zM160 0h40v290h-40zM240 0h40v290h-40zM320 0h40v290h-40zM400 0h40v290h-40zM480 0h40v290h-40zM560 0h40v290h-40z"/>
+<path fill="#5c3413" d="M34 26h176v132H34z"/><path fill="#183a5a" d="M44 36h156v112H44z"/><circle cx="168" cy="62" r="15" fill="#fff3c9"/><g fill="#0c2136"><path d="M44 104h30v44H44zM78 84h28v64H78zM110 112h36v36h-36zM150 94h26v54h-26zM180 108h20v40h-20z"/></g><g fill="#ffc72e"><path d="M52 112h6v7h-6zM62 124h6v7h-6zM84 92h6v7h-6zM94 106h6v7h-6zM84 120h6v7h-6zM118 122h6v7h-6zM156 102h6v7h-6zM166 118h6v7h-6z"/></g><path fill="#5c3413" d="M118 36h8v112h-8zM34 156h176v9H34z"/>
+<g transform="translate(0 74)"><path fill="#fff" d="M432 20h166v138H432z"/><path fill="#c8283a" d="M432 20h166v30H432z"/><text x="515" y="43" text-anchor="middle" font-family="Passion One,Impact,sans-serif" font-weight="700" font-size="23" fill="#fff">PAYDAY</text><g fill="#d9cdb4">${Array.from({length:20},(_,i)=>`<path d="M${444+i%5*30} ${60+(i>>2>4?0:Math.floor(i/5))*24}h22v16h-22z"/>`).join("")}</g><ellipse cx="575" cy="116" rx="21" ry="16" fill="none" stroke="#c8283a" stroke-width="5"/></g>
+<path fill="#17525c" d="M0 196h640v94H0z"/><path fill="#247481" d="M0 190h640v14H0z"/>
+<g><path fill="#fffaf0" d="m60 214 150-14 6 58-150 14z"/><path fill="#2f7a4c" d="m68 220 40-4 1 9-40 4zM70 238l92-9 1 5-92 9zM72 250l60-6 1 5-60 6z"/><text transform="rotate(-5 180 240)" x="152" y="224" font-family="Figtree,sans-serif" font-weight="800" font-size="19" fill="#1d1408">$1,250</text></g>
+<g transform="translate(262 92)"><path fill="#fff" fill-opacity=".45" d="M20 34h80c10 8 14 14 14 26v72c0 10-6 16-16 16H22c-10 0-16-6-16-16V60c0-12 4-18 14-26z"/><path fill="#4d9a63" d="M8 84h104v46c0 10-6 16-16 16H24c-10 0-16-6-16-16z"/><g fill="#8fd0a0"><path d="m18 78 44-6 3 18-44 6zM60 88l44 5-2 18-44-5zM16 112l46-3 2 18-46 3z"/></g><path fill="none" stroke="#fff" stroke-width="5" d="M20 34h80c10 8 14 14 14 26v72c0 10-6 16-16 16H22c-10 0-16-6-16-16V60c0-12 4-18 14-26z"/><path fill="#c8283a" d="M14 14h92v20H14z"/><path fill="#fffaf0" d="M22 46h76v22H22z"/><text x="60" y="63" text-anchor="middle" font-family="Passion One,Impact,sans-serif" font-weight="700" font-size="17" fill="#1d1408">RAINY DAY</text></g>
+<g><path fill="#fffaf0" d="m424 212 96-8 6 58-96 8z"/><path fill="#c8283a" d="m432 218 36-3 1 10-36 3z"/><path fill="#cbbd9c" d="m434 238 78-6 1 5-78 6zM435 250l56-5 1 5-56 5z"/><path fill="#fffaf0" d="m512 222 92 10-7 48-92-10z"/><path fill="#0a6791" d="m520 230 34 4-1 9-34-4z"/><path fill="#cbbd9c" d="m518 250 72 8-1 5-72-8z"/></g></svg>`;
+
+/* ---- Making four months ---- */
+function makeMonths(random){
+  const one=a=>a[Math.floor(random()*a.length)],take=(a,used)=>{const x=one(a.filter(x=>!used.has(x.id)));used.add(x.id);return x};
+  const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+  const life=one(LIVES),used=new Set();
+  return ROOM.map((room,m)=>{
+    const needs=Object.entries(life.bills).map(([id,cost])=>({id,...NEEDS[id],cost,need:true}));
+    if(m===1||m===3)needs.push({...take(ONCE,used),need:true,once:true});
+    const groceries=250+5*Math.floor(random()*9),owed=needs.reduce((s,x)=>s+x.cost,0)+groceries;
+    return{story:STORY[m](life),needs,groceries,buys:life.groceries,wants:[take(SMALL,used),take(BIG,used)],order:mix([...Array(needs.length+2).keys()]),
+      pay:Math.ceil((owed+room)/10)*10,day:9+Math.floor(random()*18),surprise:one(SURPRISES[m].filter(s=>!s.car||life.bills.insurance))};
+  });
+}
+
+/* ---- The money. s is the whole game: {months, n, jar, card, owed, lost, picks, log, extras} ----
+   card: {left, interest, late, surprise} still owed on the credit card from last month. owed: {need id: past due amount}. */
+function bills(s){
+  const M=s.months[s.n],needs=M.needs.map(x=>s.owed[x.id]?{...x,cost:x.cost+s.owed[x.id],past:s.owed[x.id]}:x);
+  for(const [id,cost] of Object.entries(s.owed))if(!needs.some(x=>x.id===id))needs.push({...ONCE.find(x=>x.id===id),cost,need:true,once:true});
+  const c=s.card,balance=M.groceries+c.left+c.interest+c.late+c.surprise,least=Math.min(balance,Math.max(LEAST,Math.ceil(balance*.03)));
+  const all=[...needs,...M.wants],list=[...M.order.map(i=>i<M.needs.length?all[i]:M.wants[i-M.needs.length]),...needs.slice(M.needs.length)];
+  return{M,needs,list,balance,least,money:M.pay+s.jar};
+}
+const total=a=>a.reduce((t,x)=>t+x,0),and=a=>a.length>1?a.slice(0,-1).join(", ")+" and "+a.at(-1):a[0]||"";
+const lower=x=>x.name[0].toLowerCase()+x.name.slice(1);
+const spent=(s,b)=>total(b.list.filter(x=>s.picks.paid.includes(x.id)).map(x=>x.cost))+s.picks.card;
+
+// Plays out the month: grades the three choices, then charges fees and interest and brings the surprise. Returns what to tell the student.
+function playMonth(s){
+  const b=bills(s),{M,needs,balance,least,money}=b,has=x=>s.picks.paid.includes(x.id),paid=s.picks.card,m="Month "+(s.n+1)+". ";
+  const missing=needs.filter(x=>!has(x)),extras=M.wants.filter(has),left=money-spent(s,b),needed=total(needs.map(x=>x.cost)),marks=[];
+  // Needs. After bad months there may not be enough for all of them. Then what counts is that nothing went to extras first.
+  const short=needed>money,needsOk=!missing.length||short&&!extras.length&&!missing.some(x=>x.cost<=left+paid);
+  let fees=total(missing.map(x=>x.fee));
+  marks.push({kind:"needs",ok:needsOk,head:"Needs",text:!missing.length?"You covered every need.":`You didn’t pay for your ${and(missing.map(lower))}. `+(missing.length>1?`Late fees and other costs came to ${cash(fees)}.`:missing[0].gone+"."),
+    prompt:m+"Which bills are needs that have to be paid?",mine:missing.length?"Left out "+and(missing.map(lower)):"Paid them all",right:and(needs.map(lower)).replace(/^./,c=>c.toUpperCase())});
+  // The card. The full balance is expected whenever it fits with every need paid and the jar at its goal.
+  const canFull=money-needed-balance>=GOAL,canLeast=money-needed>=least,cardOk=paid>=balance||(canFull?false:paid>=least||!canLeast);
+  const unpaid=balance-paid,interest=unpaid?Math.max(1,Math.round(unpaid*RATE)):0,late=paid<least?LATE:0;
+  marks.push({kind:"card",ok:cardOk,head:"Credit card",
+    text:!unpaid?"You paid the full balance, so you owe no interest.":late?`You paid less than the minimum. That cost a ${cash(late)} late fee and ${cash(interest)} in interest.`:
+      canFull?`You could have paid all ${cash(balance)}. You still owe ${cash(unpaid)}, plus ${cash(interest)} in interest.`:`Money was tight, and you made at least the minimum payment. You still owe ${cash(unpaid)}, plus ${cash(interest)} in interest.`,
+    prompt:m+`The card balance is ${cash(balance)} and the minimum payment is ${cash(least)}. How much do you pay?`,mine:cash(paid),right:canFull?cash(balance)+", the full balance":`At least ${cash(least)}, the minimum`});
+  // Extras are fine when every bill can be paid with the jar still at its goal, whether or not the student paid them.
+  const names=and(extras.map(lower)),saveOk=!extras.length||canFull&&money-needed-balance-total(extras.map(x=>x.cost))>=GOAL,cheap=Math.min(...M.wants.map(x=>x.cost));
+  marks.push({kind:"save",ok:saveOk,head:"Extras and savings",
+    text:extras.length?(saveOk?left<GOAL?`You had room for the ${names}.`:`You bought the ${names} and still kept ${cash(left)} in your jar.`:`You bought the ${names} `+(left<GOAL?`and left only ${cash(left)} in your jar. The goal was ${cash(GOAL)}.`:`before your bills. Paying them all would have put your jar under ${cash(GOAL)}.`)):
+      left<GOAL?"You skipped the extras while your jar was low.":left-cheap>=GOAL?`Your jar passed ${cash(GOAL)}. You had room for a small extra, too.`:`You skipped the extras and kept your jar at ${cash(left)}.`,
+    prompt:m+`The extras were ${and(M.wants.map(x=>lower(x)+" for "+cash(x.cost)))}. What do you buy?`,
+    mine:(extras.length?"Bought "+names:"Bought none")+`, with ${cash(left)} left in the jar`,right:`Buy an extra only if ${cash(GOAL)} stays in the jar after your bills`});
+  const cost=M.surprise.cost,fromJar=Math.min(left,cost),onCard=cost-fromJar;
+  s.jar=left-fromJar;s.card={left:unpaid,interest,late,surprise:onCard};s.lost+=fees+interest+late;s.extras+=extras.length;
+  s.owed={};for(const x of missing)s.owed[x.id]=x.cost+x.fee;
+  s.last={marks:marks.map(({ok,head,text})=>({ok,head,text})),fromJar,onCard,had:left};
+  s.log.push(...marks.map(x=>({prompt:x.prompt,studentAnswer:x.mine,correctAnswer:x.right,correct:x.ok,note:x.text,...(x.ok?{}:{retry:RETRY[x.kind][s.n]})})));
+}
+/* The second try asks about the same idea with new numbers. The right answer is first. */
+const say=(prompt,...options)=>({prompt,options});
+const RETRY={
+  needs:[
+    say("You can’t pay for everything this month. Which one should you pay first?","Rent","A concert ticket","New headphones","A streaming bundle"),
+    say("Which of these is a need?","Medicine you take every day","A phone with a better camera","Sneakers that are 40% off","A new video game"),
+    say("Your hours got cut. Which bill should you still pay on time?","The power bill","A movie channel","A gym you never go to","A game subscription"),
+    say("What makes something a need?","You can’t live or work safely without it","It’s on sale today","Your friends all have it","You’ve wanted it for a long time")],
+  card:[
+    say("Your card balance is $200 and the minimum payment is $35. You have $700 after your needs. How much should you pay to owe no interest?","$200","$35","$100","$0"),
+    say("What happens to the part of your card balance you don’t pay?","It carries over and you owe interest on it","It goes away after a month","The store pays it","It turns into savings"),
+    say("Money is so tight that you can’t pay your whole card balance. What should you do?","Pay at least the minimum, and more if you can","Pay nothing until you have it all","Skip your rent and pay the card","Buy more with the card"),
+    say("You only make the minimum payment on your card. What does that do?","It avoids a late fee, but you still owe interest","It avoids both a late fee and interest","It pays off the card","It lowers your rent")],
+  save:[
+    say("Your savings goal is $300 and your jar will have $320 after bills. Which extra fits?","None that cost more than $20","A $45 night out","A $60 concert ticket","$110 sneakers"),
+    say("Why keep money in a rainy day jar before buying extras?","So a surprise cost doesn’t end up on your credit card","So your paycheck gets bigger","So your rent goes down","So you never have to pay bills"),
+    say("Your jar is $80 below its goal and you have $80 left. What is the best use of it?","Put it in the jar","Buy a jacket on sale","Order pizza twice","Buy a phone case and a game"),
+    say("Your goal is $300. Your jar will have $390 after bills. What is the most you can spend on extras?","$90","$390","$300","$150")]
+};
+
+function play(pack){
+  let s,t0;
+  $("#unit").textContent=pack.courseName;
+  const over=ranOut=>Kit.finish(box,TITLE,{...pack,label:"Paying bills, credit and saving"},s.log,t0,begin,ranOut);
+  const save=()=>Kit.save(s,t0);
+  function intro(){Kit.intro(box,{title:TITLE,scene,onStart:begin,steps:["You’re on your own now. I’m giving you four paychecks, and you have to make each one last.",
+    "Tap the bills you want to pay. Not everything is a need, so think before you buy.",
+    "Whatever you don’t spend goes in your rainy day jar. Try to keep $300 in it, because something always comes up.","If you make a choice that costs you, you’ll get another shot at the end."]})}
+  function begin(){t0=EntryTicket.keep.begin();s={months:makeMonths(pack.random),n:0,jar:START,card:{left:0,interest:0,late:0,surprise:0},owed:{},lost:0,extras:0,picks:{paid:[],card:0},log:[],last:null};run()}
+  function resume(state,began){s=state;t0=began;run(true)}
+  function run(again){save();s.last?went(again):plan();Kit.clock.start(()=>over(s.log.length<MONTHS*3),t0)}
+  const board=(...kids)=>{box.className="board live";box.replaceChildren(el("div",{className:"pad"},...kids));scrollTo(0,0);$("h2",box).focus({preventScroll:true})};
+
+  function plan(){
+    const b=bills(s),{M}=b,p=s.picks;
+    const press=(x,on)=>x.setAttribute("aria-pressed",on);
+    const stamp=()=>{const t=el("span",{className:"stamp",textContent:"PAID"});t.setAttribute("aria-hidden","true");return t};
+    const parts=x=>[icon(x.icon),el("b",{textContent:x.name}),el("span",{className:"cost",textContent:cash(x.cost)}),el("span",{className:"what",textContent:x.past?`Includes ${cash(x.past)} past due.`:x.what})];
+    const warn=el("p",{className:"warn"}),left=el("p",{className:"left"}),words=el("p",{className:"words"}),art=jarArt(),live=el("span");warn.setAttribute("role","status");
+    live.setAttribute("role","status");live.dataset.read="";live.style.cssText="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)";
+    // A change that would cost more than there is gets refused
+    const change=(set,undo)=>{set();if(spent(s,b)>b.money){undo();warn.textContent="You don’t have enough left for that. Take something off first."}else{warn.textContent="";save()}show()};
+    const slips=b.list.map(x=>{const e=el("button",{type:"button",className:"slip",onclick(){const old=p.paid;change(()=>{p.paid=old.includes(x.id)?old.filter(i=>i!==x.id):[...old,x.id]},()=>{p.paid=old})}},...parts(x),stamp());e.id_=x.id;return e});
+    const c=s.card,from=[[M.groceries,M.buys.toLowerCase()],[c.left,"left from last month"],[c.surprise,"the last surprise"],[c.interest+c.late,c.late?"interest and late fee":"interest"]].filter(x=>x[0]);
+    const half=Math.round(b.balance/2),amounts=[[0,"Nothing"],[b.least,"Minimum"],[half,"Half"],[b.balance,"Full balance"]].filter(([a],i,l)=>l.findIndex(x=>x[0]===a)===i);
+    const pays=amounts.map(([a,t])=>{const e=el("button",{type:"button",onclick(){const old=p.card;change(()=>{p.card=a},()=>{p.card=old})}},el("b",{textContent:cash(a)}),el("span",{textContent:t}));e.a=a;return e});
+    const cardSlip=el("div",{className:"slip cardbill"},...parts({icon:"card",name:"Credit card bill",cost:b.balance,what:from.length>1?from.map(([a,t])=>cash(a)+" "+t).join(", ")+".":from[0][1][0].toUpperCase()+from[0][1].slice(1)+" you already bought. How much will you pay?"}),el("div",{className:"pays"},...pays));
+    cardSlip.setAttribute("role","group");cardSlip.setAttribute("aria-label","Credit card bill");
+    const list=el("div",{className:"bills opts"},...slips,cardSlip);list.setAttribute("role","group");list.setAttribute("aria-label","Bills and things to buy");
+    function show(){
+      const n=b.money-spent(s,b);left.textContent=cash(n);words.textContent=n>=GOAL?`left for your jar. The goal is ${cash(GOAL)}.`:`left for your jar. That’s under your ${cash(GOAL)} goal.`;live.textContent=cash(n)+" left for your jar";
+      art.querySelector(".in").style.transform=`translateY(${102-Math.min(1,n/(2*GOAL))*102}px)`;
+      slips.forEach(e=>press(e,p.paid.includes(e.id_)));pays.forEach(e=>press(e,e.a===p.card));
+    }
+    const check=el("button",{className:"main",id:"check",type:"button",textContent:"Finish the month",onclick(){
+      // Nothing picked at all is most likely a slip of the finger
+      if(!p.paid.length&&!p.card){warn.textContent="Tap the bills you want to pay first.";return}
+      playMonth(s);save();went();
+    }});
+    const jar=el("div",{className:"jar"},art,el("div",{},left,words),check,warn,live);
+    board(el("p",{className:"count",textContent:`Month ${s.n+1} of ${MONTHS}`}),el("h2",{tabIndex:-1,textContent:`Payday! You got ${cash(M.pay)}.`}),
+      el("p",{className:"story",textContent:`${M.story} With the ${cash(s.jar)} in your jar, you have ${cash(b.money)}.`}),el("div",{className:"table"},list,jar));
+    show();
+  }
+
+  function went(again){
+    const M=s.months[s.n],L=s.last,last=s.n+1===MONTHS,x=M.surprise,wait=again?0:1.5;
+    const days=el("div",{className:"days"},...Array.from({length:30},(_,i)=>{const d=el("i",{className:i+1===M.day?"hit":"",textContent:i+1});d.style.setProperty("--n",again?0:i);return d}));days.setAttribute("aria-hidden","true");
+    const hit=el("div",{className:"hitbox after"},icon(x.icon),el("p",{},el("b",{textContent:`Day ${M.day}: ${x.name}, ${cash(x.cost)}`}),
+      !L.onCard?"Your jar paid for it.":L.fromJar?`Your jar only had ${cash(L.had)}, so ${cash(L.onCard)} went on your credit card.`:"Your jar was empty, so it went on your credit card."));
+    const marks=el("ul",{className:"marks after"},...L.marks.map(k=>{const i=icon(k.ok?"yes":"no");return el("li",{},i,el("p",{},el("b",{textContent:k.head+(k.ok?": good choice":": not this time")}),k.text))}));
+    const due=s.card.left+s.card.interest+s.card.late+s.card.surprise+total(Object.values(s.owed));
+    const sum=(t,v)=>el("p",{},t+" ",el("b",{textContent:v}));
+    const sums=el("div",{className:"sums after"},sum("In your jar:",cash(s.jar)),sum("Still owed:",cash(due)),sum("Lost to interest and fees:",cash(s.lost)));
+    const next=el("button",{className:"main after",id:"next",type:"button",textContent:last?"See my results":"Next payday",onclick(){if(last)return over(false);s.n++;s.last=null;s.picks={paid:[],card:0};save();plan()}});
+    board(el("p",{className:"count",textContent:`Month ${s.n+1} of ${MONTHS}`}),el("h2",{tabIndex:-1,textContent:last?"You made it through four months":"How your month went"}),days,hit,marks,sums,next);
+    box.style.setProperty("--wait",wait+"s");next.scrollIntoView({block:"nearest"});
+  }
+  Kit.open(box,{intro,begin,resume});
+}
+EntryTicket.loadUnit({courses:["personal-finance"]}).then(play);
+}</script></body></html>
