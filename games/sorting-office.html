@@ -46,7 +46,8 @@ ${COLORS.map((c,i)=>{const x=64+i*180;return `<path fill="${i===1?"#0d3550":"#ff
 ${parcel(36,28,118,64)}${parcel(476,36,92,56)}<g transform="rotate(9 334 142)">${parcel(306,118,72,46)}</g>
 ${COLORS.map((c,i)=>{const x=64+i*180;return `<path fill="#12242f" d="M${x} 172h152v60H${x}z"/>${parcel(x+14,160,54,34)}${i===1?"":parcel(x+76,166,58,30)}<path fill="${c}" d="M${x-4} 186h160l-10 90H${x+6}z"/><path fill="#fff" opacity=".3" d="M${x-4} 186h160v8H${x-4}z"/><path fill="#fff3d6" d="M${x+30} 214h92v30H${x+30}z"/><path d="M${x+42} 225h68M${x+42} 235h44" stroke="#164f74" stroke-width="4"/>`}).join("")}</svg>`;
 const still=()=>matchMedia("(prefers-reduced-motion:reduce)").matches, wait=ms=>new Promise(r=>setTimeout(r,ms));
-const move=(e,frames,duration,easing="ease-in-out")=>e.animate(frames,{duration,easing,fill:"forwards"}).finished.catch(()=>{});
+// Never waits past the animation's own length, so the next button always comes, even if a browser drops the animation
+const move=(e,frames,duration,easing="ease-in-out")=>{let a;try{a=e.animate(frames,{duration,easing,fill:"forwards"}).finished.catch(()=>{})}catch(_){}return Promise.race([a||wait(0),wait(duration+300)])};
 
 function play(pack){
   let jobs,n,log,t0,tally;   // tally counts the parcels already in each bin
