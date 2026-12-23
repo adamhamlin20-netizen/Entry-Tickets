@@ -14,7 +14,8 @@
 .stub small{font-size:clamp(14px,1.8vw,16px);padding:0 clamp(10px,2vw,20px) 16px}
 .stub[aria-current]{outline:5px solid var(--ink);outline-offset:-5px}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-block:20px 14px}
-#list{display:grid;gap:16px;list-style:none;margin:0;padding:0}
+#skills{margin-top:36px}#skills p{margin-block:6px 14px}
+.list{display:grid;gap:16px;list-style:none;margin:0;padding:0}
 .game{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) auto;background:var(--paper);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);align-items:stretch}
 .game b{background:var(--c);color:#fff;padding:20px;display:flex;align-items:center;font-size:18px;line-height:1.2;border-right:4px dotted var(--bg)}
 .game div{padding:20px}.game p{margin-top:6px}.game small{display:block;margin-top:8px;font-size:15px;color:var(--soft)}
@@ -45,7 +46,8 @@
 </div></header>
 <main class="wrap" id="games">
 <div class="head"><div><h2 id="heading">Pick your class to see today’s games</h2><p id="topics"></p></div></div>
-<ul id="list"></ul>
+<ul id="list" class="list"></ul>
+<section id="skills" hidden><h2>Skills practice</h2><p>These games stay the same all year, whatever unit you are on.</p><ul class="list"></ul></section>
 <noscript><p>These games need JavaScript turned on.</p></noscript>
 </main>
 <footer class="wrap"><p>No account needed. This site does not collect your name or your answers. Your results stay on your device until you turn them in.</p><p style="margin-top:10px"><a href="teacher.html">For teachers: make a link for your class</a></p></footer>
@@ -53,7 +55,7 @@
 <script src="shared/unit.js"></script>
 <script src="games.js"></script>
 <script>{
-const {choice,query,content,enough,currentUnits}=EntryTicket.site,$=i=>document.getElementById(i);
+const {choice,query,content,unitGames,skillGames,currentUnits}=EntryTicket.site,$=i=>document.getElementById(i);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
 const color={"us-history":"history","human-geography":"geography","personal-finance":"finance"};
 const at=choice();
@@ -68,8 +70,11 @@ if(at)(async()=>{
   document.title=at.course.name+" entry tickets";
   $("heading").textContent=at.course.name+", "+at.unit.name;
   $("topics").textContent=at.topics.map(t=>at.unit.topics[t]).join("; ");
+  const card=(g,link)=>`<li><a class="game" style="--c:var(--${color[at.course.id]})" href="${esc(link)}"><b>About ${esc(g.minutes)} minutes</b><div><h3>${esc(g.title)}</h3><p>${esc(g.about)}</p></div><i class="button main">Play</i></a></li>`;
+  const skills=skillGames(at.course),here=query(at.key,at.topics,at.review);
+  $("skills").hidden=!skills.length;$("skills").querySelector("ul").innerHTML=skills.map(g=>card(g,g.page+here)).join("");
   const c=await content(at.key,at.topics);
   if(c.failed){$("list").innerHTML='<li class="none">The games didn’t load. Check your internet connection, then <a href="">try again</a>.</li>';return}
-  $("list").innerHTML=GAMES.filter(g=>enough(c,g.needs)).map(g=>`<li><a class="game" style="--c:var(--${color[at.course.id]})" href="${esc(g.page+query(at.key,at.topics,at.review))}"><b>About ${esc(g.minutes)} minutes</b><div><h3>${esc(g.title)}</h3><p>${esc(g.about)}</p></div><i class="button main">Play</i></a></li>`).join("")||'<li class="none">No games are ready for this unit yet. Check with your teacher.</li>';
+  $("list").innerHTML=unitGames(c).map(g=>card(g,g.page+here)).join("")||'<li class="none">No games are ready for this unit yet. Check with your teacher.</li>';
 })();
 }</script></body></html>

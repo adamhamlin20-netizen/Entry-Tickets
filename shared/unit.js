@@ -41,8 +41,7 @@ async function currentUnits(){
 const SET={questions:14,sources:3,terms:11,sorts:2,events:7,puzzles:1};
 function slice(list,kind,set,seed,size=SET[kind]){
   if(list.length<=size)return list;
-  let h=2166136261;for(const ch of seed+kind)h=Math.imul(h^ch.charCodeAt(),16777619);
-  const rnd=()=>{h=h+0x6D2B79F5|0;let t=Math.imul(h^h>>>15,1|h);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+  const rnd=randomFrom(seed+kind);
   const by={};for(const x of list)(by[x.topic||x.topics[0]]||=[]).push([rnd(),x]);
   const order=Object.values(by).flatMap(p=>p.sort((a,b)=>a[0]-b[0]).map(([,x],i)=>[(i+rnd())/p.length,x])).sort((a,b)=>a[0]-b[0]).map(p=>p[1]);
   return Array.from({length:size},(_,i)=>order[(set*size+i)%order.length]);
@@ -80,6 +79,8 @@ function pickSources(list,n){
   out.forEach(q=>{seen.add(q);if(q.source.image)new Image().src=root+"content/sources/"+q.source.image});return out;   // the picture starts to download now
 }
 const enough=(c,needs)=>Object.entries(needs||{}).every(([k,n])=>(c[k]||[]).length>=n);
+// The games for a unit's content, and the skills games for a class. A game with a courses list in games.js is a skills game.
+const unitGames=c=>GAMES.filter(g=>!g.courses&&enough(c,g.needs)),skillGames=course=>GAMES.filter(g=>g.courses?.includes(course.id));
 
 // Up to n items in random order, taking turns between topics (or past units) so none is left out
 function pick(list,n){
@@ -99,7 +100,27 @@ function screen(title,text,links){
   box.append(card);document.body.append(box);h.focus();
 }
 const retry=()=>screen("The game didn’t load","Check your internet connection and try again. If it still doesn’t open, tell your teacher.",[{name:"Try again",href:location.href}]);
-function loadUnit({needs={},sources=false}={}){return new Promise(async done=>{
+// The random numbers a game should use: the same for everyone on a daily ticket, new each time otherwise
+function randomFrom(seed){
+  if(seed===null)return Math.random;
+  let h=2166136261;for(const ch of seed)h=Math.imul(h^ch.charCodeAt(),16777619);
+  return()=>{h=h+0x6D2B79F5|0;let t=Math.imul(h^h>>>15,1|h);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+}
+const readAloud=()=>{const voice=document.createElement("script");voice.src=root+"shared/read-aloud.js";document.body.append(voice)};
+// Skills games don't follow the unit, so they load no questions. The address says class=us-history, or a unit as usual.
+async function loadSkill(courses){
+  const mine=COURSES.filter(c=>courses.includes(c.id)),q=new URLSearchParams(location.search),at=choice();
+  const course=at?at.course:COURSES.find(c=>c.id===q.get("class"))||(mine.length===1?mine[0]:null);
+  if(!course){screen("Which class are you in?","",mine.map(c=>({name:c.name,href:location.pathname+"?class="+c.id})));return null}
+  const unit=at?at.unit:(await currentUnits().catch(()=>({})))[course.id],home=root+"index.html"+(unit?query(course.id+"-"+unit.id,at?.topics,at?.review):"");
+  if(!mine.includes(course)){screen("This game is for another class",`It is made for ${mine.map(c=>c.name).join(" and ")}.`,[{name:"Pick another game",href:home}]);return null}
+  const set=setNumber();
+  document.querySelectorAll("a[data-home]").forEach(a=>{a.href=home;a.hidden=set!==null});
+  readAloud();
+  return{course:course.id,courseName:course.name,homeLink:home,set,random:randomFrom(set===null?null:course.id+set)};
+}
+function loadUnit({needs={},sources=false,courses}={}){return new Promise(async done=>{
+  if(courses){const pack=await loadSkill(courses);if(pack)done(pack);return}
   const at=choice();
   if(!at){
     const now=await currentUnits().catch(()=>null);if(!now)return retry();
@@ -114,8 +135,8 @@ function loadUnit({needs={},sources=false}={}){return new Promise(async done=>{
   if(!sources)c.sources=[];
   const review=await past(at,c,set,from),names=Object.assign({},...at.course.units.map(u=>u.topics));
   if(set!==null){for(const k of [...LISTS,"sources"])c[k]=slice(c[k],k,set,at.key);document.querySelectorAll("a[data-home]").forEach(a=>{a.hidden=true})}
-  const voice=document.createElement("script");voice.src=root+"shared/read-aloud.js";document.body.append(voice);   // adds the read aloud button
-  done({...c,review,course:at.course.id,courseName:at.course.name,unit:at.unit.id,label:at.unit.name,topics:at.topics.length?at.topics:Object.keys(at.unit.topics),
+  readAloud();   // adds the read aloud button
+  done({...c,review,course:at.course.id,courseName:at.course.name,unit:at.unit.id,label:at.unit.name,set,random:randomFrom(set===null?null:at.key+set),topics:at.topics.length?at.topics:Object.keys(at.unit.topics),
     topicName:t=>names[t]||"",homeLink:home,
     pick(kind,n){const old=review[kind]||[],r=share(Math.min(n,c[kind].length+1),old),s=kind==="questions"?pickSources(c.sources,n):[];
       return shuffle([...s,...pick(c[kind],n-r-s.length),...pick(old,r)])},pickSources:n=>pickSources(c.sources,n),reviewShare:share});
@@ -126,5 +147,5 @@ function played(start){
   start=+start;const now=Date.now();
   return now-start-Math.min(MOST_PAUSED,readings.reduce((sum,[a,b])=>sum+Math.max(0,(b||now)-Math.max(a,start)),0));
 }
-window.EntryTicket=Object.assign(window.EntryTicket||{},{loadUnit,played,readings,site:{LISTS,find,choice,query,content,enough,currentUnits,slice,setNumber,screen}});
+window.EntryTicket=Object.assign(window.EntryTicket||{},{loadUnit,played,readings,site:{LISTS,find,choice,query,content,enough,unitGames,skillGames,currentUnits,slice,setNumber,screen}});
 }

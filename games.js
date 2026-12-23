@@ -2,6 +2,13 @@
 // To add a game: put its page in the games folder, then copy one block below and change it.
 //   needs: what the game can't run without. It shows up only for units that have enough.
 //          Kinds are questions, terms, sorts and events. See content/README.md.
+// A skills game doesn't follow the unit. Leave out needs and give it these instead:
+//   courses: ["us-history"]   the classes it is for. It shows under "Skills practice" for every unit.
+//   options: what a teacher can set in the link maker. Each one adds &key=value to the game's link.
+//     { key: "level", label: "Level", choices: [["", "A mix"], ["1", "Level 1"]] }        a menu, first one is the default
+//     { key: "places", label: "Places", many: true, choices: [...] }                     checkboxes, joined with commas
+//     choices can hold groups: { group: "Africa", items: [["west-africa", "West Africa"]] }
+//     and can differ by class: { "us-history": [...], "human-geography": [...] }
 const GAMES = [
   {
     title: "Timeline Express",
