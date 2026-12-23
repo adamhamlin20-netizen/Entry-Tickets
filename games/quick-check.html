@@ -37,6 +37,7 @@ function play(pack){
     const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<list.length?"Next question":"Finish",onclick(){++n<list.length?ask():Kit.finish(box,"Quick Check",pack,log,t0,begin)}});
     const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
       const ok=o===right;
+      EntryTicket.sound?.(ok?"right":"wrong");
       log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});save();
       for(const b of opts.children)b.disabled=true;
       this.classList.add(ok?"right":"wrong");

@@ -66,6 +66,7 @@ function play(pack){
     const cross=b=>{b.disabled=true;b.classList.add("tried");b.setAttribute("aria-label",b.textContent+". Your first answer, not right")};
     const opts=el("div",{className:"opts"},...q.order.map(i=>q.options[i]).map(o=>el("button",{textContent:o,onclick(){
       const ok=o===right,first=s.tried??o;
+      EntryTicket.sound?.(ok?"right":"wrong");
       if(!ok&&s.tried===null){s.tried=o;save();cross(this);Kit.say(say,"Not quite.","Look back at the source and take a second try.");return}
       s.log.push({prompt:q.prompt,studentAnswer:first,correctAnswer:right,correct:first===right,note:q.why,source:s.set.source,...(first===right?{}:{secondAnswer:o,secondCorrect:ok})});
       s.tried=null;save();

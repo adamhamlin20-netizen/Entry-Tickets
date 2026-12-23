@@ -344,18 +344,20 @@ const crane={
   async down(k){
     const s=$('scroll'),b=document.querySelector(`[data-k="${k}"]`).parentElement,off=()=>{const g=b.getBoundingClientRect(),v=s.getBoundingClientRect();return g.left+g.width/2-v.left-v.width/2};
     if(Math.abs(off())>4){s.scrollTo({left:s.scrollLeft+off(),behavior:calm()?'instant':'smooth'});for(let i=0;i<9&&Math.abs(off())>4;i++)await wait(calm()?10:50);s.scrollTo({left:s.scrollLeft+off(),behavior:'instant'})}
+    EntryTicket.sound?.('crane');if(!calm())EntryTicket.sound?.('crane',.5);
     this.puff();await this.roll(k,0,1,430);
     const box=document.querySelector('.hook .box'),car=document.querySelector('.stop .box').getBoundingClientRect(),w=box.getBoundingClientRect();
     const drop=car.top-w.top,size=`scale(${164/w.width},${car.height/w.height})`;box.style.transformOrigin='50% 0';
     also(move(box,[T('none'),T(size)],480));await move($('hook'),[T('none'),T(`translateY(${drop}px)`)],520,'cubic-bezier(.4,0,.3,1)');
     return{box,drop,size};
   },
-  async lower(k){$('lamp').className='lamp'+(S.ok?' g':'');document.querySelector('.stamp').style.opacity=0;await this.down(k);await this.roll(k,1,.95,90)},
+  async lower(k){$('lamp').className='lamp'+(S.ok?' g':'');document.querySelector('.stamp').style.opacity=0;await this.down(k);EntryTicket.sound?.('clank');if(S.ok)EntryTicket.sound?.('right',.2);await this.roll(k,1,.95,90)},
   // A wrong spot: the train backs into the car and knocks it out again
   async bump(k){
     const{box,drop,size}=await this.down(k),at=v=>T(`translateY(${v}px)`);
     await this.roll(k,1,.84,190);
     $('lamp').className='lamp r';this.puff();
+    EntryTicket.sound?.('clank');EntryTicket.sound?.('wrong',.3);
     if(!calm())for(const d of[-84,84]){const e=document.createElement('div');e.className='star';e.style.cssText=`left:calc(50% + ${d}px);bottom:46px`;e.innerHTML=STAR;$('yard').append(e);
       e.animate([{opacity:1,transform:'scale(.2)'},{opacity:1,transform:'scale(1.25) rotate(25deg)',offset:.45},{opacity:0,transform:'scale(1.5) rotate(40deg)'}],520)}
     const engine=document.querySelector('.loco svg');engine.style.transformOrigin='85% 100%';also(move(engine,[T('none'),T('rotate(7deg)'),T('rotate(-2deg)'),T('none')],620,'ease-out'));
