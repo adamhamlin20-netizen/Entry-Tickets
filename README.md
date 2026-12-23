@@ -26,3 +26,5 @@ Road Trip paints its map as the car drives (`games/road-map.js`). The ground col
 
 ## Fonts
 Passion One, Figtree, Alfa Slab One, Barlow and Overpass, all under the SIL Open Font License.
+
+The Aa button on every page switches the site to OpenDyslexic, by Abelardo Gonzalez, under the Creative Commons Attribution 3.0 license, based on Bitstream Vera (version 2.001, unchanged). `shared/easy-font.js` swaps it in for each web font a page uses, so a new game gets it without any code as long as it loads its fonts with `@font-face` and loads `shared/unit.js`. Its letters are wider, so check a new game with the button on, on a phone.

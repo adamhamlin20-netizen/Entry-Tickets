@@ -2,6 +2,7 @@
 {
 const LISTS=["questions","terms","sorts","events","puzzles"],root=new URL("..",document.currentScript.src).href,cache={};
 const files={};
+{const s=document.createElement("script");s.src=root+"shared/easy-font.js";document.head.append(s)}   // the dyslexia friendly font and its button
 window.addUnit=(course,unit,data)=>{files[course+"-"+unit]=data};
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 

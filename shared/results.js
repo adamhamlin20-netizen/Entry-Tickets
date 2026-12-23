@@ -129,7 +129,9 @@
   /* Draws the results as one tall picture. Run once to measure, once to paint. */
   function draw(r, look) {
     var W = 1200, M = 64, cv = document.createElement('canvas'), x = cv.getContext('2d');
-    function font(size, bold) { x.font = (bold ? '700 ' : '400 ') + size + 'px ' + look.font; }
+    /* Every student's file looks the same to the teacher, with the dyslexia friendly font on or off. */
+    var family = document.documentElement.classList.contains('easy-font') ? 'system-ui, sans-serif' : look.font;
+    function font(size, bold) { x.font = (bold ? '700 ' : '400 ') + size + 'px ' + family; }
     function lines(text, width) {
       var out = [];
       text.split(/\n/).forEach(function (para) {
