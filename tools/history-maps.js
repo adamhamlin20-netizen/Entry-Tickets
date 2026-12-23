@@ -53,7 +53,7 @@ const maps=[
       Mexico:southwest,"Oregon Country":cut(and(all("WA OR ID MT WY"),westOfDivide),southwest)},rest:"Unorganized territory",
     ask:["Missouri","Maine","Illinois","Alabama","Louisiana","Michigan Territory","Arkansas Territory","Florida Territory","Unorganized territory","Oregon Country","Mexico"]},
   {id:"1850",name:"1850: after the Compromise of 1850",when:"the end of 1850",year:1850,states:EAST26+" LA MO AR MI WI IA TX CA",
-    more:{Virginia:all("VA WV"),...Object.fromEntries([T("Oregon",cut(and(all("WA OR ID MT WY"),westOfDivide),box(W,40,-100,42))),T("Utah",and(and(all("NV UT CO WY"),westOfDivide),box(W,37,-100,42))),
+    more:{Virginia:all("VA WV"),...Object.fromEntries([T("Oregon",cut(and(all("WA OR ID MT WY"),westOfDivide),southwest)),T("Utah",and(and(and(all("NV UT CO WY"),westOfDivide),southwest),box(W,37,-100,43))),
       T("New Mexico",cut(add(all("NM AZ"),snv,cut(and(S.CO,box(-109.2,36.9,-103,38)),westOfDivide)),gadsden)),T("Minnesota",add(S.MN,and(all("ND SD"),land([...missouri,[-94,49.5],[-94,42.3]]))))]),Mexico:gadsden,"(strip)":panhandle},rest:"Unorganized territory",
     ask:["California","Texas","Iowa","Wisconsin","Florida","Oregon Territory","Utah Territory","New Mexico Territory","Minnesota Territory","Unorganized territory"]},
   {id:"growth",name:"How the country grew, 1783 to 1853",label:"How the country grew",when:"1853",states:"",growth:true,

@@ -89,7 +89,7 @@ function play(pack,{m,chosen}){
     if(n)$("h2",side).focus({preventScroll:true});box.scrollIntoView({block:"start"});
   }
   let redraw=()=>{};const watch=new ResizeObserver(()=>redraw());
-  intro();
+  intro();["side","wheel","flag","barrier"].forEach(k=>RoadMap.pic(k,()=>{}));   // the car is ready before the first trip
 }
 EntryTicket.loadUnit({courses:["us-history","human-geography"]}).then(async pack=>play(pack,await GeoMap.load(pack)));
 }</script></body></html>

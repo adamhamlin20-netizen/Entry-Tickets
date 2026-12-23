@@ -1,15 +1,20 @@
 /* The map that paints itself in Road Trip. Colors, plants and landmarks come from ../shared/maps/scenery.js.
    Sizes are written for a map that shows 192 units; "u" scales them to the place on screen. */
 const RoadMap={
-  pics:{},
+  pics:{},line:[],busy:false,
   // Pictures become bitmaps once, so drawing them many times a second stays fast. Until one is ready it is left out.
+  // They are made one at a time with a short break between, because a slow computer freezes when it makes them all at once.
   pic(key,ready){
     const p=this.pics[key];if(p)return p.c?p:(p.wait.add(ready),null);
     const src=window.Scenery?.PICS[key];if(!src)return null;
-    const mine=this.pics[key]={wait:new Set([ready])},[w,h,svg]=src,k=w>300?1.6:3,img=new Image();
-    img.onload=()=>{const c=document.createElement("canvas");c.width=w*k;c.height=h*k;c.getContext("2d").drawImage(img,0,0,c.width,c.height);Object.assign(mine,{c,w,h});mine.wait.forEach(f=>f())};
+    this.pics[key]={wait:new Set([ready])};this.line.push(key);this.make();return null;
+  },
+  make(){
+    if(this.busy||!this.line.length)return;this.busy=true;
+    const key=this.line.shift(),mine=this.pics[key],[w,h,svg]=window.Scenery.PICS[key],k=w>300?1.6:3,img=new Image(),after=()=>setTimeout(()=>{this.busy=false;this.make()},16);
+    img.onload=()=>{after();const c=document.createElement("canvas");c.width=w*k;c.height=h*k;c.getContext("2d").drawImage(img,0,0,c.width,c.height);Object.assign(mine,{c,w,h});mine.wait.forEach(f=>f())};
+    img.onerror=after;
     img.src="data:image/svg+xml,"+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w*k}" height="${h*k}" viewBox="0 0 ${w} ${h}">${svg}</svg>`);
-    return null;
   },
   /* What a place looks like: ground color, two plants or rocks, landmark */
   look(m,view,id,year){
@@ -117,7 +122,7 @@ const RoadMap={
     const the=GeoMap.the,label=i=>cv.setAttribute("aria-label",`Map. You are in ${the(P[i].n)}. The flag is in ${the(P[to].n)}.`);
     const settle=()=>{job++;p=1;bump=0;over=0;for(const i of list)step(i);list=[]},step=i=>{legs.push(road(at,i));been.push(i);at=i};
     const next=()=>{if(!list.length)return;step(list.shift());p=0;run(2000,t=>p=t,next)};
-    label(from);for(const i of[from,to,...around])[about(i).look.land,...about(i).look.props].forEach(k=>RoadMap.pic(k,soon));
+    label(from);["side","wheel","flag"].forEach(k=>RoadMap.pic(k,soon));for(const i of[from,to,...around])[about(i).look.land,...about(i).look.props].forEach(k=>RoadMap.pic(k,soon));
     if(!calm()){over=1;run(1900,t=>over=1-part(t,.45,1))}paint();document.fonts?.load('700 20px "Passion One"').then(soon,()=>{});
     return{paint,road,inside,
       /* Drives through these places, one after the other. A drive still going on is finished at once. */
