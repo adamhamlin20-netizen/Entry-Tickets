@@ -1,7 +1,7 @@
 // THE LIST OF GAMES. The home page and the teacher page are drawn from this list.
 // To add a game: put its page in the games folder, then copy one block below and change it.
 //   needs: what the game can't run without. It shows up only for units that have enough.
-//          Kinds are questions, terms, sorts, events, puzzles and sets. See content/README.md.
+//          Kinds are questions, terms, sorts, events, puzzles, sets and figures. See content/README.md.
 // A skills game doesn't follow the unit. Leave out needs and give it these instead:
 //   courses: ["us-history"]   the classes it is for. It shows under "Skills practice" for every unit.
 //   daily: false              keeps it out of the daily ticket
@@ -109,5 +109,12 @@ const GAMES = [
       { key: "level", label: "Level", choices: [["", "Students choose"], ["1", "Level 1: under $10, coins labeled"], ["2", "Level 2: under $20"], ["3", "Level 3: up to $100"]] },
       { key: "play", label: "Practice", choices: [["", "A mix of all three"], ["count", "Counting money"], ["pay", "Paying exact amounts"], ["change", "Making change"]] }
     ]
+  },
+  {
+    title: "Skyline",
+    about: "Is the next number higher or lower? Every one you get right lights up a building as tall as the number.",
+    minutes: 5,
+    page: "games/skyline.html",
+    needs: { figures: 2 }
   }
 ];

@@ -3,7 +3,7 @@
 
 const COURSES = [
   {
-    id: "us-history", name: "US History", sets: [6],   // sets: the units with AP practice sets in content/ap
+    id: "us-history", name: "US History", sets: [6], figures: [6],   // sets: the units with AP practice sets in content/ap. figures: the units with charts for Skyline in content/figures
     source: "AP U.S. History Course and Exam Description, effective Fall 2026",
     units: [
       { id: 1, name: "Period 1: 1491–1607", topics: {
@@ -123,7 +123,7 @@ const COURSES = [
     ]
   },
   {
-    id: "human-geography", name: "Human Geography", sets: [4],
+    id: "human-geography", name: "Human Geography", sets: [4], figures: [4],
     source: "AP Human Geography Course and Exam Description",
     units: [
       { id: 1, name: "Unit 1: Thinking Geographically", topics: {
@@ -204,7 +204,7 @@ const COURSES = [
     ]
   },
   {
-    id: "personal-finance", name: "Personal Finance",
+    id: "personal-finance", name: "Personal Finance", figures: [4],
     source: "NGPF Semester Course",
     units: [
       { id: 1, name: "Unit 1: Making Money Decisions", topics: {

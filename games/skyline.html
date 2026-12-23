@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Skyline</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../shared/site.css">
+<link rel="stylesheet" href="kit.css">
+<style>
+.city{position:relative;height:clamp(200px,36vh,330px);background:linear-gradient(#141a4a,#4a2d78 45%,#c4527a 78%,#f79a5e);color:#fff;overflow:hidden;font-family:var(--et-font,system-ui,sans-serif)}
+.city>svg{position:absolute;inset:0;width:100%;height:100%}
+.star{opacity:.35}.star.on{opacity:1;fill:#ffe27a}
+.streak{position:absolute;left:14px;top:10px;font-weight:700;font-size:16px;text-shadow:0 1px 3px #0008}
+.lots{position:absolute;inset:44px 10px 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(5px,1.6vw,18px);max-width:760px;margin-inline:auto}
+.lot{display:grid;grid-template-rows:minmax(0,1fr) 54px;text-align:center}
+.plot{display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.num{font-weight:800;font-size:clamp(14px,2.4vw,19px);line-height:1.2;text-shadow:0 1px 3px #000a;padding-bottom:12px;white-space:nowrap}
+.tower{width:min(100%,92px);height:calc((100% - 38px)*var(--h));min-height:4px;flex:none;position:relative;border-radius:3px 3px 0 0;background:var(--wall);transition:height .7s cubic-bezier(.3,1.2,.5,1)}
+/* Windows, dark until the student gets the number right */
+.tower::before{content:"";position:absolute;inset:8px 6px 0;background:linear-gradient(90deg,var(--wall) 5px,#0000 0 11px) 0 0/11px 16px,linear-gradient(var(--glass) 9px,var(--wall) 0) 0 0/11px 16px;background-position:-1px 0}
+.tower.lit{--glass:#ffdf7e;box-shadow:0 0 22px #ffcf5a66}
+/* Rooftops */
+.tower::after{content:"";position:absolute;left:50%;bottom:100%;translate:-50%}
+.lot:nth-child(5n+1) .tower::after{width:3px;height:11px;background:var(--wall)}
+.lot:nth-child(5n+2) .tower::after{width:56%;height:7px;background:var(--wall)}
+.lot:nth-child(5n+3) .tower::after{border:solid #0000;border-width:0 18px 10px;border-bottom-color:var(--wall)}
+.lot:nth-child(5n+4) .tower::after{width:18px;height:9px;border-radius:9px 9px 0 0;background:var(--wall)}
+.lot:nth-child(5n+5) .tower::after{width:30%;height:9px;left:32%;background:var(--wall)}
+.tower{--glass:#0b1030}.lot:nth-child(5n+1) .tower{--wall:#27548a}.lot:nth-child(5n+2) .tower{--wall:#7a3558}.lot:nth-child(5n+3) .tower{--wall:#2b6a70}.lot:nth-child(5n+4) .tower{--wall:#5b4796}.lot:nth-child(5n+5) .tower{--wall:#8a4a2c}
+.next-lot{width:min(100%,92px);height:46%;border:3px dashed #fff;border-bottom:0;border-radius:3px 3px 0 0;display:grid;place-items:center;font:700 34px/1 "Passion One",Impact,sans-serif;background:#fff2}
+.name{background:#17131f;font-size:clamp(12px,1.9vw,15px);font-weight:600;line-height:1.15;padding:6px 2px 0;margin-inline:calc(clamp(5px,1.6vw,18px)/-2);overflow:hidden;overflow-wrap:anywhere;hyphens:auto}
+.ground{position:absolute;inset:auto 0 0;height:54px;background:#17131f}
+.pad .what{font-weight:700;margin-bottom:10px}.pad .think{margin-bottom:18px;font-size:18px}
+.pad h2 small{font:inherit;font-size:.8em;display:block;margin-top:4px}
+.updown{grid-template-columns:1fr 1fr}.updown button{justify-content:center;gap:8px;padding-inline:8px;overflow-wrap:normal;min-height:60px;font-size:20px;font-weight:700}
+.updown svg{width:22px;height:22px;flex:none;fill:currentColor}
+/* Like Start, it stays in view on a short screen */
+#on{position:sticky;bottom:12px;z-index:2;box-shadow:0 0 0 6px var(--paper)}
+.credit{font-size:14px;color:var(--soft);margin-top:14px}
+@media(min-width:700px){.lot{grid-template-rows:minmax(0,1fr) 40px}.ground{height:40px}}
+@media(max-height:700px){.city{height:200px}}
+@media(max-height:560px){.city{height:172px}.lot{grid-template-rows:minmax(0,1fr) 40px}.ground{height:40px}.name{padding-top:3px}}
+@media(max-height:420px){.city{display:none}}
+@media(max-width:480px){.lots{inset-inline:6px}.pad{padding:14px 18px 18px}}
+</style></head><body>
+<header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
+<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<script src="../content/courses.js"></script>
+<script src="../shared/unit.js"></script>
+<script src="../shared/results.js"></script>
+<script src="../shared/second-try.js"></script>
+<script src="kit.js"></script>
+<script>{
+const {$,el,mix}=Kit, box=$("#game"), TITLE="Skyline", ROUNDS=3, LOTS=5;
+const show=(set,x)=>(set.value||"#").replace("#",x.value.toLocaleString("en-US"));
+const full=(set,x)=>show(set,x)+(set.unit?" "+(x.value===1?set.unit.replace(/s$/,""):set.unit):"");
+const ARROW={Higher:"M12 3l9 10h-6v8H9v-8H3z",Lower:"M12 21l9-10h-6V3H9v8H3z"};
+const STARS=[[90,34],[210,60],[300,22],[420,52],[520,28],[610,64],[700,30],[770,50],[806,84],[150,84],[360,88],[560,92]];
+const sky=lit=>`<svg viewBox="0 0 900 330" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><circle cx="862" cy="42" r="26" fill="#ffe9b8"/><circle cx="851" cy="35" r="23" fill="#1d1c51"/>
+${STARS.map(([x,y],i)=>`<path class="star${i<lit?" on":""}" fill="#fff" transform="translate(${x} ${y})" d="M0-9l2.4 6.6L9 0 2.4 2.4 0 9-2.4 2.4-9 0l6.6-2.4z"/>`).join("")}
+<path fill="#6d2f6b" opacity=".75" d="M0 330V232h40v-26h38v40h32v-66h44v52h28v-30h52v44h36v-72h30v-14h16v14h22v58h40v-34h46v50h34v-84h40v64h34v-30h48v44h30v-60h46v40h38v-26h44v52h36v-40h54v58h72v64z"/></svg>`;
+
+// Five things from a set, in an order that starts near the middle. No two are so close that the picture can't show which is taller.
+function lots(set){
+  const gap=Math.max(...set.items.map(x=>x.value))*.03;let best=[];
+  for(let k=0;k<40&&best.length<LOTS;k++){const got=[];for(const x of mix(set.items))if(got.length<LOTS&&got.every(y=>Math.abs(y.value-x.value)>=gap))got.push(x);if(got.length>best.length)best=got}
+  const first=[...best].sort((a,b)=>a.value-b.value)[Math.floor(best.length/2)];
+  return[first,...best.filter(x=>x!==first)];
+}
+
+function play(pack){
+  let s,t0,keyed=null;   // s: {rounds, r: round, n: the next lot, step, lit: what was right, log, streak, best}
+  $("#unit").textContent=pack.courseName;
+  const save=()=>Kit.save(s,t0);
+  function begin(){
+    s={rounds:Kit.deal(pack.figures,Math.min(ROUNDS,pack.figures.length)).map(set=>({...set,items:lots(set)})),r:0,n:1,step:"read",lit:[],log:[],streak:0,best:0};
+    t0=EntryTicket.keep.begin();run();
+  }
+  function run(){save();({read,guess,ask})[s.step]();Kit.clock.start(()=>end(true),t0)}
+  const set=()=>s.rounds[s.r],go=step=>{s.step=step;save();({read,guess,ask})[step]()};
+  document.addEventListener("keydown",e=>{const b=keyed?.[e.key];if(b&&!b.disabled&&!e.repeat&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!document.querySelector("dialog[open]")){e.preventDefault();b.click()}});
+
+  // The picture: a chart of the numbers so far. The tallest building so far fills the sky, and the rest are to scale.
+  function city(up){
+    const g=set(),items=g.items,top=Math.max(...items.slice(0,up).map(x=>x.value))||1,c=el("div",{className:"city"});
+    c.innerHTML=sky(s.streak);
+    c.append(el("div",{className:"ground"}),el("div",{className:"lots"},...items.map((x,i)=>{
+      const t=el("div",{className:"tower"+(i===0||s.lit[i]?" lit":"")});t.style.setProperty("--h",i<up?x.value/top:0);
+      return el("div",{className:"lot"},el("div",{className:"plot"},...(i<up?[el("span",{className:"num",textContent:show(g,x)}),t]:i===up&&s.step==="guess"?[el("div",{className:"next-lot",textContent:"?"})]:[])),
+        el("div",{className:"name",lang:"en",textContent:i<up||i===up&&s.step==="guess"?x.short||x.name:""}))})));
+    if(s.streak>1)c.append(el("div",{className:"streak",textContent:s.streak+" in a row"}));
+    c.setAttribute("role","img");c.setAttribute("aria-label",`${g.name}. `+items.slice(0,up).map(x=>`${x.name}: ${full(g,x)}`).join(". ")+".");
+    return c;
+  }
+  function draw(up,...parts){
+    box.className="board";
+    box.replaceChildren(city(up),el("div",{className:"pad"},el("p",{className:"count",textContent:`Skyline ${s.r+1} of ${s.rounds.length}. `+(s.step==="guess"?`Building ${s.n+1} of ${set().items.length}.`:s.step==="ask"?"One question about it.":"Read this first.")}),...parts));
+  }
+  // The new building starts flat and grows, and the others shrink if it is the tallest yet
+  function build(up){
+    const old=$(".city"),next=city(up),was=[...old.querySelectorAll(".tower")].map(t=>t.style.getPropertyValue("--h"));
+    const now=[...next.querySelectorAll(".tower")].map(t=>[t,t.style.getPropertyValue("--h")]);
+    now.forEach(([t],i)=>t.style.setProperty("--h",was[i]??0));old.replaceWith(next);next.offsetHeight;now.forEach(([t,h])=>t.style.setProperty("--h",h));
+  }
+  const title=g=>g.name+(g.when?` (${g.when})`:"");
+  function read(){
+    keyed=null;const g=set(),a=g.items[0],h=el("h2",{tabIndex:-1,textContent:title(g)});
+    draw(1,h,el("p",{className:"think",textContent:g.think}),el("p",{className:"think"},"First up is ",el("b",{textContent:a.name}),`: ${full(g,a)}.`),
+      el("button",{className:"main",id:"on",textContent:"Start building",onclick:()=>go("guess")}),el("p",{className:"credit",textContent:"Source: "+g.credit+"."}));
+    Kit.toQuestion(h);
+  }
+  function guess(){
+    const g=set(),a=g.items[s.n-1],b=g.items[s.n],right=b.value>a.value?"Higher":"Lower",last=s.n+1===g.items.length;
+    const h=el("h2",{tabIndex:-1},b.name+": higher or lower than ",a.name+` (${show(g,a)})?`),say=el("div",{className:"say"});say.setAttribute("role","status");
+    const next=el("button",{className:"main",id:"next",hidden:true,textContent:last?"Look at the whole skyline":"Next building",onclick(){go(last?"ask":"guess")}});
+    const opts=el("div",{className:"opts updown"},...["Higher","Lower"].map(o=>{
+      const btn=el("button",{onclick(){
+        const ok=o===right;s.lit[s.n]=ok;s.streak=ok?s.streak+1:0;s.best=Math.max(s.best,s.streak);
+        s.log.push({prompt:`${title(g)}: is ${b.name} higher or lower than ${a.name} (${show(g,a)})?`,studentAnswer:o,correctAnswer:right,correct:ok,note:`${b.name}: ${full(g,b)}. ${b.why}`,...(ok?{}:{retry:again(g,a,b)})});
+        for(const x of opts.children){x.disabled=true;if(x.dataset.o===right)x.classList.add("right")}
+        if(!ok)btn.classList.add("wrong");
+        build(++s.n);if(last)s.step="ask";save();
+        Kit.say(say,(ok?"Yes, it’s ":"No, it’s ")+right.toLowerCase()+`: ${full(g,b)}.`,b.why);
+        next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
+      }});
+      btn.dataset.o=o;btn.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ARROW[o]}"/></svg>`;btn.append(o);return btn}));
+    keyed={ArrowUp:opts.children[0],ArrowDown:opts.children[1]};
+    draw(s.n,el("p",{className:"what",textContent:title(g)}),h,opts,say,next);Kit.toQuestion(h);
+  }
+  // The second try at a missed building asks which of a few was the highest or lowest. The missed pair is always in it.
+  function again(g,a,b){
+    const[low,high]=a.value<b.value?[a,b]:[b,a],rest=g.items.filter(x=>x!==a&&x!==b),under=rest.filter(x=>x.value<high.value),over=rest.filter(x=>x.value>low.value),up=under.length>=over.length;
+    return{prompt:`Think back to this skyline: ${title(g)}. Which of these is the ${up?"highest":"lowest"}?`,options:[up?high:low,up?low:high,...mix(up?under:over).slice(0,2)].map(x=>x.name)};
+  }
+  function ask(){
+    keyed=null;const g=set(),q=g.ask,right=q.options[0],last=s.r+1===s.rounds.length;
+    const h=el("h2",{tabIndex:-1,textContent:q.prompt}),say=el("div",{className:"say"});say.setAttribute("role","status");
+    const next=el("button",{className:"main",id:"next",hidden:true,textContent:last?"Finish":"Next skyline",onclick(){last?end(false):go("read")}});
+    const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
+      const ok=o===right;s.streak=ok?s.streak+1:0;s.best=Math.max(s.best,s.streak);
+      s.log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,retry:{options:q.options,tried:o}});
+      for(const x of opts.children){x.disabled=true;if(ok&&x===this)x.classList.add("right")}
+      if(!ok)this.classList.add("wrong");
+      build(g.items.length);if(last)s.over=true;else{s.r++;s.n=1;s.lit=[];s.step="read"}save();
+      Kit.say(say,ok?"Correct!":"Not quite.",ok?q.why:"You’ll get another shot at this one at the end.");
+      next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
+    }})));
+    draw(g.items.length,h,opts,say,next);Kit.toQuestion(h);
+  }
+  function end(ranOut){
+    keyed=null;
+    Kit.finish(box,TITLE,pack,s.log,t0,begin,ranOut&&!s.over,s.log.length?{prompt:"Longest streak",answer:s.best+" right in a row"}:undefined);
+  }
+  function resume(was,began){s=was;t0=began;s.over?end(false):run()}
+  function intro(){
+    s={rounds:[{name:"Skyline",items:[3,5,2,7,4].map(v=>({value:v,name:""}))}],r:0,step:"",lit:[1,1,1,1,1],streak:0};
+    const pic=city(5);pic.setAttribute("aria-label","A city skyline at sunset");pic.querySelectorAll(".num").forEach(x=>x.textContent="");
+    Kit.intro(box,{title:TITLE,scene:pic.outerHTML,steps:["You’ll see one building and its number. Decide if the next number is higher or lower.","I’ll give you a hint about what the numbers mean before you start. Use it, so you’re thinking and not just guessing.","Get it right and the lights come on. See how long you can keep your streak going.","If you miss one, you’ll get another shot at it at the end."],onStart:begin});
+  }
+  Kit.open(box,{intro,begin,resume});
+}
+EntryTicket.loadUnit({needs:{figures:2}}).then(play);
+}</script></body></html>

@@ -67,6 +67,27 @@ for(const f of fs.readdirSync(apDir).sort()){
   });
   apRows.push(`ap/${f}  ${list.length} sets  right answer is the longest: ${Math.round(longest/qs*100)}%`);
 }
+// Figures for Skyline, in content/figures
+const figDir=path.join(dir,"figures");
+for(const c of box.COURSES)for(const u of c.figures||[])if(!fs.existsSync(path.join(figDir,`${c.id}-${u}.js`))){bad++;console.log(`courses.js: ${c.id} lists figures for unit ${u}, but content/figures has no file for it`)}
+for(const f of fs.readdirSync(figDir).sort()){
+  const say=(w,m)=>{bad++;console.log(`figures/${f}: ${w}: ${m}`)};let calls=[];box.addFigures=(...a)=>calls.push(a);
+  try{vm.runInContext(fs.readFileSync(path.join(figDir,f),"utf8"),box,{filename:f})}catch(e){say("file",e.message);continue}
+  const [c,u,list]=calls[0]||[],course=box.COURSES.find(x=>x.id===c),unit=course?.units.find(x=>x.id===u);
+  if(calls.length!==1||!unit||f!==`${c}-${u}.js`){say("file","must call addFigures once, for the unit in its name");continue}
+  if(!course.figures?.includes(u))say("file",`courses.js does not list unit ${u} in figures, so students never get these`);
+  const text=(w,v,k,max)=>{if(typeof v!=="string"||!v.trim())return say(w,`${k} is missing`);if(v.length>max)say(w,`${k} is ${v.length} characters, the limit is ${max}`);if(/<\/?[a-z]/i.test(v))say(w,`${k} has HTML in it`)};
+  list.forEach((s,i)=>{const w=`chart ${i+1}`,it=s.items||[],q=s.ask||{},o=q.options||[];
+    if(!unit.topics[s.topic])say(w,`topic "${s.topic}" is not in this unit`);
+    text(w,s.name,"name",70);text(w,s.unit,"unit",40);text(w,s.credit,"credit",200);text(w,s.think,"think",260);
+    if(typeof s.when!=="string")say(w,'when is missing. Use "" for figures that don\'t belong to a year');if(s.value&&!s.value.includes("#"))say(w,"value needs a # where the number goes");
+    // The game needs five values that are each at least 3% of the largest one apart
+    const v=it.map(x=>x.value).sort((a,b)=>a-b),gap=v.at(-1)*.03;let n=0,prev=-Infinity;for(const x of v)if(x-prev>=gap){n++;prev=x}
+    if(n<5)say(w,`only ${n} values are far enough apart, and it needs 5`);if(new Set(it.map(x=>x.name)).size!==it.length)say(w,"uses a name twice");
+    it.forEach(x=>{const k=`${w}, ${x.name}`;text(k,x.name,"name",60);text(k,x.short||x.name,"short name",26);text(k,x.why,"why",160);if(!Number.isFinite(x.value)||x.value<0)say(k,"value must be a number, zero or more")});
+    text(w,q.prompt,"ask prompt",200);text(w,q.why,"ask why",320);if(o.length!==4||new Set(o.map(x=>String(x).trim().toLowerCase())).size!==4)say(w,"ask needs four different options");o.forEach(x=>text(w,x,"option",120))});
+  apRows.push(`figures/${f}  ${list.length} charts`);
+}
 for(const f of fs.readdirSync(pics))if(!used.has(f)){bad++;console.log(`content/sources/${f}: no question uses it`)}
 apRows.forEach(r=>console.log(r));
 console.log(bad?`${bad} problem(s) found`:"No problems found");process.exit(bad?1:0);
