@@ -168,6 +168,7 @@ function play(pack){
       g.got[i]=ok?1:2;
       g.log.push({prompt:"Which term means: "+t.meaning,studentAnswer:g.terms[k].term+(ok&&n?` (with ${n===1?"a hint":"2 hints"})`:""),correctAnswer:t.term,correct:ok,review:t.review,retry:retry(t,ok?null:g.terms[k])});
       busy=true;drag=null;pick=[];if(!ok)bad=k;save();draw();
+      EntryTicket.sound?.(ok?"right":"wrong");
       const over=g.log.length>=g.clues;
       Kit.say(say,ok?"Correct! It’s "+t.term+".":"Not quite.",ok?"":g.terms[k].term+" is on the map, but it doesn’t go with this clue. You’ll get another shot at it at the end.");
       next.textContent=over?"Finish":"Next clue";next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});return true;
