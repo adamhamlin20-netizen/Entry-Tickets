@@ -22,7 +22,7 @@ const CSS = `.again-card{background:var(--paper);color:var(--ink);border-radius:
 .again-card .opts button:disabled{cursor:default;opacity:1}.again-card .opts .tried{text-decoration:line-through;color:var(--soft);border-style:dashed}
 .again-card .right{border-color:var(--good);box-shadow:inset 0 0 0 2px var(--good)}.again-card .wrong{border-color:var(--bad);box-shadow:inset 0 0 0 2px var(--bad)}
 .again-card #say{min-height:28px;margin-block:16px 4px;font-weight:700}.again-card #why{margin-bottom:16px}
-.again-acts{display:flex;flex-wrap:wrap;gap:10px}`;
+.again-acts{display:flex;flex-wrap:wrap;gap:10px}.again-acts #next{scroll-margin-bottom:14px}`;
 
 function secondTry({ container, questions, startedAt }) {
   const box = typeof container === 'string' ? document.querySelector(container) : container;

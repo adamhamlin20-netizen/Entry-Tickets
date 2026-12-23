@@ -19,7 +19,7 @@
 .tray button.bad{animation:shake .35s}@keyframes shake{25%{translate:-5px}75%{translate:5px}}
 #ghost{position:fixed;left:0;top:0;z-index:50;pointer-events:none;translate:-50% calc(-100% - 9px);background:#ffb020;color:#14110a;font-weight:700;border:2px solid #14110a;border-radius:999px;padding:7px 14px;white-space:nowrap;box-shadow:0 4px 10px #0004}
 #ghost::after{content:"";position:absolute;left:50%;bottom:-11px;width:0;height:0;translate:-50% 0;border:7px solid transparent;border-top:11px solid #14110a;border-bottom:0}
-.side #next{margin-top:14px}
+.side .on{margin-top:14px}.side .skip{background:none;color:var(--soft);font-size:16px;min-height:44px;padding:8px 14px}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
 <main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
@@ -62,10 +62,10 @@ function play(pack,{m,chosen}){
     round();Kit.clock.start(()=>{rounds[r].close?.();record(rounds[r]);end(true)});
   }
   function end(ranOut){const left=rounds.reduce((n,x)=>n+x.cards.length,0)-log.length;watch.disconnect();Kit.finish(box,"Map Builder",title,log,t0,begin,ranOut&&left>0)}
-  // Scores the names a student tried in a round
-  function record(R){
+  // Scores the names a student tried in a round. A name left behind by skipping counts as missed; one cut off by the clock doesn't count
+  function record(R,skipped){
     if(R.done)return;R.done=true;const y=R.set.year;
-    for(const id of R.cards){const a=R.first.get(id);if(!a)continue;const b=R.second.get(id),spot=x=>x===id?"The right place":`In ${the(name(R.set,x))}${/s$/.test(name(R.set,x))?"’":"’s"} place`;
+    for(const id of R.cards){const a=R.first.get(id)||skipped&&"skip";if(!a)continue;const b=R.second.get(id),spot=x=>x==="skip"?"Skipped":x===id?"The right place":`In ${the(name(R.set,x))}${/s$/.test(name(R.set,x))?"’":"’s"} place`;
       log.push({prompt:y?`Where was ${the(name(R.set,id))} in ${y}?`:`Where is ${the(name(R.set,id))}?`,studentAnswer:spot(a),correctAnswer:where(R.set,id),correct:a===id,...(b?{secondAnswer:spot(b),secondCorrect:b===id}:{})})}
   }
   function where(set,id){
@@ -77,8 +77,14 @@ function play(pack,{m,chosen}){
   function round(){
     const R=rounds[r],{set}=R,view=m.views[set.view],open=new Set([...R.cards,...R.spare]),state={};let held=null,marks={},drag=null,last=null;
     R.first=new Map();R.second=new Map();
-    const frame=set.view==="world"?[0,0,...view.size]:GeoMap.frame(view,set.ask,.06);
-    const sheet=el("div",{className:"sheet"}),say=el("div",{className:"say"}),next=el("button",{className:"main",id:"next",hidden:true,textContent:r+1<rounds.length?"Next map":"See my results",onclick(){record(R);++r<rounds.length?round():end()}});
+    const wet=[...open].some(i=>view.places[i].water),frame=set.view==="world"?wet?[0,-50,view.size[0],view.size[1]+50]:[0,0,...view.size]:GeoMap.frame(view,set.ask,.06);
+    const sheet=el("div",{className:"sheet"}),say=el("div",{className:"say"}),more=r+1<rounds.length;
+    // The way on is always there, as a plain skip button until every name is placed
+    let ready=false,sure=false;
+    const next=el("button",{className:"on skip",id:"skip",textContent:more?"Skip to the next map":"Skip to my results",onclick(){
+      const n=cards.length;if(n&&!sure){sure=true;Kit.say(say,`${n} name${n>1?"s are":" is"} left.`,`${n>1?"They":"It"} will count as missed. Press the button again to skip.`);return}
+      record(R,true);++r<rounds.length?round():end()}});
+    function finished(){if(ready)return;ready=true;next.className="main on";next.id="next";next.textContent=more?"Next map":"See my results"}
     say.setAttribute("role","status");Kit.say(say,"",r?"":"Drag a name to the map, or tap it first.");
     const h=el("h2",{tabIndex:-1,textContent:set.year?`Build the map of ${set.year}`:"Put each name in its place"});
     const cards=mix(R.cards,rnd).map(id=>{const b=el("button",{className:"tray-b",textContent:name(set,id)});b.id_=id;b.setAttribute("aria-pressed","false");return b});
@@ -86,6 +92,7 @@ function play(pack,{m,chosen}){
     const side=el("div",{className:"side"},el("p",{className:"count",textContent:`Map ${r+1} of ${rounds.length}. ${set.year?set.name:set.label||set.name}.`}),h,say,tray,next);
     box.className="board live";box.replaceChildren(el("div",{className:"table"},sheet,side));
     const G=GeoMap.draw(sheet,view,frame,"Map of "+(set.label||set.name));
+    const wet_=()=>Math.max(12,Math.min(20,G.scale()*30));   // ocean circles shrink with the map, so they stay off the land
     // Spots are the places still waiting for a name
     const spotOf=id=>marks[id]||G.at[id];
     function side_(id){const[x,y]=view.places[id].c,X=(x-frame[0])/frame[2],Y=(y-frame[1])/frame[3];return(Y<.36?"top":Y>.64?"bottom":"middle")+" "+(X<.36?"left":X>.64?"right":"center")}
@@ -94,7 +101,7 @@ function play(pack,{m,chosen}){
       // Places too small to hit get a circle, set where it covers the fewest others
       const small=[...open,...Object.keys(state)].filter(i=>{const p=view.places[i];return p.water||Math.min(p.b[2]-p.b[0],p.b[3]-p.b[1])*k<30&&(p.b[2]-p.b[0])*(p.b[3]-p.b[1])*k*k<1500});
       const rad=15/k,put=[];
-      for(const i of small){const p=view.places[i],size=p.water?22/k:rad;let c=p.c;
+      for(const i of small){const p=view.places[i],size=p.water?wet_()/k:rad;let c=p.c;
         if(!p.water){let best=-1e9;for(const d of[34,50,68])for(let a=0;a<16;a++){const q=[p.c[0]+Math.cos(a*Math.PI/8)*d/k,p.c[1]+Math.sin(a*Math.PI/8)*d/k];
           const m0=G.toScreen(q),box=G.svg.getBoundingClientRect();if(m0[0]<box.left+18||m0[0]>box.right-18||m0[1]<box.top+18||m0[1]>box.bottom-18)continue;
           const clear=Math.min(...put.map(o=>Math.hypot(o[0]-q[0],o[1]-q[1])*k-34),...taken.filter(o=>o!==p.c).map(o=>Math.hypot(o[0]-q[0],o[1]-q[1])*k-26),12);
@@ -104,16 +111,18 @@ function play(pack,{m,chosen}){
       for(const id in G.at){const e=G.at[id],s=state[id]||(open.has(id)?"empty":R.given.includes(id)?"given":"");e.setAttribute("class",s);for(const a of["role","tabindex","aria-label"])e.removeAttribute(a)}
       for(const id of R.given)G.name(id,name(set,id),"");
       // The newest name always shows. Older ones make room when they don't fit, and states shorten to their postal code
-      for(const id of Object.keys(state).sort((a,b)=>(a===last)-(b===last))){const at=marks[id]?[marks[id].at_[0],marks[id].at_[1]+24/k]:null;if(!G.name(id,name(set,id),"strong",id===last,at).isConnected&&/^[A-Z]{2}$/.test(id))G.name(id,id,"strong",true,at)}
+      for(const id of Object.keys(state).sort((a,b)=>(a===last)-(b===last))){const at=view.places[id].water?view.places[id].c:marks[id]?[marks[id].at_[0],marks[id].at_[1]+24/k]:null;if(!G.name(id,name(set,id),"strong",id===last||view.places[id].water,at).isConnected&&/^[A-Z]{2}$/.test(id))G.name(id,id,"strong",true,at)}
       let first=true;for(const id of open){const e=spotOf(id);e.setAttribute("role","button");e.setAttribute("aria-label","Empty place, "+side_(id));e.setAttribute("tabindex",first?0:-1);first=false}
     }
+    // A map that can't be redrawn must not stop the game
+    function draw(){try{lay()}catch(e){console.error(e)}}
     R.close=()=>{lift();document.removeEventListener("pointermove",move);document.removeEventListener("pointerup",up);document.removeEventListener("pointercancel",lift)};
     // The waiting place under a point on the screen: a circle first, then the shape, then the closest one within reach
     function spotAt(x,y){
       const d=id=>{const p=G.toScreen(marks[id]?.at_||view.places[id].c);return Math.hypot(p[0]-x,p[1]-y)},ids=[...open],near=ids.sort((a,b)=>d(a)-d(b))[0];
-      const ring=ids.filter(i=>marks[i]).sort((a,b)=>d(a)-d(b))[0];if(ring&&d(ring)<=(view.places[ring].water?44:24))return ring;
+      const ring=ids.filter(i=>marks[i]).sort((a,b)=>d(a)-d(b))[0];if(ring&&d(ring)<=(view.places[ring].water?wet_()+3:24))return ring;
       const on=document.elementsFromPoint(x,y).find(e=>e.dataset?.id&&e.closest(".geo"))?.dataset.id;
-      return open.has(on)?on:near&&d(near)<22?near:null;
+      return open.has(on)?on:near&&d(near)<(view.places[near].water&&!on?40:22)?near:null;
     }
     function light(id){sheet.querySelectorAll(".hot").forEach(e=>e.classList.remove("hot"));if(id){G.at[id]?.classList.add("hot");marks[id]?.classList.add("hot")}}
     function hold(b){held?.classList.remove("held");held?.setAttribute("aria-pressed","false");held=b;b?.classList.add("held");b?.setAttribute("aria-pressed","true")}
@@ -121,11 +130,11 @@ function play(pack,{m,chosen}){
       const me=b.id_,ok=me===id,n=name(set,me);if(!R.cards.includes(me)||state[me])return;
       const again=R.first.has(me);(again?R.second:R.first).set(me,id);light(null);
       if(!ok&&!again){hold(null);b.classList.remove("bad");b.offsetWidth;b.classList.add("bad");Kit.say(say,"Not there.",`Try ${the(n)} one more time.`);if(b.keys_)b.focus();return}
-      hold(null);last=me;state[me]=ok?again?"late":"ok":"no";open.delete(me);const at=cards.indexOf(b);cards.splice(at,1);b.remove();lay();
+      hold(null);last=me;state[me]=ok?again?"late":"ok":"no";open.delete(me);const at=cards.indexOf(b);cards.splice(at,1);b.remove();sure=false;if(!cards.length)finished();draw();
       Kit.say(say,ok?"Right!":"Not there.",ok?`You found ${the(n)}.`:`${the(n).replace(/^t/,"T")} is marked in red.`);
       if(cards.length){if(b.keys_)cards[Math.min(at,cards.length-1)].focus();return}
       const good=R.cards.filter(c=>R.first.get(c)===c).length;
-      say.append(` This map is done: ${good} of ${R.cards.length} on the first try.`);next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
+      say.append(` This map is done: ${good} of ${R.cards.length} on the first try.`);next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
     }
     /* Dragging. A finger hides what is under it, so the point of the label sits above the finger. */
     function move(e){
@@ -143,7 +152,7 @@ function play(pack,{m,chosen}){
       b.onclick=e=>{if(performance.now()-skip<300)return;b.keys_=e.detail===0;if(held===b){hold(null);return}hold(b);Kit.say(say,"",`Now ${b.keys_?"use the arrow keys to find":"tap"} the place for ${the(b.textContent)}.`);if(b.keys_)focusSpot([...open][0])};
     }
     document.addEventListener("pointermove",move,{passive:false});document.addEventListener("pointerup",up);document.addEventListener("pointercancel",lift);
-    G.svg.addEventListener("click",e=>{const id=spotAt(e.clientX,e.clientY);if(!held){if(id)Kit.say(say,"","Pick a name first.");return}if(id)drop(held,id);else Kit.say(say,"","Tap a white place that is still empty.")});
+    G.svg.addEventListener("click",e=>{if(!cards.length){Kit.say(say,"This map is done.",`Press “${next.textContent}” to go on.`);return}const id=spotAt(e.clientX,e.clientY);if(!held){if(id)Kit.say(say,"","Pick a name first.");return}if(id)drop(held,id);else Kit.say(say,"","Tap a white place that is still empty.")});
     G.svg.addEventListener("pointermove",e=>{if(e.pointerType==="mouse"&&!drag)light(held?spotAt(e.clientX,e.clientY):null)});G.svg.addEventListener("pointerleave",()=>{if(!drag)light(null)});
     function focusSpot(id){for(const i of open)spotOf(i).setAttribute("tabindex",i===id?0:-1);spotOf(id).focus({preventScroll:true});light(id)}
     G.svg.addEventListener("focusin",e=>{const id=e.target.dataset?.id;if(id&&open.has(id)&&e.target.matches(":focus-visible"))light(id)});
@@ -156,7 +165,7 @@ function play(pack,{m,chosen}){
       else if(e.key==="Enter"||e.key===" "){e.preventDefault();if(held){held.keys_=true;drop(held,id)}else Kit.say(say,"","Pick a name first.")}
       else if(e.key==="Escape"&&held){const b=held;hold(null);b.focus()}
     });
-    rounds[r-1]?.close?.();redraw=lay;watch.disconnect();watch.observe(sheet);lay();
+    rounds[r-1]?.close?.();redraw=draw;watch.disconnect();watch.observe(sheet);draw();
     if(r)h.focus({preventScroll:true});box.scrollIntoView({block:"start"});
   }
   let redraw=()=>{};const watch=new ResizeObserver(()=>{const id=document.activeElement?.closest?.(".geo")&&document.activeElement.dataset.id;redraw();if(id)$(`.geo [data-id="${id}"][tabindex]`)?.focus({preventScroll:true})});

@@ -33,7 +33,7 @@ const GAMES = [
   },
   {
     title: "Sorting Office",
-    about: "Read the example on each parcel and send it to the right mail slot.",
+    about: "Read the example on each parcel and drop it into the right bin.",
     minutes: 5,
     page: "games/sorting-office.html",
     needs: { sorts: 1 }

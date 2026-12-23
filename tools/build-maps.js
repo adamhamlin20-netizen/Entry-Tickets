@@ -85,7 +85,7 @@ const save=(name,data)=>{fs.writeFileSync(path.join(out,name+".js"),`// Made by 
   const [w0]=R.world.size,line=urals.map(p),east=[[[...line,[w0,line.at(-1)[1]],[w0,-9],[line[0][0],-9],line[0]]]],rus=join(p,feats.Russia).map(r=>[[...r,r[0]]]);
   for(const [k,cut] of [["Asia",pc.intersection],["Europe",pc.difference]])shapes[k]=pc.union(shapes[k].reduce((a,r)=>pc.xor(a,[[...r,r[0]]]),[]),cut(rus.reduce((a,r)=>pc.xor(a,r),[]),east)).flat().map(r=>r.slice(0,-1));
   views.world={size:R.world.size,sphere:d3.geoPath(p)({type:"Sphere"}).replace(/\d+\.\d+/g,x=>(+x).toFixed(1)),places:page(shapes,{},.9)};
-  for(const [n,at] of Object.entries(R.world.oceans)){const c=p(at).map(n1);views.world.places[n]={n,c,b:[c[0]-26,c[1]-26,c[0]+26,c[1]+26],water:1}}
+  for(const [n,at] of Object.entries(R.world.oceans)){const c=p(at.slice(0,2)).map(n1);c[1]=n1(c[1]+(at[2]||0));views.world.places[n]={n,c,b:[c[0]-26,c[1]-26,c[0]+26,c[1]+26],water:1}}
   const all=near(w,gs,id);
   for(const [a,b] of R.notReally)for(const [x,y] of [[a,b],[b,a]])all[x]=(all[x]||[]).filter(k=>k!==y);
   save("world",{views,near:Object.fromEntries(Object.entries(all).filter(e=>e[1].length)),notNear:[...R.notNearCountries,...R.notReally],quiet:R.quiet,noRoad:R.noRoad,hints:R.hints,sets:R.worldSets});

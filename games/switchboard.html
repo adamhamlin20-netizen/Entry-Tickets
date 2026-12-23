@@ -17,8 +17,11 @@
 .terms button::after{right:8px}.means button::after{left:8px}
 .col button.held{background:#ffc72e;box-shadow:0 0 0 4px #fff}.col button.set{background:#d9c39a;cursor:default}
 .col button.bad{animation:shake .35s}@keyframes shake{25%{translate:-5px}75%{translate:5px}}
+.col button{scroll-margin:76px 0 96px}
 .live :focus-visible{outline-color:#7fd0f2}
 .live .main{background:#ffc72e;color:#26130a}.live .say{min-height:56px;margin-block:6px;padding-block:8px;position:sticky;bottom:0;background:#4a2617;z-index:1}
+@media(max-height:420px){.live .say{min-height:0;margin-block:4px;padding-block:4px;font-size:15px;line-height:1.25}.live .say b{display:inline;font-size:15px}.live .say b::after{content:" "}}
+@media(max-height:300px){.live .say{position:static}}
 @media(max-width:640px){.board.live{border-width:5px}.col{gap:7px}.col button{padding-block:7px}.panel{grid-template-columns:minmax(0,42fr) minmax(0,8fr) minmax(0,50fr)}.terms button{font-size:13.5px;padding-inline:8px 32px}.terms button::after{right:5px}}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
@@ -84,7 +87,7 @@ function play(pack){
     box.className="board live";
     box.replaceChildren(el("div",{className:"pad"},el("h2",{tabIndex:-1,textContent:"Connect each term to its meaning"}),el("p",{className:"count",textContent:`Round ${r+1} of ${rounds.length}.`+(old.length?" Review: "+old.map(t=>t.term).join(", ")+".":"")}),panel,say,next));
     watch.disconnect();redraw=draw;watch.observe(panel);
-    if(r)$("h2",box).focus({preventScroll:true});box.scrollIntoView({block:"nearest"});
+    if(r)$("h2",box).focus({preventScroll:true});box.scrollIntoView({block:"start"});
   }
   let redraw=()=>{};const watch=new ResizeObserver(()=>redraw());
   intro();

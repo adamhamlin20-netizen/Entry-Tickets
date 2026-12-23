@@ -75,7 +75,7 @@ function play(pack){
     const h=el("h2",{tabIndex:-1,textContent:t.meaning});
     live.textContent=`${LIVES} alarm lights left.`;draw();
     box.append(el("div",{className:"pad"},el("p",{className:"count",textContent:`Safe ${n+1} of ${list.length}.`+Kit.from(t)}),h,slots,keys,live,hint,next));
-    h.focus({preventScroll:true});
+    Kit.toQuestion(h);
   }
   intro();
 }
