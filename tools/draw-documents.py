@@ -105,3 +105,8 @@ save("trial-checkout.svg",350,"StreamBox","Offer ends in 04:59",[T(W/2,112,"Free
   f'<rect x="40" y="184" width="{W-80}" height="54" rx="10" fill="{BAND}"/>',T(W/2,218,"Start my free trial",20,"middle","#fff",700),T(W/2,266,"No thanks, I like being bored",15,"middle",SOFT),rule(284),T(W/2,308,"After 7 days, $14.99 a month plus add-ons until you cancel.",14,"middle",SOFT),T(W/2,330,"Cancel by phone only.",14,"middle",SOFT)])
 rows=[("Store brand",16,2.72),("Nutty Joe",16,3.84),("Nutty Joe, on sale",28,5.88),("Nutty Joe, family size",40,7.60)];print("cents an ounce:",[round(p/o*100,2) for _,o,p in rows])
 save("shelf-prices.svg",254,"Peanut butter","Prices on the shelf",table(["","Size","Price"],[(k,f"{o} ounces",money(p)) for k,o,p in rows],(20,230,370)))
+
+# ---- Money decisions: a month of spending beside a list of values, and three laptops
+rows=[("Clothes",85),("Fast food",70),("Video games",45),("Trip savings",20),("Movie with family",14),("Animal shelter gift",6)];print("spending:",sum(v for _,v in rows))
+save("spending-and-values.svg",424,"Ellie's values and spending","Last month she spent $240",[T(20,92,"What matters most to me",15,weight=700)]+[T(20,118+i*26,t) for i,t in enumerate(("1. Saving for the class trip","2. Time with family","3. Helping animals"))]+[T(20,212,"What I spent",15,weight=700)]+pairs([(k,d(v)) for k,v in rows],240,33))
+save("laptop-choices.svg",286,"Which used laptop?","Must-haves: under $400, battery at least 7 hours",table(["","Laptop A","Laptop B","Laptop C"],[("Price","$280","$350","$420"),("Sale sign","None","None","“Was $600!”"),("Battery","5 hours","8 hours","11 hours"),("Warranty","None","90 days","1 year")],(20,124,238,352),98,40))
