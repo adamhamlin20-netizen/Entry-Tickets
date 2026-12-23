@@ -1,11 +1,13 @@
 @font-face{font-family:"Passion One";src:url(passion-one.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:Figtree;src:url(figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
 :root{color-scheme:light dark;
-  --bg:light-dark(#ffc72e,#20160a);--ink:light-dark(#1d1408,#fff3d6);--soft:light-dark(#4b3608,#dcc79b);
-  --paper:light-dark(#fff,#33261a);--line:light-dark(#1d1408,#8b7450);
-  --history:#c8283a;--geography:#0a6791;--finance:#69307a;--all:light-dark(#1d1408,#5a4733);
-  --good:light-dark(#0a6791,#7fd0f2);--bad:light-dark(#b01f30,#ff9aa5);
+  --bg:#ffc72e;--ink:#1d1408;--soft:#4b3608;--paper:#fff;--line:#1d1408;
+  --history:#c8283a;--geography:#0a6791;--finance:#69307a;--all:#1d1408;
+  --good:#0a6791;--bad:#b01f30;--main:#1d1408;--on-main:#fff;--focus:#0a6791;--rule:#e4dccb;
   --et-accent:#c8283a;--et-font:Figtree,system-ui,sans-serif}
+/* Dark colors. No light-dark() here: Safari before 17.5 would drop them all. A page that is always light or dark says so with data-theme on <html>. */
+@media(prefers-color-scheme:dark){:root:where(:not([data-theme=light])){--bg:#20160a;--ink:#fff3d6;--soft:#dcc79b;--paper:#33261a;--line:#8b7450;--all:#5a4733;--good:#7fd0f2;--bad:#ff9aa5;--main:#ffc72e;--on-main:#1d1408;--focus:#7fd0f2;--rule:#5a4733}}
+:root:where([data-theme=dark]){--bg:#20160a;--ink:#fff3d6;--soft:#dcc79b;--paper:#33261a;--line:#8b7450;--all:#5a4733;--good:#7fd0f2;--bad:#ff9aa5;--main:#ffc72e;--on-main:#1d1408;--focus:#7fd0f2;--rule:#5a4733}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -16,8 +18,8 @@ p{margin:0;max-width:62ch}
 a{color:inherit}
 .wrap{width:min(1120px,100% - 32px);margin-inline:auto}
 button,.button{font:700 17px/1.2 Figtree,system-ui,sans-serif;min-height:48px;padding:12px 20px;border-radius:8px;border:2px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
-.main{background:light-dark(#1d1408,#ffc72e);color:light-dark(#fff,#1d1408);border-color:transparent}
-:focus-visible{outline:4px solid light-dark(#0a6791,#7fd0f2);outline-offset:3px}
+.main{background:var(--main);color:var(--on-main);border-color:transparent}
+:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:14px}
 .top a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
 footer{border-top:2px solid var(--line);margin-top:56px;padding-block:24px 40px;color:var(--soft);font-size:16px}
