@@ -57,7 +57,9 @@ class Stage{
   drawBits(c){for(const b of this.bits){c.globalAlpha=clamp((b.life-b.n)*4);oval(c,b.x,b.y,b.r,b.r,b.col)}c.globalAlpha=1}
   drawRings(c,col){for(const r of this.rings){const q=r.n/r.life;c.globalAlpha=(1-q)*.8;c.strokeStyle=col;c.lineWidth=2.5*(1-q)+.5;c.beginPath();c.ellipse(r.x,r.y,(24+q*52)*r.s,(6+q*13)*r.s,0,0,TAU);c.stroke()}c.globalAlpha=1}
   // crouch, fly along an arc, squash on landing
-  async leap(x,y,up,ms,land){const h=this.h,x0=h.x,y0=h.y;
+  async leap(x,y,up,ms,land){
+    if(!calm.matches)window.EntryTicket?.sound?.("hop");
+    const h=this.h,x0=h.x,y0=h.y;
     await this.go(130,q=>{h.sy=1-.2*q;h.sx=1+.12*q},out);
     await this.go(ms,q=>{h.x=lerp(x0,x,q);h.y=lerp(y0,y,q)-4*up*q*(1-q);const a=sin(Math.PI*q);h.air=clamp(a*1.6);h.sx=1+.1*a;h.sy=1-.06*a;h.face=x<x0?-1:1;h.rot=(q-.45)*.9*a*h.face},q=>q);
     h.x=x;h.y=y;h.air=0;h.rot=0;if(land)land();
@@ -127,6 +129,7 @@ const WY=222,pond={
     const ux=h.x,uy=h.y,lo=WY+JIT[k]+14;
     await s.leap(SX(k),this.Y(k),62,460,()=>{s.ring(SX(k),lo,1);s.go(300,q=>o.dip=sin(q*Math.PI)*(1-q))});
     await s.go(300,q=>o.open=q,out);await s.go(180);
+    if(!calm.matches)window.EntryTicket?.sound?.("splash");
     s.splash(SX(k),lo,26,wet);s.ring(SX(k),lo,1.5,1.6);h.swim=lo+2;
     await s.go(300,q=>{o.y=62*q;h.y=lerp(this.Y(k),lo+52,q)},q=>q*q);s.splash(SX(k)-10,lo,14,wet,.7);
     await s.go(280,q=>h.y=lerp(lo+52,lo+22,q),out);h.face=-1;
@@ -139,19 +142,20 @@ const WY=222,pond={
 
 function mount(cv,at=-1){
   const s=new Stage(cv,pond);if(at>=0){s.at=Math.min(at,6);s.h.x=s.cx=SX(s.at);s.h.y=pond.Y(s.at);s.st.forEach((o,i)=>{o.bloom=+(i<=at)})}   // at: the stone the frog is on
-  let line=Promise.resolve(),last=0,slow=0,seen=true;
+  let line=Promise.resolve(),last=0,drawn=0,rest=30,slow=0,seen=true;
   const eye="IntersectionObserver" in window&&new IntersectionObserver(l=>{seen=l[l.length-1].isIntersecting});if(eye)eye.observe(cv);
   const loop=now=>{
     if(!cv.isConnected){if(eye)eye.disconnect();return}
     const gap=now-last;last=now;
     if(calm.matches){for(const w of s.tw.splice(0)){w.f(1);w.r()}s.bits=[];s.rings=[]}
     else if(seen||s.tw.length){
-      // A computer that can't keep up gets a less sharp picture
-      if(gap>30&&gap<200)slow++;else if(slow)slow-=.5;if(slow>40&&s.sharp>1){s.sharp=1;slow=0}
-      s.step(Math.min(.05,gap/1000));
+      // A computer that can't keep up gets a less sharp picture, then fewer of them
+      if(gap>30&&gap<200)slow++;else if(slow)slow-=.5;if(slow>40){if(s.sharp>1)s.sharp=1;else rest=66;slow=0}
+      // Water and sky alone need only half the pictures, which leaves a school computer free for the question
+      if(s.tw.length||s.bits.length||s.rings.length||now-drawn>rest){s.step(Math.min(.07,(now-drawn)/1000));drawn=now}
     }
     requestAnimationFrame(loop)};
-  requestAnimationFrame(now=>{last=now;loop(now)});
+  requestAnimationFrame(now=>{last=drawn=now;loop(now)});
   const redraw=()=>{if(cv.isConnected)s.paint(0);else removeEventListener("resize",redraw)};addEventListener("resize",redraw);
   return{move:right=>line=line.then(()=>s.at<6&&pond.play(s,right)).then(()=>s.paint(0))};
 }

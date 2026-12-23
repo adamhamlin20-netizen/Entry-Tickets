@@ -25,7 +25,8 @@
 .live .main{background:#ffc72e;color:#26130a}.live .say{min-height:56px;margin-block:6px;padding-block:8px;position:sticky;bottom:0;background:var(--grain),#4a2617;z-index:1}
 @media(max-height:420px){.live .say{min-height:0;margin-block:4px;padding-block:4px;font-size:15px;line-height:1.25}.live .say b{display:inline;font-size:15px}.live .say b::after{content:" "}}
 @media(max-height:300px){.live .say{position:static}}
-@media(max-width:640px){.terms button::before{display:none}.board.live{border-width:5px}.col{gap:7px}.col button{padding-block:7px}.panel{grid-template-columns:minmax(0,42fr) minmax(0,8fr) minmax(0,50fr)}.terms button{font-size:13.5px;padding-inline:8px 32px}.terms button::after{right:5px}}
+@media(max-width:640px){.terms button::before{display:none}.board.live{border-width:5px}.col{gap:7px}.col button{padding-block:7px}.panel{grid-template-columns:minmax(0,42fr) minmax(0,8fr) minmax(0,50fr)}.terms button{font-size:13.5px;padding-inline:8px 32px}.terms button::after{right:5px}
+.easy-font .panel{grid-template-columns:minmax(0,47fr) minmax(0,5fr) minmax(0,48fr)}.easy-font .terms button{font-size:13px;padding-inline:6px 26px}.easy-font .means button{padding-inline:28px 6px}.easy-font .terms button::after{right:3px}.easy-font .means button::after{left:3px}}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
 <main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
@@ -80,19 +81,22 @@ function play(pack){
     const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("aria-hidden","true");
     const panel=el("div",{className:"panel"},terms,means,svg),links=[];
     function draw(){
-      const o=panel.getBoundingClientRect(),end=b=>{const p=b.getBoundingClientRect(),y=p.top+p.height/2-o.top;return b.kind==="term"?[p.right-o.left-(innerWidth>640?19:16),y]:[p.left-o.left+19,y]};
+      const o=panel.getBoundingClientRect(),end=b=>{const p=b.getBoundingClientRect(),y=p.top+p.height/2-o.top;c=getComputedStyle(b,"::after");return b.kind==="term"?[p.right-o.left-parseFloat(c.right)-11,y]:[p.left-o.left+parseFloat(c.left)+11,y]};
       svg.innerHTML=links.map(([a,b,c])=>{const[x1,y1]=end(a),[x2,y2]=end(b),m=(x1+x2)/2,s=Math.min(34,Math.abs(y2-y1)*.2+14);
         return cable(`M${x1} ${y1}C${m} ${y1+s} ${m} ${y2+s} ${x2} ${y2}`,c)+plug(x1,y1)+plug(x2,y2)}).join("");
       if(held){   // the cable in the student's hand hangs in the gap
-        const[x,y]=end(held),d=(held.kind==="term"?1:-1)*(panel.children[1].getBoundingClientRect().left-terms.getBoundingClientRect().right)/2+(held.kind==="term"?19:-19),far=x+d*1.05;
+        const[x,y]=end(held),d=(held.kind==="term"?1:-1)*((panel.children[1].getBoundingClientRect().left-terms.getBoundingClientRect().right)/2+16),far=x+d*1.05;
         svg.innerHTML+=cable(`M${x} ${y}Q${far} ${y-8} ${far} ${y+30}`,COLORS[done%COLORS.length])+plug(x,y)+`<path d="M${far} ${y+32}v14" stroke="#26130a" stroke-width="12" stroke-linecap="round"/><path d="M${far} ${y+48}v9" stroke="#d9a441" stroke-width="6" stroke-linecap="round"/>`}
     }
     function hold(b){if(held){held.classList.remove("held");held.setAttribute("aria-pressed","false")}held=b;if(b){b.classList.add("held");b.setAttribute("aria-pressed","true")}draw()}
     function join(a,m){links.push([a,m,COLORS[done%COLORS.length]]);done++;wired.push(all.indexOf(a.t));[a,m].forEach(x=>{x.classList.add("set");x.setAttribute("aria-disabled","true")})}
     function tap(b){
       if(b.classList.contains("set"))return;
+      if(!held)EntryTicket.sound?.("tap");
       if(!held||held.kind===b.kind){const same=held===b;hold(same?null:b);say.textContent=same?"Tap a term to pick up its cable.":b.kind==="term"?"Now tap the meaning of “"+b.t.term+"”.":"Now tap the term it describes.";return}
       const a=b.kind==="term"?b:held,m=b.kind==="term"?held:b,ok=a.t===m.t;hold(null);
+      EntryTicket.sound?.("plug");
+      EntryTicket.sound?.(ok?"right":"wrong",.1);
       if(!first.has(a.t))first.set(a.t,m.t);else if(!second.has(a.t))second.set(a.t,m.t);
       if(!ok){save();[a,m].forEach(x=>{x.classList.remove("bad");x.offsetWidth;x.classList.add("bad")});Kit.say(say,"Wrong number.","That meaning doesn’t go with “"+a.t.term+"”. Try a different one.");return}
       join(a,m);draw();

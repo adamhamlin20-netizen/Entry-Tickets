@@ -72,16 +72,21 @@ function play(pack){
       slots.setAttribute("role","img");slots.setAttribute("aria-label",[...t.term].map(c=>c===" "?"space":!isL(c)||got.has(plain(c))||won?c:"blank").join(", "));
     }
     const shown=()=>[...t.term].map(c=>!isL(c)||got.has(plain(c))?c:"_").join("");
-    function lamp(){box.querySelectorAll(".lamp")[lit++].classList.add("on");hint.disabled=lit===LIVES-1;   // a hint must not lock the safe
+    function lamp(){
+      if(lit<LIVES-1)EntryTicket.sound?.("buzz");
+      box.querySelectorAll(".lamp")[lit++].classList.add("on");hint.disabled=lit===LIVES-1;   // a hint must not lock the safe
       if(lit>=LIVES)end(false)}
     function guess(c){
       if(over||got.has(c)||[...keys.children].find(b=>b.textContent===c).disabled)return;
       press(c);const ok=need.has(c);key(c,ok);turn+=ok?50:-35;$("#dial").style.transform=`rotate(${turn}deg)`;
+      if(ok)EntryTicket.sound?.("dial");
       if(ok){got.add(c);check(c+" is in the term. ")}else{lamp();if(!over)live.textContent=`No ${c}. ${LIVES-lit} alarm light${LIVES-lit===1?"":"s"} left.`}
     }
     function check(msg){draw();if([...need].every(c=>got.has(c)))end(true);else live.textContent=msg+`${LIVES-lit} alarm light${LIVES-lit===1?"":"s"} left.`}
     function end(ok){
       const had=shown();over=true;won=ok;draw();
+      EntryTicket.sound?.(ok?"unlock":"alarm",.1);
+      EntryTicket.sound?.(ok?"right":"wrong",ok?.5:1);
       log.push({prompt:"Which term means: "+t.meaning,studentAnswer:ok?t.term:had.replace(/_/g,"").trim()?had+" (not finished)":"Not finished",correctAnswer:t.term,correct:ok,review:t.review,
         retry:{options:[t.term,...[...t.review?mix(pack.review.terms):[],...mix(pack.terms)].filter(x=>x.term!==t.term).slice(0,3).map(x=>x.term)]}});now.length=0;save();
       box.classList.add(ok?"open":"alarm");show();keys.hidden=hint.hidden=true;

@@ -2,6 +2,7 @@
 {
 const LISTS=["questions","terms","sorts","events","puzzles","sets"],root=new URL("..",document.currentScript.src).href,cache={};
 const files={};
+{const s=document.createElement("script");s.src=root+"shared/easy-font.js";document.head.append(s)}   // the dyslexia friendly font and its button
 window.addUnit=(course,unit,data)=>{files[course+"-"+unit]=data};
 window.addSets=(course,unit,sets)=>{files["ap/"+course+"-"+unit]={sets}};   // AP practice sets have files of their own, in content/ap
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -123,7 +124,8 @@ function randomFrom(seed){
   let h=2166136261;for(const ch of seed)h=Math.imul(h^ch.charCodeAt(),16777619);
   return()=>{h=h+0x6D2B79F5|0;let t=Math.imul(h^h>>>15,1|h);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 }
-const readAloud=()=>{const voice=document.createElement("script");voice.src=root+"shared/read-aloud.js";document.body.append(voice)};
+const readAloud=()=>{const voice=document.createElement("script");voice.src=root+"shared/read-aloud.js";document.body.append(voice);
+  const sound=document.createElement("script");sound.src=root+"shared/sound.js";document.body.append(sound)};
 // Skills games don't follow the unit, so they load no questions. The address says class=us-history, or a unit as usual.
 async function loadSkill(courses){
   const mine=COURSES.filter(c=>courses.includes(c.id)),q=new URLSearchParams(location.search),at=choice();

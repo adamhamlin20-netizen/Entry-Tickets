@@ -244,7 +244,7 @@ function play(pack){
     const warn=el("p",{className:"warn"}),left=el("p",{className:"left"}),words=el("p",{className:"words"}),art=jarArt(),live=el("span");warn.setAttribute("role","status");
     live.setAttribute("role","status");live.dataset.read="";live.style.cssText="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)";
     // A change that would cost more than there is gets refused
-    const change=(set,undo)=>{set();if(spent(s,b)>b.money){undo();warn.textContent="You don’t have enough left for that. Take something off first."}else{warn.textContent="";save()}show()};
+    const change=(set,undo)=>{set();if(spent(s,b)>b.money){undo();EntryTicket.sound?.("buzz");warn.textContent="You don’t have enough left for that. Take something off first."}else{EntryTicket.sound?.("bill");warn.textContent="";save()}show()};
     const slips=b.list.map(x=>{const e=el("button",{type:"button",className:"slip",onclick(){const old=p.paid;change(()=>{p.paid=old.includes(x.id)?old.filter(i=>i!==x.id):[...old,x.id]},()=>{p.paid=old})}},...parts(x),stamp());e.id_=x.id;return e});
     const c=s.card,from=[[M.groceries,M.buys.toLowerCase()],[c.left,"left from last month"],[c.surprise,"the last surprise"],[c.interest+c.late,c.late?"interest and late fee":"interest"]].filter(x=>x[0]);
     const half=Math.round(b.balance/2),amounts=[[0,"Nothing"],[b.least,"Minimum"],[half,"Half"],[b.balance,"Full balance"]].filter(([a],i,l)=>l.findIndex(x=>x[0]===a)===i);
@@ -270,6 +270,7 @@ function play(pack){
 
   function went(again){
     const M=s.months[s.n],L=s.last,last=s.n+1===MONTHS,x=M.surprise,wait=again?0:1.5;
+    if(!again)EntryTicket.sound?.(L.marks.every(k=>k.ok)?"right":"wrong",wait);
     const days=el("div",{className:"days"},...Array.from({length:30},(_,i)=>{const d=el("i",{className:i+1===M.day?"hit":"",textContent:i+1});d.style.setProperty("--n",again?0:i);return d}));days.setAttribute("aria-hidden","true");
     const hit=el("div",{className:"hitbox after"},icon(x.icon),el("p",{},el("b",{textContent:`Day ${M.day}: ${x.name}, ${cash(x.cost)}`}),
       !L.onCard?"Your jar paid for it.":L.fromJar?`Your jar only had ${cash(L.had)}, so ${cash(L.onCard)} went on your credit card.`:"Your jar was empty, so it went on your credit card."));
