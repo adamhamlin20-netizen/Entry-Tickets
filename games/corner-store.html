@@ -31,7 +31,9 @@
 .enter{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:4px}
 .enter label{font-weight:700}.enter span{display:flex;align-items:center;gap:6px;font-weight:700;font-size:24px}
 .enter input{width:150px;min-height:52px;font:700 24px/1 Figtree,system-ui,sans-serif;padding:8px 12px;border:2px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
-.acts{display:flex;flex-wrap:wrap;gap:10px}.live .pad>.acts{position:sticky;bottom:0;z-index:2;background:var(--paper);padding-block:8px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}.live .pad>.acts,.live .pad>.enter{position:sticky;bottom:0;z-index:2;background:var(--paper);padding-block:8px}
+/* On a very short screen the answer box would cover the money */
+@media(max-height:260px){.live .pad>.enter{position:static}}
 .credit{max-width:900px;margin:14px auto 24px;font-size:14px;color:var(--soft)}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:0 18px;align-items:start}
 @media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}.money{--s:2.35px;--b:126px}.drawer{--s:2.3px;gap:6px;padding:8px}.drawer .piece{min-height:70px;font-size:14px}.counter{padding:12px;min-height:80px}.slip{max-width:none;padding:4px 0;margin-bottom:8px}.paid{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}.paid .count{margin:0}.paid .money{--b:112px}.drawer.plain .piece:nth-child(-n+4){grid-column:span 2;min-height:60px}.drawer.plain .bill{max-width:128px}
