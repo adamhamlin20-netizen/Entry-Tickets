@@ -1,6 +1,6 @@
 # Draws the charts, diagrams and maps in content/sources. Needs Python with shapely.
-# Run: python3 tools/draw-sources.py path/to/ne_50m_admin_0_countries.geojson
-# The map file is from Natural Earth (public domain): github.com/nvkelso/natural-earth-vector, geojson folder.
+# Run: python3 tools/draw-sources.py path/to/ne_50m_admin_0_countries.geojson path/to/ne_110m_admin_1_states_provinces.geojson
+# The map files are from Natural Earth (public domain): github.com/nvkelso/natural-earth-vector, geojson folder.
 import json,sys,math,os
 from shapely.geometry import shape,box
 from shapely.ops import transform
@@ -46,6 +46,18 @@ def immigration():
         p.append(T(cx,base+22,k,15,"middle",SOFT))
     save("us-immigration-by-origin.svg",364,p+[f'<path d="M20 {base}H{W-20}" stroke="{SOFT}"/>'])
 immigration()
+
+columns("us-urban-share.svg","Americans living in cities and towns","Percent of the US population in urban areas",[("1890",35.1),("1900",39.6),("1910",45.6),("1920",51.2),("1930",56.1),("1940",56.5)],lambda v:f"{v:.1f}%")
+columns("us-black-population-south.svg","Black Americans living in the South","Percent of all Black Americans",[("1900",89.7),("1910",89.0),("1920",85.2),("1930",78.7),("1940",77.0)],lambda v:f"{v:.0f}%")
+columns("us-cars.svg","Cars registered in the United States","Millions of cars",[("1910",.458),("1915",2.332),("1920",8.132),("1925",17.481),("1930",23.035)],lambda v:f"{v:.1f}")
+columns("us-unemployment.svg","Unemployment in the United States","Percent of workers without a job",[("1929",3.2),("1931",15.9),("1933",24.9),("1935",20.1),("1937",14.3),("1939",17.2),("1941",9.9),("1943",1.9)],lambda v:f"{v:.0f}%")
+def quotas():
+    d=[("Germany",51227),("Great Britain",34007),("Ireland",28567),("Poland",5982),("Italy",3845),("Russia",2248),("Greece",100)];x0,x1,y=130,W-80,84
+    p=[T(20,30,"Yearly immigration limits, 1925 to 1927",19,weight=700),T(20,54,"Most people allowed to move to the US each year",15,fill=SOFT)]
+    for i,(k,v) in enumerate(d):
+        yy=y+40*i;w=max(3,(x1-x0)*v/51227);p+=[T(x0-10,yy+19,k,15,"end"),f'<rect x="{x0}" y="{yy}" width="{w:.1f}" height="26" rx="{min(4,w/2):.1f}" fill="{BLUE}"/>',T(x0+w+8,yy+19,f"{v:,}",15,weight=600)]
+    save("us-immigration-quotas.svg",y+40*len(d)+6,p)
+quotas()
 
 # ---- Voting districts: the same 15 voters, two sets of lines
 def districts():
@@ -217,3 +229,29 @@ USSR="RUS EST LVA LTU BLR UKR MDA GEO ARM AZE KAZ UZB TKM KGZ TJK".split()
 geomap("eurasia.svg","Northern Europe and Asia today","",(0,20,180,82),lcc(95,50,45,68),[(14,50),(30,34),(95,33),(150,40),(180,62),(100,80),(150,77),(172,72)],on=USSR,legend="15 countries that used to be one country",labels=[(95,63,"Russia"),(67,48.3,"Kazakhstan",12),(31,49.2,"Ukraine",12)])
 EU="AUT BEL BGR HRV CYP CZE DNK EST FIN FRA DEU GRC HUN IRL ITA LVA LTU LUX MLT NLD POL PRT ROU SVK SVN ESP SWE".split()
 geomap("europe-members.svg","Members of one organization, 2026","",(-30,25,60,75),lcc(12,52,40,62),[(-11,35),(34,34.5),(-12,58),(20,71),(38,60)],on=EU,legend="Member countries",labels=[(2.4,46.6,"France",13),(10.3,50.9,"Germany",13),(19.3,52,"Poland",13),(-3.6,40,"Spain",13),(9.3,61.3,"Norway",13),(-1.5,52.6,"UK",13)])
+
+# ---- US states where women had full voting rights before the 19th Amendment. Drawn from the states file.
+def suffrage():
+    f=lcc(-96,38,29.5,45.5);YES="WY CO UT ID WA CA AZ KS OR MT NV NY MI OK SD".split()
+    S=[(q["properties"]["postal"],shape(q["geometry"]).buffer(0)) for q in json.load(open(sys.argv[2]))["features"] if q["properties"]["adm0_a3"]=="USA" and q["properties"]["postal"] not in("AK","HI")]
+    G=[(c,transform(lambda x,y,z=None:tuple(zip(*[f(a,b) for a,b in zip(x,y)])),g.segmentize(1))) for c,g in S]
+    x0=min(g.bounds[0] for _,g in G);x1=max(g.bounds[2] for _,g in G);y1=max(g.bounds[3] for _,g in G);y0=min(g.bounds[1] for _,g in G);s=(W-20)/(x1-x0);top=72;h=top+(y1-y0)*s
+    p=[T(20,30,"Women’s voting rights by state, 1918",19,weight=700),T(20,54,"Before a national amendment",15,fill=SOFT)]
+    for hot in(0,1):
+        d=""
+        for c,g in G:
+            if (c in YES)!=bool(hot):continue
+            for q in getattr(g,"geoms",[g]):
+                d+="M"+"L".join(f"{10+(a-x0)*s:.1f} {top+(y1-b)*s:.1f}" for a,b in list(q.simplify(.0005).exterior.coords)[:-1])+"z"
+        p.append(f'<path d="{d}" fill="{BLUE if hot else LAND}" stroke="{"#fff" if hot else EDGE}" stroke-width="{1.2 if hot else .8}" stroke-linejoin="round"/>')
+    p+=[f'<rect x="20" y="{h+14:.0f}" width="14" height="14" rx="3" fill="{BLUE}"/>',T(42,h+26,"Women could vote in all elections",15),f'<rect x="20" y="{h+38:.0f}" width="14" height="14" rx="3" fill="{LAND}" stroke="{EDGE}"/>',T(42,h+50,"Women could not vote in all elections",15)]
+    save("womens-suffrage-1918.svg",round(h+64),p)
+suffrage()
+
+# ---- Allied landings in the Pacific, 1942 to 1945
+def landings(P):
+    o="";q=[(160.1,-9.5,"Guadalcanal","Aug. 1942",0,26,"middle"),(173,1.4,"Tarawa","Nov. 1943",0,-28,"middle"),(145.75,15.2,"Saipan","June 1944",12,4,"start"),(141.3,24.8,"Iwo Jima","Feb. 1945",12,4,"start"),(127.9,26.4,"Okinawa","Apr. 1945",-10,24,"end")]
+    pts=[P(a,b) for a,b,*_ in q];o+=f'<polyline points="{" ".join(f"{x:.0f},{y:.0f}" for x,y in pts)}" fill="none" stroke="{ORANGE}" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 8"/>'
+    for i,((x,y),(_,_,n,w,dx,dy,an)) in enumerate(zip(pts,q)):o+=f'<circle cx="{x:.0f}" cy="{y:.0f}" r="6" fill="{ORANGE}" stroke="#fff" stroke-width="2"/>'+T(x+dx,y+dy,n,15,an,weight=700,extra=HALO)+T(x+dx,y+dy+16,w,14,an,SOFT,extra=HALO)
+    return o
+geomap("pacific-landings.svg","US landings in the Pacific, 1942 to 1945","Selected islands, with the month each landing began",(95,-25,180,55),flat(10),[(112,-17),(179.5,45)],on=("JPN",),legend="Japan",labels=[(116.5,31,"China"),(134,-15.6,"Australia"),(122.2,12.5,"Philippines",12)],marks=[landings])
