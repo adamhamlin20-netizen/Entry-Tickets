@@ -41,7 +41,7 @@
 .easy-font .levels label{grid-template-columns:minmax(0,1fr);white-space:normal}}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
 <footer class="wrap" style="border:0;margin-block:0;padding:0"><p class="credit">United States coin images from the United States Mint. Coins are the right size next to each other. Bills are shown smaller than they really are.</p></footer>
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
@@ -148,10 +148,10 @@ function play(pack){
   $("#unit").textContent=pack.courseName;
   const over=ranOut=>{Kit.finish(box,TITLE,{...pack,label:({count:"Counting money",pay:"Paying exact amounts",change:"Making change"}[only]||"Counting money and making change")+", level "+level},log,t0,begin,ranOut)};
   function intro(){
-    const steps={count:"Count the money on the counter and type how much it is.",pay:"Pay an exact price with what is in your wallet.",change:"Work the register and count out the right change."};
-    Kit.intro(box,{title:TITLE,scene,steps:[only?steps[only]:"Count money, pay exact prices, and make change at the register.","Miss one? You get a second try right away."],onStart:begin});
+    const steps={count:"Count the money on the counter and type in how much there is.",pay:"Pay the exact price with what’s in your wallet.",change:"You’re running the register. Count out the right change."};
+    Kit.intro(box,{title:TITLE,scene,steps:[only?steps[only]:"Count money, pay exact prices, and make change, just like at a real store.","If you miss one, you get a second try right away."],onStart:begin});
     if(fixed)return;
-    const set=el("fieldset",{className:"levels"},el("legend",{textContent:"Choose a level"}),...Object.entries(LEVELS).map(([k,L])=>el("label",{},el("input",{type:"radio",name:"level",value:k,checked:+k===level,onchange(){level=+k}}),"Level "+k,el("small",{textContent:L.about}))));
+    const set=el("fieldset",{className:"levels"},el("legend",{textContent:"Pick a level"}),...Object.entries(LEVELS).map(([k,L])=>el("label",{},el("input",{type:"radio",name:"level",value:k,checked:+k===level,onchange(){level=+k}}),"Level "+k,el("small",{textContent:L.about}))));
     $("#begin").before(set);
   }
   function begin(){
@@ -176,14 +176,14 @@ function play(pack){
       const input=el("input",{id:"amount",inputMode:"decimal",autocomplete:"off",maxLength:9,placeholder:"0.00"});
       const form=el("form",{className:"enter",onsubmit(e){e.preventDefault();if(!check.disabled)answer()}},el("label",{htmlFor:"amount",textContent:"Total"}),el("span",{},"$",input));
       form.append(acts);
-      entry=()=>{const c=cents(input.value);if(c===null){Kit.say(say,"Type an amount, such as 7.55.");input.focus()}return c};
+      entry=()=>{const c=cents(input.value);if(c===null){Kit.say(say,"Type in an amount, like 7.55.");input.focus()}return c};
       lock=()=>{input.disabled=true};parts.push(el("div",{className:"counter"},pile(p.money,marked)),form);check.type="submit";check.onclick=null;
       p.again=()=>{input.focus();input.select()};
     }else if(p.kind==="pay"){
       const sum=el("p",{className:"sum"});sum.style.fontWeight=700;sum.style.marginBottom="10px";sum.hidden=!marked;
       const w=el("div",{className:"wallet money"},...p.wallet.map(v=>{const b=el("button",{className:"piece",type:"button",onclick(){const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);mine=[...w.children].filter(x=>x.getAttribute("aria-pressed")==="true").map(x=>x.v);sum.textContent=running();if(!tries)say.replaceChildren()}},art(v,marked));b.v=v;b.setAttribute("aria-pressed","false");b.setAttribute("aria-label",nameOf(v));return b}));
       w.setAttribute("role","group");w.setAttribute("aria-label","Your wallet");sum.textContent=running();
-      entry=()=>{if(!mine.length){Kit.say(say,"Tap the bills and coins you want to use first.");return null}return total(mine)};
+      entry=()=>{if(!mine.length){Kit.say(say,"First, tap the bills and coins you want to use.");return null}return total(mine)};
       lock=()=>{for(const b of w.children)b.disabled=true};parts.push(el("p",{className:"count",textContent:"Tap money to pick it up. Tap again to put it back."}),w,sum,acts);
     }else{
       const counter=el("div",{className:"counter"}),row=el("div",{className:"money fast"}),hint=el("p",{textContent:"Tap money in the drawer to put it here."}),sum=el("p",{className:"sum"});
@@ -197,21 +197,21 @@ function play(pack){
       const slip=el("div",{className:"slip"},...receipt(p.price).map(([t,c])=>el("div",{},el("span",{textContent:t}),el("span",{textContent:cash(c)}))),el("div",{className:"tot"},el("span",{textContent:"Total"}),el("span",{textContent:cash(p.price)})));
       slip.dataset.read="The total is "+cash(p.price);
       const paidWith=el("div",{className:"paid"},el("p",{className:"count",textContent:"The customer hands you:"}),pile(p.given,marked));paidWith.style.marginBottom="14px";
-      entry=()=>{if(!mine.length){Kit.say(say,"Put the change on the counter first.");return null}return total(mine)};
+      entry=()=>{if(!mine.length){Kit.say(say,"You need to put the change on the counter first.");return null}return total(mine)};
       lock=()=>{for(const b of [...drawer.children,...row.children,clear])b.disabled=true};
       acts.append(clear);show();parts.push(el("div",{className:"two"},el("div",{},slip,paidWith),el("div",{},drawer,counter)),live,acts);
     }
     function answer(){
       const c=entry();if(c===null)return;
       // A double tap, or Enter held down, sends the same answer again. That doesn't use up the second try.
-      if(tries&&c===first){Kit.say(say,`You already tried ${cash(c)}.`,p.kind==="count"?"Count again and type a different amount.":"Change what you picked, then try again.");say.scrollIntoView({block:"nearest"});return}
+      if(tries&&c===first){Kit.say(say,`You already tried ${cash(c)}.`,p.kind==="count"?"Count again and type a different amount.":"Change what you picked and try again.");say.scrollIntoView({block:"nearest"});return}
       const ok=c===p.right;tries++;first=c;
       if(tries===1)log.push({prompt:RECORD[p.kind](p),studentAnswer:cash(c),correctAnswer:cash(p.right),correct:ok,note:why(p)});
       else Object.assign(log.at(-1),{secondAnswer:cash(c),secondCorrect:ok});
       save();
       if(!ok&&tries===1){
         const much=c>p.right?"too much":"too little";
-        Kit.say(say,p.kind==="count"?"Not quite. Count it once more.":"Not quite. That is "+much+".",p.kind==="count"?"Start with the largest bills, then the largest coins.":"You have one more try. You can change what you picked.");
+        Kit.say(say,p.kind==="count"?"Not quite. Count it one more time.":"Not quite. That is "+much+".",p.kind==="count"?"Start with the biggest bills, then the biggest coins.":"You have one more try. You can change what you picked.");
         check.textContent="Try again";p.again?.();say.scrollIntoView({block:"nearest"});return;
       }
       lock();check.disabled=true;acts.hidden=true;

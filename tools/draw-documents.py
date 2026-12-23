@@ -64,3 +64,30 @@ save("aid-offers.svg",326,"Two college aid offers","Costs and aid for one school
   [(k,d(x),d(y)) for k,x,y in zip(("Cost of attendance","Grants, scholarships","Federal loans","Work-study"),a,b)]+[("Total aid offered",d(sum(a[1:])),d(sum(b[1:]))),("Left to pay",d(a[0]-sum(a[1:])),d(b[0]-sum(b[1:])))],(20,200,336)))
 p,t=loan(20000,.06,120);i=20000*.06/12;print("student loan",p,t,"interest",i,"to balance",round(p-i,2))
 save("student-loan-bill.svg",318,"Beacon Loan Servicing","Your monthly student loan bill",pairs([("Loan balance",money(20000)),("Interest rate","6%, fixed"),("Payment due April 5",money(p),1),("Part that goes to interest",money(i)),("Part that goes to the balance",money(p-i)),("Repayment plan","120 payments"),("Total of all payments",f"about ${t:,.0f}")])+[T(20,306,"Sign up for automatic payments and get 0.25% off your rate.",15,weight=700)])
+
+# ---- Career: pay by education (real data), two job offers and a resume
+EDU=[("No high school diploma",770,6.1),("High school diploma",966,4.3),("Some college, no degree",1062,3.8),("Associate's degree",1135,3.0),("Bachelor's degree",1578,2.8),("Master's degree",1876,2.6)]   # bls.gov/careeroutlook/2026/data-on-display/education-pays.htm
+p=[T(20,92,"Education",15,weight=700),T(W-20,92,"Unemployed",15,"end",weight=700)]
+for i,(k,v,u) in enumerate(EDU):
+    y=118+i*50;w=round(v/1876*300)
+    p+=[T(20,y,k,16),T(W-20,y,f"{u}%",16,"end"),f'<rect x="20" y="{y+7}" width="{w}" height="18" rx="2" fill="{BAND}"/>',T(28+w,y+22,f"${v:,}",16,weight=700)]
+save("education-pay.svg",412,"Typical weekly pay by education","US workers age 25 and over, 2025",p)
+print("job offers, year:",19*40*52,17.5*40*52)
+save("job-offers.svg",320,"Two job offers","Both are full time, 40 hours a week",table(["","Harbor Market","Pine Street Clinic"],[("Hourly pay","$19.00","$17.50"),("Hours a week","40","40"),("Health insurance*","$220","$60"),("401(k) match","None","Up to $1,500"),("Paid days off","5","10")],(20,186,324))+[T(20,304,"*What you pay each month. The match is per year.",14,fill=SOFT)])
+save("sample-resume.svg",380,"Jordan Kim","partyking09@example.com",[T(20,94,"Work",16,weight=700),T(20,120,"Cashier, Elm Street Grocery, 2026 to now"),T(36,146,"Rang up 150 customers per shift",16),T(36,170,"Trained 3 new cashiers",16),T(20,202,"Dishwasher, Corner Diner, summer 2025"),T(36,228,"Did stuff in the kitchen",16),rule(246),
+  T(20,272,"Skills",16,weight=700),T(20,298,"Speak Spanish, work well on a team, use spreedsheets",16),rule(314),T(20,338,"Activities",16,weight=700),T(20,362,"Captain of the wrestling team",16)])
+
+# ---- Insurance: a car policy, two health plans and an explanation of benefits
+save("auto-policy.svg",326,"Evergreen Auto Insurance","Policy summary: Sam Rivera, 2018 sedan",[T(20,92,"Harm to other people",15,weight=700)]+pairs([("Injuries, per person","up to $50,000"),("Injuries, per crash","up to $100,000"),("Property damage","up to $25,000")],118)
+  +[T(20,216,"Damage to Sam's car",15,weight=700)]+pairs([("Collision","$1,000 deductible"),("Comprehensive","$250 deductible"),("Premium for 6 months","$780",1)],242))
+A,B=(280,6000,.3,9000),(430,1500,.2,6000);print("health plans, worst year:",A[0]*12+A[3],B[0]*12+B[3])
+save("health-plans.svg",254,"Two health plans","What you pay",table(["","Plan A","Plan B"],[(k,f(x),f(y)) for k,f,x,y in zip(("Monthly premium","Yearly deductible","Coinsurance after that","Out-of-pocket maximum"),(d,d,lambda v:f"{v:.0%}",d),A,B)],(20,240,360)))
+c,k=900,520;save("explanation-of-benefits.svg",304,"Clearwater Health Plan","Explanation of benefits. THIS IS NOT A BILL.",pairs([("Service","X-ray, Mesa Hospital"),("Network","In-network"),("Hospital charged",money(c)),("Network discount","−"+money(c-k)),("Allowed amount",money(k)),("Plan paid (80%)","−"+money(k*.8)),("You may owe (20%)",money(k*.2),1)]))
+
+# ---- Taxes: a pay stub, a wage statement and the 2027 brackets for one person (IRS news release IR-2026-133)
+g=25*16;ss,mc,fed,st=round(g*.062,2),round(g*.0145,2),9,11
+save("pay-stub.svg",350,"Bluebird Cafe: weekly pay stub","Lena Ortiz, 25 hours at $16.00",pairs([("Gross pay",money(g),1),("Federal income tax","−"+money(fed)),("Social Security","−"+money(ss)),("Medicare","−"+money(mc)),("State income tax","−"+money(st)),("Net pay",money(g-ss-mc-fed-st),1)],98,34)+[rule(292),T(20,322,"Gross pay so far this year"),T(W-20,322,money(g*7),anchor="end")])
+g=9600;save("w2-summary.svg",272,"Wage statement for 2027","Lena Ortiz (simplified Form W-2)",pairs([("Wages",money(g),1),("Federal income tax withheld",money(310)),("Social Security tax withheld",money(g*.062)),("Medicare tax withheld",money(g*.0145)),("State income tax withheld",money(260))],98,35))
+BR=[(0,12800,10),(12800,52025,12),(52025,109125,22),(109125,208325,24)]
+tax=lambda x:sum((min(x,b)-a)*r/100 for a,b,r in BR if x>a);print("tax on 20,000:",tax(20000),"on 13,800:",tax(13800))
+save("tax-brackets-2027.svg",284,"Federal income tax rates, 2027","For a single person",table(["This part of taxable income","Is taxed at"],[(f"{d(a)} to {d(b)}",f"{r}%") for a,b,r in BR],(20,330))+[T(20,270,"Higher rates apply above $208,325.",15,fill=SOFT)])

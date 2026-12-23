@@ -122,12 +122,12 @@ function welcome(){
   state="wait";
   const touch=document.body.classList.contains("touch");
   panel(`<h1 tabindex="-1">Jump Start</h1>
-    <p>Your robot has a dead battery. Every jump uses one charge, and you earn charge by answering questions.</p>
-    <p>Right on the first try earns <strong>${FIRST_TRY} jumps</strong>. If it takes more tries, you earn <strong>${LATER_TRY}</strong>. Press jump again in the air for a second jump, which reaches the light bulbs.</p>
+    <p>Your robot’s battery is dead. Every jump uses one charge, and you earn more by answering questions.</p>
+    <p>If you get a question right on the first try, you earn <strong>${FIRST_TRY} jumps</strong>. If it takes you more tries, you still get <strong>${LATER_TRY}</strong>. To reach the light bulbs, press jump again while you’re in the air.</p>
     <p>You have five and a half minutes.</p>
     <p>${touch?"Use the buttons at the bottom to move and jump.":"Move with the arrow keys or A and D. Jump with the space bar."}</p>
     <button class="main" id="go">Start</button>
-    <p class="small" style="margin:14px 0 0">Can’t play a jumping game? <a id="plain">Quick Check</a> asks the same kind of questions.</p>`);
+    <p class="small" style="margin:14px 0 0">If you can’t play a jumping game, that’s fine. Do <a id="plain">Quick Check</a> instead. It has the same kind of questions.</p>`);
   $("plain").href="quick-check.html"+location.search;
   $("go").onclick=()=>{began=EntryTicket.keep.begin();resume();save()};
 }
@@ -136,13 +136,13 @@ function save(){if(began&&state!=="wait"&&state!=="end")EntryTicket.keep.save({t
 function comeBack(s,t0){
   QUESTIONS=s.QUESTIONS;reset(true);({spare,answers,energy,next,falls,pending}=s);bulbs.forEach((b,i)=>b.got=s.got[i]);
   bot.safe=bot.on=roofs[s.roof];bot.safeAt=s.at;bot.x=bot.safe.x+s.at;bot.y=bot.safe.y;cam={x:bot.x,y:bot.y};began=new Date(t0);state="ask";size();hud();
-  panel(`<h2 tabindex="-1">Welcome back</h2><p>Your game is where you left it, and the clock is still running.</p><button class="main" id="go">Keep going</button>`);$("go").onclick=resume;
+  panel(`<h2 tabindex="-1">Welcome back</h2><p>Your game is right where you left it, but the clock is still running.</p><button class="main" id="go">Keep going</button>`);$("go").onclick=resume;
 }
 function ask(bonus){
   state="ask";const was=pending;pending=null;   // was: this question, half answered before the page reloaded
   let q;if(bonus){if(!spare.length)spare=mix(unit.questions.filter(x=>!QUESTIONS.slice(next).includes(x)));q=spare.pop()||QUESTIONS[0]}else q=QUESTIONS[next];
   let first=!bonus&&was?.first||null,second=!bonus&&was?.second||null;if(first)pending=was;   // the first answer is the score; the second is the second try
-  panel(`<p class="small">${bonus?"Bonus question. It won’t change your score.":`Question ${next+1} of ${QUESTIONS.length}`}<span id="from"></span></p><h2 tabindex="-1"></h2><div class="opts"></div><p id="say" role="status"></p><p id="why" hidden></p><button class="main" id="on" hidden></button>`);
+  panel(`<p class="small">${bonus?"Bonus question. It doesn’t count toward your score.":`Question ${next+1} of ${QUESTIONS.length}`}<span id="from"></span></p><h2 tabindex="-1"></h2><div class="opts"></div><p id="say" role="status"></p><p id="why" hidden></p><button class="main" id="on" hidden></button>`);
   box.querySelector("h2").textContent=q.prompt;const src=EntryTicket.sourceCard(q);if(src){box.querySelector("h2").before(src);box.scrollTop=0}if(q.review)$("from").textContent=". Review from "+q.review;const opts=box.querySelector(".opts"),say=$("say");
   mix(q.options).forEach((o,i)=>{const b=document.createElement("button"),n=document.createElement("b"),t=document.createElement("span");n.textContent=i+1;t.textContent=o;b.append(n,t);if(o===first||o===second){b.disabled=true;b.classList.add("wrong")}
     b.onclick=()=>{
@@ -166,7 +166,7 @@ function finish(late){
   state="end";if(!late){glow=1;burst(bot.x,bot.y-30,30)}
   setTimeout(()=>{
     const right=answers.filter(a=>a.correct).length,lit=bulbs.filter(b=>b.got).length;
-    panel(`<h1 tabindex="-1">${late?"Time’s up!":"The power is back on!"}</h1><p>You got ${right} of ${answers.length} right on the first try and collected ${lit} of ${bulbs.length} light bulbs.</p><p>Your score is the questions, not the bulbs.</p><button class="main" id="done">See my results</button>`);
+    panel(`<h1 tabindex="-1">${late?"Time’s up!":"The power is back on!"}</h1><p>You got ${right} of ${answers.length} right on the first try and collected ${lit} of ${bulbs.length} light bulbs.</p><p>Your score comes from the questions, not the bulbs.</p><button class="main" id="done">See my results</button>`);
     $("done").onclick=()=>{box.close();state="wait";$("stage").hidden=true;$("after").hidden=false;scrollTo(0,0);
       EntryTicket.showResults({container:$("results"),gameTitle:"Jump Start",subject:unit.courseName,topic:unit.label+(cut?" (time ran out)":""),questions:answers,startedAt:began,finishedAt:new Date,onPlayAgain:again})};
   },late?0:calm.matches?500:2000);
