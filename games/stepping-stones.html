@@ -15,7 +15,7 @@
 .picks button{background:#5d7480;color:#fff;border-color:#37505d;border-radius:26px 30px 24px 32px;justify-content:center;text-align:center;min-height:72px}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>This game needs JavaScript turned on.</p></noscript></main>
+<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
 <script src="../content/courses.js"></script>
 <script src="../shared/unit.js"></script>
 <script src="../shared/results.js"></script>
@@ -36,7 +36,7 @@ function play(pack){
   const show=h=>{fit();Kit.toQuestion(h);const c=panel.querySelector(".count"),p=$("#pond"),low=getComputedStyle(p).position==="sticky"?parseFloat(getComputedStyle(p).top)+p.offsetHeight:0;
     if(low&&c.getBoundingClientRect().top<low){c.style.scrollMarginTop=low+8+"px";c.scrollIntoView()}};
   const count=q=>el("p",{className:"count",textContent:`Stone ${at+2} of ${STEPS}. ${MAX-asked} question${MAX-asked===1?"":"s"} left.`+(q?Kit.from(q):"")});
-  function intro(){at=-1;Kit.intro(box,{title:"Stepping Stones",scene,steps:["Choose a topic, then answer its question.","A right answer moves the frog one stone. On a wrong answer, the stone turns out to be a turtle, so try another.",`Cross all ${STEPS} stones before you run out of ${MAX} questions.`],onStart:begin});Pond.mount($("#pond"))}
+  function intro(){at=-1;Kit.intro(box,{title:"Stepping Stones",scene,steps:["Pick a topic, then answer the question.","If you get it right, the frog moves up one stone. If you get it wrong, that stone was actually a turtle, so you’ll have to try another one.",`Get across all ${STEPS} stones before you use up your ${MAX} questions.`],onStart:begin});Pond.mount($("#pond"))}
   function begin(){
     // Enough spares to offer a choice of topics each turn
     pool=Kit.deal(pack.questions,Math.min(pack.questions.length,MAX+6));back=Kit.deal(pack.review.questions,Math.min(pack.review.questions.length,6));at=-1;read=pack.pickSources(MAX);asked=0;log=[];now=null;t0=EntryTicket.keep.begin();run();
@@ -55,7 +55,7 @@ function play(pack){
     // The third and sixth questions come from finished units
     const from=back.length&&(asked===2||asked===5)?back:pool,seen=new Set(),offer=from.filter(q=>q.topic&&!seen.has(q.topic)&&seen.add(q.topic)).slice(0,3);
     if(offer.length<2)return ask(from[0]);
-    const h=el("h2",{tabIndex:-1,textContent:from===back?"Review stone! Pick a topic from an earlier unit.":"Which topic is your next stone?"});
+    const h=el("h2",{tabIndex:-1,textContent:from===back?"This one is review. Pick a topic from an earlier unit.":"Which topic do you want next?"});
     panel.replaceChildren(count(),h,el("div",{className:"opts picks"},...offer.map(q=>el("button",{textContent:pack.topicName(q.topic),onclick:()=>ask(q)}))));
     box.classList.remove("reading");if(asked)show(h);
   }
@@ -73,7 +73,7 @@ function play(pack){
       now=null;save();
       fit();box.classList.remove("reading");pond.move(ok);
       const across=at>=STEPS,over=across||asked>=MAX||!pool.length;
-      Kit.say(say,across?"Correct, and you made it across!":ok?"Correct! The frog hops forward.":"Splash! That stone was a turtle.",(over&&!across?"You are out of questions, "+(STEPS-at-1)+(STEPS-at-1===1?" stone":" stones")+" short. ":"")+(ok?q.why||"":"You get a second try at this question at the end."));
+      Kit.say(say,across?"Correct, and you made it across!":ok?"Correct! The frog hops forward.":"Splash! That stone was a turtle.",(over&&!across?"You’re out of questions, "+(STEPS-at-1)+(STEPS-at-1===1?" stone":" stones")+" short. ":"")+(ok?q.why||"":"You’ll get another shot at this question at the end."));
       next.textContent=over?"Finish":"Next stone";next.onclick=()=>{
         if(over)return Kit.finish(box,"Stepping Stones",pack,log,t0,begin);choose()};
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});

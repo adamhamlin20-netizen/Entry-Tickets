@@ -4,8 +4,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="shared/site.css">
 </head><body>
-<main class="wrap" style="padding-block:48px"><h1>Today’s entry ticket</h1><p id="say" role="status" style="margin-top:10px">Opening today’s game.</p>
-<noscript><p>These games need JavaScript turned on.</p></noscript></main>
+<main class="wrap" style="padding-block:48px"><h1>Today’s entry ticket</h1><p id="say" role="status" style="margin-top:10px">Give it a second. I’m getting today’s game ready.</p>
+<noscript><p>You need to turn on JavaScript to play these games.</p></noscript></main>
 <script src="content/courses.js"></script>
 <script src="shared/unit.js"></script>
 <script src="games.js"></script>
@@ -15,7 +15,7 @@
 const {currentUnits,screen}=EntryTicket.site,{today,valid,ticket}=EntryTicket.daily,q=new URLSearchParams(location.search);
 const course=COURSES.find(c=>c.id===q.get("class"));
 if(!course)return screen("Which class are you in?","",COURSES.map(c=>({name:c.name,href:"daily.html?class="+c.id})));
-const again=[{name:"Try again",href:location.href}],stop=()=>screen("Today’s ticket didn’t open","Check your internet connection and try again. If it still doesn’t open, tell your teacher.",again);
+const again=[{name:"Try again",href:location.href}],stop=()=>screen("Today’s ticket didn’t open","Check your internet and try again. If it still won’t open, let me know.",again);
 try{
   const unit=(await currentUnits())[course.id];if(!unit)return stop();
   const t=await ticket(course,unit,valid(q.get("date"))?q.get("date"):today());
