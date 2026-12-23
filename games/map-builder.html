@@ -61,7 +61,7 @@ function play(pack,{m,chosen}){
     rounds=plan();r=0;log=[];t0=new Date();title={...pack,label:[...new Set(rounds.map(x=>x.set.label||x.set.name))].join(", ")};
     round();Kit.clock.start(()=>{rounds[r].close?.();record(rounds[r]);end(true)});
   }
-  function end(ranOut){const left=rounds.reduce((n,x)=>n+x.cards.length,0)-log.length;watch.disconnect();Kit.finish(box,"Map Builder",title,log,t0,begin,ranOut&&left>0)}
+  function end(ranOut){const left=rounds.reduce((n,x)=>n+x.cards.length,0)-log.length;watch.disconnect();rounds.forEach(x=>x.close?.());Kit.finish(box,"Map Builder",title,log,t0,begin,ranOut&&left>0)}
   // Scores the names a student tried in a round. A name left behind by skipping counts as missed; one cut off by the clock doesn't count
   function record(R,skipped){
     if(R.done)return;R.done=true;const y=R.set.year;
@@ -80,9 +80,9 @@ function play(pack,{m,chosen}){
     const wet=[...open].some(i=>view.places[i].water),frame=set.view==="world"?wet?[0,-50,view.size[0],view.size[1]+50]:[0,0,...view.size]:GeoMap.frame(view,set.ask,.06);
     const sheet=el("div",{className:"sheet"}),say=el("div",{className:"say"}),more=r+1<rounds.length;
     // The way on is always there, as a plain skip button until every name is placed
-    let ready=false,sure=false;
+    let ready=false,sure=0;   // sure: when the first press on skip came. A double tap doesn't count as two presses
     const next=el("button",{className:"on skip",id:"skip",textContent:more?"Skip to the next map":"Skip to my results",onclick(){
-      const n=cards.length;if(n&&!sure){sure=true;Kit.say(say,`${n} name${n>1?"s are":" is"} left.`,`${n>1?"They":"It"} will count as missed. Press the button again to skip.`);return}
+      const n=cards.length,at=performance.now();if(n&&sure&&at-sure<600)return;if(n&&!sure){sure=at;Kit.say(say,`${n} name${n>1?"s are":" is"} left.`,`${n>1?"They":"It"} will count as missed. Press the button again to skip.`);return}
       record(R,true);++r<rounds.length?round():end()}});
     function finished(){if(ready)return;ready=true;next.className="main on";next.id="next";next.textContent=more?"Next map":"See my results"}
     say.setAttribute("role","status");Kit.say(say,"",r?"":"Drag a name to the map, or tap it first.");
@@ -130,7 +130,7 @@ function play(pack,{m,chosen}){
       const me=b.id_,ok=me===id,n=name(set,me);if(!R.cards.includes(me)||state[me])return;
       const again=R.first.has(me);(again?R.second:R.first).set(me,id);light(null);
       if(!ok&&!again){hold(null);b.classList.remove("bad");b.offsetWidth;b.classList.add("bad");Kit.say(say,"Not there.",`Try ${the(n)} one more time.`);if(b.keys_)b.focus();return}
-      hold(null);last=me;state[me]=ok?again?"late":"ok":"no";open.delete(me);const at=cards.indexOf(b);cards.splice(at,1);b.remove();sure=false;if(!cards.length)finished();draw();
+      hold(null);last=me;state[me]=ok?again?"late":"ok":"no";open.delete(me);const at=cards.indexOf(b);cards.splice(at,1);b.remove();sure=0;if(!cards.length)finished();draw();
       Kit.say(say,ok?"Right!":"Not there.",ok?`You found ${the(n)}.`:`${the(n).replace(/^t/,"T")} is marked in red.`);
       if(cards.length){if(b.keys_)cards[Math.min(at,cards.length-1)].focus();return}
       const good=R.cards.filter(c=>R.first.get(c)===c).length;

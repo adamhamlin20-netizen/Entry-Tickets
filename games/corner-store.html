@@ -157,7 +157,7 @@ function play(pack){
     ask();Kit.clock.start(()=>over(log.length<jobs.length));
   }
   function ask(){
-    const p=jobs[n],marked=level===1;let tries=0,entry=null,mine=[];
+    const p=jobs[n],marked=level===1;let tries=0,first=null,entry=null,mine=[];
     const h=el("h2",{tabIndex:-1,textContent:ASK[p.kind](p)}),say=el("div",{className:"say"});say.setAttribute("role","status");
     const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<jobs.length?"Next customer":"See my results",onclick(){++n<jobs.length?ask():over(false)}});
     const check=el("button",{className:"main",id:"check",textContent:p.kind==="count"?"Check":p.kind==="pay"?"Pay":"Give the change",onclick:()=>answer()});
@@ -177,7 +177,7 @@ function play(pack){
       entry=()=>{if(!mine.length){Kit.say(say,"Tap the bills and coins you want to use first.");return null}return total(mine)};
       lock=()=>{for(const b of w.children)b.disabled=true};parts.push(el("p",{className:"count",textContent:"Tap money to pick it up. Tap again to put it back."}),w,sum,acts);
     }else{
-      const counter=el("div",{className:"counter"}),row=el("div",{className:"money"}),hint=el("p",{textContent:"Tap money in the drawer to put it here."}),sum=el("p",{className:"sum"});
+      const counter=el("div",{className:"counter"}),row=el("div",{className:"money fast"}),hint=el("p",{textContent:"Tap money in the drawer to put it here."}),sum=el("p",{className:"sum"});
       const clear=el("button",{id:"clear",type:"button",textContent:"Clear",onclick(){mine=[];show()}});
       function show(){row.replaceChildren(...mine.map((v,i)=>{const b=el("button",{className:"piece",type:"button",onclick(){mine.splice(i,1);show();(row.children[Math.min(i,mine.length-1)]||h).focus({preventScroll:true})}},art(v,marked));b.setAttribute("aria-label","Take back the "+nameOf(v));return b}));
         hint.hidden=mine.length>0;sum.textContent=mine.length?running():"";sum.hidden=!sum.textContent;clear.disabled=!mine.length}
@@ -193,7 +193,10 @@ function play(pack){
       acts.append(clear);show();parts.push(el("div",{className:"two"},el("div",{},slip,paidWith),el("div",{},drawer,counter)),live,acts);
     }
     function answer(){
-      const c=entry();if(c===null)return;const ok=c===p.right;tries++;
+      const c=entry();if(c===null)return;
+      // A double tap, or Enter held down, sends the same answer again. That doesn't use up the second try.
+      if(tries&&c===first){Kit.say(say,`You already tried ${cash(c)}.`,p.kind==="count"?"Count again and type a different amount.":"Change what you picked, then try again.");say.scrollIntoView({block:"nearest"});return}
+      const ok=c===p.right;tries++;first=c;
       if(tries===1)log.push({prompt:RECORD[p.kind](p),studentAnswer:cash(c),correctAnswer:cash(p.right),correct:ok,note:why(p)});
       else Object.assign(log.at(-1),{secondAnswer:cash(c),secondCorrect:ok});
       if(!ok&&tries===1){

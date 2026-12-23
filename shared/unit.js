@@ -5,6 +5,16 @@ const files={};
 window.addUnit=(course,unit,data)=>{files[course+"-"+unit]=data};
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 
+// A double tap must not press a button on the next screen, such as an answer to the next question. The second tap is dropped
+// when the first one's button is gone and it lands in the same spot. Class "fast" is for places where quick taps are normal.
+let tap={at:-1e4};
+addEventListener("click",e=>{
+  if(!e.detail)return;   // from a keyboard
+  const now=performance.now(),b=tap.on;
+  if(now-tap.at<350&&Math.hypot(e.clientX-tap.x,e.clientY-tap.y)<30&&!(b.isConnected&&b.getClientRects().length)&&!e.target.closest?.(".fast")){e.preventDefault();e.stopPropagation();return}
+  tap={at:now,x:e.clientX,y:e.clientY,on:e.target};
+},true);
+
 // "us-history-6" to {course, unit}, or null
 function find(key){
   const m=/^([a-z-]+)-(\d+)$/.exec(key||""),course=m&&COURSES.find(c=>c.id===m[1]),unit=course&&course.units.find(u=>u.id===+m[2]);
