@@ -307,7 +307,7 @@ addUnit("us-history", 6, {
       options: ["Large companies limiting competition", "Workers being hurt by unsafe machines", "States printing their own paper money", "Railroads refusing to carry the mail"],
       why: "This is the Sherman Antitrust Act. At first, courts often used it against unions rather than big businesses." },
     { topic: "6.13", prompt: "Which group’s complaints does this platform mainly express?",
-      source: { quote: "The fruits of the toil of millions are boldly stolen to build up colossal fortunes for a few.", credit: "People’s Party platform, Omaha, Nebraska, 1892" },
+      source: { quote: "The fruits of the toil of millions are boldly stolen to build up colossal fortunes for a few …", credit: "People’s Party platform, Omaha, Nebraska, 1892" },
       options: ["Farmers and workers who felt cheated by big business", "Bankers who wanted a strong gold standard", "Factory owners who wanted higher tariffs", "City bosses who ran political machines"],
       why: "The People’s Party, or Populists, called for steps such as government ownership of railroads and more silver money." },
     { topic: "6.13", prompt: "What point was Bryan making?",

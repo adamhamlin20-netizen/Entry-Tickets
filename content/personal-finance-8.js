@@ -66,7 +66,7 @@ addUnit("personal-finance", 8, {
     { topic: "8.5", prompt: "Which program covers many people with low incomes?",
       options: ["Medicaid", "Medicare", "Social Security", "COBRA"],
       why: "Medicare is mainly for people 65 and older." },
-    { topic: "8.5", prompt: "How do most working-age adults in the U.S. get health insurance?",
+    { topic: "8.5", prompt: "How do most working-age adults in the US get health insurance?",
       options: ["Through an employer", "Through their bank", "Through a landlord", "Through a car insurer"],
       why: "Many employers pay part of the premium." },
     { topic: "8.5", prompt: "You lose your job and your health plan. What can you usually do?",
