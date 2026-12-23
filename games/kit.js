@@ -44,12 +44,13 @@ const Kit = {
   },
   /* Closes an enlarged source picture that is still open when time runs out. */
   closePicture() { document.querySelectorAll('dialog.source-big[open]').forEach(d => d.close()); },
-  /* Offers a second try at missed questions that carry a retry (see ../shared/second-try.js), then shows the results. */
-  async finish(box, title, pack, questions, startedAt, again, ranOut) {
+  /* Offers a second try at missed questions that carry a retry (see ../shared/second-try.js), then shows the results.
+     written is optional: { prompt, answer }, shown under the questions. */
+  async finish(box, title, pack, questions, startedAt, again, ranOut, written) {
     Kit.clock.stop(); Kit.closePicture(); box.className = 'done';
-    const save = () => EntryTicket.keep.save({ t0: startedAt, end: { title, pack: { courseName: pack.courseName, label: pack.label }, questions, ranOut } });
+    const save = () => EntryTicket.keep.save({ t0: startedAt, end: { title, pack: { courseName: pack.courseName, label: pack.label }, questions, ranOut, written } });
     save(); questions = await EntryTicket.secondTry({ container: box, questions, startedAt, onAnswer: save });
-    EntryTicket.showResults({ container: box, gameTitle: title, subject: pack.courseName, topic: pack.label + (ranOut ? ' (time ran out)' : ''), questions, startedAt, onPlayAgain: again });
+    EntryTicket.showResults({ container: box, gameTitle: title, subject: pack.courseName, topic: pack.label + (ranOut ? ' (time ran out)' : ''), questions, startedAt, written, onPlayAgain: again });
     scrollTo(0, 0);
   },
   /* Opens a game: back to where it was if the page has reloaded, otherwise the opening screen.
@@ -58,7 +59,7 @@ const Kit = {
     const s = EntryTicket.keep.load();
     if (s) try {
       if (s.results) { box.className = 'done'; EntryTicket.showResults({ ...s.results, container: box, onPlayAgain: begin }); return; }
-      if (s.end) { Kit.finish(box, s.end.title, s.end.pack, s.end.questions, new Date(s.t0), begin, s.end.ranOut); return; }
+      if (s.end) { Kit.finish(box, s.end.title, s.end.pack, s.end.questions, new Date(s.t0), begin, s.end.ranOut, s.end.written); return; }
       if (s.game) { resume(s.game, new Date(s.t0)); return; }
     } catch (e) { console.error(e); Kit.clock.stop(); }
     EntryTicket.keep.clear(); intro();

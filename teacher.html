@@ -13,7 +13,7 @@ select{display:block;width:100%;font:inherit;font-weight:500;min-height:48px;pad
 fieldset{min-width:0;border:0;padding:0;margin:0}legend{font-weight:700;padding:0}
 .t{display:flex;gap:10px;align-items:flex-start;min-height:44px;padding-block:9px;border-top:1px solid var(--rule)}
 .t input{width:22px;height:22px;flex:none;margin:2px 0 0;accent-color:var(--main)}.t small{display:block;font-size:14px;color:var(--soft)}
-.l{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;justify-content:space-between;padding-block:10px;border-top:1px solid var(--rule)}.l:first-child{border:0}.l>a{font-weight:700;padding-block:10px}
+.l{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;justify-content:space-between;padding-block:10px;border-top:1px solid var(--rule)}.l:first-child{border:0}.l>a{font-weight:700;padding-block:10px;flex:1 1 180px}.acts{display:flex;flex-wrap:wrap;gap:10px}
 code{display:block;width:100%;font:15px/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;margin-block:6px 10px}
 .l button,#link button,#sgames button{min-height:44px;padding:8px 16px}
 .groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px 24px;margin-top:10px}
@@ -25,6 +25,8 @@ tr.today{font-weight:700}h3{font-size:24px;margin:26px 0 8px}details{margin-top:
 <main class="wrap"><h1>Links for your classes</h1>
 <section class="box" style="margin-top:24px"><h2>Daily ticket</h2><p>Post a class’s link in Canvas once. It opens a new ticket each school day.</p>
 <div id="daily" style="margin-top:14px"></div><p id="told" role="status"></p>
+<details id="embed"><summary>Show the ticket inside a Canvas page</summary><p>An embed code puts the game right in the assignment, so students don’t leave Canvas. This hasn’t been tried in a real Canvas course yet, so check it as a student first: play a game there, and make sure the results download.</p>
+<ol><li>Choose “Copy embed code” beside the class above.</li><li>In Canvas, edit the assignment and open the HTML editor, the &lt;/&gt; button under the text box.</li><li>Paste the code and save.</li></ol><p>If the game doesn’t show or the download doesn’t work, use the plain link.</p></details>
 <h3>Coming up</h3><div class="days" id="days" tabindex="0" role="region" aria-label="Daily games"></div>
 <p class="none" style="margin-top:12px">Open a game to try it before class, or to give an absent student that day’s ticket. Weekends keep Friday’s ticket.<span id="fridays" hidden> From January 8, every other Friday is a skills game.</span></p></section>
 <h2 style="margin-top:36px">More</h2>
@@ -34,6 +36,7 @@ tr.today{font-weight:700}h3{font-size:24px;margin:26px 0 8px}details{margin-top:
 <div class="two"><div><label class="f">Class<select id="course"></select></label><label class="f">Unit<select id="unit"></select></label>
 <fieldset><legend>Topics</legend><p class="none" style="margin-block:4px 10px">Leave them all unchecked to use the whole unit.</p><div id="topics"></div></fieldset><label class="t"><input type="checkbox" id="review" checked><span>Mix in review from finished units<small>About a quarter of the questions or terms come from units before this one.</small></span></label></div>
 <div><div id="links"><label class="f">Game<select id="which"></select></label><p id="held" class="none"></p><div id="link"></div></div><p id="say" role="status"></p></div></div></details>
+<details class="box" id="ap"><summary>Get ready for the AP exam</summary><p>Post one of these links when you start reviewing. It opens a new ticket each school day, with questions from every unit up to the one the class is on now. Units that count more on the exam come up more often. Every fourth day has a source and a short answer to write.</p><div id="aplinks" style="margin-top:14px"></div><p id="aptold" role="status"></p><p class="none">To review only some units, choose AP Review under “Make a link for a skills game”.</p></details>
 <details class="box" id="skills" hidden><summary>Make a link for a skills game</summary><p>These games don’t follow your units. Change what a game covers, or leave it alone for a mix.</p>
 <div class="two"><label class="f">Class<select id="scourse"></select></label><label class="f">Game<select id="sgame"></select></label></div><div id="sgames"></div><p id="ssay" role="status"></p></details>
 <details class="box" id="home"><summary>The student home page</summary><p>The <a href="index.html">student home page</a> has today’s ticket and every other game for the unit each class is on now, so one link in Canvas can last all year:</p><ul id="now"></ul></details>
@@ -44,12 +47,13 @@ tr.today{font-weight:700}h3{font-size:24px;margin:26px 0 8px}details{margin-top:
 <script src="shared/maps/choices.js"></script>
 <script src="games.js"></script>
 <script src="shared/daily.js"></script>
+<script src="shared/exam.js"></script>
 <script>(async()=>{
 const {query,content,unitGames,skillGames,LISTS,currentUnits}=EntryTicket.site,{today,ticket}=EntryTicket.daily,now=await currentUnits().catch(()=>({})),$=i=>document.getElementById(i);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
 const course=()=>COURSES.find(c=>c.id===$("course").value),unit=()=>course().units.find(u=>u.id===+$("unit").value);
 const plural=(n,w)=>n+" "+(n===1?w:w+"s");
-const count=(c,t)=>LISTS.map(k=>[c[k].filter(x=>!t||x.topic===t||x.topics?.includes(t)).length,k.slice(0,-1)]).filter(x=>x[0]).map(x=>plural(...x)).join(", ")||"nothing yet";
+const count=(c,t)=>LISTS.map(k=>[c[k].filter(x=>!t||x.topic===t||x.topics?.includes(t)).length,k==="sets"?"AP set":k.slice(0,-1)]).filter(x=>x[0]).map(x=>plural(...x)).join(", ")||"nothing yet";
 let turn=0,linkTurn=0;
 $("course").innerHTML=COURSES.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join("");
 $("now").innerHTML=COURSES.map(c=>`<li><b>${esc(c.name)}</b>: ${esc(now[c.id]?.name||"no unit found")}</li>`).join("");
@@ -68,11 +72,12 @@ async function links(){
   $("held").textContent=(on.length?plural(on.length,"topic"):"Whole unit")+": "+count(c)+(ok.length?"":". There aren’t enough questions here for any game yet. Try more topics or another unit.");
   $("link").innerHTML=ok.length?linkBox(new URL($("which").value+query(key,on,$("review").checked),location.href).href):"";
 }
-const linkBox=u=>`<code>${esc(u)}</code><button data-u="${esc(u)}">Copy link</button>`;
-const copier=say=>async e=>{const u=e.target.dataset.u;if(!u)return;
-  try{await navigator.clipboard.writeText(u);$(say).textContent="Link copied."}catch{
-    if(e.target.dataset.show&&!e.target.nextElementSibling)e.target.insertAdjacentHTML("afterend",`<code>${esc(u)}</code>`);   // daily links show only when they have to be copied by hand
-    $(say).textContent="Copying is blocked here. Select the link and copy it."}};
+const embed=(u,name)=>`<iframe src="${esc(u)}" title="${esc(name)}" width="100%" height="800"></iframe>`;   // Canvas keeps these attributes
+const linkBox=u=>`<code>${esc(u)}</code><div class="acts"><button data-u="${esc(u)}">Copy link</button><button data-embed="1" data-u="${esc(embed(u,"Entry ticket"))}">Copy embed code</button></div>`;
+const copier=say=>async e=>{const u=e.target.dataset.u,code=e.target.dataset.embed;if(!u)return;
+  try{await navigator.clipboard.writeText(u);$(say).textContent=code?"Embed code copied. Paste it in the HTML editor in Canvas.":"Link copied."}catch{
+    if(e.target.dataset.show||code){const row=e.target.closest(".l,.acts"),old=row.querySelector("code");if(old)old.textContent=u;else row.insertAdjacentHTML("beforeend",`<code>${esc(u)}</code>`)}   // shown only when it has to be copied by hand
+    $(say).textContent="Copying is blocked here. Select the "+(code?"code":"link")+" and copy it."}};
 $("links").onclick=copier("say");$("daily").onclick=copier("told");
 // Skills games. A game's options in games.js become menus (pick one) or checkboxes (pick many) that add to its link.
 const choicesOf=(o,c)=>(Array.isArray(o.choices)?o.choices:o.choices[c.id]||[]).map(x=>Array.isArray(x)?{items:[x]}:x);
@@ -94,7 +99,9 @@ const able=COURSES.filter(c=>skillGames(c).length);
 $("skills").hidden=$("fridays").hidden=!able.length;
 if(able.length){$("scourse").innerHTML=able.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join("");$("scourse").onchange=skillMenu;$("sgame").onchange=skills;$("sgames").onchange=skillLink;$("sgames").onclick=copier("ssay");skillMenu()}
 const permanent=c=>new URL("daily.html?class="+c.id,location.href).href;
-$("daily").innerHTML=COURSES.map(c=>`<div class="l"><a href="${esc(permanent(c))}">${esc(c.name)}</a><button data-show="1" data-u="${esc(permanent(c))}" aria-label="Copy the ${esc(c.name)} link">Copy link</button></div>`).join("");
+const linkRows=(list,link,kind)=>list.map(c=>`<div class="l"><a href="${esc(link(c))}">${esc(c.name)}</a><button data-show="1" data-u="${esc(link(c))}" aria-label="Copy the ${esc(c.name)} link">Copy link</button><button data-show="1" data-embed="1" data-u="${esc(embed(link(c),c.name+" "+kind))}" aria-label="Copy the ${esc(c.name)} embed code">Copy embed code</button></div>`).join("");
+$("daily").innerHTML=linkRows(COURSES,permanent,"entry ticket");
+$("aplinks").innerHTML=linkRows(COURSES.filter(c=>EntryTicket.exam.courses.includes(c.id)),c=>permanent(c)+"&ticket=ap","AP review ticket");$("aplinks").onclick=copier("aptold");
 $("numbers").innerHTML=COURSES.map(c=>`<div><b>${esc(c.name)}</b><ul>${c.units.map(u=>`<li>${u.id}: ${esc(u.name.replace(/^(Unit|Period) \d+: /,""))}</li>`).join("")}</ul></div>`).join("");
 // The last two school days, today and the next six
 async function days(){
