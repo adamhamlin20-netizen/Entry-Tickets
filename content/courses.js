@@ -123,7 +123,7 @@ const COURSES = [
     ]
   },
   {
-    id: "human-geography", name: "Human Geography", sets: [4, 5, 6, 7],
+    id: "human-geography", name: "Human Geography", sets: [1, 2, 3, 4, 5, 6, 7],
     source: "AP Human Geography Course and Exam Description",
     units: [
       { id: 1, name: "Unit 1: Thinking Geographically", topics: {
