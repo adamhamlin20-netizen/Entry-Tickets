@@ -28,6 +28,7 @@ function enlarge(s){
 function sourceCard(q,scrollTo){
   const s=q&&q.source;if(!s)return null;
   const credit=make("figcaption",{textContent:s.credit});
+  if(s.text)return make("figure",{className:"source"},make("blockquote",{textContent:s.text}),credit);   // a situation, not anyone's words, so no quotation marks
   if(s.quote)return make("figure",{className:"source"},make("blockquote",{textContent:"“"+s.quote+"”"}),credit);
   const pic=make("img",{src:folder+s.image,alt:s.alt});
   if(scrollTo)pic.addEventListener("load",()=>{if(scrollTo.contains(pic))scrollTo.scrollIntoView()},{once:true});
