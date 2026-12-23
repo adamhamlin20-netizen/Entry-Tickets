@@ -89,7 +89,7 @@ const GAMES = [
     page: "games/corner-store.html",
     courses: ["personal-finance"],
     options: [
-      { key: "level", label: "Level", choices: [["", "Students choose"], ["1", "Level 1: under $10, coin values marked"], ["2", "Level 2: under $20"], ["3", "Level 3: up to $100"]] },
+      { key: "level", label: "Level", choices: [["", "Students choose"], ["1", "Level 1: under $10, coins labeled"], ["2", "Level 2: under $20"], ["3", "Level 3: up to $100"]] },
       { key: "play", label: "Practice", choices: [["", "A mix of all three"], ["count", "Counting money"], ["pay", "Paying exact amounts"], ["change", "Making change"]] }
     ]
   }
