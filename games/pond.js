@@ -1,5 +1,5 @@
 /* The pond picture for Stepping Stones: a frog crosses six stones while day turns to night.
-   Pond.mount(canvas) draws it and returns { move(right) }. Moves asked for while one is running wait their turn.
+   Pond.mount(canvas, stone) draws it and returns { move(right) }. Moves asked for while one is running wait their turn.
    The game never waits for the picture. With reduced motion, the frog changes place without flying or splashing. */
 const Pond=(()=>{
 const TAU=Math.PI*2,clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t,ease=t=>t*t*(3-2*t),out=t=>1-(1-t)*(1-t),sin=Math.sin,cos=Math.cos;
@@ -137,8 +137,9 @@ const WY=222,pond={
 };
 
 
-function mount(cv){
-  const s=new Stage(cv,pond);let line=Promise.resolve(),last=0,slow=0,seen=true;
+function mount(cv,at=-1){
+  const s=new Stage(cv,pond);if(at>=0){s.at=Math.min(at,6);s.h.x=s.cx=SX(s.at);s.h.y=pond.Y(s.at);s.st.forEach((o,i)=>{o.bloom=+(i<=at)})}   // at: the stone the frog is on
+  let line=Promise.resolve(),last=0,slow=0,seen=true;
   const eye="IntersectionObserver" in window&&new IntersectionObserver(l=>{seen=l[l.length-1].isIntersecting});if(eye)eye.observe(cv);
   const loop=now=>{
     if(!cv.isConnected){if(eye)eye.disconnect();return}

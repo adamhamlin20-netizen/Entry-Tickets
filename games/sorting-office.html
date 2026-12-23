@@ -57,8 +57,13 @@ function play(pack){
     // Two different sorts when the unit has them, otherwise one
     const sets=Kit.deal(pack.sorts,Math.min(2,pack.sorts.length));
     jobs=sets.flatMap((s,k)=>mix(s.items).slice(0,sets.length>1?TOTAL/2:TOTAL).map(item=>({s,k,item})));
-    n=0;log=[];t0=new Date();tally={};ask();
-    Kit.clock.start(()=>{document.removeEventListener("keydown",keyed);Kit.finish(box,"Sorting Office",pack,log,t0,begin,log.length<jobs.length)});
+    n=0;log=[];t0=EntryTicket.keep.begin();tally={};run();
+  }
+  const save=()=>Kit.save({jobs,log,tally},t0);
+  function resume(s,began){({jobs,log,tally}=s);t0=began;n=log.length;n<jobs.length?run():Kit.finish(box,"Sorting Office",pack,log,t0,begin)}
+  function run(){
+    save();ask();
+    Kit.clock.start(()=>{document.removeEventListener("keydown",keyed);Kit.finish(box,"Sorting Office",pack,log,t0,begin,log.length<jobs.length)},t0);
   }
   // The bin is given away by a miss, so the second try asks for the reason. Wrong choices are reasons for the other bins.
   function reason(s,item){
@@ -97,7 +102,7 @@ function play(pack){
     }
     async function send(i){
       if(over||!s.groups[i])return;over=true;const ok=i===item.group,id=k+"-"+item.group,had=tally[id]||0,job=n;tally[id]=had+1;
-      log.push({prompt:s.prompt+" “"+item.text+"”",studentAnswer:s.groups[i],correctAnswer:right,correct:ok,note:item.why,retry:reason(s,item)});
+      log.push({prompt:s.prompt+" “"+item.text+"”",studentAnswer:s.groups[i],correctAnswer:right,correct:ok,note:item.why,retry:reason(s,item)});save();
       bins.forEach(b=>b.children[1].disabled=true);
       await drop(i);
       if(!card.isConnected||n!==job)return;   // time ran out while the parcel was moving
@@ -112,7 +117,7 @@ function play(pack){
     Kit.toQuestion(h);
   }
   let keyed=null;
-  intro();
+  Kit.open(box,{intro,begin,resume});
 }
 EntryTicket.loadUnit({needs:{sorts:1}}).then(play);
 }</script></body></html>

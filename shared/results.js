@@ -8,7 +8,8 @@
                    // optional, for a missed question that was tried again:
                    secondAnswer, secondCorrect: true, secondPrompt }],
      // Everything below is optional
-     subject: 'US History', topic: 'Reconstruction', attempt: 1,
+     subject: 'US History', topic: 'Reconstruction',
+     attempt: 1,                           // otherwise counted by EntryTicket.keep in unit.js
      score: { earned: 8, possible: 10 },   // otherwise counted from questions
      startedAt: Date, finishedAt: Date,    // finishedAt is now if left out
      written: { prompt, answer },
@@ -84,6 +85,13 @@
       d.getFullYear() + '-' + two(d.getMonth() + 1) + '-' + two(d.getDate())].join('_') + '.png';
   }
 
+  /* The school day of a daily ticket, from &day= in the address. */
+  function dailyDay() {
+    var q = new URLSearchParams(location.search), d = q.get('day') || '';
+    if (!q.get('set') || !/^\d{4}-\d\d-\d\d$/.test(d) || isNaN(Date.parse(d))) return '';
+    return new Date(d).toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+  }
+
   function read(o) {
     var qs = (o.questions || []).map(function (q) {
       return { prompt: str(q.prompt) + (q.source ? ' (Source: ' + str(q.source.credit).replace(/\.$/, '') + ')' : ''), yours: str(q.studentAnswer), right: str(q.correctAnswer), ok: q.correct === true, note: str(q.note), review: str(q.review),
@@ -97,12 +105,12 @@
     return {
       gameTitle: str(o.gameTitle) || 'Entry ticket',
       about: [str(o.subject), str(o.topic)].filter(Boolean).join(': '),
-      attempt: o.attempt, earned: s.earned, possible: s.possible,
+      attempt: o.attempt, day: dailyDay(), earned: s.earned, possible: s.possible,
       review: qs.some(function (q) { return q.review; }) ? qs.filter(function (q) { return q.review && q.ok; }).length + ' of ' + qs.filter(function (q) { return q.review; }).length + ' correct' : '',
       count: qs.length, missed: missed, after: retried.length ? s.earned + fixed : null,
       second: !missed.length ? '' : retried.length ? fixed + ' of ' + retried.length + ' right' : 'Not taken',
       written: o.written && str(o.written.answer) ? { prompt: str(o.written.prompt), answer: str(o.written.answer) } : null,
-      finishedAt: end, ticket: ticketNumber(), name: '', word: '',
+      finishedAt: end, ticket: o.ticket || ticketNumber(), name: '', word: '',
       took: secs > 0 ? (secs >= 60 ? Math.floor(secs / 60) + ' min ' : '') + secs % 60 + ' sec' : ''
     };
   }
@@ -179,7 +187,7 @@
 
       text(r.name, 52, true, INK, M);
       y += 8;
-      [['Finished', when(r.finishedAt)], ['Class word', r.word], ['Time taken', r.took], ['Review', r.review],
+      [['Daily ticket', r.day], ['Finished', when(r.finishedAt)], ['Class word', r.word], ['Time taken', r.took], ['Review', r.review],
        ['Attempt', r.attempt ? String(r.attempt) : ''], ['Second try', r.second], ['Ticket number', r.ticket]].forEach(function (f) {
         if (!f[1]) return;
         var top = y;
@@ -225,8 +233,11 @@
   function showResults(o) {
     var host = typeof o.container === 'string' ? document.querySelector(o.container) : o.container;
     if (!host) throw new Error('EntryTicket.showResults: container not found');
+    var keep = window.EntryTicket.keep;
+    o = Object.assign({}, o, { attempt: o.attempt || (keep && keep.attempt) || 0, finishedAt: o.finishedAt || new Date() });
     var r = read(o), box = el('div'), root = box.attachShadow({ mode: 'open' });
     document.querySelectorAll('dialog.source-big[open]').forEach(function (d) { d.close(); });   /* an enlarged picture left open */
+    if (keep) keep.save({ t0: o.startedAt ? new Date(o.startedAt) : r.finishedAt, results: Object.assign({}, o, { ticket: r.ticket, container: undefined, onPlayAgain: undefined }) });   /* a reload brings these results back */
     host.textContent = ''; host.appendChild(box);
     var css = getComputedStyle(box), look = {
       accent: css.getPropertyValue('--et-accent').trim() || '#1d4e89',
@@ -240,6 +251,8 @@
     var top = card.appendChild(el('div', { class: 'top' })), t = top.appendChild(el('div'));
     t.appendChild(el('h2', null, r.gameTitle));
     if (r.about) t.appendChild(el('p', null, r.about));
+    var facts = [r.day && 'Daily ticket for ' + r.day, r.attempt > 1 && 'Attempt ' + r.attempt].filter(Boolean).join('. ');
+    if (facts) t.appendChild(el('p', null, facts));
     var mark = function (n) { return el('div', { class: 'score', role: 'img', 'aria-label': n + ' out of ' + r.possible }, n + ' / ' + r.possible); };
     if (r.after == null) top.appendChild(mark(r.earned));
     else {

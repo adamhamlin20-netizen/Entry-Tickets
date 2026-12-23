@@ -37,15 +37,19 @@ function play(pack){
   let list,n,log,t0,keyed=null;
   $("#unit").textContent=pack.courseName;
   const intro=()=>Kit.intro(box,{title:"Crack the Term",scene,steps:["Read the meaning, then pick letters to spell the term and open the safe.",`Each letter that is not in the term sets off an alarm light. At ${LIVES} lights, the safe locks.`,"Stuck? The hint fills in a letter but costs one light. You can’t use it on your last light."],onStart:begin});
-  function begin(){list=Kit.dealWithReview(pack.terms,Math.min(pack.terms.length,HOW_MANY),pack.review.terms,pack);n=0;log=[];t0=new Date();ask();
-    Kit.clock.start(()=>{document.removeEventListener("keydown",keyed);Kit.finish(box,"Crack the Term",pack,log,t0,begin,log.length<list.length)})}
-  function ask(){
+  function begin(){list=Kit.dealWithReview(pack.terms,Math.min(pack.terms.length,HOW_MANY),pack.review.terms,pack);n=0;log=[];t0=EntryTicket.keep.begin();run()}
+  // now: what the student has pressed for this term, "?" for a hint
+  function resume(s,began){({list,log}=s);t0=began;n=log.length;n<list.length?run(s.now):Kit.finish(box,"Crack the Term",pack,log,t0,begin)}
+  function run(now){ask(now);
+    Kit.clock.start(()=>{document.removeEventListener("keydown",keyed);Kit.finish(box,"Crack the Term",pack,log,t0,begin,log.length<list.length)},t0)}
+  function ask(again=[]){
+    const now=[],save=()=>Kit.save({list,log,now},t0),press=c=>{now.push(c);save()};
     const t=list[n],plain=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(),got=new Set(),isL=c=>/[A-Z]/.test(plain(c));
     const need=new Set([...plain(t.term)].filter(c=>/[A-Z]/.test(c)));let lit=0,over=false,won=false,turn=0;
     box.className="board";box.innerHTML=scene;
     const slots=el("div",{className:"slots"}),say=el("div",{className:"say"}),live=el("div",{className:"say"});live.setAttribute("role","status");
     const keys=el("div",{className:"keys"},...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map(c=>el("button",{textContent:c,onclick:()=>guess(c)})));
-    const hint=el("button",{id:"hint",textContent:"Hint: fill in a letter",onclick(){const c=[...plain(t.term)].find(c=>need.has(c)&&!got.has(c));lamp();if(!over){got.add(c);key(c,true);check("Hint used. ")}}});
+    const hint=el("button",{id:"hint",textContent:"Hint: fill in a letter",onclick(){press("?");const c=[...plain(t.term)].find(c=>need.has(c)&&!got.has(c));lamp();if(!over){got.add(c);key(c,true);check("Hint used. ")}}});
     const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<list.length?"Next safe":"Finish",onclick(){++n<list.length?ask():(document.removeEventListener("keydown",keyed),Kit.finish(box,"Crack the Term",pack,log,t0,begin))}});
     const key=(c,ok)=>{const b=[...keys.children].find(b=>b.textContent===c);b.disabled=true;if(ok)b.classList.add("right")};
     function draw(){
@@ -58,14 +62,14 @@ function play(pack){
       if(lit>=LIVES)end(false)}
     function guess(c){
       if(over||got.has(c)||[...keys.children].find(b=>b.textContent===c).disabled)return;
-      const ok=need.has(c);key(c,ok);turn+=ok?50:-35;$("#dial").style.transform=`rotate(${turn}deg)`;
+      press(c);const ok=need.has(c);key(c,ok);turn+=ok?50:-35;$("#dial").style.transform=`rotate(${turn}deg)`;
       if(ok){got.add(c);check(c+" is in the term. ")}else{lamp();if(!over)live.textContent=`No ${c}. ${LIVES-lit} alarm light${LIVES-lit===1?"":"s"} left.`}
     }
     function check(msg){draw();if([...need].every(c=>got.has(c)))end(true);else live.textContent=msg+`${LIVES-lit} alarm light${LIVES-lit===1?"":"s"} left.`}
     function end(ok){
       const had=shown();over=true;won=ok;draw();
       log.push({prompt:"Which term means: "+t.meaning,studentAnswer:ok?t.term:had.replace(/_/g,"").trim()?had+" (not finished)":"Not finished",correctAnswer:t.term,correct:ok,review:t.review,
-        retry:{options:[t.term,...[...t.review?mix(pack.review.terms):[],...mix(pack.terms)].filter(x=>x.term!==t.term).slice(0,3).map(x=>x.term)]}});
+        retry:{options:[t.term,...[...t.review?mix(pack.review.terms):[],...mix(pack.terms)].filter(x=>x.term!==t.term).slice(0,3).map(x=>x.term)]}});now.length=0;save();
       if(ok)box.classList.add("open");keys.hidden=hint.hidden=true;
       Kit.say(live,ok?"The safe is open!":"The alarm went off.",ok?"The term is "+t.term+".":"You get a second try at this one at the end.");
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
@@ -76,9 +80,10 @@ function play(pack){
     const h=el("h2",{tabIndex:-1,textContent:t.meaning});
     live.textContent=`${LIVES} alarm lights left.`;draw();
     box.append(el("div",{className:"pad"},el("p",{className:"count",textContent:`Safe ${n+1} of ${list.length}.`+Kit.from(t)}),h,slots,keys,live,hint,next));
+    again.forEach(c=>c==="?"?hint.click():guess(c));if(!again.length)save();
     Kit.toQuestion(h);
   }
-  intro();
+  Kit.open(box,{intro,begin,resume});
 }
 EntryTicket.loadUnit({needs:{terms:5}}).then(play);
 }</script></body></html>

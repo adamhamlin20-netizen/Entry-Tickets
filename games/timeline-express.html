@@ -207,7 +207,7 @@ const moving=()=>S.movedAt?Math.min(6000,Date.now()-S.movedAt):0;
 // Time the student has had for tickets. The clock stands still while the crane works, so watching it costs nobody a car
 const used=()=>EntryTicket.played(S.started)-S.moved-moving();
 let GAME;   // filled in from the question bank at the bottom of this script
-let S=null,attempt=0;   // S holds the game in progress; events are stored by their index in GAME.events
+let S=null;   // S holds the game in progress; events are stored by their index in GAME.events
 const E=i=>GAME.events[i];
 const shared=typeof window.EntryTicket?.showResults==='function';
 $('home').hidden=!shared;   // the link only works inside the website
@@ -220,14 +220,15 @@ function problem(){
   return '';
 }
 function begin(){
-  attempt++;
-  const all=GAME.events.map((_,i)=>i);
+  const began=EntryTicket.keep.begin(),all=GAME.events.map((_,i)=>i);
   let first=all.find(i=>E(i).year===GAME.startWith);
   if(first===undefined)first=[...all].sort((a,b)=>E(a).year-E(b).year)[Math.floor(all.length/2)];
   const deck=shuffle(all.filter(i=>i!==first)).slice(0,Math.max(1,GAME.ticketsPerGame||10));
-  S={deck,n:0,line:[first],marks:{},missed:[],log:[],second:false,placed:false,busy:false,ok:null,written:'',moved:0,movedAt:0,started:Date.now(),ended:0,view:'play'};
-  show('play');draw();$('scroll').scrollLeft=document.querySelector('.loco').offsetLeft-14;arrive();clearInterval(timer);timer=setInterval(tick,250);tick();
+  S={deck,n:0,line:[first],marks:{},missed:[],log:[],second:false,placed:false,busy:false,ok:null,written:'',moved:0,movedAt:0,started:+began,ended:0,view:'play'};
+  save();show('play');draw();$('scroll').scrollLeft=document.querySelector('.loco').offsetLeft-14;arrive();clearInterval(timer);timer=setInterval(tick,250);tick();
 }
+// Saves the student's place, for a page that reloads
+const save=()=>EntryTicket.keep.save({t0:S.started,game:S});
 // Shows the time left for tickets, and moves on when it is gone
 function tick(){
   if(S.view!=='play')return clearInterval(timer);
@@ -250,7 +251,7 @@ async function place(k){
   if(ok){L.splice(k,0,c);S.marks[c]=true}else if(S.second)settle(c);
   S.placed=true;S.ok=ok;
   if(used()>(S.second?LAST_RETRY_AFTER:LAST_TICKET_AFTER)){if(!S.second&&S.n+1<S.deck.length)S.late=true;S.deck.length=S.n+1}
-  S.busy=true;S.movedAt=Date.now();lock();
+  save();S.busy=true;S.movedAt=Date.now();lock();
   try{
     if(!ok)await crane.bump(k);
     if(L.includes(c))await crane.lower(L.indexOf(c));
@@ -274,7 +275,7 @@ async function next(){
   if(S.busy)return;
   S.n++;S.placed=false;
   if(S.n>=S.deck.length&&!S.second&&S.missed.length&&used()<LAST_RETRY_AFTER){S.second=true;S.deck=S.missed.map(m=>m.i);S.n=0}
-  if(S.n<S.deck.length){draw();arrive();return}
+  if(S.n<S.deck.length){save();draw();arrive();return}
   S.n--;S.placed=S.busy=true;$('next').disabled=true;
   try{await crane.leave()}catch(e){if(e===STALE)return}
   S.busy=false;wrapUp();
@@ -377,7 +378,7 @@ const pan=d=>$('scroll').scrollBy({left:d*Math.max(210,$('scroll').clientWidth*.
 $('earlier').onclick=()=>pan(-1);$('later').onclick=()=>pan(1);
 $('scroll').addEventListener('scroll',()=>{if(!S.busy)pans()},{passive:true});addEventListener('resize',()=>{if(S?.view==='play'&&!S.busy)pans()});
 function toWrite(){
-  S.view='write';$('prompt').textContent=GAME.writtenQuestion;$('answer').value=S.written;$('nudge').textContent=S.timeUp?'Time is up for placing cars.':'';S.nudged=0;
+  S.view='write';save();$('prompt').textContent=GAME.writtenQuestion;$('answer').value=S.written;$('nudge').textContent=S.timeUp?'Time is up for placing cars.':'';S.nudged=0;
   $('recap').innerHTML=S.line.map(i=>`<li>${E(i).year}: ${esc(E(i).event)}</li>`).join('');
   show('write');document.querySelector('#write h1').focus({preventScroll:true});
 }
@@ -385,7 +386,7 @@ function finish(){S.ended=Date.now();S.view='results';results()}
 function results(){
   if(shared){
     show('shared');
-    EntryTicket.showResults({container:$('shared'),gameTitle:'Timeline Express',subject:GAME.subject,topic:GAME.topic+(S.late?' (time ran out)':''),attempt,
+    EntryTicket.showResults({container:$('shared'),gameTitle:'Timeline Express',subject:GAME.subject,topic:GAME.topic+(S.late?' (time ran out)':''),
       startedAt:new Date(S.started),finishedAt:new Date(S.ended),
       questions:S.log.map(a=>({prompt:E(a.i).event,studentAnswer:a.said,correctAnswer:String(E(a.i).year),correct:a.ok,note:E(a.i).why||'',secondAnswer:a.again?.said,secondCorrect:a.again?.ok})),
       written:GAME.writtenQuestion?{prompt:GAME.writtenQuestion,answer:S.written}:undefined,
@@ -395,7 +396,7 @@ function results(){
   const T=S.deck.length,right=T-S.missed.length,mins=Math.max(1,Math.round((S.ended-S.started)/60000));
   $('big').textContent=right+'/'+T;
   $('rhead').textContent=right===T?'Every stop in order':right>=T*.7?'Nearly the whole line in order':'You reached the end of the line';
-  $('rsub').textContent=`${GAME.subject}: ${GAME.topic}. About ${mins} ${mins===1?'minute':'minutes'}${attempt>1?', attempt '+attempt:''}.`;
+  $('rsub').textContent=`${GAME.subject}: ${GAME.topic}. About ${mins} ${mins===1?'minute':'minutes'}.`;
   $('missbox').hidden=!S.missed.length;
   $('misshead').textContent=S.missed.length===1?'Review this event':'Review these '+S.missed.length+' events';
   $('missed').innerHTML=S.missed.map(m=>`<li><b>${E(m.i).year}</b><h3>${esc(E(m.i).event)}</h3><p>You placed it: ${m.said.toLowerCase()}. ${esc(E(m.i).why||'')}</p></li>`).join('');
@@ -405,7 +406,7 @@ function results(){
 $('begin').onclick=begin;$('again').onclick=begin;
 $('track').onclick=e=>{const b=e.target.closest('button');if(b)place(+b.dataset.k)};
 $('ticket').onclick=e=>{if(e.target.id==='next')next()};
-$('answer').oninput=e=>{S.written=e.target.value.trim()};
+$('answer').oninput=e=>{S.written=e.target.value.trim();save()};
 $('wform').onsubmit=e=>{e.preventDefault();
   if(!S.written&&!S.nudged){S.nudged=Date.now();$('nudge').textContent='You have not written anything yet. Press again to skip it.';$('answer').focus();return}
   if(!S.written&&Date.now()-S.nudged<700)return;   // the second half of a double tap
@@ -420,15 +421,17 @@ function boot(d){
   const p=problem();
   if(p){$('why').textContent=p;show('broken');return}
   $('topic').textContent=GAME.subject+': '+GAME.topic;
-  if(d&&d.S&&d.S.line.every(i=>GAME.events[i])&&d.S.deck.every(i=>GAME.events[i])){
-    S=d.S;attempt=d.attempt;
-    if(S.view==='play'){show('play');draw()}else if(S.view==='write')toWrite();else results();
+  // d: a game this page was in the middle of when it reloaded
+  if(d?.results){show('shared');EntryTicket.showResults({...d.results,container:$('shared'),onPlayAgain:begin})}
+  else if(d?.game?.line.every(i=>GAME.events[i])&&d.game.deck.every(i=>GAME.events[i])){
+    S={...d.game,busy:false,movedAt:0};
+    if(S.view==='play'){show('play');draw();if(!S.placed)arrive();timer=setInterval(tick,250);tick()}else toWrite();
   }
 }
 EntryTicket.loadUnit({needs:{events:7}}).then(unit=>{
   GAME={subject:unit.courseName,topic:unit.label,events:unit.events,ticketsPerGame:6,
     writtenQuestion:"Pick two events from your timeline. In one sentence, how could the earlier one have helped shape the later one?"};
-  boot();$('begin').disabled=false;
+  boot(EntryTicket.keep.load());$('begin').disabled=false;
 });
 }
 </script>

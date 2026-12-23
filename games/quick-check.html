@@ -23,16 +23,21 @@ function play(pack){
   let list,n,log,t0;   // list comes from the question bank: see content/README.md
   $("#unit").textContent=pack.courseName;
   function begin(){
-    list=pack.pick("questions",HOW_MANY);n=0;log=[];t0=new Date();ask();
-    Kit.clock.start(()=>Kit.finish(box,"Quick Check",pack,log,t0,begin,log.length<list.length));
+    list=pack.pick("questions",HOW_MANY);n=0;log=[];t0=EntryTicket.keep.begin();run();
   }
+  function run(){
+    save();ask();
+    Kit.clock.start(()=>Kit.finish(box,"Quick Check",pack,log,t0,begin,log.length<list.length),t0);
+  }
+  const save=()=>Kit.save({list,log},t0);
+  function resume(s,began){({list,log}=s);t0=began;n=log.length;n<list.length?run():Kit.finish(box,"Quick Check",pack,log,t0,begin)}
   function ask(){
     const q=list[n],right=q.options[0],src=EntryTicket.sourceCard(q,box);
     const h=el("h2",{tabIndex:-1,textContent:q.prompt}),say=el("div",{className:"say"});say.setAttribute("role","status");
     const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<list.length?"Next question":"Finish",onclick(){++n<list.length?ask():Kit.finish(box,"Quick Check",pack,log,t0,begin)}});
     const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
       const ok=o===right;
-      log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});
+      log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});save();
       for(const b of opts.children)b.disabled=true;
       this.classList.add(ok?"right":"wrong");
       Kit.say(say,ok?"Correct!":"Not quite.",ok?q.why:"You get a second try at this one at the end.");
@@ -43,7 +48,8 @@ function play(pack){
     box.replaceChildren(el("div",{className:"pad"},dots,el("p",{className:"count",textContent:`Question ${n+1} of ${list.length}.`+Kit.from(q)}),...(src?[src]:[]),h,opts,say,next));
     h.focus({preventScroll:true});if(src)box.scrollIntoView();else Kit.toQuestion(h);
   }
-  Kit.intro(box,{title:"Quick Check",scene:"",steps:[`Answer up to ${HOW_MANY} questions from your unit.`,"Miss one? You get a second try at the end.","Then download your results and turn them in."],onStart:begin});
+  const intro=()=>Kit.intro(box,{title:"Quick Check",scene:"",steps:[`Answer up to ${HOW_MANY} questions from your unit.`,"Miss one? You get a second try at the end.","Then download your results and turn them in."],onStart:begin});
+  Kit.open(box,{intro,begin,resume});
 }
 EntryTicket.loadUnit({needs:{questions:5},sources:true}).then(play);
 }</script></body></html>
