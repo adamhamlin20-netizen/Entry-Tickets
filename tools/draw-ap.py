@@ -9,6 +9,7 @@ percent=lambda v:f"{v}%"
 # US History
 columns("ap-us-foreign-born.svg","People in the US born in another country","Percent of the US population",[("1960",5.4),("1970",4.7),("1980",6.2),("1990",7.9),("2000",11.1),("2010",12.9)],percent)
 columns("ap-us-union-members.svg","US workers who belong to a union","Percent of people paid by an employer",[("1983",20.1),("2000",13.5),("2010",11.9),("2023",10.0)],percent)
+columns("ap-us-enslaved.svg","Enslaved people in the United States","Millions of people",[("1790",.698),("1820",1.538),("1840",2.487),("1860",3.954)],lambda v:f"{v:.1f}")
 
 # Human Geography
 def sectors(name,title,sub,data):  # one bar per place, split into farming, industry and services
