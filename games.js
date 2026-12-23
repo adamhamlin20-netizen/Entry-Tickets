@@ -81,5 +81,16 @@ const GAMES = [
     page: "games/road-trip.html",
     courses: ["us-history", "human-geography"],
     options: [{ key: "places", label: "Places", many: true, hint: "Pick one or more. Leave them all unchecked for a mix.", choices: (window.MAP_CHOICES || {}).road || {} }]
+  },
+  {
+    title: "Corner Store",
+    about: "Count money, pay exact prices and make change at the register.",
+    minutes: 5,
+    page: "games/corner-store.html",
+    courses: ["personal-finance"],
+    options: [
+      { key: "level", label: "Level", choices: [["", "Students choose"], ["1", "Level 1: under $10, coin values marked"], ["2", "Level 2: under $20"], ["3", "Level 3: up to $100"]] },
+      { key: "play", label: "Practice", choices: [["", "A mix of all three"], ["count", "Counting money"], ["pay", "Paying exact amounts"], ["change", "Making change"]] }
+    ]
   }
 ];
