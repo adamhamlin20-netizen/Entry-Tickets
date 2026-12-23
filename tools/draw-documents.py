@@ -64,3 +64,15 @@ save("aid-offers.svg",326,"Two college aid offers","Costs and aid for one school
   [(k,d(x),d(y)) for k,x,y in zip(("Cost of attendance","Grants, scholarships","Federal loans","Work-study"),a,b)]+[("Total aid offered",d(sum(a[1:])),d(sum(b[1:]))),("Left to pay",d(a[0]-sum(a[1:])),d(b[0]-sum(b[1:])))],(20,200,336)))
 p,t=loan(20000,.06,120);i=20000*.06/12;print("student loan",p,t,"interest",i,"to balance",round(p-i,2))
 save("student-loan-bill.svg",318,"Beacon Loan Servicing","Your monthly student loan bill",pairs([("Loan balance",money(20000)),("Interest rate","6%, fixed"),("Payment due April 5",money(p),1),("Part that goes to interest",money(i)),("Part that goes to the balance",money(p-i)),("Repayment plan","120 payments"),("Total of all payments",f"about ${t:,.0f}")])+[T(20,306,"Sign up for automatic payments and get 0.25% off your rate.",15,weight=700)])
+
+# ---- Career: pay by education (real data), two job offers and a resume
+EDU=[("No high school diploma",770,6.1),("High school diploma",966,4.3),("Some college, no degree",1062,3.8),("Associate's degree",1135,3.0),("Bachelor's degree",1578,2.8),("Master's degree",1876,2.6)]   # bls.gov/careeroutlook/2026/data-on-display/education-pays.htm
+p=[T(20,92,"Education",15,weight=700),T(W-20,92,"Unemployed",15,"end",weight=700)]
+for i,(k,v,u) in enumerate(EDU):
+    y=118+i*50;w=round(v/1876*300)
+    p+=[T(20,y,k,16),T(W-20,y,f"{u}%",16,"end"),f'<rect x="20" y="{y+7}" width="{w}" height="18" rx="2" fill="{BAND}"/>',T(28+w,y+22,f"${v:,}",16,weight=700)]
+save("education-pay.svg",412,"Typical weekly pay by education","US workers age 25 and over, 2025",p)
+print("job offers, year:",19*40*52,17.5*40*52)
+save("job-offers.svg",320,"Two job offers","Both are full time, 40 hours a week",table(["","Harbor Market","Pine Street Clinic"],[("Hourly pay","$19.00","$17.50"),("Hours a week","40","40"),("Health insurance*","$220","$60"),("401(k) match","None","Up to $1,500"),("Paid days off","5","10")],(20,186,324))+[T(20,304,"*What you pay each month. The match is per year.",14,fill=SOFT)])
+save("sample-resume.svg",380,"Jordan Kim","partyking09@example.com",[T(20,94,"Work",16,weight=700),T(20,120,"Cashier, Elm Street Grocery, 2026 to now"),T(36,146,"Rang up 150 customers per shift",16),T(36,170,"Trained 3 new cashiers",16),T(20,202,"Dishwasher, Corner Diner, summer 2025"),T(36,228,"Did stuff in the kitchen",16),rule(246),
+  T(20,272,"Skills",16,weight=700),T(20,298,"Speak Spanish, work well on a team, use spreedsheets",16),rule(314),T(20,338,"Activities",16,weight=700),T(20,362,"Captain of the wrestling team",16)])
