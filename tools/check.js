@@ -3,7 +3,7 @@ const fs=require("fs"),path=require("path"),vm=require("vm"),dir=path.join(__dir
 const box={};vm.createContext(box);
 vm.runInContext(fs.readFileSync(path.join(dir,"courses.js"),"utf8")+";this.COURSES=COURSES",box);
 let bad=0;const LISTS=["questions","terms","sorts","events","puzzles"];
-const rows=[],used=new Set(),pics=path.join(dir,"sources");
+const rows=[],apRows=[],used=new Set(),pics=path.join(dir,"sources");
 const now=fs.readFileSync(path.join(dir,"current-units.txt"),"utf8");
 for(const c of box.COURSES){const m=new RegExp(c.name+"[^\\d\\n]*(\\d+)","i").exec(now);if(!m||!c.units.some(u=>u.id===+m[1])){bad++;console.log(`current-units.txt: ${c.name} needs a unit number`)}}
 for(const f of fs.readdirSync(dir).filter(f=>f.endsWith(".js")&&f!=="courses.js").sort()){
@@ -42,5 +42,31 @@ for(const f of fs.readdirSync(dir).filter(f=>f.endsWith(".js")&&f!=="courses.js"
   rows.push([f,...LISTS.map(k=>(d[k]||[]).length),(d.questions||[]).filter(q=>q.source).length]);
 }
 console.log(["unit file",...LISTS,"(questions with a source)"].join("  "));rows.forEach(r=>console.log(r.join("  ")));
+// AP practice sets, in content/ap
+const apDir=path.join(dir,"ap");
+for(const c of box.COURSES)for(const u of c.sets||[])if(!fs.existsSync(path.join(apDir,`${c.id}-${u}.js`))){bad++;console.log(`courses.js: ${c.id} lists sets for unit ${u}, but content/ap has no file for it`)}
+for(const f of fs.readdirSync(apDir).sort()){
+  const say=(w,m)=>{bad++;console.log(`ap/${f}: ${w}: ${m}`)};let calls=[];box.addSets=(...a)=>calls.push(a);
+  try{vm.runInContext(fs.readFileSync(path.join(apDir,f),"utf8"),box,{filename:f})}catch(e){say("file",e.message);continue}
+  const [c,u,list]=calls[0]||[],course=box.COURSES.find(x=>x.id===c),unit=course?.units.find(x=>x.id===u);
+  if(calls.length!==1||!unit||f!==`${c}-${u}.js`){say("file","must call addSets once, for the unit in its name");continue}
+  if(!course.sets?.includes(u))say("file",`courses.js does not list unit ${u} in sets, so students never get these`);
+  const text=(w,v,k,max)=>{if(typeof v!=="string"||!v.trim())return say(w,`${k} is missing`);if(v.length>max)say(w,`${k} is ${v.length} characters, the limit is ${max}`);if(/<\/?[a-z]/i.test(v))say(w,`${k} has HTML in it`)};
+  let longest=0,qs=0;const seen=new Set();
+  list.forEach((s,i)=>{const w=`set ${i+1}`,src=s.source||{};
+    if(!unit.topics[s.topic])say(w,`topic "${s.topic}" is not in this unit`);
+    text(w,src.credit,"credit",200);if(!!src.quote===!!src.image)say(w,"needs either a quote or an image");
+    if(src.quote)text(w,src.quote,"quote",650);if(src.image){text(w,src.alt,"alt",700);used.add(src.image);if(!fs.existsSync(path.join(pics,src.image)))say(w,`${src.image} is not in content/sources`)}
+    if(s.questions?.length!==3)say(w,"needs three questions");
+    (s.questions||[]).forEach((q,j)=>{const v=`${w} question ${j+1}`,o=q.options||[];text(v,q.prompt,"prompt",220);text(v,q.why,"why",320);
+      if(seen.has(q.prompt))say(v,"repeats a prompt in this file");seen.add(q.prompt);
+      if(o.length!==4||new Set(o.map(x=>String(x).trim().toLowerCase())).size!==4)say(v,"needs four different options");o.forEach(x=>text(v,x,"option",120));
+      qs++;if(o.slice(1).every(x=>x.length<o[0].length))longest++});
+    text(w,s.write?.prompt,"write prompt",260);text(w,s.write?.example,"write example",420);
+    if(s.write?.earns?.length!==2)say(w,"write needs two things that earn the point");(s.write?.earns||[]).forEach(e=>text(w,e,"earns",150));
+  });
+  apRows.push(`ap/${f}  ${list.length} sets  right answer is the longest: ${Math.round(longest/qs*100)}%`);
+}
 for(const f of fs.readdirSync(pics))if(!used.has(f)){bad++;console.log(`content/sources/${f}: no question uses it`)}
+apRows.forEach(r=>console.log(r));
 console.log(bad?`${bad} problem(s) found`:"No problems found");process.exit(bad?1:0);

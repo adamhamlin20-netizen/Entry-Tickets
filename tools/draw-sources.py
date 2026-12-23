@@ -51,6 +51,12 @@ columns("us-urban-share.svg","Americans living in cities and towns","Percent of 
 columns("us-black-population-south.svg","Black Americans living in the South","Percent of all Black Americans",[("1900",89.7),("1910",89.0),("1920",85.2),("1930",78.7),("1940",77.0)],lambda v:f"{v:.0f}%")
 columns("us-cars.svg","Cars registered in the United States","Millions of cars",[("1910",.458),("1915",2.332),("1920",8.132),("1925",17.481),("1930",23.035)],lambda v:f"{v:.1f}")
 columns("us-unemployment.svg","Unemployment in the United States","Percent of workers without a job",[("1929",3.2),("1931",15.9),("1933",24.9),("1935",20.1),("1937",14.3),("1939",17.2),("1941",9.9),("1943",1.9)],lambda v:f"{v:.0f}%")
+# US History Period 8
+columns("us-births.svg","Births in the United States","For every 1,000 women aged 15 to 44",[("1940",80),("1945",86),("1950",106),("1955",118),("1960",118),("1965",96),("1970",88),("1975",66),("1980",68)])
+columns("us-homes-tv.svg","American homes with a television","Percent of all homes",[("1950",9),("1955",64.5),("1960",87.1),("1965",92.6),("1970",95.3)],lambda v:f"{v+1e-9:.0f}%")
+columns("us-troops-vietnam.svg","US troops in Vietnam","Thousands of troops",[("1964",23.3),("1965",184.3),("1966",385.3),("1967",485.6),("1968",536.1),("1969",475.2),("1970",334.6),("1971",156.8),("1972",24.2)],lambda v:f"{v:.0f}")
+columns("us-poverty.svg","Americans living in poverty","Percent of all people",[("1959",22.4),("1964",19.0),("1966",14.7),("1969",12.1),("1973",11.1),("1980",13.0)],lambda v:f"{v:.1f}%")
+columns("us-trust-government.svg","Trust in the federal government","Percent who trusted it always or most of the time",[("1958",73),("1964",77),("1974",36)],lambda v:f"{v}%")
 def quotas():
     d=[("Germany",51227),("Great Britain",34007),("Ireland",28567),("Poland",5982),("Italy",3845),("Russia",2248),("Greece",100)];x0,x1,y=130,W-80,84
     p=[T(20,30,"Yearly immigration limits, 1925 to 1927",19,weight=700),T(20,54,"Most people allowed to move to the US each year",15,fill=SOFT)]
@@ -92,14 +98,16 @@ def zones():
 zones()
 
 # ---- Farming (Human Geography Unit 5)
-def pairs(name,title,sub,groups,series,h=350):  # two columns for each group; series is ((color, label), (color, label))
+def pairs(name,title,sub,groups,series,h=350,fmt=lambda v:f"{v:.1f}"):  # two columns for each group; series is ((color, label), (color, label))
     top,base=136,h-34;m=max(v for _,*vs in groups for v in vs);n=len(groups);bw=min(48,(W-40)/n/2-8);p=[T(20,30,title,19,weight=700),T(20,54,sub,15,fill=SOFT)]
     for y,(c,t) in zip((68,92),series):p+=[f'<rect x="20" y="{y}" width="14" height="14" rx="3" fill="{c}"/>',T(42,y+12,t,15)]
     for i,(k,*vs) in enumerate(groups):
         cx=20+(W-40)/n*(i+.5)
-        for v,x,(c,_) in zip(vs,(cx-bw-1,cx+1),series):H=(base-top)*v/m;p+=[bar(x,base-H,bw,H,c),T(x+bw/2,base-H-8,f"{v:.1f}",15,"middle",weight=600)]
+        for v,x,(c,_) in zip(vs,(cx-bw-1,cx+1),series):H=(base-top)*v/m;p+=[bar(x,base-H,bw,H,c),T(x+bw/2,base-H-8,fmt(v),15,"middle",weight=600)]
         p.append(T(cx,base+22,k,15,"middle",SOFT))
     save(name,h,p+[f'<path d="M20 {base}H{W-20}" stroke="{SOFT}"/>'])
+pairs("us-stagflation.svg","Inflation and unemployment","Percent",[("1965",1.6,4.5),("1970",5.7,4.9),("1975",9.1,8.5),("1980",13.5,7.1)],((BLUE,"How much prices rose that year"),(ORANGE,"Workers without a job")))
+pairs("black-voter-registration.svg","Black adults registered to vote","Percent in four southern states",[("Mississippi",6.7,59.8),("Alabama",19.3,51.6),("Georgia",27.4,52.6),("Louisiana",31.6,58.9)],((BLUE,"Before the Voting Rights Act of 1965"),(ORANGE,"In 1967")),fmt=lambda v:f"{v:.0f}")
 columns("britain-farm-workers.svg","Workers in farming in Britain","Percent of all workers whose job was farming",[("1522",58),("1700",39),("1759",37),("1801",32),("1851",24)],lambda v:f"{v}%")
 columns("us-farm-workers.svg","Workers in farming in the United States","Percent of all workers whose job was farming",[("1900",41),("1930",21.5),("1945",16),("1970",4),("2000",1.9)],lambda v:f"{v:g}%")
 pairs("wheat-yields.svg","Wheat harvests in India and Mexico","Metric tons grown on each hectare of land",[("1961",.851,1.68),("1980",1.44,3.848),("2000",2.78,4.94),("2014",3.15,5.19)],((BLUE,"India"),(ORANGE,"Mexico")))
@@ -177,6 +185,151 @@ def rings():
     save("farm-rings.svg",682,p+[f'<circle cx="32" cy="664" r="10" fill="{INK}"/>',T(32,669,"★",12,"middle","#fff"),T(50,669,"City market. Numbers show the rings of farming.",15)])
 rings()
 
+# ---- Cities (Human Geography Unit 6)
+def grouped(name,title,sub,data,series,note,maxv,fmt="{:g}"):  # like pairs, but with bars that run across
+    y=112;x0=20;p=[T(20,30,title,19,weight=700),T(20,54,sub,15,fill=SOFT)];x=20
+    for c,t in series:p+=[f'<rect x="{x}" y="72" width="14" height="14" rx="3" fill="{c}"/>',T(x+22,84,t,15)];x+=44+8.2*len(t)
+    for i,(k,*vs) in enumerate(data):
+        yy=y+90*i;p.append(T(20,yy+14,k,15,weight=600))
+        for j,(v,(c,_)) in enumerate(zip(vs,series)):w=max(3,(W-100)*v/maxv);p+=[f'<rect x="{x0}" y="{yy+22+j*26}" width="{w:.1f}" height="22" rx="{min(4,w/2):.1f}" fill="{c}"/>',T(x0+w+8,yy+38+j*26,fmt.format(v),15,weight=600)]
+    h=y+90*len(data)+(24 if note else 0)
+    if note:p.append(T(20,h-12,note,13,fill=SOFT))
+    save(name,h,p)
+columns("world-urban-share.svg","People living in cities and towns","Percent of the world’s population",[("1950",29.6),("1970",36.6),("1990",43),("2018",55.3)],lambda v:f"{v:.0f}%")
+grouped("megacity-growth.svg","How four megacities have grown","Millions of people in each urban area",[("Tokyo, Japan",32.5,37.5),("New York, United States",16.1,18.8),("Delhi, India",9.4,28.5),("Lagos, Nigeria",4.8,13.5)],((ORANGE,"1990"),(BLUE,"2018")),None,37.5,"{:.1f}")
+def abroad():
+    y=70;p=[T(20,30,"People born in another country",19,weight=700),T(20,54,"Percent of the population",15,fill=SOFT)]
+    for i,(k,v,c) in enumerate((("London",40.6,BLUE),("All of England and Wales",16.8,"#8f8f8f"),("New York City",37.5,BLUE),("All of the United States",14.3,"#8f8f8f"))):
+        yy=y+58*i+(14 if i>1 else 0);w=(W-110)*v/41;p+=[T(20,yy+16,k,15),f'<path fill="{c}" d="M20 {yy+24}h{w-4:.1f}q4 0 4 4v14q0 4-4 4H20z"/>',T(28+w,yy+40,f"{v:g}%",15,weight=600)]
+    save("born-abroad.svg",322,p)
+abroad()
+def network():
+    N={"A":(240,190),"B":(80,90),"C":(400,96),"D":(66,250),"E":(414,262),"F":(170,320),"G":(318,324)};p=[T(20,30,"Flights between seven cities",19,weight=700),T(20,54,"Each line is a route with daily flights",15,fill=SOFT)]
+    for l in("AB","AC","AD","AE","AF","AG","BC","FG"):(a,b),(c,d)=N[l[0]],N[l[1]];p.append(f'<path d="M{a} {b}L{c} {d}" stroke="{ORANGE}" stroke-width="4"/>')
+    for k,(x,y) in N.items():p+=[f'<circle cx="{x}" cy="{y}" r="22" fill="{BLUE}" stroke="#fff" stroke-width="3"/>',T(x,y+7,k,19,"middle","#fff",700)]
+    save("city-network.svg",360,p)
+network()
+def sizes():
+    p=[T(20,30,"The three largest urban areas",19,weight=700),T(20,54,"Millions of people",15,fill=SOFT)]
+    for x0,t,d,c in((20,"France, 2021",(("Paris",13.2),("Lyon",2.3),("Marseille",1.9)),ORANGE),(250,"United States, 2020",(("New York",20.1),("Los Angeles",13.2),("Chicago",9.6)),BLUE)):
+        p.append(T(x0,86,t,16,weight=700))
+        for i,(k,v) in enumerate(d):x=x0+i*72;H=180*v/20.1;p+=[bar(x,306-H,54,H,c),T(x+27,298-H,f"{v:g}",15,"middle",weight=600)];[p.append(T(x+27,326+17*j,w,14,"middle",SOFT)) for j,w in enumerate(k.split())]
+        p.append(f'<path d="M{x0-4} 306h206" stroke="{SOFT}"/>')
+    save("largest-cities.svg",356,p)
+sizes()
+def hexes():
+    R=92;p=[T(20,30,"A pattern of settlements and market areas",19,weight=700),f'<clipPath id="hx"><rect x="20" y="48" width="440" height="330"/></clipPath><g clip-path="url(#hx)"><rect x="20" y="48" width="440" height="330" fill="#f1efe8"/>'];cx,cy=240,213
+    def hx(x,y,r,w,c):return '<path d="M'+"L".join(f"{x+r*math.cos(math.radians(60*i+30)):.1f} {y+r*math.sin(math.radians(60*i+30)):.1f}" for i in range(6))+f'z" fill="none" stroke="{c}" stroke-width="{w}"/>'
+    pts=[(cx,cy)]+[(cx+R*math.cos(math.radians(60*i)),cy+R*math.sin(math.radians(60*i))) for i in range(6)];s=R/math.sqrt(3)
+    outer=[(cx+2*R*math.cos(math.radians(60*i)),cy+2*R*math.sin(math.radians(60*i))) for i in range(6)]+[(cx+math.sqrt(3)*R*math.cos(math.radians(60*i+30)),cy+math.sqrt(3)*R*math.sin(math.radians(60*i+30))) for i in range(6)]
+    for x,y in pts+outer:p.append(hx(x,y,s,1.5,"#b5aea0"))
+    p.append(f'<path d="M'+"L".join(f"{cx+R*math.cos(math.radians(60*i)):.1f} {cy+R*math.sin(math.radians(60*i)):.1f}" for i in range(6))+f'z" fill="none" stroke="{ORANGE}" stroke-width="4"/>')
+    seen=set()
+    for x,y in pts+outer:
+        for i in range(6):
+            a,b=x+s*math.cos(math.radians(60*i+30)),y+s*math.sin(math.radians(60*i+30));k=(round(a),round(b))
+            if k in seen:continue
+            seen.add(k);p.append(f'<circle cx="{a:.1f}" cy="{b:.1f}" r="4.5" fill="{INK}"/>')
+    for x,y in pts[1:]+outer:p.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="10" fill="{BLUE}" stroke="#fff" stroke-width="2"/>')
+    p+=[f'<circle cx="{cx}" cy="{cy}" r="20" fill="{ORANGE}" stroke="#fff" stroke-width="2"/>','</g>',f'<circle cx="36" cy="402" r="12" fill="{ORANGE}"/>',T(56,407,"X: 1 place",15),f'<circle cx="180" cy="402" r="9" fill="{BLUE}"/>',T(196,407,"Y: several",15),f'<circle cx="330" cy="402" r="5" fill="{INK}"/>',T(343,407,"Z: many",15),T(cx,cy+7,"X",18,"middle","#fff",700)]
+    save("central-places.svg",422,p)
+hexes()
+def pull():
+    p=[T(20,30,"One city and three others",19,weight=700),T(20,54,"Bigger circles are cities with more people",15,fill=SOFT)];x0=70
+    for i,(k,pop,mi,r) in enumerate((("A",4,100,26),("B",1,100,13),("C",4,400,26))):
+        y=106+i*92;x=x0+mi*.82+(0 if mi>100 else 26);p+=[f'<path d="M{x0} {y}H{x}" stroke="{SOFT}" stroke-width="2" stroke-dasharray="5 4"/>',f'<circle cx="{x0}" cy="{y}" r="36" fill="{BLUE}"/>',T(x0,y-1,"Metro",14,"middle","#fff",700),T(x0,y+16,"8 million",12,"middle","#fff"),f'<circle cx="{x}" cy="{y}" r="{r}" fill="{ORANGE}"/>',T(x,y+6,k,17,"middle",INK,700),T(x+(r+10 if mi<200 else -r-8),y-10,f"{pop} million people",14,"start" if mi<200 else "end",weight=600,extra=HALO),T(x+(r+10 if mi<200 else -r-8),y+20,f"{mi} miles away",14,"start" if mi<200 else "end",SOFT,extra=HALO)]
+    save("city-pull.svg",346,p)
+pull()
+def models():
+    C={"d":INK,"f":"#a9a29a","l":"#f4a582","m":"#ffe2a8","h":"#9fc9a3","b":BLUE};p=[T(20,30,"Three models of a city",19,weight=700)]
+    def sec(cx,cy,r,a,b,c):
+        A,B=math.radians(a),math.radians(b);return f'<path d="M{cx} {cy}L{cx+r*math.cos(A):.1f} {cy+r*math.sin(A):.1f}A{r} {r} 0 {1 if b-a>180 else 0} 1 {cx+r*math.cos(B):.1f} {cy+r*math.sin(B):.1f}z" fill="{c}" stroke="#fff" stroke-width="2"/>'
+    cx,cy=126,160
+    for r,c in((96,C["h"]),(76,C["m"]),(56,C["l"]),(36,C["f"]),(17,C["d"])):p.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{c}" stroke="#fff" stroke-width="2"/>')
+    cx=354
+    for a,b,c in((-110,-60,C["h"]),(-60,0,C["m"]),(0,60,C["l"]),(60,95,C["f"]),(95,160,C["l"]),(160,220,C["m"]),(220,250,C["f"])):p.append(sec(cx,cy,96,a,b,c))
+    p.append(f'<circle cx="{cx}" cy="{cy}" r="17" fill="{C["d"]}" stroke="#fff" stroke-width="2"/>')
+    p.append(f'<g stroke="#fff" stroke-width="2"><path d="M40 330q0-40 40-40h120v80l-50 30H60q-20-20-20-70z" fill="{C["l"]}"/><path d="M200 290q50-8 70 24l-10 70-60 40-50-24 50-30z" fill="{C["m"]}"/><path d="M60 400h90l50 24v36q-80 20-120-10z" fill="{C["f"]}"/><path d="M200 424l60-40 14 40-20 36-54 0z" fill="{C["h"]}"/><rect x="104" y="332" width="44" height="34" rx="5" fill="{C["d"]}"/><rect x="214" y="336" width="28" height="24" rx="5" fill="{C["d"]}"/><rect x="118" y="424" width="28" height="22" rx="5" fill="{C["d"]}"/></g>')
+    for x,y,t in((20,72,"A"),(248,72,"B"),(20,300,"C")):p+=[f'<rect x="{x}" y="{y-20}" width="26" height="26" rx="5" fill="#fff" stroke="{GRID}"/>',T(x+13,y-1,t,18,"middle",weight=700)]
+    for i,(c,t) in enumerate((("d","Business center"),("f","Factories"),("l","Lower-income homes"),("m","Middle-income homes"),("h","Higher-income homes"))):p+=[f'<rect x="296" y="{316+i*28}" width="16" height="16" rx="3" fill="{C[c]}"/>',T(318,329+i*28,t,14)]
+    save("city-models.svg",486,p)
+models()
+def latin():
+    p=[T(20,30,"A model of one kind of city",19,weight=700)];cx,cy=220,230
+    for r,c in((170,"#f4a582"),(126,"#ffd9a0"),(84,"#ffeecb")):p.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{c}" stroke="#fff" stroke-width="2"/>')
+    p.append(f'<path d="M{cx} {cy-26}H410v-26h40v104h-40v-26H{cx}z" fill="{BLUE}" stroke="#fff" stroke-width="2"/><path d="M{cx} {cy-26}L372 {cy-78}L410 {cy-52}V{cy-26}zM{cx} {cy+26}L372 {cy+78}L410 {cy+52}V{cy+26}z" fill="#9fc9a3" stroke="#fff" stroke-width="2"/><circle cx="{cx}" cy="{cy}" r="36" fill="{INK}" stroke="#fff" stroke-width="2"/>')
+    p+=[T(cx,cy+7,"1",19,"middle","#fff",700),T(320,cy+7,"2",19,"middle","#fff",700),T(430,cy+7,"3",19,"middle","#fff",700),T(345,cy-42,"4",19,"middle",weight=700),T(cx-8,cy+72,"5",19,"middle",weight=700),T(cx-8,cy+112,"6",19,"middle",weight=700),T(cx-8,cy+156,"7",19,"middle",weight=700)]
+    for i,t in enumerate(("1  Downtown and market","2  Main road with shops and offices","3  Mall","4  Homes of wealthy families","5  Older, well-built homes","6  Mix of homes, some unfinished","7  Homes the residents built themselves")):p.append(T(20,432+i*24,t,15))
+    save("latin-american-city.svg",590,p)
+latin()
+def dens():
+    d=[("New York",29298),("San Francisco",18635),("Chicago",12061),("Houston",3599),("Phoenix",3105)];y=80;p=[T(20,30,"How crowded are five US cities?",19,weight=700),T(20,54,"People per square mile, 2020",15,fill=SOFT)]
+    for i,(k,v) in enumerate(d):w=250*v/29298;p+=[T(130,y+44*i+20,k,15,"end"),f'<path fill="{BLUE}" d="M140 {y+44*i}h{w-4:.1f}q4 0 4 4v20q0 4-4 4H140z"/>',T(148+w,y+44*i+20,f"{v:,}",15,weight=600)]
+    save("us-city-density.svg",y+44*5+4,p)
+dens()
+def housing():
+    p=[T(20,30,"Three ways to build homes",19,weight=700),T(20,54,"On the same amount of land. Not every home is drawn.",15,fill=SOFT)];win=lambda x,y,w=9,h=11:f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#fff" opacity=".85"/>'
+    for m,(k,t) in enumerate((("A","6 homes"),("B","24 homes"),("C","200 homes"))):
+        g=(130,230,384)[m];p.append(f'<rect x="80" y="{g-6}" width="290" height="14" rx="3" fill="#a9c795"/>')
+        p+=[f'<rect x="26" y="{g-60}" width="32" height="32" rx="6" fill="#fff" stroke="{GRID}"/>',T(42,g-37,k,20,"middle",weight=700),T(W-20,g-20,t.split()[0],19,"end",weight=700),T(W-20,g-2,"homes",14,"end",SOFT)]
+        if k=="A":
+            for x in(104,204,304):p.append(f'<path d="M{x} {g-6}v-28l24-18 24 18v28z" fill="{ORANGE}"/>'+win(x+10,g-28)+win(x+29,g-28)+f'<circle cx="{x+64 if x<300 else x-14}" cy="{g-24}" r="10" fill="#4c7a3d"/>')
+        if k=="B":
+            for i in range(9):x=92+i*29.6;p.append(f'<path d="M{x:.0f} {g-6}v-52l14-10 14 10v52z" fill="{("#d8653a",ORANGE)[i%2]}" stroke="#fff"/>'+win(round(x)+9,g-48)+win(round(x)+9,g-26))
+        if k=="C":
+            for x in(112,206,300):p.append(f'<rect x="{x}" y="{g-126}" width="46" height="120" fill="{ORANGE}"/>'+"".join(win(x+6+c*13,g-120+r*16,8,9) for r in range(7) for c in range(3)))
+    save("housing-types.svg",406,p)
+housing()
+def transit():
+    p=[T(20,30,"Rail line and four neighborhoods",19,weight=700),f'<rect x="20" y="48" width="440" height="270" fill="#f1efe8"/><path d="M60 240L170 170L290 170L420 90" stroke="{ORANGE}" stroke-width="8" fill="none" stroke-linejoin="round"/>']
+    for x,y,k,a in((60,240,"A",0),(290,170,"B",0),(420,90,"C",0)):p+=[f'<circle cx="{x}" cy="{y}" r="11" fill="#fff" stroke="{INK}" stroke-width="4"/>']
+    p+=[f'<rect x="146" y="146" width="48" height="48" rx="8" fill="{INK}"/>',T(170,176,"Jobs",15,"middle","#fff",700)]
+    for x,y,k,t in((84,276,"A","15 minutes"),(300,206,"B","12 minutes"),(414,68,"C","25 minutes"),):p+=[T(x,y,k,18,"end" if k=="C" else "start",weight=700,extra=HALO),T(x+(20 if k!="C" else -20),y,t,14,"end" if k=="C" else "start",extra=HALO)]
+    p+=[f'<circle cx="330" cy="280" r="11" fill="#c0392b"/>',T(350,280,"D",18,weight=700),T(370,280,"70 minutes",14),T(350,300,"No station",14,fill=SOFT),f'<path d="M20 340h30" stroke="{ORANGE}" stroke-width="8"/>',T(60,345,"Rail line. Times are the trip downtown without a car.",14)]
+    save("rail-access.svg",362,p)
+transit()
+def streets():
+    p=[T(20,30,"Two neighborhoods",19,weight=700),T(20,54,"The straight-line distance to the store is the same",15,fill=SOFT)];R="#fff"
+    for m,k in enumerate("AB"):
+        y=72+m*236;p.append(f'<clipPath id="n{k}"><rect x="20" y="{y}" width="440" height="220"/></clipPath><g clip-path="url(#n{k})"><rect x="20" y="{y}" width="440" height="220" fill="#d9e4c6"/>')
+        if k=="A":
+            p.append('<path d="'+"".join(f"M20 {y+20+i*45}h440" for i in range(5))+"".join(f"M{50+i*63} {y}v220" for i in range(7))+f'" stroke="{R}" stroke-width="13"/>');h,s=(113,y+155),(302,y+65);rt=f"M113 {y+155}H302V{y+65}";t="Walk: 6 minutes"
+        else:
+            p.append(f'<path d="M20 {y+200}H460M400 {y+200}V{y+20}H200V{y+65}M302 {y+20}v35M80 {y+200}v-70q0-24 24-24h60M160 {y+106}v34M230 {y+200}v-50h50M340 {y+200}v-60h-34" stroke="{R}" stroke-width="13" fill="none" stroke-linecap="round"/>');h,s=(160,y+130),(349,y+40);rt=f"M160 {y+130}V{y+106}H104q-24 0-24 24V{y+200}H400V{y+40}H349";t="Walk: 25 minutes"
+        p+=[f'<path d="{rt}" stroke="{ORANGE}" stroke-width="5" fill="none" stroke-dasharray="9 6"/>',house(h[0],h[1],1.9),f'<rect x="{s[0]-15}" y="{s[1]-15}" width="30" height="30" rx="4" fill="{BLUE}" stroke="#fff" stroke-width="2"/>',"</g>",f'<rect x="26" y="{y+6}" width="26" height="26" rx="5" fill="#fff" stroke="{GRID}"/>',T(39,y+25,k,18,"middle",weight=700),f'<rect x="60" y="{y+6}" width="132" height="26" rx="5" fill="#fff" stroke="{GRID}"/>',T(68,y+24,t,15,weight=600)]
+    p+=[house(32,556,1.5),T(50,560,"Home",15),f'<rect x="120" y="544" width="20" height="20" rx="4" fill="{BLUE}"/>',T(148,560,"Store",15),f'<path d="M220 554h36" stroke="{ORANGE}" stroke-width="5" stroke-dasharray="9 6"/>',T(264,560,"Shortest walk",15)]
+    save("street-patterns.svg",580,p)
+streets()
+columns("detroit-population.svg","Population of Detroit, Michigan","Thousands of people inside the city limits",[("1950",1850),("1970",1511),("1990",1028),("2010",714),("2020",639)],lambda v:f"{v:,}")
+def survey():
+    p=[T(20,30,"One neighborhood, 20 years apart",19,weight=700),f'<rect x="20" y="48" width="440" height="40" fill="{BLUE}"/>',T(32,74,"Survey results",16,fill="#fff",weight=700),T(330,74,"Year 1",16,"middle","#fff",700),T(415,74,"Year 20",16,"middle","#fff",700)]
+    for i,(k,a,b) in enumerate((("Population","6,200","6,000"),("Typical monthly rent","$700","$2,100"),("Adults with a college degree","18%","64%"),("Lived there 10 years or more","61%","22%"),("Empty buildings","41","3"))):p+=[f'<rect x="20" y="{88+i*42}" width="440" height="42" fill="{("#fff","#eef4fb")[i%2]}"/>',T(32,115+i*42,k,15),T(330,115+i*42,a,16,"middle",weight=600),T(415,115+i*42,b,16,"middle",weight=600)]
+    save("neighborhood-survey.svg",312,p+['<rect x="20" y="48" width="440" height="250" fill="none" stroke="#8a8273"/>'])
+survey()
+def spread():
+    p=[T(20,30,"Land used by two urban areas",19,weight=700),T(20,54,"Each has about 5 million people",15,fill=SOFT)];a=math.sqrt(4280/162);r=132
+    p+=[f'<circle cx="162" cy="206" r="{r}" fill="{ORANGE}"/>',f'<circle cx="390" cy="{206+r-r/a:.0f}" r="{r/a:.1f}" fill="{BLUE}"/>',T(162,364,"Atlanta",17,"middle",weight=700),T(162,385,"over 4,000 square km",15,"middle",SOFT),T(390,364,"Barcelona",17,"middle",weight=700),T(390,385,"162 square km",15,"middle",SOFT)]
+    save("two-city-sizes.svg",400,p)
+spread()
+def heat():
+    d=[("Farms",85),("Suburb",87),("Shops",89),("Downtown",92),("Park",88),("Suburb",87),("Farms",85)];X=lambda i:50+i*63.4;Y=lambda v:250-(v-84)*19;p=[T(20,30,"Air temperature on a summer afternoon",19,weight=700),T(20,54,"Crossing one city, in °F",15,fill=SOFT)]
+    p.append(f'<path d="M{X(0)} {Y(85)}'+"".join(f'C{X(i)-30:.0f} {Y(d[i-1][1])} {X(i)-34:.0f} {Y(v)} {X(i):.0f} {Y(v)}' for i,(_,v) in enumerate(d) if i)+f'" fill="none" stroke="{ORANGE}" stroke-width="4"/>')
+    for i,(k,v) in enumerate(d):p+=[f'<circle cx="{X(i):.0f}" cy="{Y(v)}" r="5" fill="{ORANGE}"/>',T(X(i),Y(v)-13,f"{v}°",15,"middle",weight=600),T(X(i),344,k,14,"middle",SOFT)]
+    p.append(f'<path d="M10 322H470" stroke="{SOFT}" stroke-width="2"/>');B=lambda x,w,h,c="#6f7a86":f'<rect x="{x:.0f}" y="{322-h}" width="{w}" height="{h}" fill="{c}"/>'
+    for x,w,h in((156,24,20),(184,20,16),(212,16,40),(230,20,62),(252,16,48)):p.append(B(x,w,h))
+    for x in(98,122,352,378):p.append(house(x,315,1.1))
+    for x in(290,304,318,26,46,66,412,432,452):p.append(f'<circle cx="{x}" cy="311" r="{9 if 280<x<330 else 4}" fill="#4c7a3d"/><path d="M{x} 311v11" stroke="#4c7a3d" stroke-width="2"/>')
+    save("heat-island.svg",360,p)
+heat()
+def sites():
+    p=[T(20,30,"Four places to build a city",19,weight=700),f'<rect x="20" y="48" width="440" height="300" fill="#e7e2c8"/><path d="M20 260C70 262 90 250 120 258C150 266 158 214 186 216C222 218 200 262 236 268C300 278 350 262 460 270V348H20z" fill="{SEA}" stroke="#4f93bd" stroke-width="2"/><path d="M196 218C190 180 230 150 214 110C206 90 220 66 224 48" stroke="#4f93bd" stroke-width="9" fill="none"/>']
+    p.append("".join(f'<path d="M{x-24} {y+22}L{x} {y-20}L{x+24} {y+22}z" fill="#a99d86" stroke="#fff"/>' for x,y in((60,90),(92,104),(124,84),(74,130))))
+    p.append("".join(f'<circle cx="{x}" cy="{y}" r="2" fill="#b59b52"/>' for x in range(320,456,16) for y in range(64,170,16)))
+    for k,x,y in(("A",96,68),("B",206,240),("C",386,110),("D",400,256)):p+=[f'<circle cx="{x}" cy="{y}" r="15" fill="{ORANGE}" stroke="#fff" stroke-width="2"/>',T(x,y+6,k,17,"middle",weight=700)]
+    p+=[T(330,322,"Sea",16,weight=700),T(228,140,"River",15,weight=600),T(28,170,"Mountains",15,weight=600),T(350,190,"Desert",15,weight=600)]
+    save("city-sites.svg",362,p)
+sites()
+
 # ---- Maps
 feats=[(f["properties"],shape(f["geometry"]).buffer(0)) for f in json.load(open(sys.argv[1]))["features"]]
 # Natural Earth draws Crimea with Russia. Most countries, the US included, count it as Ukraine's.
@@ -230,6 +383,10 @@ geomap("eurasia.svg","Northern Europe and Asia today","",(0,20,180,82),lcc(95,50
 EU="AUT BEL BGR HRV CYP CZE DNK EST FIN FRA DEU GRC HUN IRL ITA LVA LTU LUX MLT NLD POL PRT ROU SVK SVN ESP SWE".split()
 geomap("europe-members.svg","Members of one organization, 2026","",(-30,25,60,75),lcc(12,52,40,62),[(-11,35),(34,34.5),(-12,58),(20,71),(38,60)],on=EU,legend="Member countries",labels=[(2.4,46.6,"France",13),(10.3,50.9,"Germany",13),(19.3,52,"Poland",13),(-3.6,40,"Spain",13),(9.3,61.3,"Norway",13),(-1.5,52.6,"UK",13)])
 
+# Human Geography Unit 6
+MEGA=((139.7,35.7),(77.1,28.6),(121.5,31.2),(-46.6,-23.5),(-99.1,19.4),(31.2,30),(72.8,19),(116.4,39.9),(90.4,23.7),(135.5,34.7),(-74,40.7),(67,24.9),(-58.4,-34.6),(106.5,29.5),(29,41),(88.4,22.6),(121,14.6),(3.4,6.5),(-43.2,-22.9),(117.2,39.1),(15.3,-4.3),(113.3,23.1),(-118.2,34),(37.6,55.7),(114.1,22.5),(74.3,31.5),(77.6,13),(2.35,48.9),(-74.1,4.7),(106.8,-6.2),(80.3,13.1),(-77,-12),(100.5,13.8))
+geomap("megacities.svg","Megacities in 2018","Each dot is an urban area of more than 10 million people",(-130,-45,155,68),flat(10),[(-124,-40),(150,63)],marks=[lambda P:"".join(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="6" fill="{ORANGE}" stroke="#fff" stroke-width="1.5"/>' for x,y in(P(*q) for q in MEGA))])
+
 # ---- US states where women had full voting rights before the 19th Amendment. Drawn from the states file.
 def suffrage():
     f=lcc(-96,38,29.5,45.5);YES="WY CO UT ID WA CA AZ KS OR MT NV NY MI OK SD".split()
@@ -255,3 +412,17 @@ def landings(P):
     for i,((x,y),(_,_,n,w,dx,dy,an)) in enumerate(zip(pts,q)):o+=f'<circle cx="{x:.0f}" cy="{y:.0f}" r="6" fill="{ORANGE}" stroke="#fff" stroke-width="2"/>'+T(x+dx,y+dy,n,15,an,weight=700,extra=HALO)+T(x+dx,y+dy+16,w,14,an,SOFT,extra=HALO)
     return o
 geomap("pacific-landings.svg","US landings in the Pacific, 1942 to 1945","Selected islands, with the month each landing began",(95,-25,180,55),flat(10),[(112,-17),(179.5,45)],on=("JPN",),legend="Japan",labels=[(116.5,31,"China"),(134,-15.6,"Australia"),(122.2,12.5,"Philippines",12)],marks=[landings])
+
+# ---- US History Period 8: how far missiles in Cuba could reach in 1962
+def reach(P):
+    o='<clipPath id="m"><rect y="68" width="480" height="900"/></clipPath><g clip-path="url(#m)">'
+    for nm,c in((2200,BLUE),(1100,ORANGE)):
+        a=math.radians(22.7);b=math.radians(-83.3);d=nm/3440.07;pts=[]
+        for i in range(181):
+            q=math.radians(i*2);la=math.asin(math.sin(a)*math.cos(d)+math.cos(a)*math.sin(d)*math.cos(q));lo=b+math.atan2(math.sin(q)*math.sin(d)*math.cos(a),math.cos(d)-math.sin(a)*math.sin(la));pts.append(P(math.degrees(lo),math.degrees(la)))
+        o+=f'<path d="M{"L".join(f"{x:.1f} {y:.1f}" for x,y in pts)}z" fill="{c}" fill-opacity=".14" stroke="{c}" stroke-width="3"/>'
+    o+='</g>'
+    for lon,lat,n,dx,dy,an in((-80.2,25.8,"Miami",8,5,"start"),(-95.4,29.8,"Houston",0,-9,"middle"),(-77,38.9,"Washington, DC",7,12,"start"),(-74,40.7,"New York",8,1,"start"),(-87.6,41.9,"Chicago",0,-9,"middle"),(-105,39.7,"Denver",0,-9,"middle"),(-118.2,34.1,"Los Angeles",6,-8,"middle"),(-122.3,47.6,"Seattle",2,-9,"middle")):
+        x,y=P(lon,lat);o+=f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{INK}" stroke="#fff" stroke-width="1.5"/>'+T(x+dx,y+dy,n,14,an,weight=600,extra=HALO)
+    x,y=P(-83.3,22.7);return o+T(x+16,y+20,"Cuba",15,"middle",weight=700,extra=HALO)
+geomap("cuba-missile-range.svg","Soviet missiles in Cuba, 1962","Circles: ranges of 1,100 and 2,200 nautical miles",(-170,-5,-30,75),lcc(-92,35,20,50),[(-121,10),(-62,10),(-128,49),(-58,49),(-92,56)],on=("CUB",),fill=INK,marks=[reach])
