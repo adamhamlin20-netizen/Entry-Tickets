@@ -22,5 +22,7 @@ Change its number in `content/current-units.txt`. The home page and the daily li
 ## Maps
 Map Builder and Road Trip draw the maps in `shared/maps/`, made by `tools/build-maps.js` from US Census Bureau and Natural Earth outlines, both public domain. The regions and the places in them are in `tools/map-regions.js`. The earlier US maps are in `tools/history-maps.js`, each showing the end of its year. Borders on rivers and mountain crests are close, not exact, and the 1803 map uses the line with New Spain that was only settled in 1819.
 
+Road Trip paints its map as the car drives (`games/road-map.js`). The ground color, plants and landmark of every state and country are in `shared/maps/scenery.js`: to change a place, edit its line in `STATES`, `COUNTRIES` or `OLD` at the bottom. Earlier US maps use older landmarks, such as a steamboat in place of the Gateway Arch.
+
 ## Fonts
 Passion One, Figtree, Alfa Slab One, Barlow and Overpass, all under the SIL Open Font License.
