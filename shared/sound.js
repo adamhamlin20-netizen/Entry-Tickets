@@ -46,7 +46,8 @@
     '.sound-switch svg{width:20px;height:20px;flex:none;fill:currentColor}.sound-switch .off{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}.sound-switch[aria-pressed=true] .off{display:none}' +
     'dialog>.sound-switch.sound-switch{margin:0 0 14px 8px;vertical-align:middle}' +
     '@media(max-width:1000px){.sound-switch.sound-switch{padding:0;width:44px}.sound-switch span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}' +
-    '@media(max-width:480px){.sound-switch.sound-switch{width:40px}.sound-switch.tight{display:none}}';
+    '@media(max-width:480px){.sound-switch.sound-switch{width:40px}.sound-switch.tight{display:none}}' +
+    '@media(max-width:360px){header>.read-aloud span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}';
   document.head.append(css);
   var button = document.createElement('button'); button.type = 'button'; button.className = 'sound-switch';
   button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5 20 2v13.6a3.6 3 0 1 1-2.4-2.8V6.6L11.4 7.5V18A3.6 3 0 1 1 9 15.2z"/><path class="off" d="M3 3l18 18"/></svg><span></span>';
