@@ -5,7 +5,20 @@
 <link rel="stylesheet" href="../shared/site.css">
 <link rel="stylesheet" href="kit.css">
 <style>
-.dots{display:flex;gap:6px;margin-bottom:20px}.dots i{flex:1;height:8px;border-radius:4px;background:var(--rule)}.dots .on{background:var(--ink)}
+/* The pictures come from art/sets.js. On the opening screen they stand on shelves; during play each right answer adds one to the case */
+.board{--case:var(--history)}.board[data-c=human-geography]{--case:var(--geography)}.board[data-c=personal-finance]{--case:var(--finance)}
+.shelves{background:var(--case);display:grid;grid-template-columns:repeat(8,1fr);padding:clamp(16px,4vh,34px) clamp(12px,3vw,32px) 0}
+.shelves img{width:min(84%,84px);aspect-ratio:1;justify-self:center;margin-bottom:-2px}
+.shelves img:nth-of-type(odd){translate:0 1px}
+.shelves::before{display:none}.shelves::before,.shelves::after{content:"";grid-column:1/-1;height:14px;margin:0 -8px clamp(16px,4vh,30px);background:#f0b35a;border-bottom:5px solid #b8742b;border-radius:3px}
+.case{display:grid;grid-template-columns:repeat(8,1fr);gap:clamp(4px,1vw,10px);background:var(--case);padding:10px clamp(10px,3.5vw,32px)}
+.case i{aspect-ratio:1;width:100%;max-width:58px;justify-self:center;border-radius:22%;display:grid;place-items:center;border:2px dashed #ffffff8c}
+.case .now{border:3px solid #fff}.case .got{border:0;background:#fff}.case .missed{border:0;background:#0000003d}
+.case img{width:78%;height:78%}.case .missed::before{content:"";width:34%;height:4px;border-radius:2px;background:#fffc}
+.case .new img{animation:pop .45s cubic-bezier(.3,1.6,.6,1)}@keyframes pop{from{scale:.2;rotate:-25deg}}
+@media(max-width:560px){.shelves{grid-template-columns:repeat(4,1fr)}.shelves img{width:min(70%,64px);order:1}.shelves img:nth-of-type(n+5){order:3}.shelves::before{display:block;order:2;margin-bottom:12px}.shelves::after{order:4}}
+@media(max-height:700px) and (min-width:561px){.case i{max-width:46px}.shelves img{width:min(74%,64px)}}
+@media(max-height:420px){.shelves{display:none}.case{padding-block:5px}.case i{max-width:28px}}
 .pad h2{margin-block:8px 20px;font:700 clamp(21px,3vw,26px)/1.3 Figtree,system-ui,sans-serif}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
@@ -16,10 +29,13 @@
 <script src="../shared/source.js"></script>
 <script src="../shared/second-try.js"></script>
 <script src="kit.js"></script>
+<script src="art/sets.js"></script>
 <script>{
 const {$,el,mix}=Kit, box=$("#game"), HOW_MANY=8;
 
 function play(pack){
+  const art=ART_SETS[pack.course+"-"+pack.unit].split(" "),img=name=>`<img src="art/${name}.svg" alt="" width="64" height="64">`;
+  box.dataset.c=pack.course;
   let list,n,log,t0;   // list comes from the question bank: see content/README.md
   $("#unit").textContent=pack.courseName;
   function begin(){
@@ -37,18 +53,21 @@ function play(pack){
     const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<list.length?"Next question":"Finish",onclick(){++n<list.length?ask():Kit.finish(box,"Quick Check",pack,log,t0,begin)}});
     const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
       const ok=o===right;
+      EntryTicket.sound?.(ok?"right":"wrong");
       log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});save();
       for(const b of opts.children)b.disabled=true;
-      this.classList.add(ok?"right":"wrong");
+      this.classList.add(ok?"right":"wrong");fill(true);
       Kit.say(say,ok?"Correct!":"Not quite.",ok?q.why:"You’ll get another shot at this one at the end.");
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
     }})));
-    const dots=el("div",{className:"dots"},...list.map((_,i)=>el("i",{className:i<=n?"on":""})));dots.setAttribute("aria-hidden","true");
+    // One space per question. A right answer puts a picture in it
+    const shelf=el("div",{className:"case"});shelf.setAttribute("aria-hidden","true");
+    const fill=fresh=>{shelf.innerHTML=list.map((_,i)=>{const a=log[i];return a?a.correct?`<i class="got${fresh&&i===n?" new":""}">${img(art[i])}</i>`:'<i class="missed"></i>':`<i class="${i===n?"now":""}"></i>`}).join("")};fill();
     box.className="board";
-    box.replaceChildren(el("div",{className:"pad"},dots,el("p",{className:"count",textContent:`Question ${n+1} of ${list.length}.`+Kit.from(q)}),...(src?[src]:[]),h,opts,say,next));
-    h.focus({preventScroll:true});if(src)box.scrollIntoView();else Kit.toQuestion(h);
+    box.replaceChildren(shelf,el("div",{className:"pad"},el("p",{className:"count",textContent:`Question ${n+1} of ${list.length}.`+Kit.from(q)}),...(src?[src]:[]),h,opts,say,next));
+    h.focus({preventScroll:true});if(src)shelf.nextSibling.scrollIntoView();else Kit.toQuestion(h);
   }
-  const intro=()=>Kit.intro(box,{title:"Quick Check",scene:"",steps:[`Answer up to ${HOW_MANY} questions about what we’ve been learning.`,"If you miss one, you’ll get another shot at it at the end.","When you’re done, download your results and turn them in on Canvas."],onStart:begin});
+  const intro=()=>Kit.intro(box,{title:"Quick Check",scene:`<div class="shelves" aria-hidden="true">${art.map(img).join("")}</div>`,steps:[`Answer up to ${HOW_MANY} questions about what we’ve been learning. You earn a picture for each one you get right.`,"If you miss one, you’ll get another shot at it at the end.","When you’re done, download your results and turn them in on Canvas."],onStart:begin});
   Kit.open(box,{intro,begin,resume});
 }
 EntryTicket.loadUnit({needs:{questions:5},sources:true}).then(play);

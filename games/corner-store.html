@@ -78,6 +78,7 @@ function art(v,marked){
   if(coin)img.style.setProperty("--d",coin[1]);
   return coin&&marked?el("span",{className:"tagged"},img,el("small",{textContent:v+"¢"})):img;
 }
+const clink=v=>EntryTicket.sound?.(v<100?"coin":"bill");
 const pile=(a,marked)=>{const m=el("div",{className:"money"},...a.map(v=>art(v,marked)));m.setAttribute("role","img");m.setAttribute("aria-label",listed(a));m.dataset.read=listed(a);return m};
 
 /* ---- Making problems ---- */
@@ -165,6 +166,7 @@ function play(pack){
   }
   function run(tried){save();ask(tried);Kit.clock.start(()=>over(log.length<jobs.length),t0)}
   function ask(tried){   // tried: a wrong first answer from before the page reloaded
+    if(n&&tried==null)EntryTicket.sound?.("bell");
     const p=jobs[n],marked=level===1;let tries=tried!=null?1:0,first=tried??null,entry=null,mine=[];
     const h=el("h2",{tabIndex:-1,textContent:ASK[p.kind](p)}),say=el("div",{className:"say"});say.setAttribute("role","status");
     const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<jobs.length?"Next customer":"See my results",onclick(){++n<jobs.length?ask():over(false)}});
@@ -180,7 +182,7 @@ function play(pack){
       p.again=()=>{input.focus();input.select()};
     }else if(p.kind==="pay"){
       const sum=el("p",{className:"sum"});sum.style.fontWeight=700;sum.style.marginBottom="10px";sum.hidden=!marked;
-      const w=el("div",{className:"wallet money"},...p.wallet.map(v=>{const b=el("button",{className:"piece",type:"button",onclick(){const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);mine=[...w.children].filter(x=>x.getAttribute("aria-pressed")==="true").map(x=>x.v);sum.textContent=running();if(!tries)say.replaceChildren()}},art(v,marked));b.v=v;b.setAttribute("aria-pressed","false");b.setAttribute("aria-label",nameOf(v));return b}));
+      const w=el("div",{className:"wallet money"},...p.wallet.map(v=>{const b=el("button",{className:"piece",type:"button",onclick(){const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);clink(v);mine=[...w.children].filter(x=>x.getAttribute("aria-pressed")==="true").map(x=>x.v);sum.textContent=running();if(!tries)say.replaceChildren()}},art(v,marked));b.v=v;b.setAttribute("aria-pressed","false");b.setAttribute("aria-label",nameOf(v));return b}));
       w.setAttribute("role","group");w.setAttribute("aria-label","Your wallet");sum.textContent=running();
       entry=()=>{if(!mine.length){Kit.say(say,"First, tap the bills and coins you want to use.");return null}return total(mine)};
       lock=()=>{for(const b of w.children)b.disabled=true};parts.push(el("p",{className:"count",textContent:"Tap money to pick it up. Tap again to put it back."}),w,sum,acts);
@@ -191,7 +193,7 @@ function play(pack){
         hint.hidden=mine.length>0;sum.textContent=mine.length?running():"";sum.hidden=!sum.textContent;clear.disabled=!mine.length}
       counter.append(hint,row,sum);counter.setAttribute("role","group");counter.setAttribute("aria-label","Change on the counter");
       const live=el("span",{});live.setAttribute("role","status");live.style.cssText="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)";live.dataset.read="";
-      const drawer=el("div",{className:level<3?"drawer":"drawer plain"},...DRAWER.map(v=>{const b=el("button",{className:"piece",type:"button",onclick(){if(mine.length>=30){live.textContent="The counter is full.";return}mine.push(v);show();if(!tries)say.replaceChildren();live.textContent=mine.length+" on the counter: "+listed(mine)}},art(v),level<3?el("span",{textContent:v<100&&!marked?nameOf(v)[0].toUpperCase()+nameOf(v).slice(1):short(v)}):"");b.setAttribute("aria-label",nameOf(v));return b}));
+      const drawer=el("div",{className:level<3?"drawer":"drawer plain"},...DRAWER.map(v=>{const b=el("button",{className:"piece",type:"button",onclick(){if(mine.length>=30){live.textContent="The counter is full.";return}mine.push(v);clink(v);show();if(!tries)say.replaceChildren();live.textContent=mine.length+" on the counter: "+listed(mine)}},art(v),level<3?el("span",{textContent:v<100&&!marked?nameOf(v)[0].toUpperCase()+nameOf(v).slice(1):short(v)}):"");b.setAttribute("aria-label",nameOf(v));return b}));
       drawer.setAttribute("role","group");drawer.setAttribute("aria-label","Cash drawer");
       const slip=el("div",{className:"slip"},...receipt(p.price).map(([t,c])=>el("div",{},el("span",{textContent:t}),el("span",{textContent:cash(c)}))),el("div",{className:"tot"},el("span",{textContent:"Total"}),el("span",{textContent:cash(p.price)})));
       slip.dataset.read="The total is "+cash(p.price);
@@ -208,6 +210,7 @@ function play(pack){
       if(tries===1)log.push({prompt:RECORD[p.kind](p),studentAnswer:cash(c),correctAnswer:cash(p.right),correct:ok,note:why(p)});
       else Object.assign(log.at(-1),{secondAnswer:cash(c),secondCorrect:ok});
       save();
+      EntryTicket.sound?.(ok?"register":"wrong");
       if(!ok&&tries===1){
         const much=c>p.right?"too much":"too little";
         Kit.say(say,p.kind==="count"?"Not quite. Count it one more time.":"Not quite. That is "+much+".",p.kind==="count"?"Start with the biggest bills, then the biggest coins.":"You have one more try. You can change what you picked.");

@@ -45,6 +45,7 @@ function secondTry({ container, questions, startedAt, onAnswer }) {
       const opts = el('div', { className: 'opts' }, ...mix(options).map(o => {
         const b = el('button', { textContent: o, onclick() {
           const ok = o === right;
+          window.EntryTicket.sound?.(ok ? 'right' : 'wrong');
           q.secondAnswer = o; q.secondCorrect = ok; if (prompt) q.secondPrompt = prompt; onAnswer?.();
           for (const x of opts.children) { x.disabled = true; if (x.textContent === right) x.classList.add('right'); }
           if (!ok) b.classList.add('wrong');
