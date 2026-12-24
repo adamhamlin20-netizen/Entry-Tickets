@@ -73,7 +73,7 @@ addPeople("us-history", 9, [
   { topic: "9.3", name: "Norman Schwarzkopf", lived: "1934–2012", picture: "norman-schwarzkopf.webp", clues: [
     "Lived in Iran for a time as a boy",
     "Graduated from West Point and served two tours in Vietnam",
-    "Had the nickname “Stormin’ Norman”",
+    "Had a nickname that began with the word “Stormin’”",
     "Used a surprise move through the desert to get around the enemy",
     "Commanded the forces that drove Iraq out of Kuwait in 1991"],
     why: "The quick victory in the Persian Gulf War showed US military power after the Cold War." },
@@ -91,7 +91,7 @@ addPeople("us-history", 9, [
     "Balanced the federal budget, but was impeached by the House in 1998",
     "Was the governor of Arkansas who was elected president in 1992"],
     why: "The economy grew quickly in the 1990s, helped by computers, the internet and more trade." },
-  { topic: "9.4", name: "Alan Greenspan", lived: "born 1926", picture: "alan-greenspan.webp", clues: [
+  { topic: "9.4", name: "Alan Greenspan", lived: "1926–2026", picture: "alan-greenspan.webp", clues: [
     "Studied music at Juilliard and played in a jazz band",
     "Was friends with the writer Ayn Rand",
     "Faced a stock market crash two months after taking a new job in 1987",
@@ -106,12 +106,12 @@ addPeople("us-history", 9, [
     "Lost the 2000 election after the Supreme Court stopped a recount in Florida"],
     why: "The 1991 law paid for faster computer networks. The 2000 election turned on 537 votes in Florida." },
   { topic: "9.4", name: "Sally Ride", lived: "1951–2012", picture: "sally-ride.webp", clues: [
-    "Was a top junior tennis player",
-    "Studied physics at Stanford and answered an ad in the student newspaper",
+    "Was good enough at tennis to think about playing professionally",
+    "Studied physics at Stanford and saw in the student newspaper that NASA wanted women",
     "Helped investigate both space shuttle disasters",
     "Started a company to interest girls in science",
     "Was the first American woman in space"],
-    why: "NASA first chose women as astronauts in 1978, as more women entered science and technology jobs." },
+    why: "NASA chose its first six women astronauts in 1978. More women were entering science and technology jobs." },
   { topic: "9.6", name: "George W. Bush", lived: "born 1946", picture: "george-w-bush.webp", clues: [
     "Was part owner of the Texas Rangers baseball team",
     "Signed the No Child Left Behind Act",
@@ -135,7 +135,7 @@ addPeople("us-history", 9, [
     why: "No stockpiles of those weapons were found in Iraq, and Powell later called the speech a blot on the record." },
   { topic: "9.6", name: "Condoleezza Rice", lived: "born 1954", picture: "condoleezza-rice.webp", clues: [
     "Grew up in Birmingham, Alabama, and knew a girl killed in the 1963 church bombing",
-    "Trained to be a concert pianist",
+    "Planned to be a concert pianist until college",
     "Became an expert on the Soviet Union and taught at Stanford",
     "Was the first woman to be national security adviser",
     "Was the first Black woman to be secretary of state"],

@@ -158,7 +158,7 @@ addPeople("us-history", 8, [
     "Was Eisenhower’s vice president for eight years",
     "Set up the Environmental Protection Agency in 1970",
     "Visited communist China in 1972",
-    "Told reporters, “I am not a crook”",
+    "Said in 1973, “I am not a crook”",
     "Was the only president to resign, because of Watergate"],
     why: "Nixon eased tensions with China and the Soviet Union, but Watergate made many Americans lose trust in government." },
   { topic: "8.7", name: "Henry Kissinger", lived: "1923–2023", picture: "henry-kissinger.webp", clues: [
