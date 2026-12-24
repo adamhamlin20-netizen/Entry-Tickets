@@ -119,10 +119,15 @@ def stack(name,title,panels):  # two small column charts, one above the other
         base=206+m*190;top=base-112;mx=max(v for _,v in data);step=(W-40)/len(data);p.append(T(20,base-142,sub,15,fill=SOFT))
         for i,(k,v) in enumerate(data):x=20+step*i+(step-58)/2;H=(base-top)*v/mx;p+=[bar(x,base-H,58,H,c),T(x+29,base-H-7,fmt(v),15,"middle",weight=600),T(x+29,base+20,k,15,"middle",SOFT)]
         p.append(f'<path d="M20 {base}H{W-20}" stroke="{SOFT}"/>')
-    save(name,430,p)
+    save(name,50+190*len(panels),p)
 stack("cotton-and-slavery.svg","Cotton and slavery in the United States",(("Cotton grown (thousands of bales)",[("1800",75),("1820",335),("1840",1348),("1860",3841)],lambda v:f"{v:,}",BLUE),("People held in slavery (millions)",[("1800",.894),("1820",1.538),("1840",2.487),("1860",3.954)],lambda v:f"{v:.1f}",ORANGE)))
 pairs("north-south-1860.svg","Life in the North and South, 1860","Percent of people",[("Farmed for a living",40,84),("Lived in cities or towns",26,10)],((BLUE,"North"),(ORANGE,"South")),fmt=str)
 rows("north-resources-1860.svg","The North’s share of resources, 1860","Percent of the nation’s total",[("Factory goods",90),("Banks",87),("Railroad tracks",71)],100)
+# US History Period 4
+stack("railroad-miles.svg","Railroads in the United States",(("Miles of track",[("1830",23),("1840",2818),("1850",9021)],lambda v:f"{v:,}",BLUE),))
+stack("immigration-1820-1850.svg","Immigration to the United States",(("Thousands of people",[("1820s",143),("1830s",599),("1840s",1713)],lambda v:f"{v:,}",ORANGE),))
+rows("voter-turnout-1824-1840.svg","Voting for president, 1824 to 1840","Percent of eligible voters who voted",[("1824",27),("1828",58),("1832",55),("1836",58),("1840",80)],100)
+pairs("slavery-moves-west.svg","Slavery moves west","Thousands of people held in slavery",[("Virginia",425,449),("Alabama",42,254),("Mississippi",33,195)],((BLUE,"1820"),(ORANGE,"1840")),fmt=str)
 pairs("us-stagflation.svg","Inflation and unemployment","Percent",[("1965",1.6,4.5),("1970",5.7,4.9),("1975",9.1,8.5),("1980",13.5,7.1)],((BLUE,"How much prices rose that year"),(ORANGE,"Workers without a job")))
 pairs("black-voter-registration.svg","Black adults registered to vote","Percent in four southern states",[("Mississippi",6.7,59.8),("Alabama",19.3,51.6),("Georgia",27.4,52.6),("Louisiana",31.6,58.9)],((BLUE,"Before the Voting Rights Act of 1965"),(ORANGE,"In 1967")),fmt=lambda v:f"{v:.0f}")
 pairs("us-foreign-born-regions.svg","Where US immigrants were born","Percent of people in the US born in another country",[("1960",75,14.5+1e-9),("1980",39,52.4),("2000",15.8,78.1),("2010",12.1,81.3)],((BLUE,"Europe"),(ORANGE,"Latin America and Asia")),fmt=lambda v:f"{v+.001:.0f}")
