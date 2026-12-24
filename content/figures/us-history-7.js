@@ -8,7 +8,7 @@ addFigures("us-history", 7, [
       { name: "South Dakota", value: 50.6, why: "Progressives ran the Republican Party there, and Taft wasn’t even on the ballot." },
       { name: "California", value: 41.8, why: "Its reform governor, Hiram Johnson, was Roosevelt’s running mate." },
       { name: "Michigan", value: 39.0, why: "It was one of the six states that Roosevelt won." },
-      { name: "Pennsylvania", value: 36.5, why: "Roosevelt won this big industrial state." },
+      { name: "Pennsylvania", short: "Pennsyl\u00advania", value: 36.5, why: "Roosevelt won this big industrial state." },
       { name: "New York", value: 24.6, why: "Republicans in his home state split between him and Taft, and Wilson won it." },
       { name: "Wisconsin", value: 15.6, why: "It was a reform state, but its own leader, Robert La Follette, refused to back Roosevelt." },
       { name: "Texas", value: 8.9, why: "Democrats controlled the South, so most votes went to Wilson." },
@@ -41,7 +41,7 @@ addFigures("us-history", 7, [
       { name: "Cleveland", value: 6.4, why: "Steel mills and factories hired new workers. The share went from 1.5% to 9.6%." },
       { name: "Chicago", value: 4.1, why: "Rail lines from Mississippi led straight there. The share went from 2.0% to 8.2%." },
       { name: "New York", value: 3.2, why: "Harlem became a center of Black life. The share went from 1.9% to 6.1%." },
-      { name: "Philadelphia", value: 2.4, why: "It already had an old, large Black community. The share went from 5.5% to 13.0%." },
+      { name: "Philadelphia", short: "Phila\u00addelphia", value: 2.4, why: "It already had an old, large Black community. The share went from 5.5% to 13.0%." },
       { name: "St. Louis", value: 2.1, why: "It started with the highest share in this group. It went from 6.4% to 13.3%." },
       { name: "Pittsburgh", value: 1.9, why: "Black workers were already in its steel mills. The share went from 4.8% to 9.3%." }
     ],
@@ -86,7 +86,7 @@ addFigures("us-history", 7, [
       { name: "Bridges", value: 10000, why: "Roads and bridges took more WPA workers than any other kind of project." },
       { name: "Gyms, auditoriums and recreation buildings", short: "Gyms and halls", value: 9300, why: "Towns used them for sports, meetings and shows." },
       { name: "Schools", value: 5900, why: "Some WPA schools are still open today." },
-      { name: "Playgrounds", value: 3185, why: "They were quick to build and gave work to people nearby." },
+      { name: "Playgrounds", short: "Play\u00adgrounds", value: 3185, why: "They were quick to build and gave work to people nearby." },
       { name: "Parks", value: 1686, why: "Together these parks covered about 75,000 acres." },
       { name: "Libraries", value: 1000, why: "The WPA also paid librarians, including some who carried books on horseback in Kentucky." },
       { name: "Swimming pools", value: 805, why: "Many were large city pools." }

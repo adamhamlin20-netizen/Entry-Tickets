@@ -26,7 +26,7 @@ addFigures("human-geography", 4, [
       { name: "Texas", value: 38, why: "It gained two seats after the 2020 census." },
       { name: "Florida", value: 28, why: "It has grown quickly and passed New York." },
       { name: "New York", value: 26, why: "It had 43 seats in 1950. Other states have grown faster since then." },
-      { name: "Pennsylvania", value: 17, why: "It is still a large state, but it had 36 seats after the 1910 census." },
+      { name: "Pennsylvania", short: "Pennsyl\u00advania", value: 17, why: "It is still a large state, but it had 36 seats after the 1910 census." },
       { name: "Georgia", value: 14, why: "The Atlanta area holds more than half of its people." },
       { name: "Colorado", value: 8, why: "It gained a seat after the 2020 census." },
       { name: "Utah", value: 4, why: "It is large in area but has far fewer people than the big states." },
