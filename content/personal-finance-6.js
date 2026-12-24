@@ -344,7 +344,7 @@ addUnit("personal-finance", 6, {
     { topic: "6.8", prompt: "Which choice would lower this loan’s interest rate right away?",
       source: { image: "student-loan-bill.svg", alt: "A monthly bill from Beacon Loan Servicing. Loan balance $20,000. Interest rate 6%, fixed. Payment due April 5: $222.04. Of this payment, $100.00 goes to interest and $122.04 goes to the balance. Plan: 120 payments. Total of all payments: about $26,645. A note says that automatic payments lower the rate by 0.25%.",
         credit: "Sample bill made for this site. The company is made up." },
-      options: ["Signing up for automatic payments", "Paying the bill on April 5 instead of April 1", "Asking for a longer list of payments", "Moving to an apartment with lower rent"],
+      options: ["Signing up for automatic payments", "Paying the bill on April 5 instead of April 1", "Asking for more months to repay the loan", "Moving to an apartment with lower rent"],
       why: "The bill offers 0.25% off the rate for automatic payments." }
   ],
   terms: [

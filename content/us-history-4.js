@@ -620,7 +620,7 @@ addUnit("us-history", 4, {
       { text: "Wanted federal money for roads and canals", group: 1, why: "This was part of Clay’s American System." },
       { text: "Called the president “King Andrew”", group: 1, why: "They said Jackson abused his power." }
     ] },
-    { topic: "4.9", prompt: "Writer, painter or something else? Match each to a kind of work", groups: ["Writing", "Painting"], items: [
+    { topic: "4.9", prompt: "Does each belong with writing or with painting?", groups: ["Writing", "Painting"], items: [
       { text: "Walden", group: 0, why: "Henry David Thoreau" },
       { text: "“Self-Reliance”", group: 0, why: "Ralph Waldo Emerson" },
       { text: "The Last of the Mohicans", group: 0, why: "James Fenimore Cooper" },

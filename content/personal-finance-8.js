@@ -475,7 +475,7 @@ addUnit("personal-finance", 8, {
   ],
   puzzles: [
     { topics: ["8.1"], groups: [
-      { name: "Costs you share with an insurer", words: ["Premium", "Deductible", "Copay", "Coinsurance"],
+      { name: "Costs to compare in health plans", words: ["Premium", "Deductible", "Copay", "Coinsurance"],
         why: "Compare all four, not just the premium." },
       { name: "Kinds of insurance", words: ["Auto", "Renters", "Health", "Life"],
         why: "Each one protects you from a different kind of loss." },
