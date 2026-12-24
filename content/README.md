@@ -81,7 +81,7 @@ addFigures("human-geography", 4, [{
   value: "$#",                                        // optional: how a number is written, with # for the number
   credit: "Who published the figures, and when",
   think: "The idea from the unit that helps a student work out the answers.",
-  items: [{ name: "Texas", short: "TX", value: 38, why: "A reason, not only a fact." }],   // short is optional, for under the building
+  items: [{ name: "Texas", short: "TX", value: 38, why: "A reason, not only a fact." }],   // short is optional, for under the building. Put \u00ad where a long word may break: "Phila\u00addelphia"
   ask: { prompt: "What the chart shows, tied to the unit", options: ["Right", "Wrong", "Wrong", "Wrong"], why: "..." }
 }]);
 ```

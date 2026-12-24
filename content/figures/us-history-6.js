@@ -7,11 +7,11 @@ addFigures("us-history", 6, [
     items: [
       { name: "New York", value: 3.44, why: "It was the main port for immigrants, and it joined with Brooklyn in 1898." },
       { name: "Chicago", value: 1.70, why: "Railroads made it the place where western grain and cattle met eastern buyers." },
-      { name: "Philadelphia", value: 1.29, why: "It was a center for textiles, locomotives and other factory work." },
+      { name: "Philadelphia", short: "Phila\u00addelphia", value: 1.29, why: "It was a center for textiles, locomotives and other factory work." },
       { name: "St. Louis", value: 0.58, why: "It grew as a river and railroad city on the Mississippi." },
       { name: "Cleveland", value: 0.38, why: "Oil refining and steel brought workers there. Standard Oil started in this city." },
       { name: "New Orleans", value: 0.29, why: "It was the largest city in the South, but far smaller than the northern giants." },
-      { name: "Minneapolis", value: 0.20, why: "It was a flour milling city close to the wheat farms." }
+      { name: "Minneapolis", short: "Minne\u00adapolis", value: 0.20, why: "It was a flour milling city close to the wheat farms." }
     ],
     ask: { prompt: "Why were most of the largest cities in 1900 in the Northeast and Midwest?", options: ["Most factories and rail lines were there", "The Homestead Act gave away city lots there", "Southern states did not allow immigrants", "Farm work paid the most in those regions"], why: "Industry was concentrated there, so immigrants and people leaving farms went there for work." }
   },
@@ -25,7 +25,7 @@ addFigures("us-history", 6, [
       { name: "Pittsburgh", value: 3.7, why: "Carnegie’s steel mills were in and around the city." },
       { name: "Buffalo", value: 3.0, why: "Grain and iron ore moved from Great Lakes ships to trains there." },
       { name: "San Francisco", value: 2.3, why: "The gold rush came first, so much of its early growth was before 1870." },
-      { name: "Philadelphia", value: 1.9, why: "It was already the second largest city, so doubling took a lot of people." },
+      { name: "Philadelphia", short: "Phila\u00addelphia", value: 1.9, why: "It was already the second largest city, so doubling took a lot of people." },
       { name: "New Orleans", value: 1.5, why: "Railroads took trade away from the Mississippi River, and the South had fewer factories." }
     ],
     ask: { prompt: "What did the fastest growing cities of this period have in common?", options: ["Heavy industry and good rail or lake transportation", "Large plantations close to the city", "Laws that limited new factories", "A location in the former Confederacy"], why: "Coal, iron ore, oil and livestock had to be moved and processed. Cities that did both grew fastest." }
@@ -42,7 +42,7 @@ addFigures("us-history", 6, [
       { name: "Iowa", value: 25.6, why: "Most families there farmed." },
       { name: "Texas", value: 17.1, why: "Cotton and cattle kept most people on the land." },
       { name: "Alabama", value: 11.9, why: "Birmingham made iron and steel, but most people still farmed cotton." },
-      { name: "Mississippi", value: 7.7, why: "Most people farmed cotton, many of them as sharecroppers." }
+      { name: "Mississippi", short: "Missis\u00adsippi", value: 7.7, why: "Most people farmed cotton, many of them as sharecroppers." }
     ],
     ask: { prompt: "What do the numbers from southern states suggest about the “New South”?", options: ["The South was still mostly farm country in 1900", "The South had passed the North in factory work", "Most southerners had moved to large cities", "Sharecropping had ended by 1900"], why: "Some mills and steel plants were built, but most southerners still lived by farming, often as sharecroppers or tenants." }
   },
