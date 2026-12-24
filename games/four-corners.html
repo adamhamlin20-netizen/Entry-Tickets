@@ -1,206 +1,751 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="light"><head><meta charset="utf-8">
-<title>Four Corners</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<style>
-@font-face{font-family:Overpass;src:url(../shared/overpass.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:light;--sea:#c5e3ea;--ink:#12303b;--soft:#3b5a66;--tile:#fff;
-  --et-accent:#12303b;--et-font:Overpass,system-ui,sans-serif}
-*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
-body{margin:0;background:var(--sea);color:var(--ink);font:17px/1.4 var(--et-font)}
-h1,h2,h3,p,ul{margin:0}h1,h2{font-weight:900;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
-h1{font-size:30px}h2{font-size:clamp(30px,5vw,44px)}
-h2:focus,.board:focus{outline:none}
-button{font:800 17px/1.15 var(--et-font);color:var(--ink);background:none;border:2px solid var(--ink);border-radius:999px;min-height:48px;padding:8px 20px;cursor:pointer}
-button:disabled{opacity:.45;cursor:default}
-.go{background:var(--ink);color:#fff}
-:focus-visible{outline:4px solid #b3261e;outline-offset:2px}
-header,main{width:min(1160px,100% - 32px);margin-inline:auto}
-header{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;padding-block:12px}
-header a{color:inherit;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
-header span{margin-left:auto;font-weight:700}
-.side{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px;align-items:start}
-.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 20px;font-weight:700;margin-bottom:10px}
-.bar b{font-size:24px;font-weight:900;font-variant-numeric:tabular-nums}.bar .low{color:#a3140c}
-.lives{display:inline-flex;gap:6px;margin-left:8px;vertical-align:-1px}.lives i{width:14px;height:14px;border-radius:50%;border:2px solid var(--ink);background:var(--ink)}.lives .lost{background:none}
-.short{display:none}
-.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;list-style:none;padding:0}
-.board button{width:100%;height:100%;min-height:74px;border-radius:6px;border:0;background:var(--tile);padding:8px 6px;font-weight:700;font-size:16.5px;overflow-wrap:break-word;box-shadow:0 2px 0 #8fb8c3}
-.board button[aria-pressed=true]{background:var(--ink);color:#fff;box-shadow:none}
-.say{min-height:50px;padding-block:12px 8px;font-weight:700}
-.acts{display:flex;flex-wrap:wrap;gap:10px}.acts .go{flex:1 1 180px}
-.map{position:relative;display:grid;grid-template-columns:1fr 1fr;list-style:none;padding:0;border:3px solid var(--ink);border-radius:4px;background:var(--ink);gap:3px}
-.map li{background:#dff0f4;padding:14px;display:flex;flex-direction:column;gap:6px}
-/* Rows of the same height, so the count in the middle stays off the words */
-.map:not(.full){grid-auto-rows:1fr}.map:not(.full) li{min-height:168px}
-.map .on{background:var(--c)}
-.map li:nth-child(1){--c:#f7b0bd}.map li:nth-child(2){--c:#bfdf8f}.map li:nth-child(3){--c:#ffc774}.map li:nth-child(4){--c:#cfbdf2}
-.map li:nth-child(even){padding-left:22px}.map li:nth-child(odd){padding-right:22px}
-.map h3{font-size:17px;font-weight:900;line-height:1.15}.map p{font-size:15.5px;line-height:1.35}
-.map .tag{font-size:14.5px;font-weight:700}
-.map .words span{display:inline-block}
-.map:not(.full)::after{content:attr(data-n);position:absolute;left:50%;top:50%;translate:-50% -50%;width:58px;height:58px;border-radius:50%;background:#fff;border:3px solid var(--ink);display:grid;place-items:center;font-weight:900;font-size:19px;padding-top:3px}
-.map:not(.full) li:nth-child(-n+2){padding-bottom:34px}.map:not(.full) li:nth-child(n+3){padding-top:34px}
-.start{align-items:center;padding-block:clamp(8px,4vh,48px)}
-.start div>p{font-size:19px;margin-top:14px;max-width:46ch}.start .cap{font-weight:700;margin:0 0 8px;font-size:17px}.start li:nth-child(n){justify-content:center;align-items:center;padding:14px}.start h3{font-size:20px}.start button{margin-top:24px;font-size:20px;min-height:56px;padding-inline:36px}
-.start .go{position:sticky;bottom:12px;box-shadow:0 0 0 6px var(--sea)}
-@media(max-height:500px){.acts{position:sticky;bottom:0;background:var(--sea);padding-block:8px;z-index:1}.start{padding-block:0}}
-.end{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;margin-bottom:18px}
-.end p{margin-top:6px}
-main{padding-bottom:40px}
-@media(max-width:820px){.side{grid-template-columns:minmax(0,1fr);gap:20px}.map:not(.full) li{min-height:110px}.start .map:not(.full) li{min-height:120px}}
-@media(max-width:600px){.board{grid-template-columns:1fr 1fr;gap:6px}.board button{min-height:46px;padding:6px;font-size:16px}
-  .say{min-height:44px;padding-block:8px 6px}.full{grid-template-columns:minmax(0,1fr)}.full li:nth-child(n){padding:14px}
-  .long{display:none}.short{display:inline}h1{font-size:23px}header{gap:4px 12px;padding-block:4px}header span{font-size:15px}.bar{margin-bottom:6px;font-size:16px}.bar b{font-size:21px}.board button{min-height:44px}
-  .acts{flex-wrap:nowrap;position:sticky;bottom:0;background:var(--sea);padding-block:8px;z-index:1}.acts button{flex:1 1 auto;padding-inline:10px}}
-@media(max-width:350px){.acts{gap:6px}.acts button{font-size:15px;padding-inline:8px}.easy-font .acts button{font-size:14px;padding-inline:5px}}
-@keyframes no{25%{translate:-5px}75%{translate:5px}}
-@media(prefers-reduced-motion:no-preference){.no button[aria-pressed=true]{animation:no .14s 3}}
-</style></head><body>
-<header><a href="../index.html" data-home>All games</a><h1>Four Corners</h1><span id="unit"></span></header>
-<main id="game"></main>
-<noscript><p style="padding:16px">You need to turn on JavaScript to play this game.</p></noscript>
-<script src="../content/courses.js"></script>
-<script src="../shared/unit.js"></script>
-<script src="../shared/results.js"></script>
-<script>{
-const SECONDS=270,WRONG_ALLOWED=4,SECOND_TRY_NEEDS=30;   // 4:30 of play keeps the whole visit under six minutes
-const box=document.getElementById("game"),$=s=>box.querySelector(s);
-const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
-const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const clock=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
-let unit,queue=[],last=null,G=null,timer;   // G is the game in progress
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <title>Four Corners</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <style>
+      @font-face {
+        font-family: Overpass;
+        src: url(../shared/overpass.woff2) format("woff2");
+        font-weight: 100 900;
+        font-display: swap;
+      }
+      :root {
+        color-scheme: light;
+        --sea: #c5e3ea;
+        --ink: #12303b;
+        --soft: #3b5a66;
+        --tile: #fff;
+        --et-accent: #12303b;
+        --et-font: Overpass, system-ui, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+        min-width: 0;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      body {
+        margin: 0;
+        background: var(--sea);
+        color: var(--ink);
+        font: 17px/1.4 var(--et-font);
+      }
+      h1,
+      h2,
+      h3,
+      p,
+      ul {
+        margin: 0;
+      }
+      h1,
+      h2 {
+        font-weight: 900;
+        line-height: 1.05;
+        letter-spacing: -0.02em;
+        text-wrap: balance;
+      }
+      h1 {
+        font-size: 30px;
+      }
+      h2 {
+        font-size: clamp(30px, 5vw, 44px);
+      }
+      h2:focus,
+      .board:focus {
+        outline: none;
+      }
+      button {
+        font: 800 17px/1.15 var(--et-font);
+        color: var(--ink);
+        background: none;
+        border: 2px solid var(--ink);
+        border-radius: 999px;
+        min-height: 48px;
+        padding: 8px 20px;
+        cursor: pointer;
+      }
+      button:disabled {
+        opacity: 0.45;
+        cursor: default;
+      }
+      .go {
+        background: var(--ink);
+        color: #fff;
+      }
+      :focus-visible {
+        outline: 4px solid #b3261e;
+        outline-offset: 2px;
+      }
+      header,
+      main {
+        width: min(1160px, 100% - 32px);
+        margin-inline: auto;
+      }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 4px 20px;
+        padding-block: 12px;
+      }
+      header a {
+        color: inherit;
+        font-weight: 700;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      header span {
+        margin-left: auto;
+        font-weight: 700;
+      }
+      .side {
+        display: grid;
+        grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+        gap: 28px;
+        align-items: start;
+      }
+      .bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 4px 20px;
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+      .bar b {
+        font-size: 24px;
+        font-weight: 900;
+        font-variant-numeric: tabular-nums;
+      }
+      .bar .low {
+        color: #a3140c;
+      }
+      .lives {
+        display: inline-flex;
+        gap: 6px;
+        margin-left: 8px;
+        vertical-align: -1px;
+      }
+      .lives i {
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        border: 2px solid var(--ink);
+        background: var(--ink);
+      }
+      .lives .lost {
+        background: none;
+      }
+      .short {
+        display: none;
+      }
+      .board {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 8px;
+        list-style: none;
+        padding: 0;
+      }
+      .board button {
+        width: 100%;
+        height: 100%;
+        min-height: 74px;
+        border-radius: 6px;
+        border: 0;
+        background: var(--tile);
+        padding: 8px 6px;
+        font-weight: 700;
+        font-size: 16.5px;
+        overflow-wrap: break-word;
+        box-shadow: 0 2px 0 #8fb8c3;
+      }
+      .board button[aria-pressed="true"] {
+        background: var(--ink);
+        color: #fff;
+        box-shadow: none;
+      }
+      .say {
+        min-height: 50px;
+        padding-block: 12px 8px;
+        font-weight: 700;
+      }
+      .acts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .acts .go {
+        flex: 1 1 180px;
+      }
+      .map {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        list-style: none;
+        padding: 0;
+        border: 3px solid var(--ink);
+        border-radius: 4px;
+        background: var(--ink);
+        gap: 3px;
+      }
+      .map li {
+        background: #dff0f4;
+        padding: 14px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      /* Rows of the same height, so the count in the middle stays off the words */
+      .map:not(.full) {
+        grid-auto-rows: 1fr;
+      }
+      .map:not(.full) li {
+        min-height: 168px;
+      }
+      .map .on {
+        background: var(--c);
+      }
+      .map li:nth-child(1) {
+        --c: #f7b0bd;
+      }
+      .map li:nth-child(2) {
+        --c: #bfdf8f;
+      }
+      .map li:nth-child(3) {
+        --c: #ffc774;
+      }
+      .map li:nth-child(4) {
+        --c: #cfbdf2;
+      }
+      .map li:nth-child(even) {
+        padding-left: 22px;
+      }
+      .map li:nth-child(odd) {
+        padding-right: 22px;
+      }
+      .map h3 {
+        font-size: 17px;
+        font-weight: 900;
+        line-height: 1.15;
+      }
+      .map p {
+        font-size: 15.5px;
+        line-height: 1.35;
+      }
+      .map .tag {
+        font-size: 14.5px;
+        font-weight: 700;
+      }
+      .map .words span {
+        display: inline-block;
+      }
+      .map:not(.full)::after {
+        content: attr(data-n);
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        translate: -50% -50%;
+        width: 58px;
+        height: 58px;
+        border-radius: 50%;
+        background: #fff;
+        border: 3px solid var(--ink);
+        display: grid;
+        place-items: center;
+        font-weight: 900;
+        font-size: 19px;
+        padding-top: 3px;
+      }
+      .map:not(.full) li:nth-child(-n + 2) {
+        padding-bottom: 34px;
+      }
+      .map:not(.full) li:nth-child(n + 3) {
+        padding-top: 34px;
+      }
+      .start {
+        align-items: center;
+        padding-block: clamp(8px, 4vh, 48px);
+      }
+      .start div > p {
+        font-size: 19px;
+        margin-top: 14px;
+        max-width: 46ch;
+      }
+      .start .cap {
+        font-weight: 700;
+        margin: 0 0 8px;
+        font-size: 17px;
+      }
+      .start li:nth-child(n) {
+        justify-content: center;
+        align-items: center;
+        padding: 14px;
+      }
+      .start h3 {
+        font-size: 20px;
+      }
+      .start button {
+        margin-top: 24px;
+        font-size: 20px;
+        min-height: 56px;
+        padding-inline: 36px;
+      }
+      .start .go {
+        position: sticky;
+        bottom: 12px;
+        box-shadow: 0 0 0 6px var(--sea);
+      }
+      @media (max-height: 500px) {
+        .acts {
+          position: sticky;
+          bottom: 0;
+          background: var(--sea);
+          padding-block: 8px;
+          z-index: 1;
+        }
+        .start {
+          padding-block: 0;
+        }
+      }
+      .end {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px 24px;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 18px;
+      }
+      .end p {
+        margin-top: 6px;
+      }
+      main {
+        padding-bottom: 40px;
+      }
+      @media (max-width: 820px) {
+        .side {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 20px;
+        }
+        .map:not(.full) li {
+          min-height: 110px;
+        }
+        .start .map:not(.full) li {
+          min-height: 120px;
+        }
+      }
+      @media (max-width: 600px) {
+        .board {
+          grid-template-columns: 1fr 1fr;
+          gap: 6px;
+        }
+        .board button {
+          min-height: 46px;
+          padding: 6px;
+          font-size: 16px;
+        }
+        .say {
+          min-height: 44px;
+          padding-block: 8px 6px;
+        }
+        .full {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .full li:nth-child(n) {
+          padding: 14px;
+        }
+        .long {
+          display: none;
+        }
+        .short {
+          display: inline;
+        }
+        h1 {
+          font-size: 23px;
+        }
+        header {
+          gap: 4px 12px;
+          padding-block: 4px;
+        }
+        header span {
+          font-size: 15px;
+        }
+        .bar {
+          margin-bottom: 6px;
+          font-size: 16px;
+        }
+        .bar b {
+          font-size: 21px;
+        }
+        .board button {
+          min-height: 44px;
+        }
+        .acts {
+          flex-wrap: nowrap;
+          position: sticky;
+          bottom: 0;
+          background: var(--sea);
+          padding-block: 8px;
+          z-index: 1;
+        }
+        .acts button {
+          flex: 1 1 auto;
+          padding-inline: 10px;
+        }
+      }
+      @media (max-width: 350px) {
+        .acts {
+          gap: 6px;
+        }
+        .acts button {
+          font-size: 15px;
+          padding-inline: 8px;
+        }
+        .easy-font .acts button {
+          font-size: 14px;
+          padding-inline: 5px;
+        }
+      }
+      @keyframes no {
+        25% {
+          translate: -5px;
+        }
+        75% {
+          translate: 5px;
+        }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .no button[aria-pressed="true"] {
+          animation: no 0.14s 3;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="../index.html" data-home>All games</a>
+      <h1>Four Corners</h1>
+      <span id="unit"></span>
+    </header>
+    <main id="game"></main>
+    <noscript><p style="padding: 16px">You need to turn on JavaScript to play this game.</p></noscript>
+    <script src="../content/courses.js"></script>
+    <script src="../shared/unit.js"></script>
+    <script src="../shared/results.js"></script>
+    <script>
+      {
+        const SECONDS = 270,
+          WRONG_ALLOWED = 4,
+          SECOND_TRY_NEEDS = 30; // 4:30 of play keeps the whole visit under six minutes
+        const box = document.getElementById("game"),
+          $ = s => box.querySelector(s);
+        const esc = t => String(t).replace(/[&<>"']/g, c => "&#" + c.charCodeAt() + ";");
+        const mix = a => {
+          a = [...a];
+          for (let i = a.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [a[i], a[j]] = [a[j], a[i]];
+          }
+          return a;
+        };
+        const clock = s => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+        let unit,
+          queue = [],
+          last = null,
+          G = null,
+          timer; // G is the game in progress
 
-const corner=(g,o={})=>`<li class="on">${o.tag?`<p class="tag">${esc(o.tag)}</p>`:""}<h3>${esc(g.name)}</h3><p class="words">${g.words.map((w,i)=>`<span${o.fly?` data-w="${esc(w)}"`:""}>${esc(w)}${i<3?",":""}</span>`).join(" ")}</p>${o.why?`<p>${esc(g.why)}</p>`:""}</li>`;
-const map=()=>`<ul class="map" data-n="${G.found.length+G.fixed.length}/4" aria-label="Groups found">${[0,1,2,3].map(i=>[...G.found,...G.fixed][i]?corner([...G.found,...G.fixed][i],{fly:true}):`<li><p class="tag">Not found yet</p></li>`).join("")}</ul>`;
+        const corner = (g, o = {}) =>
+          `<li class="on">${o.tag ? `<p class="tag">${esc(o.tag)}</p>` : ""}<h3>${esc(g.name)}</h3><p class="words">${g.words.map((w, i) => `<span${o.fly ? ` data-w="${esc(w)}"` : ""}>${esc(w)}${i < 3 ? "," : ""}</span>`).join(" ")}</p>${o.why ? `<p>${esc(g.why)}</p>` : ""}</li>`;
+        const map = () =>
+          `<ul class="map" data-n="${G.found.length + G.fixed.length}/4" aria-label="Groups found">${[0, 1, 2, 3].map(i => ([...G.found, ...G.fixed][i] ? corner([...G.found, ...G.fixed][i], { fly: true }) : `<li><p class="tag">Not found yet</p></li>`)).join("")}</ul>`;
 
-function intro(){
-  box.innerHTML=`<div class="side start"><div><h2>Sort sixteen words into four groups</h2>
+        function intro() {
+          box.innerHTML = `<div class="side start"><div><h2>Sort sixteen words into four groups</h2>
 <p>Pick four words that go together, then check them. Be careful, because some words look like they fit in two groups. There’s only one way to use all sixteen.</p>
 <p>You have ${clock(SECONDS)} on the clock. If you get to ${WRONG_ALLOWED} wrong guesses, I’ll show you the names of the groups you missed, and you get one more try at each one.</p>
 <button class="go">Start</button></div>
 <div><p class="cap">Example group: states that meet at Four Corners</p>
-<ul class="map" data-n="4/4">${["Utah","Colorado","Arizona","New Mexico"].map(w=>`<li class="on"><h3>${w}</h3></li>`).join("")}</ul></div></div>`;
-  $(".go").onclick=start;
-}
-function start(){
-  if(!queue.length){queue=mix(unit.puzzles);if(queue[queue.length-1]===last)queue.reverse()}   // never the same puzzle twice in a row
-  const p=last=queue.pop();
-  G={groups:p.groups,left:mix(p.groups.flatMap(g=>g.words)),picked:[],found:[],wrong:[],todo:null,goal:null,fixed:[],second:new Map(),began:EntryTicket.keep.begin(),say:"Pick four words that go together."};
-  play();
-}
-// Groups are saved as positions in G.groups, so they are the same objects again after a reload
-function save(how){
-  const at=g=>g&&G.groups.indexOf(g),all=l=>l&&l.map(at);
-  EntryTicket.keep.save({t0:G.began,game:{...G,how,found:all(G.found),fixed:all(G.fixed),todo:all(G.todo),goal:G.goal?at(G.goal):null,second:[...G.second].map(([g,w])=>[at(g),w])}});
-}
-function resume(s,t0){
-  const g=i=>s.groups[i],all=l=>l&&l.map(g);
-  G={...s,began:new Date(t0),found:all(s.found),fixed:all(s.fixed),todo:all(s.todo),goal:s.goal===null?null:g(s.goal),second:new Map(s.second.map(([i,w])=>[g(i),w]))};
-  if(s.how){G.ended=new Date(s.ended);review(s.how)}else play();
-}
-function play(){
-  box.innerHTML=`<div class="side"><section aria-label="Words"><div class="bar"><span>Time left <b id="time"></b></span><span id="lives"></span></div>
+<ul class="map" data-n="4/4">${["Utah", "Colorado", "Arizona", "New Mexico"].map(w => `<li class="on"><h3>${w}</h3></li>`).join("")}</ul></div></div>`;
+          $(".go").onclick = start;
+        }
+        function start() {
+          if (!queue.length) {
+            queue = mix(unit.puzzles);
+            if (queue[queue.length - 1] === last) queue.reverse();
+          } // never the same puzzle twice in a row
+          const p = (last = queue.pop());
+          G = {
+            groups: p.groups,
+            left: mix(p.groups.flatMap(g => g.words)),
+            picked: [],
+            found: [],
+            wrong: [],
+            todo: null,
+            goal: null,
+            fixed: [],
+            second: new Map(),
+            began: EntryTicket.keep.begin(),
+            say: "Pick four words that go together.",
+          };
+          play();
+        }
+        // Groups are saved as positions in G.groups, so they are the same objects again after a reload
+        function save(how) {
+          const at = g => g && G.groups.indexOf(g),
+            all = l => l && l.map(at);
+          EntryTicket.keep.save({
+            t0: G.began,
+            game: {
+              ...G,
+              how,
+              found: all(G.found),
+              fixed: all(G.fixed),
+              todo: all(G.todo),
+              goal: G.goal ? at(G.goal) : null,
+              second: [...G.second].map(([g, w]) => [at(g), w]),
+            },
+          });
+        }
+        function resume(s, t0) {
+          const g = i => s.groups[i],
+            all = l => l && l.map(g);
+          G = {
+            ...s,
+            began: new Date(t0),
+            found: all(s.found),
+            fixed: all(s.fixed),
+            todo: all(s.todo),
+            goal: s.goal === null ? null : g(s.goal),
+            second: new Map(s.second.map(([i, w]) => [g(i), w])),
+          };
+          if (s.how) {
+            G.ended = new Date(s.ended);
+            review(s.how);
+          } else play();
+        }
+        function play() {
+          box.innerHTML = `<div class="side"><section aria-label="Words"><div class="bar"><span>Time left <b id="time"></b></span><span id="lives"></span></div>
 <ul class="board" tabindex="-1"></ul><p class="say" role="status"></p>
 <div class="acts"><button class="go" id="check">Check group</button><button id="mix">Shuffle</button><button id="clear">Clear</button></div></section><section id="map" aria-label="Groups"></section></div>`;
-  $("#check").onclick=check;
-  $("#mix").onclick=()=>{G.left=mix(G.left);fly(draw)};
-  $("#clear").onclick=()=>{G.picked=[];marks()};
-  $(".board").onclick=e=>{const b=e.target.closest("button");if(b)pick(b.dataset.w)};
-  scrollTo(0,0);draw();$(".board").focus();clearInterval(timer);timer=setInterval(tick,500);tick();
-}
-// Slides words to their new places
-function fly(change){
-  const at=new Map([...box.querySelectorAll("[data-w]")].map(e=>[e.dataset.w,e.getBoundingClientRect()]));
-  change();
-  if(!Element.prototype.animate||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
-  box.querySelectorAll("[data-w]").forEach(e=>{const a=at.get(e.dataset.w),b=e.getBoundingClientRect(),x=a&&a.left-b.left,y=a&&a.top-b.top;
-    if(a&&(x||y))e.animate([{transform:`translate(${x}px,${y}px)`},{transform:"none"}],{duration:400,easing:"cubic-bezier(.3,.8,.3,1)"})});
-}
-function draw(){
-  $(".board").innerHTML=G.left.map(w=>`<li><button data-w="${esc(w)}">${esc(w)}</button></li>`).join("");
-  $("#map").innerHTML=map();marks();
-}
-function marks(){
-  box.querySelectorAll(".board button").forEach(b=>b.setAttribute("aria-pressed",G.picked.includes(b.dataset.w)));
-  $(".say").textContent=G.say;
-  $("#check").disabled=G.picked.length!==4;$("#clear").disabled=!G.picked.length;
-  save();const left=WRONG_ALLOWED-G.wrong.length;
-  $("#lives").innerHTML=G.goal?"Second try":`<span class="long">Wrong guesses left:</span><span class="short">Misses left:</span> ${left}<span class="lives" aria-hidden="true">${[...Array(WRONG_ALLOWED)].map((_,i)=>`<i class="${i<left?"":"lost"}"></i>`).join("")}</span>`;
-}
-function pick(w){
-  const at=G.picked.indexOf(w);
-  EntryTicket.sound?.("tap");
-  if(at>=0)G.picked.splice(at,1);
-  else if(G.picked.length===4){G.say="You already have four words. Tap one to put it back.";return marks()}
-  else G.picked.push(w);
-  G.say=G.goal?"Pick the four words for: "+G.goal.name:G.picked.length===4?"That’s four. Go ahead and check your group.":"Pick four words that go together.";
-  marks();
-}
-function check(){
-  const p=G.picked,key=[...p].sort().join("|"),most=Math.max(...G.groups.map(g=>g.words.filter(w=>p.includes(w)).length));
-  if(G.goal)return checkSecond(p);
-  if(G.wrong.some(w=>w.key===key)){G.say="You already tried those four. Switch out at least one word.";return marks()}
-  if(most===4){
-    EntryTicket.sound?.("right");
-    const g=G.groups.find(g=>g.words.includes(p[0]));
-    G.found.push(g);G.left=G.left.filter(w=>!p.includes(w));G.picked=[];
-    G.say=g.name+": "+g.why;
-    if(G.found.length===4)return finish("all");
-    fly(draw);$(".board").focus({preventScroll:true});return;
-  }
-  EntryTicket.sound?.("wrong");
-  G.wrong.push({key,words:[...p]});
-  if(G.wrong.length===WRONG_ALLOWED){
-    if(SECONDS-EntryTicket.played(G.began)/1000<SECOND_TRY_NEEDS)return finish("wrong");
-    G.todo=G.groups.filter(g=>!G.found.includes(g));return secondTry("You’re out of guesses, but here’s a second try.");
-  }
-  G.say=most===3?"So close! Three of those go together.":"Not a group. Try a different mix.";
-  marks();
-  const b=$(".board");b.classList.remove("no");void b.offsetWidth;b.classList.add("no");
-}
-// The second try: each missed group is named, and the student gets one go at picking its words
-function secondTry(lead){
-  G.picked=[];
-  if(G.todo.length===1&&G.left.length===4){const g=G.todo.pop();G.second.set(g,g.words);G.fixed.push(g);G.left=[]}
-  if(!G.todo.length)return finish("wrong");
-  G.goal=G.todo.shift();G.say=lead+" Pick the four words for: "+G.goal.name;
-  fly(draw);$(".board").focus({preventScroll:true});
-}
-function checkSecond(p){
-  const g=G.goal,ok=g.words.every(w=>p.includes(w));
-  EntryTicket.sound?.(ok?"right":"wrong");
-  G.second.set(g,[...p]);
-  if(ok){G.fixed.push(g);G.left=G.left.filter(w=>!p.includes(w))}
-  secondTry(ok?"That’s it!":"Not that group.");
-}
-function tick(){
-  const s=Math.max(0,SECONDS-Math.floor(EntryTicket.played(G.began)/1000)),t=$("#time");
-  t.textContent=clock(s);t.classList.toggle("low",s<=30);
-  if(s<=60&&!G.warned){G.warned=true;G.say="One minute left."+(G.goal?" Pick the four words for: "+G.goal.name:"");marks()}
-  if(!s)finish("time");
-}
-function finish(how){
-  clearInterval(timer);G.ended=new Date();G.late=how==="time";save(how);review(how);
-}
-function review(how){
-  const n=G.found.length,missed=G.groups.filter(g=>!G.found.includes(g)&&!G.fixed.includes(g)),more=G.fixed.length?`, and ${G.fixed.length} more on your second try`:"";
-  const title=n===4?(G.wrong.length?"You found all four groups":"All four groups, no wrong guesses"):how==="time"?`Time is up. You found ${n} of 4 groups${more}`:`${G.second.size?"":"Out of guesses. "}You found ${n} of 4 groups${more}`;
-  box.innerHTML=`<div class="end"><div><h2 tabindex="-1">${title}</h2><p>Take a look at why the words go together, then get your results.</p></div><button class="go">See my results</button></div>
-<ul class="map full">${G.found.map(g=>corner(g,{why:true})).join("")}${G.fixed.map(g=>corner(g,{why:true,tag:"Found on your second try"})).join("")}${missed.map(g=>corner(g,{why:true,tag:"You missed this one"})).join("")}</ul>`;
-  $(".go").onclick=results;scrollTo(0,0);$("h2").focus({preventScroll:true});
-}
-function results(){
-  const total=G.wrong.length;
-  EntryTicket.showResults({container:box,gameTitle:"Four Corners",subject:unit.courseName,topic:unit.label+(G.late?" (time ran out)":""),startedAt:G.began,finishedAt:G.ended,
-    questions:G.groups.map(g=>{const ok=G.found.includes(g),again=G.second.get(g);return{prompt:"Group: "+g.name,studentAnswer:ok?g.words.join(", "):"did not find this group",correctAnswer:g.words.join(", "),correct:ok,note:g.why,secondAnswer:again?.join(", "),secondCorrect:G.fixed.includes(g)}}),
-    written:{prompt:"Wrong guesses: "+total,answer:total?G.wrong.map(w=>w.words.join(", ")).join("\n"):"None"},
-    onPlayAgain:start});
-  scrollTo(0,0);
-}
-EntryTicket.loadUnit({needs:{puzzles:1}}).then(u=>{unit=u;document.getElementById("unit").textContent=u.courseName;
-  const s=EntryTicket.keep.load();
-  if(s)try{if(s.results)return EntryTicket.showResults({...s.results,container:box,onPlayAgain:start});return resume(s.game,s.t0)}catch(e){console.error(e);clearInterval(timer)}
-  EntryTicket.keep.clear();intro();
-});
-}</script></body></html>
+          $("#check").onclick = check;
+          $("#mix").onclick = () => {
+            G.left = mix(G.left);
+            fly(draw);
+          };
+          $("#clear").onclick = () => {
+            G.picked = [];
+            marks();
+          };
+          $(".board").onclick = e => {
+            const b = e.target.closest("button");
+            if (b) pick(b.dataset.w);
+          };
+          scrollTo(0, 0);
+          draw();
+          $(".board").focus();
+          clearInterval(timer);
+          timer = setInterval(tick, 500);
+          tick();
+        }
+        // Slides words to their new places
+        function fly(change) {
+          const at = new Map([...box.querySelectorAll("[data-w]")].map(e => [e.dataset.w, e.getBoundingClientRect()]));
+          change();
+          if (!Element.prototype.animate || matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+          box.querySelectorAll("[data-w]").forEach(e => {
+            const a = at.get(e.dataset.w),
+              b = e.getBoundingClientRect(),
+              x = a && a.left - b.left,
+              y = a && a.top - b.top;
+            if (a && (x || y))
+              e.animate([{ transform: `translate(${x}px,${y}px)` }, { transform: "none" }], {
+                duration: 400,
+                easing: "cubic-bezier(.3,.8,.3,1)",
+              });
+          });
+        }
+        function draw() {
+          $(".board").innerHTML = G.left.map(w => `<li><button data-w="${esc(w)}">${esc(w)}</button></li>`).join("");
+          $("#map").innerHTML = map();
+          marks();
+        }
+        function marks() {
+          box
+            .querySelectorAll(".board button")
+            .forEach(b => b.setAttribute("aria-pressed", G.picked.includes(b.dataset.w)));
+          $(".say").textContent = G.say;
+          $("#check").disabled = G.picked.length !== 4;
+          $("#clear").disabled = !G.picked.length;
+          save();
+          const left = WRONG_ALLOWED - G.wrong.length;
+          $("#lives").innerHTML = G.goal
+            ? "Second try"
+            : `<span class="long">Wrong guesses left:</span><span class="short">Misses left:</span> ${left}<span class="lives" aria-hidden="true">${[...Array(WRONG_ALLOWED)].map((_, i) => `<i class="${i < left ? "" : "lost"}"></i>`).join("")}</span>`;
+        }
+        function pick(w) {
+          const at = G.picked.indexOf(w);
+          EntryTicket.sound?.("tap");
+          if (at >= 0) G.picked.splice(at, 1);
+          else if (G.picked.length === 4) {
+            G.say = "You already have four words. Tap one to put it back.";
+            return marks();
+          } else G.picked.push(w);
+          G.say = G.goal
+            ? "Pick the four words for: " + G.goal.name
+            : G.picked.length === 4
+              ? "That’s four. Go ahead and check your group."
+              : "Pick four words that go together.";
+          marks();
+        }
+        function check() {
+          const p = G.picked,
+            key = [...p].sort().join("|"),
+            most = Math.max(...G.groups.map(g => g.words.filter(w => p.includes(w)).length));
+          if (G.goal) return checkSecond(p);
+          if (G.wrong.some(w => w.key === key)) {
+            G.say = "You already tried those four. Switch out at least one word.";
+            return marks();
+          }
+          if (most === 4) {
+            EntryTicket.sound?.("right");
+            const g = G.groups.find(g => g.words.includes(p[0]));
+            G.found.push(g);
+            G.left = G.left.filter(w => !p.includes(w));
+            G.picked = [];
+            G.say = g.name + ": " + g.why;
+            if (G.found.length === 4) return finish("all");
+            fly(draw);
+            $(".board").focus({ preventScroll: true });
+            return;
+          }
+          EntryTicket.sound?.("wrong");
+          G.wrong.push({ key, words: [...p] });
+          if (G.wrong.length === WRONG_ALLOWED) {
+            if (SECONDS - EntryTicket.played(G.began) / 1000 < SECOND_TRY_NEEDS) return finish("wrong");
+            G.todo = G.groups.filter(g => !G.found.includes(g));
+            return secondTry("You’re out of guesses, but here’s a second try.");
+          }
+          G.say = most === 3 ? "So close! Three of those go together." : "Not a group. Try a different mix.";
+          marks();
+          const b = $(".board");
+          b.classList.remove("no");
+          void b.offsetWidth;
+          b.classList.add("no");
+        }
+        // The second try: each missed group is named, and the student gets one go at picking its words
+        function secondTry(lead) {
+          G.picked = [];
+          if (G.todo.length === 1 && G.left.length === 4) {
+            const g = G.todo.pop();
+            G.second.set(g, g.words);
+            G.fixed.push(g);
+            G.left = [];
+          }
+          if (!G.todo.length) return finish("wrong");
+          G.goal = G.todo.shift();
+          G.say = lead + " Pick the four words for: " + G.goal.name;
+          fly(draw);
+          $(".board").focus({ preventScroll: true });
+        }
+        function checkSecond(p) {
+          const g = G.goal,
+            ok = g.words.every(w => p.includes(w));
+          EntryTicket.sound?.(ok ? "right" : "wrong");
+          G.second.set(g, [...p]);
+          if (ok) {
+            G.fixed.push(g);
+            G.left = G.left.filter(w => !p.includes(w));
+          }
+          secondTry(ok ? "That’s it!" : "Not that group.");
+        }
+        function tick() {
+          const s = Math.max(0, SECONDS - Math.floor(EntryTicket.played(G.began) / 1000)),
+            t = $("#time");
+          t.textContent = clock(s);
+          t.classList.toggle("low", s <= 30);
+          if (s <= 60 && !G.warned) {
+            G.warned = true;
+            G.say = "One minute left." + (G.goal ? " Pick the four words for: " + G.goal.name : "");
+            marks();
+          }
+          if (!s) finish("time");
+        }
+        function finish(how) {
+          clearInterval(timer);
+          G.ended = new Date();
+          G.late = how === "time";
+          save(how);
+          review(how);
+        }
+        function review(how) {
+          const n = G.found.length,
+            missed = G.groups.filter(g => !G.found.includes(g) && !G.fixed.includes(g)),
+            more = G.fixed.length ? `, and ${G.fixed.length} more on your second try` : "";
+          const title =
+            n === 4
+              ? G.wrong.length
+                ? "You found all four groups"
+                : "All four groups, no wrong guesses"
+              : how === "time"
+                ? `Time is up. You found ${n} of 4 groups${more}`
+                : `${G.second.size ? "" : "Out of guesses. "}You found ${n} of 4 groups${more}`;
+          box.innerHTML = `<div class="end"><div><h2 tabindex="-1">${title}</h2><p>Take a look at why the words go together, then get your results.</p></div><button class="go">See my results</button></div>
+<ul class="map full">${G.found.map(g => corner(g, { why: true })).join("")}${G.fixed.map(g => corner(g, { why: true, tag: "Found on your second try" })).join("")}${missed.map(g => corner(g, { why: true, tag: "You missed this one" })).join("")}</ul>`;
+          $(".go").onclick = results;
+          scrollTo(0, 0);
+          $("h2").focus({ preventScroll: true });
+        }
+        function results() {
+          const total = G.wrong.length;
+          EntryTicket.showResults({
+            container: box,
+            gameTitle: "Four Corners",
+            subject: unit.courseName,
+            topic: unit.label + (G.late ? " (time ran out)" : ""),
+            startedAt: G.began,
+            finishedAt: G.ended,
+            questions: G.groups.map(g => {
+              const ok = G.found.includes(g),
+                again = G.second.get(g);
+              return {
+                prompt: "Group: " + g.name,
+                studentAnswer: ok ? g.words.join(", ") : "did not find this group",
+                correctAnswer: g.words.join(", "),
+                correct: ok,
+                note: g.why,
+                secondAnswer: again?.join(", "),
+                secondCorrect: G.fixed.includes(g),
+              };
+            }),
+            written: {
+              prompt: "Wrong guesses: " + total,
+              answer: total ? G.wrong.map(w => w.words.join(", ")).join("\n") : "None",
+            },
+            onPlayAgain: start,
+          });
+          scrollTo(0, 0);
+        }
+        EntryTicket.loadUnit({ needs: { puzzles: 1 } }).then(u => {
+          unit = u;
+          document.getElementById("unit").textContent = u.courseName;
+          const s = EntryTicket.keep.load();
+          if (s)
+            try {
+              if (s.results) return EntryTicket.showResults({ ...s.results, container: box, onPlayAgain: start });
+              return resume(s.game, s.t0);
+            } catch (e) {
+              console.error(e);
+              clearInterval(timer);
+            }
+          EntryTicket.keep.clear();
+          intro();
+        });
+      }
+    </script>
+  </body>
+</html>

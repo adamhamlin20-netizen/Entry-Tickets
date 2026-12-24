@@ -1,178 +1,802 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>Class results</title>
-<meta name="robots" content="noindex">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="shared/site.css">
-<style>
-.box{background:var(--paper);border-radius:14px;padding:22px;margin-top:20px}
-h2{font-size:28px;margin-bottom:10px}.soft{color:var(--soft)}
-.drop{border:3px dashed var(--line)}.drop.over{outline:4px solid var(--focus)}
-.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
-.pick{position:relative}.pick input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer;font-size:0}.pick:focus-within{outline:4px solid var(--focus);outline-offset:3px}
-ol,ul{padding-left:22px;margin:8px 0}
-.sums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:0}.sums div{display:flex;flex-direction:column-reverse;justify-content:flex-end}.sums dd{margin:0;font:700 44px/1 "Passion One",Impact,sans-serif}.sums dt{font-weight:600}
-.row{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:end;justify-content:space-between;margin-top:26px}
-label.f{font-weight:700}select,.type input{display:block;font:inherit;font-weight:500;min-height:44px;padding:6px 10px;margin-top:4px;border:2px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);max-width:100%}
-label.t{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:600}label.t input{width:22px;height:22px;accent-color:var(--main)}
-.wide{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:640px}th,td{text-align:start;vertical-align:top;padding:9px 16px 9px 0;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}thead th{border:0}
-td button,th button{min-height:36px;padding:4px 0;border:0;background:none;text-decoration:underline;text-align:start;font-weight:700}
-.bar{display:block;height:10px;border-radius:5px;background:var(--rule);overflow:hidden;margin-block:6px}.bar i{display:block;height:100%;background:var(--good);border-radius:5px}
-.q{padding-block:14px;border-top:1px solid var(--rule)}.q:first-of-type{border:0}.q h3{font:700 18px/1.35 Figtree,system-ui,sans-serif;max-width:75ch;text-wrap:pretty}.q p{max-width:75ch;overflow-wrap:anywhere}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:18px 28px;margin-top:14px}td.when{white-space:nowrap}
-summary{cursor:pointer;min-height:44px;padding-block:9px;font-weight:700}
-.type{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;padding-block:18px;border-top:1px solid var(--rule)}.type:first-of-type{border:0}@media(max-width:700px){.type{grid-template-columns:minmax(0,1fr)}}
-.crop{display:block;width:100%;height:210px;padding:0;overflow:hidden;align-items:flex-start;background:#fff}.crop img{width:100%;display:block}
-.type .three{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.type input{width:100%}.type label{font-weight:700;display:block}
-dialog{border:0;border-radius:14px;padding:16px;width:min(760px,100% - 24px);max-height:calc(100dvh - 24px);background:var(--paper);color:var(--ink)}dialog::backdrop{background:#0009}dialog img{width:100%;display:block;margin-top:12px}
-.no{color:var(--bad);font-weight:600}
-</style></head><body>
-<header class="wrap top"><a href="teacher.html">Links for your classes</a></header>
-<main class="wrap"><h1>Class results</h1>
-<section class="box drop" id="drop"><h2>Open the results students turned in</h2>
-<ol><li>In Canvas, open the assignment and choose “Download submissions”. You get one ZIP file.</li><li>Choose that file here, or drag it onto this box. If your computer unpacked it into a folder, choose all the pictures in the folder.</li></ol>
-<p class="soft">The files stay on this computer. Nothing is uploaded or saved, so the page is empty again when you close or reload it.</p>
-<div class="acts"><span class="button main pick"><span id="choose">Choose files</span><input type="file" id="files" multiple accept=".zip,.png,.jpg,.jpeg,.heic,.webp,.gif,application/zip,image/*" aria-label="Choose files"></span><button id="clear" hidden>Start over</button></div>
-<p id="say" role="status" style="margin-top:12px;font-weight:600"></p><ul id="bad" class="no" hidden></ul>
-<details><summary>Not tried with real Canvas files yet</summary><p>This page was tested with files made to look like a Canvas download. If a real one doesn’t open, the pictures inside it still work: unpack the ZIP file and choose them. Results pictures saved on or before December 23, 2026 might not hold their scores as text. The page shows you those and you type the score.</p></details></section>
-<div id="out" hidden>
-<div class="row"><label class="f" id="whichbox">Show<select id="which"></select></label><label class="t"><input type="checkbox" id="hide">Hide names, to show this to the class</label></div>
-<section class="box" id="sum"></section>
-<section class="box" id="todo" data-names hidden></section>
-<section class="box" id="qs"></section>
-<section class="box" id="kids" data-names></section>
-<section class="box" id="topics" hidden></section>
-<section class="box" id="wrote" hidden></section>
-</div>
-<dialog id="pic" aria-label="Results picture"><button id="shut">Close</button><div></div></dialog>
-</main>
-<footer class="wrap"><p>Everything on this page comes from the files you choose, and stays in this browser.</p></footer>
-<script src="content/courses.js"></script>
-<script src="shared/unit.js"></script>
-<script src="shared/class-results.js"></script>
-<script>{
-const $=i=>document.getElementById(i),esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";"),count=(n,w)=>n+" "+(n===1?w:w+"s");
-const date=(d,o)=>d.toLocaleDateString("en-US",o),dayName=d=>date(new Date(d),{timeZone:"UTC",weekday:"short",month:"short",day:"numeric"});
-const mean=a=>a.length?a.reduce((s,x)=>s+x,0)/a.length:0,pct=x=>Math.round(100*x)+"%",mins=s=>s?Math.floor((s=Math.round(s))/60)+":"+String(s%60).padStart(2,"0"):"";
-const plain=s=>s.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase();
-const most=list=>{const n={};list.filter(Boolean).forEach(x=>n[x]=(n[x]||0)+1);return Object.entries(n).sort((a,b)=>b[1]-a[1])[0]?.[0]};
-let items=[],problems=[],sort="name",shown=[],allQ=false,turn=0;const urls=[];
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Class results</title>
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="shared/site.css" />
+    <style>
+      .box {
+        background: var(--paper);
+        border-radius: 14px;
+        padding: 22px;
+        margin-top: 20px;
+      }
+      h2 {
+        font-size: 28px;
+        margin-bottom: 10px;
+      }
+      .soft {
+        color: var(--soft);
+      }
+      .drop {
+        border: 3px dashed var(--line);
+      }
+      .drop.over {
+        outline: 4px solid var(--focus);
+      }
+      .acts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 14px;
+        align-items: center;
+      }
+      .pick {
+        position: relative;
+      }
+      .pick input {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        width: 100%;
+        cursor: pointer;
+        font-size: 0;
+      }
+      .pick:focus-within {
+        outline: 4px solid var(--focus);
+        outline-offset: 3px;
+      }
+      ol,
+      ul {
+        padding-left: 22px;
+        margin: 8px 0;
+      }
+      .sums {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 16px;
+        margin: 0;
+      }
+      .sums div {
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: flex-end;
+      }
+      .sums dd {
+        margin: 0;
+        font:
+          700 44px/1 "Passion One",
+          Impact,
+          sans-serif;
+      }
+      .sums dt {
+        font-weight: 600;
+      }
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 24px;
+        align-items: end;
+        justify-content: space-between;
+        margin-top: 26px;
+      }
+      label.f {
+        font-weight: 700;
+      }
+      select,
+      .type input {
+        display: block;
+        font: inherit;
+        font-weight: 500;
+        min-height: 44px;
+        padding: 6px 10px;
+        margin-top: 4px;
+        border: 2px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper);
+        color: var(--ink);
+        max-width: 100%;
+      }
+      label.t {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        min-height: 44px;
+        font-weight: 600;
+      }
+      label.t input {
+        width: 22px;
+        height: 22px;
+        accent-color: var(--main);
+      }
+      .wide {
+        overflow-x: auto;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        min-width: 640px;
+      }
+      th,
+      td {
+        text-align: start;
+        vertical-align: top;
+        padding: 9px 16px 9px 0;
+        border-top: 1px solid var(--rule);
+        font-variant-numeric: tabular-nums;
+      }
+      thead th {
+        border: 0;
+      }
+      td button,
+      th button {
+        min-height: 36px;
+        padding: 4px 0;
+        border: 0;
+        background: none;
+        text-decoration: underline;
+        text-align: start;
+        font-weight: 700;
+      }
+      .bar {
+        display: block;
+        height: 10px;
+        border-radius: 5px;
+        background: var(--rule);
+        overflow: hidden;
+        margin-block: 6px;
+      }
+      .bar i {
+        display: block;
+        height: 100%;
+        background: var(--good);
+        border-radius: 5px;
+      }
+      .q {
+        padding-block: 14px;
+        border-top: 1px solid var(--rule);
+      }
+      .q:first-of-type {
+        border: 0;
+      }
+      .q h3 {
+        font:
+          700 18px/1.35 Figtree,
+          system-ui,
+          sans-serif;
+        max-width: 75ch;
+        text-wrap: pretty;
+      }
+      .q p {
+        max-width: 75ch;
+        overflow-wrap: anywhere;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+        gap: 18px 28px;
+        margin-top: 14px;
+      }
+      td.when {
+        white-space: nowrap;
+      }
+      summary {
+        cursor: pointer;
+        min-height: 44px;
+        padding-block: 9px;
+        font-weight: 700;
+      }
+      .type {
+        display: grid;
+        grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+        gap: 18px;
+        padding-block: 18px;
+        border-top: 1px solid var(--rule);
+      }
+      .type:first-of-type {
+        border: 0;
+      }
+      @media (max-width: 700px) {
+        .type {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+      .crop {
+        display: block;
+        width: 100%;
+        height: 210px;
+        padding: 0;
+        overflow: hidden;
+        align-items: flex-start;
+        background: #fff;
+      }
+      .crop img {
+        width: 100%;
+        display: block;
+      }
+      .type .three {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-top: 10px;
+      }
+      .type input {
+        width: 100%;
+      }
+      .type label {
+        font-weight: 700;
+        display: block;
+      }
+      dialog {
+        border: 0;
+        border-radius: 14px;
+        padding: 16px;
+        width: min(760px, 100% - 24px);
+        max-height: calc(100dvh - 24px);
+        background: var(--paper);
+        color: var(--ink);
+      }
+      dialog::backdrop {
+        background: #0009;
+      }
+      dialog img {
+        width: 100%;
+        display: block;
+        margin-top: 12px;
+      }
+      .no {
+        color: var(--bad);
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="wrap top"><a href="teacher.html">Links for your classes</a></header>
+    <main class="wrap">
+      <h1>Class results</h1>
+      <section class="box drop" id="drop">
+        <h2>Open the results students turned in</h2>
+        <ol>
+          <li>In Canvas, open the assignment and choose “Download submissions”. You get one ZIP file.</li>
+          <li>
+            Choose that file here, or drag it onto this box. If your computer unpacked it into a folder, choose all the
+            pictures in the folder.
+          </li>
+        </ol>
+        <p class="soft">
+          The files stay on this computer. Nothing is uploaded or saved, so the page is empty again when you close or
+          reload it.
+        </p>
+        <div class="acts">
+          <span class="button main pick"
+            ><span id="choose">Choose files</span
+            ><input
+              type="file"
+              id="files"
+              multiple
+              accept=".zip,.png,.jpg,.jpeg,.heic,.webp,.gif,application/zip,image/*"
+              aria-label="Choose files" /></span
+          ><button id="clear" hidden>Start over</button>
+        </div>
+        <p id="say" role="status" style="margin-top: 12px; font-weight: 600"></p>
+        <ul id="bad" class="no" hidden></ul>
+        <details>
+          <summary>Not tried with real Canvas files yet</summary>
+          <p>
+            This page was tested with files made to look like a Canvas download. If a real one doesn’t open, the
+            pictures inside it still work: unpack the ZIP file and choose them. Results pictures saved on or before
+            December 23, 2026 might not hold their scores as text. The page shows you those and you type the score.
+          </p>
+        </details>
+      </section>
+      <div id="out" hidden>
+        <div class="row">
+          <label class="f" id="whichbox">Show<select id="which"></select></label
+          ><label class="t"><input type="checkbox" id="hide" />Hide names, to show this to the class</label>
+        </div>
+        <section class="box" id="sum"></section>
+        <section class="box" id="todo" data-names hidden></section>
+        <section class="box" id="qs"></section>
+        <section class="box" id="kids" data-names></section>
+        <section class="box" id="topics" hidden></section>
+        <section class="box" id="wrote" hidden></section>
+      </div>
+      <dialog id="pic" aria-label="Results picture">
+        <button id="shut">Close</button>
+        <div></div>
+      </dialog>
+    </main>
+    <footer class="wrap">
+      <p>Everything on this page comes from the files you choose, and stays in this browser.</p>
+    </footer>
+    <script src="content/courses.js"></script>
+    <script src="shared/unit.js"></script>
+    <script src="shared/class-results.js"></script>
+    <script>
+      {
+        const $ = i => document.getElementById(i),
+          esc = t => String(t).replace(/[&<>"']/g, c => "&#" + c.charCodeAt() + ";"),
+          count = (n, w) => n + " " + (n === 1 ? w : w + "s");
+        const date = (d, o) => d.toLocaleDateString("en-US", o),
+          dayName = d => date(new Date(d), { timeZone: "UTC", weekday: "short", month: "short", day: "numeric" });
+        const mean = a => (a.length ? a.reduce((s, x) => s + x, 0) / a.length : 0),
+          pct = x => Math.round(100 * x) + "%",
+          mins = s => (s ? Math.floor((s = Math.round(s)) / 60) + ":" + String(s % 60).padStart(2, "0") : "");
+        const plain = s => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+        const most = list => {
+          const n = {};
+          list.filter(Boolean).forEach(x => (n[x] = (n[x] || 0) + 1));
+          return Object.entries(n).sort((a, b) => b[1] - a[1])[0]?.[0];
+        };
+        let items = [],
+          problems = [],
+          sort = "name",
+          shown = [],
+          allQ = false,
+          turn = 0;
+        const urls = [];
 
-// One row for each student's results. The same ticket turned in twice by one student counts once.
-function rows(){
-  const out=[];
-  for(const it of items){
-    const d=it.data||it.typedIn;if(!d)continue;
-    const twin=d.ticket&&out.find(r=>r.data.ticket===d.ticket&&(it.who&&r.who?it.who===r.who:plain(r.data.name)===plain(d.name)));
-    if(twin){twin.twice=true;continue}
-    out.push({...it,data:d,item:it});
-  }
-  return out;
-}
-let only="";   // the one ticket in these files, if there is just one. Typed scores count as that one too.
-const ticketOf=({data:d})=>d.typed?only||"Scores you typed":[d.day&&dayName(d.day),d.game,d.subject].filter(Boolean).join(", ");
-const last=r=>plain(r.canvas||r.data.name.split(" ").reverse().join(" "));
-function notes(r,all){
-  const mates=all.filter(x=>ticketOf(x)===ticketOf(r)),d=r.data,out=[],words=plain(d.name).split(/[^\p{L}]+/u).filter(w=>w.length>1);
-  const same=d.ticket?all.filter(x=>x!==r&&x.data.ticket===d.ticket):[],word=most(mates.map(x=>plain(x.data.word)));
-  if(same.length)out.push("Same ticket number as the one from "+same.map(x=>x.canvas?"“"+x.canvas+"” on Canvas":x.data.name).join(" and ")+", so one may be a copy");
-  if(r.canvas&&words.length&&/[a-z]/.test(words.join(""))&&!words.some(w=>plain(r.canvas).includes(w)))out.push("Turned in by “"+r.canvas+"” on Canvas");
-  if(word&&!d.typed&&plain(d.word)!==word)out.push(d.word?"Class word: “"+d.word+"”":"No class word");
-  if(mates.filter(x=>r.who&&x.who===r.who).length>1)out.push("Turned in more than one result");
-  if(r.late)out.push("Late on Canvas");
-  if(d.cut)out.push("Time ran out");
-  if(d.attempt>1)out.push("Attempt "+d.attempt);
-  if(r.twice)out.push("Turned in twice, counted once");
-  if(d.typed)out.push("You typed this score");
-  return out;
-}
-const meter=(x,label)=>`<span class="bar" aria-hidden="true"><i style="width:${100*x}%"></i></span>`;
-async function draw(){
-  only="";const mine=++turn,all=rows(),read=[...new Set(all.filter(r=>!r.data.typed).map(ticketOf))];if(read.length===1)only=read[0];
-  const names=[...new Set(all.map(ticketOf))].sort(),was=$("which").value;
-  $("which").innerHTML=`<option value="">All results</option>`+names.map(n=>`<option${n===was?" selected":""}>${esc(n)}</option>`).join("");$("whichbox").hidden=names.length<2;
-  const list=all.filter(r=>!$("which").value||ticketOf(r)===$("which").value),scored=list.filter(r=>r.data.possible);
-  $("sum").innerHTML=`<h2>${esc($("which").value||(names.length===1?names[0]:"All results"))}</h2>`+(list.length?`<dl class="sums">${[[list.length,list.length===1?"Result":"Results"],...scored.length?[[pct(mean(scored.map(r=>r.data.earned/r.data.possible))),"Average, first try"],[pct(mean(scored.map(r=>r.data.after/r.data.possible))),"Average, after second try"]]:[],[mins(mean(list.filter(r=>r.data.secs).map(r=>r.data.secs)))||"None","Average time"]].map(([n,w])=>`<div><dt>${w}</dt><dd>${n}</dd></div>`).join("")}</dl>`:"<p>No scores yet. Type them in below.</p>");
-  questions(list);wrote(list);kids(list);
-  $("topics").hidden=true;
-  const find=await ClassResults.topicFinder(list).catch(()=>()=>"");if(mine!==turn)return;
-  topics(list,find);
-}
-function questions(list){
-  const by=new Map();
-  for(const r of list)for(const q of r.data.questions){const g=by.get(q.prompt)||{...q,asked:0,good:0,fixed:0,wrong:Object.create(null),who:[]};by.set(q.prompt,g);g.asked++;if(q.ok)g.good++;else{g.who.push(r.data.name);if(q.fixed)g.fixed++;const a=q.answer||"No answer";g.wrong[a]=(g.wrong[a]||0)+1}}
-  const missed=[...by.values()].filter(q=>q.who.length).sort((a,b)=>b.who.length-a.who.length||a.good/a.asked-b.good/b.asked),show=allQ?missed:missed.slice(0,5);
-  $("qs").hidden=!by.size;$("qs").innerHTML=`<h2>Questions to go over</h2>`+(missed.length?`<p class="soft">The most missed on the first try come first.${missed.some(q=>q.asked<list.length)?" Students don’t all get the same questions.":""}</p>`+show.map(q=>{
-    const w=Object.entries(q.wrong).sort((a,b)=>b[1]-a[1]).slice(0,2);
-    return`<div class="q"><h3>${esc(q.prompt)}</h3>${meter(q.good/q.asked)}<p><b>${q.good} of ${q.asked} right</b> on the first try${q.fixed?", "+q.fixed+" more on the second":""}.</p>${q.right?`<p>Right answer: ${esc(q.right)}</p>`:""}<p>Wrong answers: ${w.map(([a,n])=>esc(a)+" ("+n+")").join("; ")}${Object.keys(q.wrong).length>2?"; and others":""}</p>${$("hide").checked?"":`<details><summary>Who missed it</summary><p>${q.who.map(esc).join(", ")}</p></details>`}</div>`}).join("")
-    +(missed.length>5?`<div class="acts"><button id="more">${allQ?"Show the top 5":"Show all "+missed.length}</button></div>`:""):"<p>Nobody missed a question on the first try.</p>");
-}
-function topics(list,find){
-  const by={};for(const r of list)for(const q of r.data.questions){const t=find(q.prompt);if(t){const g=by[t]||={asked:0,good:0};g.asked++;g.good+=q.ok}}
-  const all=Object.entries(by).sort((a,b)=>a[1].good/a[1].asked-b[1].good/b[1].asked);
-  $("topics").hidden=!all.length;$("topics").innerHTML=`<h2>By topic</h2><p class="soft">Right on the first try, lowest first. A topic with only a few answers doesn’t tell you much.</p><div class="grid">`+all.map(([t,g])=>`<div><b>${esc(t)}</b>${meter(g.good/g.asked)}<p>${pct(g.good/g.asked)} of ${count(g.asked,"answer")}</p></div>`).join("")+"</div>";
-}
-function wrote(list){
-  const by=new Map();for(const r of list){const w=r.data.written;if(w&&!/^(Wrong guesses|Study these first|Longest streak)/.test(w.prompt))by.set(w.prompt,[...by.get(w.prompt)||[],[r.data.name,w.answer]])}
-  $("wrote").hidden=!by.size;$("wrote").innerHTML=`<h2>Written answers</h2>`+[...by].map(([p,a])=>`<h3 style="font:700 18px/1.35 Figtree,system-ui,sans-serif">${esc(p)}</h3>`+a.map(([n,t])=>`<div class="q"><p style="white-space:pre-wrap">${$("hide").checked?"":`<b>${esc(n)}:</b> `}${esc(t)}</p></div>`).join("")).join("");
-}
-const SORTS={name:["Last name",(a,b)=>last(a).localeCompare(last(b))],low:["Lowest score",(a,b)=>a.data.earned/(a.data.possible||1)-b.data.earned/(b.data.possible||1)],fast:["Shortest time",(a,b)=>(a.data.secs||1e9)-(b.data.secs||1e9)]};
-function kids(list){
-  shown=[...list].sort(SORTS[sort][1]);
-  const mixed=new Set(list.map(ticketOf)).size>1,when=d=>d.at?date(d.at,{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}):"";
-  $("kids").innerHTML=`<div class="row" style="margin:0 0 12px"><h2 style="margin:0">Students</h2><label class="f">Sort by<select id="sort">${Object.entries(SORTS).map(([k,[n]])=>`<option value="${k}"${k===sort?" selected":""}>${n}</option>`).join("")}</select></label></div>`+(list.length?
-  `<div class="wide" tabindex="0" role="region" aria-label="Students"><table><thead><tr><th scope="col">Student</th>${mixed?`<th scope="col">Ticket</th>`:""}<th scope="col">First try</th><th scope="col">After second try</th><th scope="col">Time</th><th scope="col">Finished</th><th scope="col">Notes</th></tr></thead><tbody>${shown.map((r,i)=>{const d=r.data;return`<tr><th scope="row"><button data-pic="${i}">${esc(d.name||r.canvas||r.file)}</button></th>${mixed?`<td>${esc(ticketOf(r))}</td>`:""}<td>${d.earned} / ${d.possible}</td><td>${d.tried?d.after+" / "+d.possible:""}</td><td>${mins(d.secs)}</td><td class="when">${when(d)}</td><td>${notes(r,list).map(esc).join(". ")}</td></tr>`}).join("")}</tbody></table></div>
-  <p class="soft" style="margin-top:12px">Choose a name to see that student’s picture. A note is a reason to look, not proof of anything.</p><div class="acts"><button id="copy">Copy for a spreadsheet</button><button id="csv">Download as a spreadsheet file</button><span id="ksay" role="status"></span></div>`:"<p>No scores yet.</p>");
-}
-// Pictures that hold no results as text, such as older ones and screenshots
-const link=p=>{const u=URL.createObjectURL(p);urls.push(u);return u};
-function todo(){
-  const val=(it,k)=>esc(it.fields?.[k]??(k==="name"?it.typed||it.canvas:"")),list=items.map((it,i)=>[it,i]).filter(([it])=>!it.data);$("todo").dataset.any=list.length?"1":"";$("todo").hidden=!list.length||$("hide").checked;
-  $("todo").innerHTML=`<h2>Type in ${count(list.length,"score")}</h2><p class="soft">The page can’t read a score from ${list.length===1?"this file":"these files"}. That happens with a screenshot, a photo, or an older results picture, from December 23, 2026 or before. Fill in both numbers and the student is added to the class.</p>`+list.map(([it,i])=>`<div class="type" data-i="${i}"><div>${it.picture?`<button class="crop" data-big="${i}" aria-label="Show the whole picture"><img src="${it.url||=link(it.picture)}" alt="${esc(it.file)}"></button>`:""}<p class="soft" style="overflow-wrap:anywhere;font-size:15px;margin-top:6px">${esc(it.file)}</p></div>
-  <div><label>Name<input data-k="name" maxlength="60" autocomplete="off" value="${val(it,"name")}"></label><div class="three"><label>Points<input data-k="earned" inputmode="decimal" autocomplete="off" value="${val(it,"earned")}"></label><label>Out of<input data-k="possible" inputmode="decimal" autocomplete="off" value="${val(it,"possible")}"></label><label>After second try<input data-k="after" inputmode="decimal" autocomplete="off" value="${val(it,"after")}"></label></div><p class="no" role="status"></p></div></div>`).join("");
-}
-$("todo").onchange=e=>{
-  const box=e.target.closest(".type"),it=items[box.dataset.i],v=Object.fromEntries([...box.querySelectorAll("input")].map(x=>[x.dataset.k,x.value.trim()])),n=k=>v[k]===""?NaN:+v[k],earned=n("earned"),possible=n("possible"),after=n("after"),say=box.querySelector(".no");it.fields=v;
-  const bad=v.earned===""||v.possible===""?"":!(possible>0)||!(earned>=0)||earned>possible?"Points can’t be more than the total, and both must be numbers.":v.after!==""&&!(after>=earned&&after<=possible)?"The score after the second try can’t be lower than the first or more than the total.":"";
-  say.textContent=bad;it.typedIn=v.earned===""||v.possible===""||bad?null:{typed:true,name:v.name,word:"",ticket:"",game:"",subject:"",unit:"",day:"",at:null,secs:0,attempt:0,earned,possible,after:isNaN(after)?earned:after,tried:!isNaN(after),questions:[],written:null};draw();
-};
-function big(it){
-  const box=$("pic").querySelector("div");box.innerHTML=it.picture?`<img src="${it.url||=link(it.picture)}" alt="Results picture from ${esc(it.file)}">`:"<p>There is no picture to show for this file.</p>";$("pic").showModal();$("pic").scrollTop=0;
-}
-$("shut").onclick=()=>$("pic").close();$("pic").onclick=e=>{if(e.target===$("pic"))$("pic").close()};
-$("todo").onclick=e=>{const b=e.target.closest("[data-big]");if(b)big(items[b.dataset.big])};
-function sheet(){
-  const safe=s=>/^[=+\-@\t]/.test(s)?"'"+s:s;   // a spreadsheet would run a name that starts like a formula
-  return[["Student","Canvas name","Ticket","Class word","First try","Out of","After second try","Time (seconds)","Attempt","Finished","Notes"],...shown.map(r=>{const d=r.data;return[safe(d.name),safe(r.canvas),safe(ticketOf(r)),safe(d.word),d.earned,d.possible,d.after,d.secs||"",d.attempt||"",d.at?d.at.toLocaleString("en-US"):"",safe(notes(r,shown).join(". "))]})];
-}
-$("kids").onclick=async e=>{
-  const i=e.target.dataset.pic;if(i)return big(shown[i].item);
-  if(e.target.id==="copy")try{await navigator.clipboard.writeText(sheet().map(r=>r.map(x=>String(x).replace(/\s+/g," ")).join("\t")).join("\n"));$("ksay").textContent="Copied. Paste it into Google Sheets or Excel."}catch{$("ksay").textContent="Copying is blocked here. Download the file instead."}
-  if(e.target.id==="csv"){const a=document.createElement("a");a.href=link(new Blob(["\ufeff"+sheet().map(r=>r.map(x=>`"${String(x).replace(/"/g,'""')}"`).join(",")).join("\r\n")],{type:"text/csv"}));a.download="class-results.csv";document.body.append(a);a.click();a.remove();$("ksay").textContent="Saved as class-results.csv. It has student names in it."}
-};
-$("kids").onchange=e=>{if(e.target.id==="sort"){sort=e.target.value;kids(shown);$("sort").focus()}};
-$("qs").onclick=e=>{if(e.target.id==="more"){allQ=!allQ;draw();$("more")?.focus()}};
-$("which").onchange=draw;
-$("hide").onchange=()=>{$("kids").hidden=$("hide").checked;$("todo").hidden=$("hide").checked||!$("todo").dataset.any;draw()};
-let busy=Promise.resolve();
-const open=files=>busy=busy.then(async()=>{
-  files=[...files];if(!files.length)return;
-  $("say").textContent="Reading the files.";
-  const got=await ClassResults.read(files,(n,of)=>{$("say").textContent=`Reading ${n} of ${of}.`});
-  // The same file chosen twice is read once
-  for(const it of got.items)if(!items.some(x=>x.file===it.file&&x.picture?.size===it.picture?.size&&x.data?.ticket===it.data?.ticket))items.push(it);
-  problems=got.problems;const good=items.filter(i=>i.data).length;
-  $("say").textContent=items.length?`${count(items.length,"file")} open. ${good===items.length?"All scores were read.":good+" read, "+(items.length-good)+" for you to type in below."}`:problems.length?"":"There was nothing to read in that.";
-  $("bad").hidden=!problems.length;$("bad").innerHTML=problems.map(p=>`<li>${esc(p)}</li>`).join("");
-  $("choose").textContent=items.length?"Add more files":"Choose files";$("clear").hidden=$("out").hidden=!items.length;
-  if(items.length){todo();await draw()}
-}).catch(e=>{console.error(e);$("say").textContent="Something went wrong while reading those files. Try again, or choose the pictures one at a time."});
-$("files").onchange=e=>{open(e.target.files).then(()=>{e.target.value=""})};
-$("clear").onclick=()=>{urls.splice(0).forEach(u=>URL.revokeObjectURL(u));items=[];allQ=false;$("which").value="";$("hide").checked=false;$("kids").hidden=false;$("out").hidden=$("clear").hidden=$("bad").hidden=true;$("say").textContent="";$("choose").textContent="Choose files";$("files").focus()};
-// Dropped files and folders
-const walk=async e=>{if(e.isFile)return[await new Promise((y,n)=>e.file(y,n))];const r=e.createReader(),all=[];for(;;){const part=await new Promise((y,n)=>r.readEntries(y,n));if(!part.length)break;all.push(...part)}return(await Promise.all(all.map(walk))).flat()};
-addEventListener("dragover",e=>{e.preventDefault();$("drop").classList.add("over")});
-addEventListener("dragleave",e=>{if(!e.relatedTarget)$("drop").classList.remove("over")});
-addEventListener("drop",async e=>{e.preventDefault();$("drop").classList.remove("over");
-  const entries=[...e.dataTransfer.items].map(i=>i.webkitGetAsEntry?.()).filter(Boolean),files=[...e.dataTransfer.files];open(entries.length?(await Promise.all(entries.map(walk))).flat():files)});
-}</script></body></html>
+        // One row for each student's results. The same ticket turned in twice by one student counts once.
+        function rows() {
+          const out = [];
+          for (const it of items) {
+            const d = it.data || it.typedIn;
+            if (!d) continue;
+            const twin =
+              d.ticket &&
+              out.find(
+                r =>
+                  r.data.ticket === d.ticket &&
+                  (it.who && r.who ? it.who === r.who : plain(r.data.name) === plain(d.name)),
+              );
+            if (twin) {
+              twin.twice = true;
+              continue;
+            }
+            out.push({ ...it, data: d, item: it });
+          }
+          return out;
+        }
+        let only = ""; // the one ticket in these files, if there is just one. Typed scores count as that one too.
+        const ticketOf = ({ data: d }) =>
+          d.typed
+            ? only || "Scores you typed"
+            : [d.day && dayName(d.day), d.game, d.subject].filter(Boolean).join(", ");
+        const last = r => plain(r.canvas || r.data.name.split(" ").reverse().join(" "));
+        function notes(r, all) {
+          const mates = all.filter(x => ticketOf(x) === ticketOf(r)),
+            d = r.data,
+            out = [],
+            words = plain(d.name)
+              .split(/[^\p{L}]+/u)
+              .filter(w => w.length > 1);
+          const same = d.ticket ? all.filter(x => x !== r && x.data.ticket === d.ticket) : [],
+            word = most(mates.map(x => plain(x.data.word)));
+          if (same.length)
+            out.push(
+              "Same ticket number as the one from " +
+                same.map(x => (x.canvas ? "“" + x.canvas + "” on Canvas" : x.data.name)).join(" and ") +
+                ", so one may be a copy",
+            );
+          if (r.canvas && words.length && /[a-z]/.test(words.join("")) && !words.some(w => plain(r.canvas).includes(w)))
+            out.push("Turned in by “" + r.canvas + "” on Canvas");
+          if (word && !d.typed && plain(d.word) !== word)
+            out.push(d.word ? "Class word: “" + d.word + "”" : "No class word");
+          if (mates.filter(x => r.who && x.who === r.who).length > 1) out.push("Turned in more than one result");
+          if (r.late) out.push("Late on Canvas");
+          if (d.cut) out.push("Time ran out");
+          if (d.attempt > 1) out.push("Attempt " + d.attempt);
+          if (r.twice) out.push("Turned in twice, counted once");
+          if (d.typed) out.push("You typed this score");
+          return out;
+        }
+        const meter = (x, label) => `<span class="bar" aria-hidden="true"><i style="width:${100 * x}%"></i></span>`;
+        async function draw() {
+          only = "";
+          const mine = ++turn,
+            all = rows(),
+            read = [...new Set(all.filter(r => !r.data.typed).map(ticketOf))];
+          if (read.length === 1) only = read[0];
+          const names = [...new Set(all.map(ticketOf))].sort(),
+            was = $("which").value;
+          $("which").innerHTML =
+            `<option value="">All results</option>` +
+            names.map(n => `<option${n === was ? " selected" : ""}>${esc(n)}</option>`).join("");
+          $("whichbox").hidden = names.length < 2;
+          const list = all.filter(r => !$("which").value || ticketOf(r) === $("which").value),
+            scored = list.filter(r => r.data.possible);
+          $("sum").innerHTML =
+            `<h2>${esc($("which").value || (names.length === 1 ? names[0] : "All results"))}</h2>` +
+            (list.length
+              ? `<dl class="sums">${[
+                  [list.length, list.length === 1 ? "Result" : "Results"],
+                  ...(scored.length
+                    ? [
+                        [pct(mean(scored.map(r => r.data.earned / r.data.possible))), "Average, first try"],
+                        [pct(mean(scored.map(r => r.data.after / r.data.possible))), "Average, after second try"],
+                      ]
+                    : []),
+                  [mins(mean(list.filter(r => r.data.secs).map(r => r.data.secs))) || "None", "Average time"],
+                ]
+                  .map(([n, w]) => `<div><dt>${w}</dt><dd>${n}</dd></div>`)
+                  .join("")}</dl>`
+              : "<p>No scores yet. Type them in below.</p>");
+          questions(list);
+          wrote(list);
+          kids(list);
+          $("topics").hidden = true;
+          const find = await ClassResults.topicFinder(list).catch(() => () => "");
+          if (mine !== turn) return;
+          topics(list, find);
+        }
+        function questions(list) {
+          const by = new Map();
+          for (const r of list)
+            for (const q of r.data.questions) {
+              const g = by.get(q.prompt) || { ...q, asked: 0, good: 0, fixed: 0, wrong: Object.create(null), who: [] };
+              by.set(q.prompt, g);
+              g.asked++;
+              if (q.ok) g.good++;
+              else {
+                g.who.push(r.data.name);
+                if (q.fixed) g.fixed++;
+                const a = q.answer || "No answer";
+                g.wrong[a] = (g.wrong[a] || 0) + 1;
+              }
+            }
+          const missed = [...by.values()]
+              .filter(q => q.who.length)
+              .sort((a, b) => b.who.length - a.who.length || a.good / a.asked - b.good / b.asked),
+            show = allQ ? missed : missed.slice(0, 5);
+          $("qs").hidden = !by.size;
+          $("qs").innerHTML =
+            `<h2>Questions to go over</h2>` +
+            (missed.length
+              ? `<p class="soft">The most missed on the first try come first.${missed.some(q => q.asked < list.length) ? " Students don’t all get the same questions." : ""}</p>` +
+                show
+                  .map(q => {
+                    const w = Object.entries(q.wrong)
+                      .sort((a, b) => b[1] - a[1])
+                      .slice(0, 2);
+                    return `<div class="q"><h3>${esc(q.prompt)}</h3>${meter(q.good / q.asked)}<p><b>${q.good} of ${q.asked} right</b> on the first try${q.fixed ? ", " + q.fixed + " more on the second" : ""}.</p>${q.right ? `<p>Right answer: ${esc(q.right)}</p>` : ""}<p>Wrong answers: ${w.map(([a, n]) => esc(a) + " (" + n + ")").join("; ")}${Object.keys(q.wrong).length > 2 ? "; and others" : ""}</p>${$("hide").checked ? "" : `<details><summary>Who missed it</summary><p>${q.who.map(esc).join(", ")}</p></details>`}</div>`;
+                  })
+                  .join("") +
+                (missed.length > 5
+                  ? `<div class="acts"><button id="more">${allQ ? "Show the top 5" : "Show all " + missed.length}</button></div>`
+                  : "")
+              : "<p>Nobody missed a question on the first try.</p>");
+        }
+        function topics(list, find) {
+          const by = {};
+          for (const r of list)
+            for (const q of r.data.questions) {
+              const t = find(q.prompt);
+              if (t) {
+                const g = (by[t] ||= { asked: 0, good: 0 });
+                g.asked++;
+                g.good += q.ok;
+              }
+            }
+          const all = Object.entries(by).sort((a, b) => a[1].good / a[1].asked - b[1].good / b[1].asked);
+          $("topics").hidden = !all.length;
+          $("topics").innerHTML =
+            `<h2>By topic</h2><p class="soft">Right on the first try, lowest first. A topic with only a few answers doesn’t tell you much.</p><div class="grid">` +
+            all
+              .map(
+                ([t, g]) =>
+                  `<div><b>${esc(t)}</b>${meter(g.good / g.asked)}<p>${pct(g.good / g.asked)} of ${count(g.asked, "answer")}</p></div>`,
+              )
+              .join("") +
+            "</div>";
+        }
+        function wrote(list) {
+          const by = new Map();
+          for (const r of list) {
+            const w = r.data.written;
+            if (w && !/^(Wrong guesses|Study these first|Longest streak)/.test(w.prompt))
+              by.set(w.prompt, [...(by.get(w.prompt) || []), [r.data.name, w.answer]]);
+          }
+          $("wrote").hidden = !by.size;
+          $("wrote").innerHTML =
+            `<h2>Written answers</h2>` +
+            [...by]
+              .map(
+                ([p, a]) =>
+                  `<h3 style="font:700 18px/1.35 Figtree,system-ui,sans-serif">${esc(p)}</h3>` +
+                  a
+                    .map(
+                      ([n, t]) =>
+                        `<div class="q"><p style="white-space:pre-wrap">${$("hide").checked ? "" : `<b>${esc(n)}:</b> `}${esc(t)}</p></div>`,
+                    )
+                    .join(""),
+              )
+              .join("");
+        }
+        const SORTS = {
+          name: ["Last name", (a, b) => last(a).localeCompare(last(b))],
+          low: [
+            "Lowest score",
+            (a, b) => a.data.earned / (a.data.possible || 1) - b.data.earned / (b.data.possible || 1),
+          ],
+          fast: ["Shortest time", (a, b) => (a.data.secs || 1e9) - (b.data.secs || 1e9)],
+        };
+        function kids(list) {
+          shown = [...list].sort(SORTS[sort][1]);
+          const mixed = new Set(list.map(ticketOf)).size > 1,
+            when = d =>
+              d.at ? date(d.at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "";
+          $("kids").innerHTML =
+            `<div class="row" style="margin:0 0 12px"><h2 style="margin:0">Students</h2><label class="f">Sort by<select id="sort">${Object.entries(
+              SORTS,
+            )
+              .map(([k, [n]]) => `<option value="${k}"${k === sort ? " selected" : ""}>${n}</option>`)
+              .join("")}</select></label></div>` +
+            (list.length
+              ? `<div class="wide" tabindex="0" role="region" aria-label="Students"><table><thead><tr><th scope="col">Student</th>${mixed ? `<th scope="col">Ticket</th>` : ""}<th scope="col">First try</th><th scope="col">After second try</th><th scope="col">Time</th><th scope="col">Finished</th><th scope="col">Notes</th></tr></thead><tbody>${shown
+                  .map((r, i) => {
+                    const d = r.data;
+                    return `<tr><th scope="row"><button data-pic="${i}">${esc(d.name || r.canvas || r.file)}</button></th>${mixed ? `<td>${esc(ticketOf(r))}</td>` : ""}<td>${d.earned} / ${d.possible}</td><td>${d.tried ? d.after + " / " + d.possible : ""}</td><td>${mins(d.secs)}</td><td class="when">${when(d)}</td><td>${notes(r, list).map(esc).join(". ")}</td></tr>`;
+                  })
+                  .join("")}</tbody></table></div>
+  <p class="soft" style="margin-top:12px">Choose a name to see that student’s picture. A note is a reason to look, not proof of anything.</p><div class="acts"><button id="copy">Copy for a spreadsheet</button><button id="csv">Download as a spreadsheet file</button><span id="ksay" role="status"></span></div>`
+              : "<p>No scores yet.</p>");
+        }
+        // Pictures that hold no results as text, such as older ones and screenshots
+        const link = p => {
+          const u = URL.createObjectURL(p);
+          urls.push(u);
+          return u;
+        };
+        function todo() {
+          const val = (it, k) => esc(it.fields?.[k] ?? (k === "name" ? it.typed || it.canvas : "")),
+            list = items.map((it, i) => [it, i]).filter(([it]) => !it.data);
+          $("todo").dataset.any = list.length ? "1" : "";
+          $("todo").hidden = !list.length || $("hide").checked;
+          $("todo").innerHTML =
+            `<h2>Type in ${count(list.length, "score")}</h2><p class="soft">The page can’t read a score from ${list.length === 1 ? "this file" : "these files"}. That happens with a screenshot, a photo, or an older results picture, from December 23, 2026 or before. Fill in both numbers and the student is added to the class.</p>` +
+            list
+              .map(
+                ([
+                  it,
+                  i,
+                ]) => `<div class="type" data-i="${i}"><div>${it.picture ? `<button class="crop" data-big="${i}" aria-label="Show the whole picture"><img src="${(it.url ||= link(it.picture))}" alt="${esc(it.file)}"></button>` : ""}<p class="soft" style="overflow-wrap:anywhere;font-size:15px;margin-top:6px">${esc(it.file)}</p></div>
+  <div><label>Name<input data-k="name" maxlength="60" autocomplete="off" value="${val(it, "name")}"></label><div class="three"><label>Points<input data-k="earned" inputmode="decimal" autocomplete="off" value="${val(it, "earned")}"></label><label>Out of<input data-k="possible" inputmode="decimal" autocomplete="off" value="${val(it, "possible")}"></label><label>After second try<input data-k="after" inputmode="decimal" autocomplete="off" value="${val(it, "after")}"></label></div><p class="no" role="status"></p></div></div>`,
+              )
+              .join("");
+        }
+        $("todo").onchange = e => {
+          const box = e.target.closest(".type"),
+            it = items[box.dataset.i],
+            v = Object.fromEntries([...box.querySelectorAll("input")].map(x => [x.dataset.k, x.value.trim()])),
+            n = k => (v[k] === "" ? NaN : +v[k]),
+            earned = n("earned"),
+            possible = n("possible"),
+            after = n("after"),
+            say = box.querySelector(".no");
+          it.fields = v;
+          const bad =
+            v.earned === "" || v.possible === ""
+              ? ""
+              : !(possible > 0) || !(earned >= 0) || earned > possible
+                ? "Points can’t be more than the total, and both must be numbers."
+                : v.after !== "" && !(after >= earned && after <= possible)
+                  ? "The score after the second try can’t be lower than the first or more than the total."
+                  : "";
+          say.textContent = bad;
+          it.typedIn =
+            v.earned === "" || v.possible === "" || bad
+              ? null
+              : {
+                  typed: true,
+                  name: v.name,
+                  word: "",
+                  ticket: "",
+                  game: "",
+                  subject: "",
+                  unit: "",
+                  day: "",
+                  at: null,
+                  secs: 0,
+                  attempt: 0,
+                  earned,
+                  possible,
+                  after: isNaN(after) ? earned : after,
+                  tried: !isNaN(after),
+                  questions: [],
+                  written: null,
+                };
+          draw();
+        };
+        function big(it) {
+          const box = $("pic").querySelector("div");
+          box.innerHTML = it.picture
+            ? `<img src="${(it.url ||= link(it.picture))}" alt="Results picture from ${esc(it.file)}">`
+            : "<p>There is no picture to show for this file.</p>";
+          $("pic").showModal();
+          $("pic").scrollTop = 0;
+        }
+        $("shut").onclick = () => $("pic").close();
+        $("pic").onclick = e => {
+          if (e.target === $("pic")) $("pic").close();
+        };
+        $("todo").onclick = e => {
+          const b = e.target.closest("[data-big]");
+          if (b) big(items[b.dataset.big]);
+        };
+        function sheet() {
+          const safe = s => (/^[=+\-@\t]/.test(s) ? "'" + s : s); // a spreadsheet would run a name that starts like a formula
+          return [
+            [
+              "Student",
+              "Canvas name",
+              "Ticket",
+              "Class word",
+              "First try",
+              "Out of",
+              "After second try",
+              "Time (seconds)",
+              "Attempt",
+              "Finished",
+              "Notes",
+            ],
+            ...shown.map(r => {
+              const d = r.data;
+              return [
+                safe(d.name),
+                safe(r.canvas),
+                safe(ticketOf(r)),
+                safe(d.word),
+                d.earned,
+                d.possible,
+                d.after,
+                d.secs || "",
+                d.attempt || "",
+                d.at ? d.at.toLocaleString("en-US") : "",
+                safe(notes(r, shown).join(". ")),
+              ];
+            }),
+          ];
+        }
+        $("kids").onclick = async e => {
+          const i = e.target.dataset.pic;
+          if (i) return big(shown[i].item);
+          if (e.target.id === "copy")
+            try {
+              await navigator.clipboard.writeText(
+                sheet()
+                  .map(r => r.map(x => String(x).replace(/\s+/g, " ")).join("\t"))
+                  .join("\n"),
+              );
+              $("ksay").textContent = "Copied. Paste it into Google Sheets or Excel.";
+            } catch {
+              $("ksay").textContent = "Copying is blocked here. Download the file instead.";
+            }
+          if (e.target.id === "csv") {
+            const a = document.createElement("a");
+            a.href = link(
+              new Blob(
+                [
+                  "\ufeff" +
+                    sheet()
+                      .map(r => r.map(x => `"${String(x).replace(/"/g, '""')}"`).join(","))
+                      .join("\r\n"),
+                ],
+                { type: "text/csv" },
+              ),
+            );
+            a.download = "class-results.csv";
+            document.body.append(a);
+            a.click();
+            a.remove();
+            $("ksay").textContent = "Saved as class-results.csv. It has student names in it.";
+          }
+        };
+        $("kids").onchange = e => {
+          if (e.target.id === "sort") {
+            sort = e.target.value;
+            kids(shown);
+            $("sort").focus();
+          }
+        };
+        $("qs").onclick = e => {
+          if (e.target.id === "more") {
+            allQ = !allQ;
+            draw();
+            $("more")?.focus();
+          }
+        };
+        $("which").onchange = draw;
+        $("hide").onchange = () => {
+          $("kids").hidden = $("hide").checked;
+          $("todo").hidden = $("hide").checked || !$("todo").dataset.any;
+          draw();
+        };
+        let busy = Promise.resolve();
+        const open = files =>
+          (busy = busy
+            .then(async () => {
+              files = [...files];
+              if (!files.length) return;
+              $("say").textContent = "Reading the files.";
+              const got = await ClassResults.read(files, (n, of) => {
+                $("say").textContent = `Reading ${n} of ${of}.`;
+              });
+              // The same file chosen twice is read once
+              for (const it of got.items)
+                if (
+                  !items.some(
+                    x =>
+                      x.file === it.file && x.picture?.size === it.picture?.size && x.data?.ticket === it.data?.ticket,
+                  )
+                )
+                  items.push(it);
+              problems = got.problems;
+              const good = items.filter(i => i.data).length;
+              $("say").textContent = items.length
+                ? `${count(items.length, "file")} open. ${good === items.length ? "All scores were read." : good + " read, " + (items.length - good) + " for you to type in below."}`
+                : problems.length
+                  ? ""
+                  : "There was nothing to read in that.";
+              $("bad").hidden = !problems.length;
+              $("bad").innerHTML = problems.map(p => `<li>${esc(p)}</li>`).join("");
+              $("choose").textContent = items.length ? "Add more files" : "Choose files";
+              $("clear").hidden = $("out").hidden = !items.length;
+              if (items.length) {
+                todo();
+                await draw();
+              }
+            })
+            .catch(e => {
+              console.error(e);
+              $("say").textContent =
+                "Something went wrong while reading those files. Try again, or choose the pictures one at a time.";
+            }));
+        $("files").onchange = e => {
+          open(e.target.files).then(() => {
+            e.target.value = "";
+          });
+        };
+        $("clear").onclick = () => {
+          urls.splice(0).forEach(u => URL.revokeObjectURL(u));
+          items = [];
+          allQ = false;
+          $("which").value = "";
+          $("hide").checked = false;
+          $("kids").hidden = false;
+          $("out").hidden = $("clear").hidden = $("bad").hidden = true;
+          $("say").textContent = "";
+          $("choose").textContent = "Choose files";
+          $("files").focus();
+        };
+        // Dropped files and folders
+        const walk = async e => {
+          if (e.isFile) return [await new Promise((y, n) => e.file(y, n))];
+          const r = e.createReader(),
+            all = [];
+          for (;;) {
+            const part = await new Promise((y, n) => r.readEntries(y, n));
+            if (!part.length) break;
+            all.push(...part);
+          }
+          return (await Promise.all(all.map(walk))).flat();
+        };
+        addEventListener("dragover", e => {
+          e.preventDefault();
+          $("drop").classList.add("over");
+        });
+        addEventListener("dragleave", e => {
+          if (!e.relatedTarget) $("drop").classList.remove("over");
+        });
+        addEventListener("drop", async e => {
+          e.preventDefault();
+          $("drop").classList.remove("over");
+          const entries = [...e.dataTransfer.items].map(i => i.webkitGetAsEntry?.()).filter(Boolean),
+            files = [...e.dataTransfer.files];
+          open(entries.length ? (await Promise.all(entries.map(walk))).flat() : files);
+        });
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+content/
+shared/maps/us.js
+shared/maps/world.js
+shared/maps/scenery.js
+*.md
+tools/history-maps.js
+tools/map-regions.js
+shared/maps/choices.js

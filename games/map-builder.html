@@ -1,184 +1,752 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>Map Builder</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../shared/site.css">
-<link rel="stylesheet" href="kit.css">
-<link rel="stylesheet" href="map.css">
-<style>
-.geo path.empty{fill:#fffdf4;stroke:#3d3a30;stroke-width:1.3;cursor:pointer}
-.geo path.given{fill:#e6d9a8}
-.geo path.ok{fill:#7cc47f;stroke:#2c5a2f}.geo path.late{fill:#ffcf5a;stroke:#7a5a10}.geo path.no{fill:#f0918a;stroke:#8a2320}
-.geo path.empty.hot,.geo circle.hot{fill:#ffb020!important}
-.geo path.empty:focus,.geo circle:focus{outline:none}
-.geo circle{fill:#fffdf4;stroke:#14110a;stroke-width:2;vector-effect:non-scaling-stroke;cursor:pointer}.geo circle.ok{fill:#7cc47f}.geo circle.late{fill:#ffcf5a}.geo circle.no{fill:#f0918a}
-.geo circle.dot{fill:#14110a;stroke:none;pointer-events:none}.geo line{stroke:#14110a;stroke-width:1.6;vector-effect:non-scaling-stroke}
-.tray{display:flex;flex-wrap:wrap;gap:8px}@media(max-width:480px){.tray{gap:7px}.tray button.tray-b{padding:6px 11px;font-size:15px;min-height:42px}}
-.tray button{min-height:44px;padding:8px 14px;border-radius:999px;font-size:16px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
-.tray button.held{background:#ffb020;color:#14110a;border-color:#14110a;box-shadow:0 0 0 3px var(--ink)}.tray button.away{opacity:.35}
-.tray button.bad{animation:shake .35s}@keyframes shake{25%{translate:-5px}75%{translate:5px}}
-#ghost{position:fixed;left:0;top:0;z-index:50;pointer-events:none;translate:-50% calc(-100% - 9px);background:#ffb020;color:#14110a;font-weight:700;border:2px solid #14110a;border-radius:999px;padding:7px 14px;white-space:nowrap;box-shadow:0 4px 10px #0004}
-#ghost::after{content:"";position:absolute;left:50%;bottom:-11px;width:0;height:0;translate:-50% 0;border:7px solid transparent;border-top:11px solid #14110a;border-bottom:0}
-.side .on{margin-top:14px}.side .skip{background:none;color:var(--soft);font-size:16px;min-height:44px;padding:8px 14px}
-</style></head><body>
-<header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
-<script src="../content/courses.js"></script>
-<script src="../shared/unit.js"></script>
-<script src="../shared/results.js"></script>
-<script src="../shared/second-try.js"></script>
-<script src="kit.js"></script>
-<script src="map.js"></script>
-<script>{
-const {$,el}=Kit, box=$("#game"), CARDS=7, SPARE=2, MOST=21, ROUNDS=3;   // names in a round, empty spots left over, names in a game
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Map Builder</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="../shared/site.css" />
+    <link rel="stylesheet" href="kit.css" />
+    <link rel="stylesheet" href="map.css" />
+    <style>
+      .geo path.empty {
+        fill: #fffdf4;
+        stroke: #3d3a30;
+        stroke-width: 1.3;
+        cursor: pointer;
+      }
+      .geo path.given {
+        fill: #e6d9a8;
+      }
+      .geo path.ok {
+        fill: #7cc47f;
+        stroke: #2c5a2f;
+      }
+      .geo path.late {
+        fill: #ffcf5a;
+        stroke: #7a5a10;
+      }
+      .geo path.no {
+        fill: #f0918a;
+        stroke: #8a2320;
+      }
+      .geo path.empty.hot,
+      .geo circle.hot {
+        fill: #ffb020 !important;
+      }
+      .geo path.empty:focus,
+      .geo circle:focus {
+        outline: none;
+      }
+      .geo circle {
+        fill: #fffdf4;
+        stroke: #14110a;
+        stroke-width: 2;
+        vector-effect: non-scaling-stroke;
+        cursor: pointer;
+      }
+      .geo circle.ok {
+        fill: #7cc47f;
+      }
+      .geo circle.late {
+        fill: #ffcf5a;
+      }
+      .geo circle.no {
+        fill: #f0918a;
+      }
+      .geo circle.dot {
+        fill: #14110a;
+        stroke: none;
+        pointer-events: none;
+      }
+      .geo line {
+        stroke: #14110a;
+        stroke-width: 1.6;
+        vector-effect: non-scaling-stroke;
+      }
+      .tray {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      @media (max-width: 480px) {
+        .tray {
+          gap: 7px;
+        }
+        .tray button.tray-b {
+          padding: 6px 11px;
+          font-size: 15px;
+          min-height: 42px;
+        }
+      }
+      .tray button {
+        min-height: 44px;
+        padding: 8px 14px;
+        border-radius: 999px;
+        font-size: 16px;
+        touch-action: none;
+        cursor: grab;
+        user-select: none;
+        -webkit-user-select: none;
+      }
+      .tray button.held {
+        background: #ffb020;
+        color: #14110a;
+        border-color: #14110a;
+        box-shadow: 0 0 0 3px var(--ink);
+      }
+      .tray button.away {
+        opacity: 0.35;
+      }
+      .tray button.bad {
+        animation: shake 0.35s;
+      }
+      @keyframes shake {
+        25% {
+          translate: -5px;
+        }
+        75% {
+          translate: 5px;
+        }
+      }
+      #ghost {
+        position: fixed;
+        left: 0;
+        top: 0;
+        z-index: 50;
+        pointer-events: none;
+        translate: -50% calc(-100% - 9px);
+        background: #ffb020;
+        color: #14110a;
+        font-weight: 700;
+        border: 2px solid #14110a;
+        border-radius: 999px;
+        padding: 7px 14px;
+        white-space: nowrap;
+        box-shadow: 0 4px 10px #0004;
+      }
+      #ghost::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        bottom: -11px;
+        width: 0;
+        height: 0;
+        translate: -50% 0;
+        border: 7px solid transparent;
+        border-top: 11px solid #14110a;
+        border-bottom: 0;
+      }
+      .side .on {
+        margin-top: 14px;
+      }
+      .side .skip {
+        background: none;
+        color: var(--soft);
+        font-size: 16px;
+        min-height: 44px;
+        padding: 8px 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="wrap top">
+      <a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span>
+    </header>
+    <main class="wrap">
+      <div id="game"></div>
+      <noscript><p>You need to turn on JavaScript to play this game.</p></noscript>
+    </main>
+    <script src="../content/courses.js"></script>
+    <script src="../shared/unit.js"></script>
+    <script src="../shared/results.js"></script>
+    <script src="../shared/second-try.js"></script>
+    <script src="kit.js"></script>
+    <script src="map.js"></script>
+    <script>
+      {
+        const { $, el } = Kit,
+          box = $("#game"),
+          CARDS = 7,
+          SPARE = 2,
+          MOST = 21,
+          ROUNDS = 3; // names in a round, empty spots left over, names in a game
 
-function play(pack,{m,chosen}){
-  const {the,list,mix}=GeoMap,rnd=pack.random;let rounds,r,log,t0,title;
-  $("#unit").textContent=pack.courseName;
-  const name=(set,id)=>m.views[set.view].places[id].n;
-  // With nothing picked: US History gets an earlier map that fits its period, when there is one, and regions of today. Human Geography gets continents and oceans together, then two continents.
-  function sets(){
-    if(chosen.length)return mix(chosen,rnd);
-    const by=id=>m.sets.find(s=>s.id===id);
-    if(pack.course==="us-history")return[...GeoMap.period(m,pack),...mix(m.sets.filter(s=>s.view==="states"),rnd)];
-    const world={...by("continents"),name:"Continents and oceans",ask:[...mix(by("continents").ask,rnd).slice(0,4),...mix(by("oceans").ask,rnd).slice(0,3)],open:[...by("continents").ask,...by("oceans").ask]};
-    return[world,...mix(m.sets.filter(s=>s.known),rnd)];
-  }
-  function plan(){
-    const from=sets().slice(0,ROUNDS).map(set=>({set,left:mix(!chosen.length&&set.known||set.ask,rnd)})),out=[];let n=0;
-    // One set can fill several rounds, until its names run out
-    for(let i=0;out.length<ROUNDS&&n<MOST&&from.some(f=>f.left.length);i++){const f=from[i%from.length];if(!f.left.length)continue;
-      const size=f.left.length<=CARDS+2?f.left.length:CARDS,cards=f.left.splice(0,size),others=mix((f.set.open||f.set.ask).filter(x=>!cards.includes(x)),rnd);
-      n+=size;out.push({set:f.set,cards,spare:f.set.open?others:others.slice(0,SPARE),given:f.set.open?[]:[...others.slice(SPARE),...f.set.show||[]]})}
-    return out;
-  }
-  function scene(){
-    const v=m.views[pack.course==="us-history"?"states":"africa"],c=["#f2b544","#7cc47f","#e58a6b","#8fb7e0","#c9a0dc"];
-    return`<svg viewBox="${pack.course==="us-history"?"-260 -20 1500 640":"-200 60 1160 500"}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A map being put together" style="background:#a9d6de">${Object.values(v.places).filter(p=>p.d).map((p,i)=>`<path d="${p.d}" fill-rule="evenodd" fill="${i%3===1?"#fffdf4":c[i%5]}" stroke="#3d3a30" stroke-width="2"/>`).join("")}</svg>`;
-  }
-  const intro=()=>Kit.intro(box,{title:"Map Builder",scene:scene(),onStart:begin,steps:["Drag each name to where it goes on the map. You can also tap a name, then tap its place.","The really small places have a circle next to them. Drop the name on the circle.","If you miss one, you get one more try. Some places might not get a name, and that’s okay."]});
-  function begin(){
-    rounds=plan();r=0;log=[];t0=EntryTicket.keep.begin();run();
-  }
-  // drops: each name dropped on this map, and where
-  const save=drops=>Kit.save({rounds,r,log,drops},t0);
-  function resume(s,began){({rounds,r,log}=s);t0=began;run(s.drops)}
-  function run(drops){
-    title={...pack,label:[...new Set(rounds.map(x=>x.set.label||x.set.name))].join(", ")};
-    round(drops);Kit.clock.start(()=>{rounds[r].close?.();record(rounds[r]);end(true)},t0);
-  }
-  function end(ranOut){const left=rounds.reduce((n,x)=>n+x.cards.length,0)-log.length;watch.disconnect();rounds.forEach(x=>x.close?.());Kit.finish(box,"Map Builder",title,log,t0,begin,ranOut&&left>0)}
-  // Scores the names a student tried in a round. A name left behind by skipping counts as missed; one cut off by the clock doesn't count
-  function record(R,skipped){
-    if(R.done)return;R.done=true;const y=R.set.year;
-    for(const id of R.cards){const a=R.first.get(id)||skipped&&"skip";if(!a)continue;const b=R.second.get(id),spot=x=>x==="skip"?"Skipped":x===id?"The right place":`In ${the(name(R.set,x))}${/s$/.test(name(R.set,x))?"’":"’s"} place`;
-      log.push({prompt:y?`Where was ${the(name(R.set,id))} in ${y}?`:`Where is ${the(name(R.set,id))}?`,studentAnswer:spot(a),correctAnswer:where(R.set,id),correct:a===id,...(b?{secondAnswer:spot(b),secondCorrect:b===id}:{})})}
-  }
-  function where(set,id){
-    if(m.hints?.[id])return m.hints[id];
-    const v=m.views[set.view].places,near=(set.view==="states"||!m.nearIn?m.near:m.nearIn[set.view]||{})[id]||[],n=near.filter(x=>v[x]&&x[0]!=="("&&!(m.quiet||[]).includes(x)).map(x=>the(v[x].n));
-    return n.length?"Next to "+list(n.length>5?n.slice(0,5):n)+(n.length>5?", among others":""):"Marked on the map";
-  }
+        function play(pack, { m, chosen }) {
+          const { the, list, mix } = GeoMap,
+            rnd = pack.random;
+          let rounds, r, log, t0, title;
+          $("#unit").textContent = pack.courseName;
+          const name = (set, id) => m.views[set.view].places[id].n;
+          // With nothing picked: US History gets an earlier map that fits its period, when there is one, and regions of today. Human Geography gets continents and oceans together, then two continents.
+          function sets() {
+            if (chosen.length) return mix(chosen, rnd);
+            const by = id => m.sets.find(s => s.id === id);
+            if (pack.course === "us-history")
+              return [
+                ...GeoMap.period(m, pack),
+                ...mix(
+                  m.sets.filter(s => s.view === "states"),
+                  rnd,
+                ),
+              ];
+            const world = {
+              ...by("continents"),
+              name: "Continents and oceans",
+              ask: [...mix(by("continents").ask, rnd).slice(0, 4), ...mix(by("oceans").ask, rnd).slice(0, 3)],
+              open: [...by("continents").ask, ...by("oceans").ask],
+            };
+            return [
+              world,
+              ...mix(
+                m.sets.filter(s => s.known),
+                rnd,
+              ),
+            ];
+          }
+          function plan() {
+            const from = sets()
+                .slice(0, ROUNDS)
+                .map(set => ({ set, left: mix((!chosen.length && set.known) || set.ask, rnd) })),
+              out = [];
+            let n = 0;
+            // One set can fill several rounds, until its names run out
+            for (let i = 0; out.length < ROUNDS && n < MOST && from.some(f => f.left.length); i++) {
+              const f = from[i % from.length];
+              if (!f.left.length) continue;
+              const size = f.left.length <= CARDS + 2 ? f.left.length : CARDS,
+                cards = f.left.splice(0, size),
+                others = mix(
+                  (f.set.open || f.set.ask).filter(x => !cards.includes(x)),
+                  rnd,
+                );
+              n += size;
+              out.push({
+                set: f.set,
+                cards,
+                spare: f.set.open ? others : others.slice(0, SPARE),
+                given: f.set.open ? [] : [...others.slice(SPARE), ...(f.set.show || [])],
+              });
+            }
+            return out;
+          }
+          function scene() {
+            const v = m.views[pack.course === "us-history" ? "states" : "africa"],
+              c = ["#f2b544", "#7cc47f", "#e58a6b", "#8fb7e0", "#c9a0dc"];
+            return `<svg viewBox="${pack.course === "us-history" ? "-260 -20 1500 640" : "-200 60 1160 500"}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A map being put together" style="background:#a9d6de">${Object.values(
+              v.places,
+            )
+              .filter(p => p.d)
+              .map(
+                (p, i) =>
+                  `<path d="${p.d}" fill-rule="evenodd" fill="${i % 3 === 1 ? "#fffdf4" : c[i % 5]}" stroke="#3d3a30" stroke-width="2"/>`,
+              )
+              .join("")}</svg>`;
+          }
+          const intro = () =>
+            Kit.intro(box, {
+              title: "Map Builder",
+              scene: scene(),
+              onStart: begin,
+              steps: [
+                "Drag each name to where it goes on the map. You can also tap a name, then tap its place.",
+                "The really small places have a circle next to them. Drop the name on the circle.",
+                "If you miss one, you get one more try. Some places might not get a name, and that’s okay.",
+              ],
+            });
+          function begin() {
+            rounds = plan();
+            r = 0;
+            log = [];
+            t0 = EntryTicket.keep.begin();
+            run();
+          }
+          // drops: each name dropped on this map, and where
+          const save = drops => Kit.save({ rounds, r, log, drops }, t0);
+          function resume(s, began) {
+            ({ rounds, r, log } = s);
+            t0 = began;
+            run(s.drops);
+          }
+          function run(drops) {
+            title = { ...pack, label: [...new Set(rounds.map(x => x.set.label || x.set.name))].join(", ") };
+            round(drops);
+            Kit.clock.start(() => {
+              rounds[r].close?.();
+              record(rounds[r]);
+              end(true);
+            }, t0);
+          }
+          function end(ranOut) {
+            const left = rounds.reduce((n, x) => n + x.cards.length, 0) - log.length;
+            watch.disconnect();
+            rounds.forEach(x => x.close?.());
+            Kit.finish(box, "Map Builder", title, log, t0, begin, ranOut && left > 0);
+          }
+          // Scores the names a student tried in a round. A name left behind by skipping counts as missed; one cut off by the clock doesn't count
+          function record(R, skipped) {
+            if (R.done) return;
+            R.done = true;
+            const y = R.set.year;
+            for (const id of R.cards) {
+              const a = R.first.get(id) || (skipped && "skip");
+              if (!a) continue;
+              const b = R.second.get(id),
+                spot = x =>
+                  x === "skip"
+                    ? "Skipped"
+                    : x === id
+                      ? "The right place"
+                      : `In ${the(name(R.set, x))}${/s$/.test(name(R.set, x)) ? "’" : "’s"} place`;
+              log.push({
+                prompt: y ? `Where was ${the(name(R.set, id))} in ${y}?` : `Where is ${the(name(R.set, id))}?`,
+                studentAnswer: spot(a),
+                correctAnswer: where(R.set, id),
+                correct: a === id,
+                ...(b ? { secondAnswer: spot(b), secondCorrect: b === id } : {}),
+              });
+            }
+          }
+          function where(set, id) {
+            if (m.hints?.[id]) return m.hints[id];
+            const v = m.views[set.view].places,
+              near = (set.view === "states" || !m.nearIn ? m.near : m.nearIn[set.view] || {})[id] || [],
+              n = near.filter(x => v[x] && x[0] !== "(" && !(m.quiet || []).includes(x)).map(x => the(v[x].n));
+            return n.length
+              ? "Next to " + list(n.length > 5 ? n.slice(0, 5) : n) + (n.length > 5 ? ", among others" : "")
+              : "Marked on the map";
+          }
 
-  function round(again=[]){
-    const drops=[],R=rounds[r],{set}=R,view=m.views[set.view],open=new Set([...R.cards,...R.spare]),state={};let held=null,marks={},drag=null,last=null;
-    R.first=new Map();R.second=new Map();
-    const wet=[...open].some(i=>view.places[i].water),frame=set.view==="world"?wet?[0,-50,view.size[0],view.size[1]+50]:[0,0,...view.size]:GeoMap.frame(view,set.ask,.06);
-    const sheet=el("div",{className:"sheet"}),say=el("div",{className:"say"}),more=r+1<rounds.length;
-    // The way on is always there, as a plain skip button until every name is placed
-    let ready=false,sure=0;   // sure: when the first press on skip came. A double tap doesn't count as two presses
-    const next=el("button",{className:"on skip",id:"skip",textContent:more?"Skip to the next map":"Skip to my results",onclick(){
-      const n=cards.length,at=performance.now();if(n&&sure&&at-sure<600)return;if(n&&!sure){sure=at;Kit.say(say,`${n} name${n>1?"s are":" is"} left.`,`${n>1?"They’ll":"It’ll"} count as missed. If you still want to skip, press the button again.`);return}
-      record(R,true);++r<rounds.length?round():end()}});
-    function finished(){if(ready)return;ready=true;next.className="main on";next.id="next";next.textContent=more?"Next map":"See my results"}
-    say.setAttribute("role","status");Kit.say(say,"",r?"":"Drag a name to the map, or tap the name and then its place.");
-    const h=el("h2",{tabIndex:-1,textContent:set.year?`Build the map of ${set.year}`:"Put each name where it goes"});
-    const cards=mix(R.cards,rnd).map(id=>{const b=el("button",{className:"tray-b",textContent:name(set,id)});b.id_=id;b.setAttribute("aria-pressed","false");return b});
-    const tray=el("div",{className:"tray panel"},...cards);tray.setAttribute("role","group");tray.setAttribute("aria-label","Names");
-    const side=el("div",{className:"side"},el("p",{className:"count",textContent:`Map ${r+1} of ${rounds.length}. ${set.year?set.name:set.label||set.name}.`}),h,say,tray,next);
-    box.className="board live";box.replaceChildren(el("div",{className:"table"},sheet,side));
-    const G=GeoMap.draw(sheet,view,frame,"Map of "+(set.label||set.name));
-    const wet_=()=>Math.max(12,Math.min(20,G.scale()*30));   // ocean circles shrink with the map, so they stay off the land
-    // Spots are the places still waiting for a name
-    const spotOf=id=>marks[id]||G.at[id];
-    function side_(id){const[x,y]=view.places[id].c,X=(x-frame[0])/frame[2],Y=(y-frame[1])/frame[3];return(Y<.36?"top":Y>.64?"bottom":"middle")+" "+(X<.36?"left":X>.64?"right":"center")}
-    function lay(){
-      G.over.replaceChildren();marks={};G.fit();const k=G.scale(),screen=G.toScreen(),box=G.svg.getBoundingClientRect(),taken=[...open].map(i=>view.places[i].c);
-      // Places too small to hit get a circle, set where it covers the fewest others
-      const small=[...open,...Object.keys(state)].filter(i=>{const p=view.places[i];return p.water||Math.min(p.b[2]-p.b[0],p.b[3]-p.b[1])*k<30&&(p.b[2]-p.b[0])*(p.b[3]-p.b[1])*k*k<1500});
-      const rad=15/k,put=[];
-      for(const i of small){const p=view.places[i],size=p.water?wet_()/k:rad;let c=p.c;
-        if(!p.water){let best=-1e9;for(const d of[34,50,68])for(let a=0;a<16;a++){const q=[p.c[0]+Math.cos(a*Math.PI/8)*d/k,p.c[1]+Math.sin(a*Math.PI/8)*d/k];
-          const m0=screen(q);if(m0[0]<box.left+18||m0[0]>box.right-18||m0[1]<box.top+18||m0[1]>box.bottom-18)continue;
-          const clear=Math.min(...put.map(o=>Math.hypot(o[0]-q[0],o[1]-q[1])*k-34),...taken.filter(o=>o!==p.c).map(o=>Math.hypot(o[0]-q[0],o[1]-q[1])*k-26),12);
-          const score=clear*4-d*.35-(G.onLand(q)?14:0);if(score>best){best=score;c=q}}
-          put.push(c);const n=Math.hypot(c[0]-p.c[0],c[1]-p.c[1])||1;G.mk("line",{x1:p.c[0],y1:p.c[1],x2:c[0]-(c[0]-p.c[0])/n*size,y2:c[1]-(c[1]-p.c[1])/n*size},G.over);G.mk("circle",{cx:p.c[0],cy:p.c[1],r:2.6/k,class:"dot"},G.over)}
-        marks[i]=G.mk("circle",{cx:c[0],cy:c[1],r:size,"data-id":i,class:state[i]||""},G.over);marks[i].at_=c}
-      for(const id in G.at){const e=G.at[id],s=state[id]||(open.has(id)?"empty":R.given.includes(id)?"given":"");e.setAttribute("class",s);for(const a of["role","tabindex","aria-label"])e.removeAttribute(a)}
-      for(const id of R.given)G.name(id,name(set,id),"");
-      // The newest name always shows. Older ones make room when they don't fit, and states shorten to their postal code
-      for(const id of Object.keys(state).sort((a,b)=>(a===last)-(b===last))){const at=view.places[id].water?view.places[id].c:marks[id]?[marks[id].at_[0],marks[id].at_[1]+24/k]:null;if(!G.name(id,name(set,id),"strong",id===last||view.places[id].water,at).isConnected&&/^[A-Z]{2}$/.test(id))G.name(id,id,"strong",true,at)}
-      let first=true;for(const id of open){const e=spotOf(id);e.setAttribute("role","button");e.setAttribute("aria-label","Empty place, "+side_(id));e.setAttribute("tabindex",first?0:-1);first=false}
-    }
-    // A map that can't be redrawn must not stop the game
-    function draw(){try{lay()}catch(e){console.error(e)}}
-    R.close=()=>{lift();document.removeEventListener("pointermove",move);document.removeEventListener("pointerup",up);document.removeEventListener("pointercancel",lift)};
-    // The waiting place under a point on the screen: a circle first, then the shape, then the closest one within reach
-    function spotAt(x,y){
-      const screen=G.toScreen(),d=id=>{const p=screen(marks[id]?.at_||view.places[id].c);return Math.hypot(p[0]-x,p[1]-y)},ids=[...open],near=ids.sort((a,b)=>d(a)-d(b))[0];
-      const ring=ids.filter(i=>marks[i]).sort((a,b)=>d(a)-d(b))[0];if(ring&&d(ring)<=(view.places[ring].water?wet_()+3:24))return ring;
-      const on=document.elementsFromPoint(x,y).find(e=>e.dataset?.id&&e.closest(".geo"))?.dataset.id;
-      return open.has(on)?on:near&&d(near)<(view.places[near].water&&!on?40:22)?near:null;
-    }
-    function light(id){sheet.querySelectorAll(".hot").forEach(e=>e.classList.remove("hot"));if(id){G.at[id]?.classList.add("hot");marks[id]?.classList.add("hot")}}
-    function hold(b){held?.classList.remove("held");held?.setAttribute("aria-pressed","false");held=b;if(b)EntryTicket.sound?.("tap");b?.classList.add("held");b?.setAttribute("aria-pressed","true")}
-    function drop(b,id){
-      const me=b.id_,ok=me===id,n=name(set,me);if(!R.cards.includes(me)||state[me])return;
-      const again=R.first.has(me);(again?R.second:R.first).set(me,id);light(null);drops.push([me,id]);save(drops);
-      if(!ok&&!again)EntryTicket.sound?.("wrong");
-      if(!ok&&!again){hold(null);b.classList.remove("bad");b.offsetWidth;b.classList.add("bad");Kit.say(say,"Not there.",`Give ${the(n)} one more try.`);if(b.keys_)b.focus();return}
-      EntryTicket.sound?.(ok?"right":"wrong");
-      hold(null);last=me;state[me]=ok?again?"late":"ok":"no";open.delete(me);const at=cards.indexOf(b);cards.splice(at,1);b.remove();sure=0;if(!cards.length)finished();draw();
-      Kit.say(say,ok?"Right!":"Not there.",ok?`You found ${the(n)}.`:`${the(n).replace(/^t/,"T")} is marked in red.`);
-      if(cards.length){if(b.keys_)cards[Math.min(at,cards.length-1)].focus();return}
-      const good=R.cards.filter(c=>R.first.get(c)===c).length;
-      say.append(` This map is done: ${good} of ${R.cards.length} on the first try.`);next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
-    }
-    /* Dragging. A finger hides what is under it, so the point of the label sits above the finger. */
-    function move(e){
-      if(!drag||e.pointerId!==drag.id)return;
-      if(!drag.ghost){if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<7)return;hold(null);drag.ghost=el("div",{id:"ghost",textContent:drag.b.textContent});document.body.append(drag.ghost);drag.b.classList.add("away")}
-      e.preventDefault();const y=e.clientY-(e.pointerType==="touch"?34:0);drag.at=[e.clientX,y];
-      const half=drag.ghost.offsetWidth/2,x=Math.min(innerWidth-half-2,Math.max(half+2,e.clientX));drag.ghost.style.transform=`translate(${x}px,${y}px)`;light(spotAt(...drag.at));
-    }
-    function lift(){if(!drag)return;drag.ghost?.remove();drag.b.classList.remove("away");light(null);drag=null}
-    function up(e){if(!drag||e.pointerId!==drag.id)return;const{b,ghost,at}=drag;lift();if(!ghost)return;skip=performance.now();const id=spotAt(...at);
-      if(id)drop(b,id);else Kit.say(say,"","Drop the name on a white place that’s still empty.")}
-    let skip=-1e4;
-    for(const b of cards){
-      b.onpointerdown=e=>{if(e.button||drag)return;drag={b,id:e.pointerId,x:e.clientX,y:e.clientY};b.releasePointerCapture?.(e.pointerId)};
-      b.onclick=e=>{if(performance.now()-skip<300)return;b.keys_=e.detail===0;if(held===b){hold(null);return}hold(b);Kit.say(say,"",`Now ${b.keys_?"use the arrow keys to find":"tap"} the place for ${the(b.textContent)}.`);if(b.keys_)focusSpot([...open][0])};
-    }
-    document.addEventListener("pointermove",move,{passive:false});document.addEventListener("pointerup",up);document.addEventListener("pointercancel",lift);
-    G.svg.addEventListener("click",e=>{if(!cards.length){Kit.say(say,"This map is done.",`Press “${next.textContent}” to go on.`);return}const id=spotAt(e.clientX,e.clientY);if(!held){if(id)Kit.say(say,"","Pick a name first.");return}if(id)drop(held,id);else Kit.say(say,"","Tap a white place that’s still empty.")});
-    G.svg.addEventListener("pointermove",e=>{if(e.pointerType==="mouse"&&!drag)light(held?spotAt(e.clientX,e.clientY):null)});G.svg.addEventListener("pointerleave",()=>{if(!drag)light(null)});
-    function focusSpot(id){for(const i of open)spotOf(i).setAttribute("tabindex",i===id?0:-1);spotOf(id).focus({preventScroll:true});light(id)}
-    G.svg.addEventListener("focusin",e=>{const id=e.target.dataset?.id;if(id&&open.has(id)&&e.target.matches(":focus-visible"))light(id)});
-    G.svg.addEventListener("focusout",()=>light(null));
-    G.svg.addEventListener("keydown",e=>{
-      const id=e.target.dataset?.id,dir={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(!id||!open.has(id))return;
-      if(dir){e.preventDefault();const c=i=>marks[i]?.at_||view.places[i].c,a=c(id);let best=null,least=1e9;
-        for(const i of open)if(i!==id){const b=c(i),x=b[0]-a[0],y=b[1]-a[1],on=x*dir[0]+y*dir[1],off=Math.abs(x*dir[1])+Math.abs(y*dir[0]);if(on>0&&on+off*2<least){least=on+off*2;best=i}}
-        if(best)focusSpot(best)}
-      else if(e.key==="Enter"||e.key===" "){e.preventDefault();if(held){held.keys_=true;drop(held,id)}else Kit.say(say,"","Pick a name first.")}
-      else if(e.key==="Escape"&&held){const b=held;hold(null);b.focus()}
-    });
-    rounds[r-1]?.close?.();redraw=draw;watch.disconnect();watch.observe(sheet);draw();
-    save(drops);for(const[me,id]of again){const b=cards.find(b=>b.id_===me);if(b)drop(b,id)}
-    if(r)h.focus({preventScroll:true});box.scrollIntoView({block:"start"});
-  }
-  let redraw=()=>{};const watch=new ResizeObserver(()=>{const id=document.activeElement?.closest?.(".geo")&&document.activeElement.dataset.id;redraw();if(id)$(`.geo [data-id="${id}"][tabindex]`)?.focus({preventScroll:true})});
-  Kit.open(box,{intro,begin,resume});
-}
-EntryTicket.loadUnit({courses:["us-history","human-geography"]}).then(async pack=>play(pack,await GeoMap.load(pack)));
-}</script></body></html>
+          function round(again = []) {
+            const drops = [],
+              R = rounds[r],
+              { set } = R,
+              view = m.views[set.view],
+              open = new Set([...R.cards, ...R.spare]),
+              state = {};
+            let held = null,
+              marks = {},
+              drag = null,
+              last = null;
+            R.first = new Map();
+            R.second = new Map();
+            const wet = [...open].some(i => view.places[i].water),
+              frame =
+                set.view === "world"
+                  ? wet
+                    ? [0, -50, view.size[0], view.size[1] + 50]
+                    : [0, 0, ...view.size]
+                  : GeoMap.frame(view, set.ask, 0.06);
+            const sheet = el("div", { className: "sheet" }),
+              say = el("div", { className: "say" }),
+              more = r + 1 < rounds.length;
+            // The way on is always there, as a plain skip button until every name is placed
+            let ready = false,
+              sure = 0; // sure: when the first press on skip came. A double tap doesn't count as two presses
+            const next = el("button", {
+              className: "on skip",
+              id: "skip",
+              textContent: more ? "Skip to the next map" : "Skip to my results",
+              onclick() {
+                const n = cards.length,
+                  at = performance.now();
+                if (n && sure && at - sure < 600) return;
+                if (n && !sure) {
+                  sure = at;
+                  Kit.say(
+                    say,
+                    `${n} name${n > 1 ? "s are" : " is"} left.`,
+                    `${n > 1 ? "They’ll" : "It’ll"} count as missed. If you still want to skip, press the button again.`,
+                  );
+                  return;
+                }
+                record(R, true);
+                ++r < rounds.length ? round() : end();
+              },
+            });
+            function finished() {
+              if (ready) return;
+              ready = true;
+              next.className = "main on";
+              next.id = "next";
+              next.textContent = more ? "Next map" : "See my results";
+            }
+            say.setAttribute("role", "status");
+            Kit.say(say, "", r ? "" : "Drag a name to the map, or tap the name and then its place.");
+            const h = el("h2", {
+              tabIndex: -1,
+              textContent: set.year ? `Build the map of ${set.year}` : "Put each name where it goes",
+            });
+            const cards = mix(R.cards, rnd).map(id => {
+              const b = el("button", { className: "tray-b", textContent: name(set, id) });
+              b.id_ = id;
+              b.setAttribute("aria-pressed", "false");
+              return b;
+            });
+            const tray = el("div", { className: "tray panel" }, ...cards);
+            tray.setAttribute("role", "group");
+            tray.setAttribute("aria-label", "Names");
+            const side = el(
+              "div",
+              { className: "side" },
+              el("p", {
+                className: "count",
+                textContent: `Map ${r + 1} of ${rounds.length}. ${set.year ? set.name : set.label || set.name}.`,
+              }),
+              h,
+              say,
+              tray,
+              next,
+            );
+            box.className = "board live";
+            box.replaceChildren(el("div", { className: "table" }, sheet, side));
+            const G = GeoMap.draw(sheet, view, frame, "Map of " + (set.label || set.name));
+            const wet_ = () => Math.max(12, Math.min(20, G.scale() * 30)); // ocean circles shrink with the map, so they stay off the land
+            // Spots are the places still waiting for a name
+            const spotOf = id => marks[id] || G.at[id];
+            function side_(id) {
+              const [x, y] = view.places[id].c,
+                X = (x - frame[0]) / frame[2],
+                Y = (y - frame[1]) / frame[3];
+              return (
+                (Y < 0.36 ? "top" : Y > 0.64 ? "bottom" : "middle") +
+                " " +
+                (X < 0.36 ? "left" : X > 0.64 ? "right" : "center")
+              );
+            }
+            function lay() {
+              G.over.replaceChildren();
+              marks = {};
+              G.fit();
+              const k = G.scale(),
+                screen = G.toScreen(),
+                box = G.svg.getBoundingClientRect(),
+                taken = [...open].map(i => view.places[i].c);
+              // Places too small to hit get a circle, set where it covers the fewest others
+              const small = [...open, ...Object.keys(state)].filter(i => {
+                const p = view.places[i];
+                return (
+                  p.water ||
+                  (Math.min(p.b[2] - p.b[0], p.b[3] - p.b[1]) * k < 30 &&
+                    (p.b[2] - p.b[0]) * (p.b[3] - p.b[1]) * k * k < 1500)
+                );
+              });
+              const rad = 15 / k,
+                put = [];
+              for (const i of small) {
+                const p = view.places[i],
+                  size = p.water ? wet_() / k : rad;
+                let c = p.c;
+                if (!p.water) {
+                  let best = -1e9;
+                  for (const d of [34, 50, 68])
+                    for (let a = 0; a < 16; a++) {
+                      const q = [
+                        p.c[0] + (Math.cos((a * Math.PI) / 8) * d) / k,
+                        p.c[1] + (Math.sin((a * Math.PI) / 8) * d) / k,
+                      ];
+                      const m0 = screen(q);
+                      if (
+                        m0[0] < box.left + 18 ||
+                        m0[0] > box.right - 18 ||
+                        m0[1] < box.top + 18 ||
+                        m0[1] > box.bottom - 18
+                      )
+                        continue;
+                      const clear = Math.min(
+                        ...put.map(o => Math.hypot(o[0] - q[0], o[1] - q[1]) * k - 34),
+                        ...taken.filter(o => o !== p.c).map(o => Math.hypot(o[0] - q[0], o[1] - q[1]) * k - 26),
+                        12,
+                      );
+                      const score = clear * 4 - d * 0.35 - (G.onLand(q) ? 14 : 0);
+                      if (score > best) {
+                        best = score;
+                        c = q;
+                      }
+                    }
+                  put.push(c);
+                  const n = Math.hypot(c[0] - p.c[0], c[1] - p.c[1]) || 1;
+                  G.mk(
+                    "line",
+                    {
+                      x1: p.c[0],
+                      y1: p.c[1],
+                      x2: c[0] - ((c[0] - p.c[0]) / n) * size,
+                      y2: c[1] - ((c[1] - p.c[1]) / n) * size,
+                    },
+                    G.over,
+                  );
+                  G.mk("circle", { cx: p.c[0], cy: p.c[1], r: 2.6 / k, class: "dot" }, G.over);
+                }
+                marks[i] = G.mk("circle", { cx: c[0], cy: c[1], r: size, "data-id": i, class: state[i] || "" }, G.over);
+                marks[i].at_ = c;
+              }
+              for (const id in G.at) {
+                const e = G.at[id],
+                  s = state[id] || (open.has(id) ? "empty" : R.given.includes(id) ? "given" : "");
+                e.setAttribute("class", s);
+                for (const a of ["role", "tabindex", "aria-label"]) e.removeAttribute(a);
+              }
+              for (const id of R.given) G.name(id, name(set, id), "");
+              // The newest name always shows. Older ones make room when they don't fit, and states shorten to their postal code
+              for (const id of Object.keys(state).sort((a, b) => (a === last) - (b === last))) {
+                const at = view.places[id].water
+                  ? view.places[id].c
+                  : marks[id]
+                    ? [marks[id].at_[0], marks[id].at_[1] + 24 / k]
+                    : null;
+                if (
+                  !G.name(id, name(set, id), "strong", id === last || view.places[id].water, at).isConnected &&
+                  /^[A-Z]{2}$/.test(id)
+                )
+                  G.name(id, id, "strong", true, at);
+              }
+              let first = true;
+              for (const id of open) {
+                const e = spotOf(id);
+                e.setAttribute("role", "button");
+                e.setAttribute("aria-label", "Empty place, " + side_(id));
+                e.setAttribute("tabindex", first ? 0 : -1);
+                first = false;
+              }
+            }
+            // A map that can't be redrawn must not stop the game
+            function draw() {
+              try {
+                lay();
+              } catch (e) {
+                console.error(e);
+              }
+            }
+            R.close = () => {
+              lift();
+              document.removeEventListener("pointermove", move);
+              document.removeEventListener("pointerup", up);
+              document.removeEventListener("pointercancel", lift);
+            };
+            // The waiting place under a point on the screen: a circle first, then the shape, then the closest one within reach
+            function spotAt(x, y) {
+              const screen = G.toScreen(),
+                d = id => {
+                  const p = screen(marks[id]?.at_ || view.places[id].c);
+                  return Math.hypot(p[0] - x, p[1] - y);
+                },
+                ids = [...open],
+                near = ids.sort((a, b) => d(a) - d(b))[0];
+              const ring = ids.filter(i => marks[i]).sort((a, b) => d(a) - d(b))[0];
+              if (ring && d(ring) <= (view.places[ring].water ? wet_() + 3 : 24)) return ring;
+              const on = document.elementsFromPoint(x, y).find(e => e.dataset?.id && e.closest(".geo"))?.dataset.id;
+              return open.has(on) ? on : near && d(near) < (view.places[near].water && !on ? 40 : 22) ? near : null;
+            }
+            function light(id) {
+              sheet.querySelectorAll(".hot").forEach(e => e.classList.remove("hot"));
+              if (id) {
+                G.at[id]?.classList.add("hot");
+                marks[id]?.classList.add("hot");
+              }
+            }
+            function hold(b) {
+              held?.classList.remove("held");
+              held?.setAttribute("aria-pressed", "false");
+              held = b;
+              if (b) EntryTicket.sound?.("tap");
+              b?.classList.add("held");
+              b?.setAttribute("aria-pressed", "true");
+            }
+            function drop(b, id) {
+              const me = b.id_,
+                ok = me === id,
+                n = name(set, me);
+              if (!R.cards.includes(me) || state[me]) return;
+              const again = R.first.has(me);
+              (again ? R.second : R.first).set(me, id);
+              light(null);
+              drops.push([me, id]);
+              save(drops);
+              if (!ok && !again) EntryTicket.sound?.("wrong");
+              if (!ok && !again) {
+                hold(null);
+                b.classList.remove("bad");
+                b.offsetWidth;
+                b.classList.add("bad");
+                Kit.say(say, "Not there.", `Give ${the(n)} one more try.`);
+                if (b.keys_) b.focus();
+                return;
+              }
+              EntryTicket.sound?.(ok ? "right" : "wrong");
+              hold(null);
+              last = me;
+              state[me] = ok ? (again ? "late" : "ok") : "no";
+              open.delete(me);
+              const at = cards.indexOf(b);
+              cards.splice(at, 1);
+              b.remove();
+              sure = 0;
+              if (!cards.length) finished();
+              draw();
+              Kit.say(
+                say,
+                ok ? "Right!" : "Not there.",
+                ok ? `You found ${the(n)}.` : `${the(n).replace(/^t/, "T")} is marked in red.`,
+              );
+              if (cards.length) {
+                if (b.keys_) cards[Math.min(at, cards.length - 1)].focus();
+                return;
+              }
+              const good = R.cards.filter(c => R.first.get(c) === c).length;
+              say.append(` This map is done: ${good} of ${R.cards.length} on the first try.`);
+              next.focus({ preventScroll: true });
+              next.scrollIntoView({ block: "nearest" });
+            }
+            /* Dragging. A finger hides what is under it, so the point of the label sits above the finger. */
+            function move(e) {
+              if (!drag || e.pointerId !== drag.id) return;
+              if (!drag.ghost) {
+                if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 7) return;
+                hold(null);
+                drag.ghost = el("div", { id: "ghost", textContent: drag.b.textContent });
+                document.body.append(drag.ghost);
+                drag.b.classList.add("away");
+              }
+              e.preventDefault();
+              const y = e.clientY - (e.pointerType === "touch" ? 34 : 0);
+              drag.at = [e.clientX, y];
+              const half = drag.ghost.offsetWidth / 2,
+                x = Math.min(innerWidth - half - 2, Math.max(half + 2, e.clientX));
+              drag.ghost.style.transform = `translate(${x}px,${y}px)`;
+              light(spotAt(...drag.at));
+            }
+            function lift() {
+              if (!drag) return;
+              drag.ghost?.remove();
+              drag.b.classList.remove("away");
+              light(null);
+              drag = null;
+            }
+            function up(e) {
+              if (!drag || e.pointerId !== drag.id) return;
+              const { b, ghost, at } = drag;
+              lift();
+              if (!ghost) return;
+              skip = performance.now();
+              const id = spotAt(...at);
+              if (id) drop(b, id);
+              else Kit.say(say, "", "Drop the name on a white place that’s still empty.");
+            }
+            let skip = -1e4;
+            for (const b of cards) {
+              b.onpointerdown = e => {
+                if (e.button || drag) return;
+                drag = { b, id: e.pointerId, x: e.clientX, y: e.clientY };
+                b.releasePointerCapture?.(e.pointerId);
+              };
+              b.onclick = e => {
+                if (performance.now() - skip < 300) return;
+                b.keys_ = e.detail === 0;
+                if (held === b) {
+                  hold(null);
+                  return;
+                }
+                hold(b);
+                Kit.say(
+                  say,
+                  "",
+                  `Now ${b.keys_ ? "use the arrow keys to find" : "tap"} the place for ${the(b.textContent)}.`,
+                );
+                if (b.keys_) focusSpot([...open][0]);
+              };
+            }
+            document.addEventListener("pointermove", move, { passive: false });
+            document.addEventListener("pointerup", up);
+            document.addEventListener("pointercancel", lift);
+            G.svg.addEventListener("click", e => {
+              if (!cards.length) {
+                Kit.say(say, "This map is done.", `Press “${next.textContent}” to go on.`);
+                return;
+              }
+              const id = spotAt(e.clientX, e.clientY);
+              if (!held) {
+                if (id) Kit.say(say, "", "Pick a name first.");
+                return;
+              }
+              if (id) drop(held, id);
+              else Kit.say(say, "", "Tap a white place that’s still empty.");
+            });
+            G.svg.addEventListener("pointermove", e => {
+              if (e.pointerType === "mouse" && !drag) light(held ? spotAt(e.clientX, e.clientY) : null);
+            });
+            G.svg.addEventListener("pointerleave", () => {
+              if (!drag) light(null);
+            });
+            function focusSpot(id) {
+              for (const i of open) spotOf(i).setAttribute("tabindex", i === id ? 0 : -1);
+              spotOf(id).focus({ preventScroll: true });
+              light(id);
+            }
+            G.svg.addEventListener("focusin", e => {
+              const id = e.target.dataset?.id;
+              if (id && open.has(id) && e.target.matches(":focus-visible")) light(id);
+            });
+            G.svg.addEventListener("focusout", () => light(null));
+            G.svg.addEventListener("keydown", e => {
+              const id = e.target.dataset?.id,
+                dir = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+              if (!id || !open.has(id)) return;
+              if (dir) {
+                e.preventDefault();
+                const c = i => marks[i]?.at_ || view.places[i].c,
+                  a = c(id);
+                let best = null,
+                  least = 1e9;
+                for (const i of open)
+                  if (i !== id) {
+                    const b = c(i),
+                      x = b[0] - a[0],
+                      y = b[1] - a[1],
+                      on = x * dir[0] + y * dir[1],
+                      off = Math.abs(x * dir[1]) + Math.abs(y * dir[0]);
+                    if (on > 0 && on + off * 2 < least) {
+                      least = on + off * 2;
+                      best = i;
+                    }
+                  }
+                if (best) focusSpot(best);
+              } else if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                if (held) {
+                  held.keys_ = true;
+                  drop(held, id);
+                } else Kit.say(say, "", "Pick a name first.");
+              } else if (e.key === "Escape" && held) {
+                const b = held;
+                hold(null);
+                b.focus();
+              }
+            });
+            rounds[r - 1]?.close?.();
+            redraw = draw;
+            watch.disconnect();
+            watch.observe(sheet);
+            draw();
+            save(drops);
+            for (const [me, id] of again) {
+              const b = cards.find(b => b.id_ === me);
+              if (b) drop(b, id);
+            }
+            if (r) h.focus({ preventScroll: true });
+            box.scrollIntoView({ block: "start" });
+          }
+          let redraw = () => {};
+          const watch = new ResizeObserver(() => {
+            const id = document.activeElement?.closest?.(".geo") && document.activeElement.dataset.id;
+            redraw();
+            if (id) $(`.geo [data-id="${id}"][tabindex]`)?.focus({ preventScroll: true });
+          });
+          Kit.open(box, { intro, begin, resume });
+        }
+        EntryTicket.loadUnit({ courses: ["us-history", "human-geography"] }).then(async pack =>
+          play(pack, await GeoMap.load(pack)),
+        );
+      }
+    </script>
+  </body>
+</html>

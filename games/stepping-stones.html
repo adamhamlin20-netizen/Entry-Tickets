@@ -1,87 +1,266 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>Stepping Stones</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../shared/site.css">
-<link rel="stylesheet" href="kit.css">
-<style>
-/* The pond stays in sight while the question scrolls under it, so students see the frog move after they answer */
-#pond{display:block;width:100%;height:clamp(150px,32vh,300px);background:#3fa9b8}
-@media(max-width:640px){#pond{height:clamp(150px,28vh,260px)}}
-@media(max-height:600px){#pond{height:132px}}
-@media(max-height:420px){#pond{display:none}}
-@media(min-height:540px){.board:not(.reading) #pond{position:sticky;top:var(--bar,0px);z-index:1}}
-.picks{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
-.picks button{background:#5d7480;color:#fff;border-color:#37505d;border-radius:26px 30px 24px 32px;justify-content:center;text-align:center;min-height:72px}
-</style></head><body>
-<header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
-<script src="../content/courses.js"></script>
-<script src="../shared/unit.js"></script>
-<script src="../shared/results.js"></script>
-<script src="../shared/source.js"></script>
-<script src="../shared/second-try.js"></script>
-<script src="kit.js"></script>
-<script src="pond.js"></script>
-<script>{
-const {$,el,mix}=Kit, box=$("#game"), STEPS=6, MAX=8;
-const scene='<canvas id="pond" role="img" aria-label="A frog on the bank of a pond with six stones to cross"></canvas>';
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Stepping Stones</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="../shared/site.css" />
+    <link rel="stylesheet" href="kit.css" />
+    <style>
+      /* The pond stays in sight while the question scrolls under it, so students see the frog move after they answer */
+      #pond {
+        display: block;
+        width: 100%;
+        height: clamp(150px, 32vh, 300px);
+        background: #3fa9b8;
+      }
+      @media (max-width: 640px) {
+        #pond {
+          height: clamp(150px, 28vh, 260px);
+        }
+      }
+      @media (max-height: 600px) {
+        #pond {
+          height: 132px;
+        }
+      }
+      @media (max-height: 420px) {
+        #pond {
+          display: none;
+        }
+      }
+      @media (min-height: 540px) {
+        .board:not(.reading) #pond {
+          position: sticky;
+          top: var(--bar, 0px);
+          z-index: 1;
+        }
+      }
+      .picks {
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+      }
+      .picks button {
+        background: #5d7480;
+        color: #fff;
+        border-color: #37505d;
+        border-radius: 26px 30px 24px 32px;
+        justify-content: center;
+        text-align: center;
+        min-height: 72px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="wrap top">
+      <a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span>
+    </header>
+    <main class="wrap">
+      <div id="game"></div>
+      <noscript><p>You need to turn on JavaScript to play this game.</p></noscript>
+    </main>
+    <script src="../content/courses.js"></script>
+    <script src="../shared/unit.js"></script>
+    <script src="../shared/results.js"></script>
+    <script src="../shared/source.js"></script>
+    <script src="../shared/second-try.js"></script>
+    <script src="kit.js"></script>
+    <script src="pond.js"></script>
+    <script>
+      {
+        const { $, el, mix } = Kit,
+          box = $("#game"),
+          STEPS = 6,
+          MAX = 8;
+        const scene =
+          '<canvas id="pond" role="img" aria-label="A frog on the bank of a pond with six stones to cross"></canvas>';
 
-function play(pack){
-  let read,pool,back,at,asked,log,t0,panel,pond;
-  $("#unit").textContent=pack.courseName;
-  // The pond stops under the bar at the top of the page, which can grow with bigger text
-  const bar=$("header"),fit=()=>box.style.setProperty("--bar",(getComputedStyle(bar).position==="sticky"?bar.offsetHeight:0)+"px");addEventListener("resize",fit);
-  // Brings a new question out from under the pond when the page has scrolled
-  const show=h=>{fit();Kit.toQuestion(h);const c=panel.querySelector(".count"),p=$("#pond"),low=getComputedStyle(p).position==="sticky"?parseFloat(getComputedStyle(p).top)+p.offsetHeight:0;
-    if(low&&c.getBoundingClientRect().top<low){c.style.scrollMarginTop=low+8+"px";c.scrollIntoView()}};
-  const count=q=>el("p",{className:"count",textContent:`Stone ${at+2} of ${STEPS}. ${MAX-asked} question${MAX-asked===1?"":"s"} left.`+(q?Kit.from(q):"")});
-  function intro(){at=-1;Kit.intro(box,{title:"Stepping Stones",scene,steps:["Pick a topic, then answer the question.","If you get it right, the frog moves up one stone. If you get it wrong, that stone was actually a turtle, so you’ll have to try another one.",`Get across all ${STEPS} stones before you use up your ${MAX} questions.`],onStart:begin});Pond.mount($("#pond"))}
-  function begin(){
-    // Enough spares to offer a choice of topics each turn
-    pool=Kit.deal(pack.questions,Math.min(pack.questions.length,MAX+6));back=Kit.deal(pack.review.questions,Math.min(pack.review.questions.length,6));at=-1;read=pack.pickSources(MAX);asked=0;log=[];now=null;t0=EntryTicket.keep.begin();run();
-  }
-  let now=null;   // the question on the screen
-  const save=()=>Kit.save({pool,back,read,at,asked,log,now},t0);
-  const finished=()=>at>=STEPS||asked>=MAX||!pool.length;
-  function resume(s,began){({pool,back,read,at,asked,log,now}=s);t0=began;finished()&&!now?Kit.finish(box,"Stepping Stones",pack,log,t0,begin):run()}
-  function run(){
-    box.className="board";box.innerHTML=scene;pond=Pond.mount($("#pond"),at);panel=el("div",{className:"pad"});box.append(panel);now?ask(now):(save(),choose());
-    Kit.clock.start(()=>{Kit.finish(box,"Stepping Stones",pack,log,t0,begin,at<STEPS&&asked<MAX)},t0);
-  }
-  function choose(){
-    // The second and fifth questions have a quote or picture to read, when the unit has them
-    if(read.length&&(asked===1||asked===4))return ask(read.pop());
-    // The third and sixth questions come from finished units
-    const from=back.length&&(asked===2||asked===5)?back:pool,seen=new Set(),offer=from.filter(q=>q.topic&&!seen.has(q.topic)&&seen.add(q.topic)).slice(0,3);
-    if(offer.length<2)return ask(from[0]);
-    const h=el("h2",{tabIndex:-1,textContent:from===back?"This one is review. Pick a topic from an earlier unit.":"Which topic do you want next?"});
-    panel.replaceChildren(count(),h,el("div",{className:"opts picks"},...offer.map(q=>el("button",{textContent:pack.topicName(q.topic),onclick:()=>ask(q)}))));
-    box.classList.remove("reading");if(asked)show(h);
-  }
-  function ask(q){
-    if(!q.source&&q!==now){const from=q.review?back:pool;from.splice(from.indexOf(q),1)}
-    now=q;save();
-    const src=EntryTicket.sourceCard(q,panel);box.classList.toggle("reading",!!src);
-    const h=el("h2",{tabIndex:-1,textContent:q.prompt}),say=el("div",{className:"say"}),next=el("button",{className:"main",id:"next",hidden:true}),right=q.options[0];
-    say.setAttribute("role","status");
-    const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
-      const ok=o===right;asked++;log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});
-      for(const b of opts.children){b.disabled=true;if(ok&&b===this)b.classList.add("right")}
-      EntryTicket.sound?.(ok?"right":"wrong");
-      if(ok)at++;else this.classList.add("wrong");
-      if(ok&&at===STEPS-1)at=STEPS;
-      now=null;save();
-      fit();box.classList.remove("reading");pond.move(ok);
-      const across=at>=STEPS,over=across||asked>=MAX||!pool.length;
-      Kit.say(say,across?"Correct, and you made it across!":ok?"Correct! The frog hops forward.":"Splash! That stone was a turtle.",(over&&!across?"You’re out of questions, "+(STEPS-at-1)+(STEPS-at-1===1?" stone":" stones")+" short. ":"")+(ok?q.why||"":"You’ll get another shot at this question at the end."));
-      next.textContent=over?"Finish":"Next stone";next.onclick=()=>{
-        if(over)return Kit.finish(box,"Stepping Stones",pack,log,t0,begin);choose()};
-      next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
-    }})));
-    panel.replaceChildren(count(q),...(src?[src]:[]),h,opts,say,next);if(src){h.focus({preventScroll:true});panel.scrollIntoView()}else show(h);
-  }
-  Kit.open(box,{intro,begin,resume});
-}
-EntryTicket.loadUnit({needs:{questions:8},sources:true}).then(play);
-}</script></body></html>
+        function play(pack) {
+          let read, pool, back, at, asked, log, t0, panel, pond;
+          $("#unit").textContent = pack.courseName;
+          // The pond stops under the bar at the top of the page, which can grow with bigger text
+          const bar = $("header"),
+            fit = () =>
+              box.style.setProperty(
+                "--bar",
+                (getComputedStyle(bar).position === "sticky" ? bar.offsetHeight : 0) + "px",
+              );
+          addEventListener("resize", fit);
+          // Brings a new question out from under the pond when the page has scrolled
+          const show = h => {
+            fit();
+            Kit.toQuestion(h);
+            const c = panel.querySelector(".count"),
+              p = $("#pond"),
+              low =
+                getComputedStyle(p).position === "sticky" ? parseFloat(getComputedStyle(p).top) + p.offsetHeight : 0;
+            if (low && c.getBoundingClientRect().top < low) {
+              c.style.scrollMarginTop = low + 8 + "px";
+              c.scrollIntoView();
+            }
+          };
+          const count = q =>
+            el("p", {
+              className: "count",
+              textContent:
+                `Stone ${at + 2} of ${STEPS}. ${MAX - asked} question${MAX - asked === 1 ? "" : "s"} left.` +
+                (q ? Kit.from(q) : ""),
+            });
+          function intro() {
+            at = -1;
+            Kit.intro(box, {
+              title: "Stepping Stones",
+              scene,
+              steps: [
+                "Pick a topic, then answer the question.",
+                "If you get it right, the frog moves up one stone. If you get it wrong, that stone was actually a turtle, so you’ll have to try another one.",
+                `Get across all ${STEPS} stones before you use up your ${MAX} questions.`,
+              ],
+              onStart: begin,
+            });
+            Pond.mount($("#pond"));
+          }
+          function begin() {
+            // Enough spares to offer a choice of topics each turn
+            pool = Kit.deal(pack.questions, Math.min(pack.questions.length, MAX + 6));
+            back = Kit.deal(pack.review.questions, Math.min(pack.review.questions.length, 6));
+            at = -1;
+            read = pack.pickSources(MAX);
+            asked = 0;
+            log = [];
+            now = null;
+            t0 = EntryTicket.keep.begin();
+            run();
+          }
+          let now = null; // the question on the screen
+          const save = () => Kit.save({ pool, back, read, at, asked, log, now }, t0);
+          const finished = () => at >= STEPS || asked >= MAX || !pool.length;
+          function resume(s, began) {
+            ({ pool, back, read, at, asked, log, now } = s);
+            t0 = began;
+            finished() && !now ? Kit.finish(box, "Stepping Stones", pack, log, t0, begin) : run();
+          }
+          function run() {
+            box.className = "board";
+            box.innerHTML = scene;
+            pond = Pond.mount($("#pond"), at);
+            panel = el("div", { className: "pad" });
+            box.append(panel);
+            now ? ask(now) : (save(), choose());
+            Kit.clock.start(() => {
+              Kit.finish(box, "Stepping Stones", pack, log, t0, begin, at < STEPS && asked < MAX);
+            }, t0);
+          }
+          function choose() {
+            // The second and fifth questions have a quote or picture to read, when the unit has them
+            if (read.length && (asked === 1 || asked === 4)) return ask(read.pop());
+            // The third and sixth questions come from finished units
+            const from = back.length && (asked === 2 || asked === 5) ? back : pool,
+              seen = new Set(),
+              offer = from.filter(q => q.topic && !seen.has(q.topic) && seen.add(q.topic)).slice(0, 3);
+            if (offer.length < 2) return ask(from[0]);
+            const h = el("h2", {
+              tabIndex: -1,
+              textContent:
+                from === back
+                  ? "This one is review. Pick a topic from an earlier unit."
+                  : "Which topic do you want next?",
+            });
+            panel.replaceChildren(
+              count(),
+              h,
+              el(
+                "div",
+                { className: "opts picks" },
+                ...offer.map(q => el("button", { textContent: pack.topicName(q.topic), onclick: () => ask(q) })),
+              ),
+            );
+            box.classList.remove("reading");
+            if (asked) show(h);
+          }
+          function ask(q) {
+            if (!q.source && q !== now) {
+              const from = q.review ? back : pool;
+              from.splice(from.indexOf(q), 1);
+            }
+            now = q;
+            save();
+            const src = EntryTicket.sourceCard(q, panel);
+            box.classList.toggle("reading", !!src);
+            const h = el("h2", { tabIndex: -1, textContent: q.prompt }),
+              say = el("div", { className: "say" }),
+              next = el("button", { className: "main", id: "next", hidden: true }),
+              right = q.options[0];
+            say.setAttribute("role", "status");
+            const opts = el(
+              "div",
+              { className: "opts" },
+              ...mix(q.options).map(o =>
+                el("button", {
+                  textContent: o,
+                  onclick() {
+                    const ok = o === right;
+                    asked++;
+                    log.push({
+                      prompt: q.prompt,
+                      studentAnswer: o,
+                      correctAnswer: right,
+                      correct: ok,
+                      note: q.why,
+                      review: q.review,
+                      source: q.source,
+                      retry: { options: q.options, tried: o },
+                    });
+                    for (const b of opts.children) {
+                      b.disabled = true;
+                      if (ok && b === this) b.classList.add("right");
+                    }
+                    EntryTicket.sound?.(ok ? "right" : "wrong");
+                    if (ok) at++;
+                    else this.classList.add("wrong");
+                    if (ok && at === STEPS - 1) at = STEPS;
+                    now = null;
+                    save();
+                    fit();
+                    box.classList.remove("reading");
+                    pond.move(ok);
+                    const across = at >= STEPS,
+                      over = across || asked >= MAX || !pool.length;
+                    Kit.say(
+                      say,
+                      across
+                        ? "Correct, and you made it across!"
+                        : ok
+                          ? "Correct! The frog hops forward."
+                          : "Splash! That stone was a turtle.",
+                      (over && !across
+                        ? "You’re out of questions, " +
+                          (STEPS - at - 1) +
+                          (STEPS - at - 1 === 1 ? " stone" : " stones") +
+                          " short. "
+                        : "") + (ok ? q.why || "" : "You’ll get another shot at this question at the end."),
+                    );
+                    next.textContent = over ? "Finish" : "Next stone";
+                    next.onclick = () => {
+                      if (over) return Kit.finish(box, "Stepping Stones", pack, log, t0, begin);
+                      choose();
+                    };
+                    next.hidden = false;
+                    next.focus({ preventScroll: true });
+                    next.scrollIntoView({ block: "nearest" });
+                  },
+                }),
+              ),
+            );
+            panel.replaceChildren(count(q), ...(src ? [src] : []), h, opts, say, next);
+            if (src) {
+              h.focus({ preventScroll: true });
+              panel.scrollIntoView();
+            } else show(h);
+          }
+          Kit.open(box, { intro, begin, resume });
+        }
+        EntryTicket.loadUnit({ needs: { questions: 8 }, sources: true }).then(play);
+      }
+    </script>
+  </body>
+</html>

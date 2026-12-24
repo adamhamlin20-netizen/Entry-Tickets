@@ -1,60 +1,160 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>Quick Check</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../shared/site.css">
-<link rel="stylesheet" href="kit.css">
-<link rel="stylesheet" href="art/shelf.css">
-<style>
-.pad h2{margin-block:8px 20px;font:700 clamp(21px,3vw,26px)/1.3 Figtree,system-ui,sans-serif}
-</style></head><body>
-<header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
-<script src="../content/courses.js"></script>
-<script src="../shared/unit.js"></script>
-<script src="../shared/results.js"></script>
-<script src="../shared/source.js"></script>
-<script src="../shared/second-try.js"></script>
-<script src="kit.js"></script>
-<script src="art/sets.js"></script>
-<script>{
-const {$,el,mix}=Kit, box=$("#game"), HOW_MANY=8;
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Quick Check</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="../shared/site.css" />
+    <link rel="stylesheet" href="kit.css" />
+    <link rel="stylesheet" href="art/shelf.css" />
+    <style>
+      .pad h2 {
+        margin-block: 8px 20px;
+        font:
+          700 clamp(21px, 3vw, 26px)/1.3 Figtree,
+          system-ui,
+          sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="wrap top">
+      <a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span>
+    </header>
+    <main class="wrap">
+      <div id="game"></div>
+      <noscript><p>You need to turn on JavaScript to play this game.</p></noscript>
+    </main>
+    <script src="../content/courses.js"></script>
+    <script src="../shared/unit.js"></script>
+    <script src="../shared/results.js"></script>
+    <script src="../shared/source.js"></script>
+    <script src="../shared/second-try.js"></script>
+    <script src="kit.js"></script>
+    <script src="art/sets.js"></script>
+    <script>
+      {
+        const { $, el, mix } = Kit,
+          box = $("#game"),
+          HOW_MANY = 8;
 
-function play(pack){
-  const art=Art.unit(pack.course,pack.unit);
-  box.dataset.c=pack.course;
-  let list,n,log,t0;   // list comes from the question bank: see content/README.md
-  $("#unit").textContent=pack.courseName;
-  function begin(){
-    list=pack.pick("questions",HOW_MANY);n=0;log=[];t0=EntryTicket.keep.begin();run();
-  }
-  function run(){
-    save();ask();
-    Kit.clock.start(()=>Kit.finish(box,"Quick Check",pack,log,t0,begin,log.length<list.length),t0);
-  }
-  const save=()=>Kit.save({list,log},t0);
-  function resume(s,began){({list,log}=s);t0=began;n=log.length;n<list.length?run():Kit.finish(box,"Quick Check",pack,log,t0,begin)}
-  function ask(){
-    const q=list[n],right=q.options[0],src=EntryTicket.sourceCard(q,box);
-    const h=el("h2",{tabIndex:-1,textContent:q.prompt}),say=el("div",{className:"say"});say.setAttribute("role","status");
-    const next=el("button",{className:"main",id:"next",hidden:true,textContent:n+1<list.length?"Next question":"Finish",onclick(){++n<list.length?ask():Kit.finish(box,"Quick Check",pack,log,t0,begin)}});
-    const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
-      const ok=o===right;
-      EntryTicket.sound?.(ok?"right":"wrong");
-      log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});save();
-      for(const b of opts.children)b.disabled=true;
-      this.classList.add(ok?"right":"wrong");fill(true);
-      Kit.say(say,ok?"Correct!":"Not quite.",ok?q.why:"You’ll get another shot at this one at the end.");
-      next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
-    }})));
-    // One space per question. A right answer puts a picture in it
-    const shelf=el("div",{className:"case"}),fill=fresh=>Art.fill(shelf,art,list.length,log,fresh);shelf.setAttribute("aria-hidden","true");fill();
-    box.className="board";
-    box.replaceChildren(shelf,el("div",{className:src?"pad split":"pad"},...(src?[src]:[]),el("div",{},el("p",{className:"count",textContent:`Question ${n+1} of ${list.length}.`+Kit.from(q)}),h,opts,say,next)));
-    h.focus({preventScroll:true});if(src)shelf.nextSibling.scrollIntoView();else Kit.toQuestion(h);
-  }
-  const intro=()=>Kit.intro(box,{title:"Quick Check",scene:Art.shelf(art),steps:[`Answer up to ${HOW_MANY} questions about what we’ve been learning. You earn a picture for each one you get right.`,"If you miss one, you’ll get another shot at it at the end.","When you’re done, download your results and turn them in on Canvas."],onStart:begin});
-  Kit.open(box,{intro,begin,resume});
-}
-EntryTicket.loadUnit({needs:{questions:5},sources:true}).then(play);
-}</script></body></html>
+        function play(pack) {
+          const art = Art.unit(pack.course, pack.unit);
+          box.dataset.c = pack.course;
+          let list, n, log, t0; // list comes from the question bank: see content/README.md
+          $("#unit").textContent = pack.courseName;
+          function begin() {
+            list = pack.pick("questions", HOW_MANY);
+            n = 0;
+            log = [];
+            t0 = EntryTicket.keep.begin();
+            run();
+          }
+          function run() {
+            save();
+            ask();
+            Kit.clock.start(() => Kit.finish(box, "Quick Check", pack, log, t0, begin, log.length < list.length), t0);
+          }
+          const save = () => Kit.save({ list, log }, t0);
+          function resume(s, began) {
+            ({ list, log } = s);
+            t0 = began;
+            n = log.length;
+            n < list.length ? run() : Kit.finish(box, "Quick Check", pack, log, t0, begin);
+          }
+          function ask() {
+            const q = list[n],
+              right = q.options[0],
+              src = EntryTicket.sourceCard(q, box);
+            const h = el("h2", { tabIndex: -1, textContent: q.prompt }),
+              say = el("div", { className: "say" });
+            say.setAttribute("role", "status");
+            const next = el("button", {
+              className: "main",
+              id: "next",
+              hidden: true,
+              textContent: n + 1 < list.length ? "Next question" : "Finish",
+              onclick() {
+                ++n < list.length ? ask() : Kit.finish(box, "Quick Check", pack, log, t0, begin);
+              },
+            });
+            const opts = el(
+              "div",
+              { className: "opts" },
+              ...mix(q.options).map(o =>
+                el("button", {
+                  textContent: o,
+                  onclick() {
+                    const ok = o === right;
+                    EntryTicket.sound?.(ok ? "right" : "wrong");
+                    log.push({
+                      prompt: q.prompt,
+                      studentAnswer: o,
+                      correctAnswer: right,
+                      correct: ok,
+                      note: q.why,
+                      review: q.review,
+                      source: q.source,
+                      retry: { options: q.options, tried: o },
+                    });
+                    save();
+                    for (const b of opts.children) b.disabled = true;
+                    this.classList.add(ok ? "right" : "wrong");
+                    fill(true);
+                    Kit.say(
+                      say,
+                      ok ? "Correct!" : "Not quite.",
+                      ok ? q.why : "You’ll get another shot at this one at the end.",
+                    );
+                    next.hidden = false;
+                    next.focus({ preventScroll: true });
+                    next.scrollIntoView({ block: "nearest" });
+                  },
+                }),
+              ),
+            );
+            // One space per question. A right answer puts a picture in it
+            const shelf = el("div", { className: "case" }),
+              fill = fresh => Art.fill(shelf, art, list.length, log, fresh);
+            shelf.setAttribute("aria-hidden", "true");
+            fill();
+            box.className = "board";
+            box.replaceChildren(
+              shelf,
+              el(
+                "div",
+                { className: src ? "pad split" : "pad" },
+                ...(src ? [src] : []),
+                el(
+                  "div",
+                  {},
+                  el("p", { className: "count", textContent: `Question ${n + 1} of ${list.length}.` + Kit.from(q) }),
+                  h,
+                  opts,
+                  say,
+                  next,
+                ),
+              ),
+            );
+            h.focus({ preventScroll: true });
+            if (src) shelf.nextSibling.scrollIntoView();
+            else Kit.toQuestion(h);
+          }
+          const intro = () =>
+            Kit.intro(box, {
+              title: "Quick Check",
+              scene: Art.shelf(art),
+              steps: [
+                `Answer up to ${HOW_MANY} questions about what we’ve been learning. You earn a picture for each one you get right.`,
+                "If you miss one, you’ll get another shot at it at the end.",
+                "When you’re done, download your results and turn them in on Canvas.",
+              ],
+              onStart: begin,
+            });
+          Kit.open(box, { intro, begin, resume });
+        }
+        EntryTicket.loadUnit({ needs: { questions: 5 }, sources: true }).then(play);
+      }
+    </script>
+  </body>
+</html>

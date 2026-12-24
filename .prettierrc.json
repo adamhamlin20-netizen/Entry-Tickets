@@ -1,0 +1,6 @@
+{
+  "printWidth": 120,
+  "embeddedLanguageFormatting": "off",
+  "arrowParens": "avoid",
+  "overrides": [{ "files": "*.html", "options": { "embeddedLanguageFormatting": "auto" } }]
+}
