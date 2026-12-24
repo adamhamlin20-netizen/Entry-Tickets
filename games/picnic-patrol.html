@@ -44,8 +44,8 @@
 <script src="picnic.js"></script>
 <script>{
 const {$,el,mix}=Kit,box=$("#game"),TITLE="Picnic Patrol";
-const COUNT=8;        // questions. The ants march after every second one
-const PACE=1.4;       // how fast a march plays. All four take about a minute
+const COUNT=6;        // questions. The ants march after every second one
+const PACE=1.4;       // how fast a march plays. All three take about 45 seconds
 const HURRY=200;      // seconds. After this the marches play faster, so a slow reader still gets to the questions
 const calm=matchMedia("(prefers-reduced-motion:reduce)"),plural=(n,w)=>n+" "+w+(n===1?"":"s");
 const scene='<div class="lawn"><div id="field"><canvas role="img" aria-label="A path winding across a lawn to a picnic blanket covered in food"></canvas><span id="treats" data-read=""></span></div></div>';

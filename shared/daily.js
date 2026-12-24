@@ -3,7 +3,8 @@
 {
 const {unitGames,skillGames,query,content}=EntryTicket.site,ZONE="America/Denver",DAY=864e5;
 const START=Date.UTC(2026,7,3);   // a Monday. Changing it changes every day's ticket.
-const ORDER=["timeline-express","sorting-office","crack-the-term","quick-check","stepping-stones","word-trail","four-corners","picnic-patrol","jump-start","skyline","switchboard","ap-practice"];
+// Games that use the same kind of question are kept apart
+const ORDER=["timeline-express","quick-check","crack-the-term","stepping-stones","sorting-office","word-trail","picnic-patrol","four-corners","jump-start","switchboard","skyline","ap-practice"];
 // The daily ticket leaves a game out of units where it would soon repeat itself
 const PLENTY={puzzles:3,events:10,sets:3,figures:6};
 // Every other Friday is a skills game, if the class has any, starting with the first Friday after this Monday
