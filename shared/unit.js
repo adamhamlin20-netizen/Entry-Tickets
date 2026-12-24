@@ -6,7 +6,7 @@
     const s = document.createElement("script");
     s.src = root + "shared/" + file;
     return new Promise((done, fail) => {
-      s.onload = done;
+      s.onload = () => done();
       s.onerror = () => fail(new Error(file + " did not load"));
       document.head.append(s);
     });
