@@ -30,6 +30,12 @@ const GeoMap={
     // Screen pixels for each map unit
     const scale=()=>{const r=svg.getBoundingClientRect();return Math.min(r.width/frame[2],r.height/frame[3])||1};
     return{svg,over,at,mk,scale,view,frame,
+      // The land on a continent map is cut off a little way out. On a wide sheet the map slides over, so the cut stays out of sight.
+      // Where the sheet is wider than all the land, the extra room goes on the west side, which is open sea
+      fit(){
+        const all=Object.values(view.places).filter(p=>p.d).map(p=>p.b),lo=i=>Math.min(...all.map(b=>b[i])),hi=i=>Math.max(...all.map(b=>b[i]));if(view.sphere||lo(0)>-100)return;
+        const r=svg.getBoundingClientRect(),k=scale(),w=r.width/k,h=r.height/k,slide=(a,size,x0,x1)=>size>x1-x0?x1-size:Math.max(x0,Math.min(x1-size,a));if(!w||!h)return;
+        svg.setAttribute("viewBox",[slide(frame[0]+(frame[2]-w)/2,w,lo(0)+2,hi(0)-2),slide(frame[1]+(frame[3]-h)/2,h,lo(1)+2,hi(1)-2),w,h].join(" "))},
       // Gives a function that turns a point on the map into a point on the screen. Ask again after the page scrolls or changes size
       toScreen(){const m=svg.getScreenCTM();return p=>[p[0]*m.a+m.e,p[1]*m.d+m.f]},
       // Only shapes whose box holds the point are looked at closely, because that is slow

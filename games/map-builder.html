@@ -54,7 +54,7 @@ function play(pack,{m,chosen}){
   }
   function scene(){
     const v=m.views[pack.course==="us-history"?"states":"africa"],c=["#f2b544","#7cc47f","#e58a6b","#8fb7e0","#c9a0dc"];
-    return`<svg viewBox="${pack.course==="us-history"?"-260 -20 1500 640":"-560 -20 1880 840"}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A map being put together" style="background:#a9d6de">${Object.values(v.places).filter(p=>p.d).map((p,i)=>`<path d="${p.d}" fill-rule="evenodd" fill="${i%3===1?"#fffdf4":c[i%5]}" stroke="#3d3a30" stroke-width="2"/>`).join("")}</svg>`;
+    return`<svg viewBox="${pack.course==="us-history"?"-260 -20 1500 640":"-200 60 1160 500"}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A map being put together" style="background:#a9d6de">${Object.values(v.places).filter(p=>p.d).map((p,i)=>`<path d="${p.d}" fill-rule="evenodd" fill="${i%3===1?"#fffdf4":c[i%5]}" stroke="#3d3a30" stroke-width="2"/>`).join("")}</svg>`;
   }
   const intro=()=>Kit.intro(box,{title:"Map Builder",scene:scene(),onStart:begin,steps:["Drag each name to where it goes on the map. You can also tap a name, then tap its place.","The really small places have a circle next to them. Drop the name on the circle.","If you miss one, you get one more try. Some places might not get a name, and that’s okay."]});
   function begin(){
@@ -103,7 +103,7 @@ function play(pack,{m,chosen}){
     const spotOf=id=>marks[id]||G.at[id];
     function side_(id){const[x,y]=view.places[id].c,X=(x-frame[0])/frame[2],Y=(y-frame[1])/frame[3];return(Y<.36?"top":Y>.64?"bottom":"middle")+" "+(X<.36?"left":X>.64?"right":"center")}
     function lay(){
-      G.over.replaceChildren();marks={};const k=G.scale(),screen=G.toScreen(),box=G.svg.getBoundingClientRect(),taken=[...open].map(i=>view.places[i].c);
+      G.over.replaceChildren();marks={};G.fit();const k=G.scale(),screen=G.toScreen(),box=G.svg.getBoundingClientRect(),taken=[...open].map(i=>view.places[i].c);
       // Places too small to hit get a circle, set where it covers the fewest others
       const small=[...open,...Object.keys(state)].filter(i=>{const p=view.places[i];return p.water||Math.min(p.b[2]-p.b[0],p.b[3]-p.b[1])*k<30&&(p.b[2]-p.b[0])*(p.b[3]-p.b[1])*k*k<1500});
       const rad=15/k,put=[];
