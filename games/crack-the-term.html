@@ -24,6 +24,9 @@
 .keys button:active{translate:0 3px;box-shadow:0 1px 0 #9db1bb}.keys button.right{background:#ffc72e;box-shadow:0 4px 0 #b98200}
 .keys button:disabled,#hint:disabled{opacity:.35;cursor:default}.keys button.right{opacity:1}
 @media(max-width:640px){.keys{grid-template-columns:repeat(7,minmax(0,1fr))}}
+/* Phones: room for all the letters, the message and the hint */
+@media(max-width:640px) and (max-height:760px){.board>.scene{height:92px}.pad{padding-top:12px}.pad h2{margin-bottom:8px}.slots{margin-block:8px 10px}.keys button{min-height:41px}.foot{margin-block:6px}.foot .say{margin-block:4px;flex-basis:130px}#hint{min-height:44px;padding:8px 12px;font-size:16px}}
+@media(max-height:420px){.line{margin-bottom:0}.loot i{width:22px;height:22px}.loot img{width:17px;height:17px}.pad h2{font-size:19px;margin-bottom:4px}.slots{margin-block:2px 8px}.word i{font-size:20px}.keys{padding:6px 8px 9px}.keys button{min-height:42px}.foot{margin-block:4px}}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
 <main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
