@@ -1,7 +1,7 @@
 // THE LIST OF GAMES. The home page and the teacher page are drawn from this list.
 // To add a game: put its page in the games folder, then copy one block below and change it.
 //   needs: what the game can't run without. It shows up only for units that have enough.
-//          Kinds are questions, terms, sorts, events, puzzles, sets and figures. See content/README.md.
+//          Kinds are questions, terms, sorts, events, puzzles, sets, figures and people. See content/README.md.
 // A skills game doesn't follow the unit. Leave out needs and give it these instead:
 //   courses: ["us-history"]   the classes it is for. It shows under "Skills practice" for every unit.
 //   daily: false              keeps it out of the daily ticket
@@ -80,6 +80,13 @@ const GAMES = [
     minutes: 5,
     page: "games/skyline.html",
     needs: { figures: 2 }
+  },
+  {
+    title: "Mystery Portrait",
+    about: "Uncover a portrait one clue at a time and name the person before you run out of clues.",
+    minutes: 5,
+    page: "games/mystery-portrait.html",
+    needs: { people: 4 }
   },
   {
     title: "Four Corners",

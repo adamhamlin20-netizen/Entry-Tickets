@@ -91,6 +91,7 @@ async function topicFinder(rows){
     for(const t of c.terms){add("Which term means: "+t.meaning,t.topic);add("What does “"+t.term+"” mean?",t.topic)}
     for(const e of c.events)add(e.event,e.topic);
     for(const f of c.figures||[]){add(f.ask.prompt,f.topic);for(const i of f.items)add(f.name+(f.when?` (${f.when})`:"")+". "+i.name,f.topic)}
+    for(const p of c.people||[])add("Who is this? "+p.clues.at(-1)+".",p.topic);
     for(const s of c.sorts)for(const i of s.items)add(s.prompt+" “"+i.text+"”",i.topic||s.topic);
   }));
   return prompt=>map.get(prompt)||map.get(prompt.replace(/ \(Source: .*\)$/s,""))||map.get(prompt.replace(/: higher or lower than .*$/s,""));
