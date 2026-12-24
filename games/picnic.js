@@ -4,7 +4,7 @@
 const Picnic = (() => {
   const W = 600, H = 360, TREATS = 30, MOST = 3;   // MOST: the highest level of a helper
   /* How many ants march in each wave (they add up to TREATS), how much each can take, and which are beetles, which take twice as much */
-  const WAVES = [{ ants: 6, hp: 24 }, { ants: 7, hp: 42 }, { ants: 8, hp: 58, beetles: [4] }, { ants: 9, hp: 74, beetles: [3, 7] }];
+  const WAVES = [{ ants: 8, hp: 24 }, { ants: 10, hp: 42 }, { ants: 12, hp: 58, beetles: [4, 9] }];
   const KINDS = {
     sprinkler: { name: 'Sprinkler', about: 'Soaks every ant close to it.', range: 82, soak: 13 },
     slingshot: { name: 'Slingshot', about: 'Flings berries a long way, at one ant at a time.', range: 160, hit: 11, every: .55 },

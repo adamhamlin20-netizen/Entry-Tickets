@@ -50,7 +50,7 @@ function play(pack){
     // One space per question. A right answer puts a picture in it
     const shelf=el("div",{className:"case"}),fill=fresh=>Art.fill(shelf,art,list.length,log,fresh);shelf.setAttribute("aria-hidden","true");fill();
     box.className="board";
-    box.replaceChildren(shelf,el("div",{className:"pad"},el("p",{className:"count",textContent:`Question ${n+1} of ${list.length}.`+Kit.from(q)}),...(src?[src]:[]),h,opts,say,next));
+    box.replaceChildren(shelf,el("div",{className:src?"pad split":"pad"},...(src?[src]:[]),el("div",{},el("p",{className:"count",textContent:`Question ${n+1} of ${list.length}.`+Kit.from(q)}),h,opts,say,next)));
     h.focus({preventScroll:true});if(src)shelf.nextSibling.scrollIntoView();else Kit.toQuestion(h);
   }
   const intro=()=>Kit.intro(box,{title:"Quick Check",scene:Art.shelf(art),steps:[`Answer up to ${HOW_MANY} questions about what we’ve been learning. You earn a picture for each one you get right.`,"If you miss one, you’ll get another shot at it at the end.","When you’re done, download your results and turn them in on Canvas."],onStart:begin});

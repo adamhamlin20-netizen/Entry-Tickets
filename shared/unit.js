@@ -57,7 +57,7 @@ async function currentUnits(){
 
 // The daily ticket's numbered sets. The list is put in one fixed mixed order, spread across topics, and each set takes
 // the next stretch of it, starting over at the end. A set holds a little more than a game uses, so neighbors' games differ.
-const SET={questions:14,sources:3,terms:11,sorts:2,events:7,puzzles:1,sets:1,figures:3};
+const SET={questions:14,sources:3,terms:11,sorts:2,events:7,puzzles:1,sets:1,figures:2};
 function slice(list,kind,set,seed,size=SET[kind]){
   if(list.length<=size)return list;
   const rnd=randomFrom(seed+kind);
