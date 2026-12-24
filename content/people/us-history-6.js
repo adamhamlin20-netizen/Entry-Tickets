@@ -132,5 +132,40 @@ addPeople("us-history", 6, [
     "Rode in Theodore Roosevelt’s 1905 inaugural parade while still a prisoner of war",
     "Fled the reservation three times between 1878 and 1885",
     "Led a small band of Apache and surrendered in 1886"],
-    why: "Geronimo’s surrender ended the main Apache fight against being forced onto reservations in the Southwest." }
+    why: "Geronimo’s surrender ended the main Apache fight against being forced onto reservations in the Southwest." },
+  { topic: "6.4", name: "Henry Grady", lived: "1850–1889", picture: "henry-grady.webp", clues: [
+    "Grew up in Athens, Georgia, and lost a father in the Civil War",
+    "Worked as a newspaper reporter and then as an editor",
+    "Gave a famous speech to northern business leaders in New York in 1886",
+    "Asked northerners to invest in southern factories, but also defended white supremacy",
+    "Used the Atlanta Constitution to promote a “New South”"],
+    why: "Grady said the South was ready for industry, but in 1900 most Southerners still farmed, many as sharecroppers." },
+  { topic: "6.11", name: "Frances Willard", lived: "1839–1898", picture: "frances-willard.webp", clues: [
+    "Grew up near Janesville, Wisconsin",
+    "Was the first dean of women at Northwestern University",
+    "Used the motto “Do Everything” to support many reforms at once",
+    "Said women needed the vote to protect their homes",
+    "Led the Woman’s Christian Temperance Union in its fight against alcohol"],
+    why: "Willard turned the temperance movement into a way for women to take part in politics." },
+  { topic: "6.7", name: "Terence Powderly", lived: "1849–1924", picture: "terence-powderly.webp", clues: [
+    "Worked as a machinist and lost a job after the Panic of 1873",
+    "Was elected mayor of Scranton, Pennsylvania",
+    "Warned workers against strikes and preferred to settle disputes by talking",
+    "Led a union that took in skilled and unskilled workers, including women and Black workers",
+    "Headed the Knights of Labor when it was the largest union in the country"],
+    why: "The Knights shrank quickly after the Haymarket bombing in 1886." },
+  { topic: "6.7", name: "Mother Jones", lived: "about 1837–1930", picture: "mother-jones.webp", clues: [
+    "Came from Ireland and worked as a teacher and a dressmaker",
+    "Lost a husband and four children to yellow fever in 1867",
+    "Lost a shop in the Great Chicago Fire of 1871",
+    "Traveled to coal towns to help miners organize",
+    "Led child mill workers on a march from Philadelphia toward the president’s summer home in 1903"],
+    why: "Mary Harris Jones spent decades helping workers organize. The 1903 march drew attention to child labor." },
+  { topic: "6.3", name: "Helen Hunt Jackson", lived: "1830–1885", picture: "helen-hunt-jackson.webp", clues: [
+    "Was born in Amherst, Massachusetts, and knew the poet Emily Dickinson",
+    "Heard the Ponca leader Standing Bear speak in Boston in 1879",
+    "Sent a book to every member of Congress",
+    "Wrote Ramona, a novel about Native people in California",
+    "Described the government’s broken treaties in A Century of Dishonor"],
+    why: "Jackson’s books helped build support for changing federal Indian policy." }
 ]);
