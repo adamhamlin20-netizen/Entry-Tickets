@@ -19,6 +19,7 @@
 @media(max-height:420px){.board>svg{display:none}.pad{padding-block:14px}}
 /* Start stays in view, however long the steps are, unless there is something to choose above it */
 .board:not(:has(.levels)) #begin{position:sticky;bottom:12px;z-index:2;box-shadow:0 0 0 6px var(--paper)}
+@media(max-width:640px){.board:not(:has(.levels)) #begin{width:100%;box-shadow:0 0 0 8px var(--paper),0 14px 0 8px var(--paper)}}   /* no words show beside or under it */
 .board #next{scroll-margin-bottom:14px}
 #clock{white-space:nowrap}
 @media(max-width:480px){.top #unit:has(+#clock:not(:empty)){display:none}.top #clock::before{content:none!important}}
