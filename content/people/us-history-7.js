@@ -135,7 +135,7 @@ addPeople("us-history", 7, [
     why: "Radio, newspapers and newsreels made Lindbergh a national hero in the 1920s, a sign of the new mass culture." },
   { topic: "7.13", name: "Douglas MacArthur", lived: "1880–1964", picture: "douglas-macarthur.webp", clues: [
     "Finished first in the class at West Point in 1903",
-    "Led the troops who cleared the Bonus Army from Washington in 1932",
+    "Was Army chief of staff when troops drove the Bonus Army out of Washington in 1932",
     "Promised “I shall return” after leaving the Philippines in 1942",
     "Commanded Allied forces in the Southwest Pacific",
     "Accepted Japan’s surrender in 1945 and led the occupation"],

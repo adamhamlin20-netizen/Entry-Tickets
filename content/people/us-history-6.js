@@ -116,8 +116,8 @@ addPeople("us-history", 6, [
     "Was born in Edinburgh, Scotland, and later became a US citizen",
     "Had a mother and a wife who were both deaf or hard of hearing",
     "Taught deaf students in Boston",
-    "Filed for a famous patent in 1876, hours before a rival filed papers for a similar idea",
-    "Invented the telephone"],
+    "Helped found the company now called AT&T",
+    "Patented the first practical telephone in 1876"],
     why: "The telephone let businesses and families talk over long distances, which helped companies grow across the country." },
   { topic: "6.13", name: "Mark Twain", lived: "1835–1910", picture: "mark-twain.webp", clues: [
     "Worked on steamboats on the Mississippi River as a young man",
@@ -130,7 +130,7 @@ addPeople("us-history", 6, [
     "Was a medicine man and war leader, though not a chief",
     "Lost a mother, a wife and three children in an attack by Mexican soldiers",
     "Rode in Theodore Roosevelt’s 1905 inaugural parade while still a prisoner of war",
-    "Left the San Carlos reservation several times in the 1870s and 1880s",
+    "Fled the reservation three times between 1878 and 1885",
     "Led a small band of Apache and surrendered in 1886"],
     why: "Geronimo’s surrender ended the main Apache fight against being forced onto reservations in the Southwest." }
 ]);

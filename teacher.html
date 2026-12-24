@@ -17,8 +17,11 @@ fieldset{min-width:0;border:0;padding:0;margin:0}legend{font-weight:700;padding:
 code{display:block;width:100%;font:15px/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;margin-block:6px 10px}
 .l button,#link button,#sgames button{min-height:44px;padding:8px 16px}
 .groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px 24px;margin-top:10px}
-.days{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px}th,td{text-align:start;padding:11px 14px 11px 0;border-top:1px solid var(--rule)}thead th{border:0}td a{display:inline-block;padding-block:4px}
-tr.today{font-weight:700}h3{font-size:24px;margin:26px 0 8px}details{margin-top:12px}details.box{padding-block:8px}details[open]{padding-bottom:22px}summary{cursor:pointer;min-height:44px;padding-block:9px;font-weight:700;font-size:19px}summary+p{margin-top:6px}#numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}#numbers ul{margin:4px 0 0;padding-left:20px}
+.days{overflow-x:auto}#days .s{display:none}table{border-collapse:collapse;width:100%;min-width:560px}th,td{text-align:start;padding:11px 14px 11px 0;border-top:1px solid var(--rule)}thead th{border:0}td a{display:inline-block;padding-block:4px}
+tr.today{font-weight:700}
+/* Phones: all three classes fit without scrolling sideways */
+@media(max-width:640px){#days table{min-width:0;table-layout:fixed;font-size:14px}#days th,#days td{padding-right:6px;vertical-align:top}#days th:first-child{width:50px}#days td a{hyphens:auto;overflow-wrap:anywhere}#days thead .none,#days .w{display:none}#days .s{display:inline}}
+h3{font-size:24px;margin:26px 0 8px}details{margin-top:12px}details.box{padding-block:8px}details[open]{padding-bottom:22px}summary{cursor:pointer;min-height:44px;padding-block:9px;font-weight:700;font-size:19px}summary+p{margin-top:6px}#numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}#numbers ul{margin:4px 0 0;padding-left:20px}
 .none{color:var(--soft)}h2{font-size:28px;margin-bottom:14px}
 </style></head><body>
 <header class="wrap top"><a href="index.html">Student home page</a></header>
@@ -26,7 +29,7 @@ tr.today{font-weight:700}h3{font-size:24px;margin:26px 0 8px}details{margin-top:
 <section class="box" style="margin-top:24px"><h2>Daily ticket</h2><p>Post a class’s link in Canvas once. It opens a new ticket each school day.</p>
 <div id="daily" style="margin-top:14px"></div><p id="told" role="status"></p>
 <details id="embed"><summary>Show the ticket inside a Canvas page</summary><p>An embed code puts the game right in the assignment, so students don’t leave Canvas. This hasn’t been tried in a real Canvas course yet, so check it as a student first: play a game there, and make sure the results download.</p>
-<ol><li>Choose “Copy embed code” beside the class above.</li><li>In Canvas, edit the assignment and open the HTML editor, the &lt;/&gt; button under the text box.</li><li>Paste the code and save.</li></ol><p>If the game doesn’t show or the download doesn’t work, use the plain link.</p></details>
+<div id="codes"></div><p id="ctold" role="status"></p><ol><li>Copy the code for a class.</li><li>In Canvas, edit the assignment and open the HTML editor, the &lt;/&gt; button under the text box.</li><li>Paste the code and save.</li></ol><p>If the game doesn’t show or the download doesn’t work, use the plain link.</p></details>
 <h3>Coming up</h3><div class="days" id="days" tabindex="0" role="region" aria-label="Daily games"></div>
 <p class="none" style="margin-top:12px">Open a game to try it before class, or to give an absent student that day’s ticket. Weekends keep Friday’s ticket.<span id="fridays" hidden> From January 8, every other Friday is a skills game.</span></p></section>
 <section class="box" style="margin-top:20px"><h2>Class results</h2><p>See a whole class’s scores, and the questions to go over, from the results pictures students turned in on Canvas.</p><p style="margin-top:14px"><a class="button" href="class-results.html">Open class results</a></p></section>
@@ -100,16 +103,19 @@ const able=COURSES.filter(c=>skillGames(c).length);
 $("skills").hidden=$("fridays").hidden=!able.length;
 if(able.length){$("scourse").innerHTML=able.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join("");$("scourse").onchange=skillMenu;$("sgame").onchange=skills;$("sgames").onchange=skillLink;$("sgames").onclick=copier("ssay");skillMenu()}
 const permanent=c=>new URL("daily.html?class="+c.id,location.href).href;
-const linkRows=(list,link,kind)=>list.map(c=>`<div class="l"><a href="${esc(link(c))}">${esc(c.name)}</a><button data-show="1" data-u="${esc(link(c))}" aria-label="Copy link for ${esc(c.name)}">Copy link</button><button data-show="1" data-embed="1" data-u="${esc(embed(link(c),c.name+" "+kind))}" aria-label="Copy embed code for ${esc(c.name)}">Copy embed code</button></div>`).join("");
-$("daily").innerHTML=linkRows(COURSES,permanent,"entry ticket");
+const codeRow=(u,name,kind)=>`<button data-show="1" data-embed="1" data-u="${esc(embed(u,name+" "+kind))}" aria-label="Copy embed code for ${esc(name)}">Copy embed code</button>`;
+const linkRows=(list,link,kind)=>list.map(c=>`<div class="l"><a href="${esc(link(c))}">${esc(c.name)}</a><button data-show="1" data-u="${esc(link(c))}" aria-label="Copy link for ${esc(c.name)}">Copy link</button>${kind?codeRow(link(c),c.name,kind):""}</div>`).join("");
+$("daily").innerHTML=linkRows(COURSES,permanent);
+$("codes").innerHTML=COURSES.map(c=>`<div class="l"><b>${esc(c.name)}</b>${codeRow(permanent(c),c.name,"entry ticket")}</div>`).join("");$("codes").onclick=copier("ctold");
 $("aplinks").innerHTML=linkRows(COURSES.filter(c=>EntryTicket.exam.courses.includes(c.id)),c=>permanent(c)+"&ticket=ap","AP review ticket");$("aplinks").onclick=copier("aptold");
 $("numbers").innerHTML=COURSES.map(c=>`<div><b>${esc(c.name)}</b><ul>${c.units.map(u=>`<li>${u.id}: ${esc(u.name.replace(/^(Unit|Period) \d+: /,""))}</li>`).join("")}</ul></div>`).join("");
 // The last two school days, today and the next six
 async function days(){
   const t=today(),list=[];for(let i=-4;i<=12;i++){const d=new Date(Date.parse(t)+i*864e5);if(d.getUTCDay()%6)list.push(d.toISOString().slice(0,10))}
   const from=Math.max(0,list.findIndex(d=>d>=t)-2),show=list.slice(from,from+9);
+  const when=(d,o)=>new Date(d).toLocaleDateString("en-US",{timeZone:"UTC",...o});
   const cell=async(c,d)=>{const k=now[c.id]&&await ticket(c,now[c.id],d);return k?`<td><a href="daily.html?class=${c.id}&date=${d}">${esc(k.game.title)}</a></td>`:"<td>No game</td>"};
-  const rows=await Promise.all(show.map(async d=>`<tr${d===t?' class="today"':""}><th scope="row">${d===t?"Today, ":""}${new Date(d).toLocaleDateString("en-US",{timeZone:"UTC",weekday:"short",month:"short",day:"numeric"})}</th>${(await Promise.all(COURSES.map(c=>cell(c,d)))).join("")}</tr>`));
+  const rows=await Promise.all(show.map(async d=>`<tr${d===t?' class="today"':""}><th scope="row"><span class="w">${d===t?"Today, ":""}${when(d,{weekday:"short",month:"short",day:"numeric"})}</span><span class="s">${d===t?"Today":when(d,{weekday:"short"})+" "+when(d,{month:"numeric",day:"numeric"})}</span></th>${(await Promise.all(COURSES.map(c=>cell(c,d)))).join("")}</tr>`));
   $("days").innerHTML=`<table><thead><tr><th scope="col">Day</th>${COURSES.map(c=>`<th scope="col">${esc(c.name)}<br><span class="none" style="font-weight:400">${now[c.id]?esc(now[c.id].name):"No unit found. Check the unit list."}</span></th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table>`;
 }
 days();

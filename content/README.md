@@ -86,7 +86,7 @@ addFigures("human-geography", 4, [{
 }]);
 ```
 
-- A game uses three charts and five items from each. It never puts two items together that are less than 3% of the largest value apart, so give 7 or more items, spread out.
+- A game uses two charts and five items from each. It never puts two items together that are less than 3% of the largest value apart, so give 7 or more items, spread out.
 - Use figures from a source you can name, checked against it. Pick charts a student can reason about from the unit, not trivia.
 - Keep the charts linear: buildings are drawn to scale. Aim for six charts in a unit, or the daily ticket leaves the game out.
 - Figures with a year go out of date. `when` is on screen, so change both together.

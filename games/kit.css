@@ -12,6 +12,8 @@
 .opts button:disabled{cursor:default;opacity:1}
 .right{border-color:var(--good)!important;box-shadow:inset 0 0 0 2px var(--good)}.wrong{border-color:var(--bad)!important;box-shadow:inset 0 0 0 2px var(--bad)}
 .say{margin-block:16px}.say b{display:block;font-size:19px}.say:empty{display:none}
+/* Wide screens: class "split" keeps a source beside its question */
+@media(min-width:900px){.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;align-items:start}.split .source.source{position:sticky;top:16px;grid-template-columns:minmax(0,1fr);gap:8px;margin:0}}
 /* Short screens: Chromebooks, small phones and phones held sideways */
 @media(max-height:700px){.board>svg{max-height:24vh}.pad h1{font-size:clamp(32px,6vw,44px)}.pad ol{margin:10px 0 16px}}
 @media(max-height:420px){.board>svg{display:none}.pad{padding-block:14px}}
