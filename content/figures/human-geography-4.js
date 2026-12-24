@@ -64,7 +64,7 @@ addFigures("human-geography", 4, [
       { name: "South Korea", value: 1, why: "It is on a peninsula, and its only land border is the one with North Korea." },
       { name: "Australia", value: 0, why: "It is an island continent, so all of its borders are at sea." }
     ],
-    ask: { prompt: "The border between North and South Korea was set by outside powers and a cease-fire. What kind of boundary is it?", options: ["Superimposed", "Relic", "Antecedent", "Physical"], why: "A superimposed boundary is placed on people by an outside power. It split one Korean nation into two states." }
+    ask: { prompt: "The border between North and South Korea was set by outside powers and a cease-fire. What kind of boundary is it?", options: ["Superimposed", "Relict", "Antecedent", "Physical"], why: "A superimposed boundary is placed on people by an outside power. It split one Korean nation into two states." }
   },
   {
     topic: "4.9", name: "Number of member countries", unit: "members", when: "2026",
