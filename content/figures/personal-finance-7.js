@@ -16,7 +16,7 @@ addFigures("personal-finance", 7, [
       { name: "Store salesperson", short: "Store sales", value: 17, why: "Many people can do it with little training, which keeps pay low." },
       { name: "Fast food worker", short: "Fast food", value: 15, why: "It’s a common first job with short training." }
     ],
-    ask: { prompt: "What does an electrician’s path show about careers?", options: ["You can earn above-average pay without a four-year degree", "Only jobs that need college pay well", "Training for a trade costs more than law school", "Jobs with paid training pay the least"], why: "Electricians earn more than the middle for all jobs. An apprenticeship pays you while you train." }
+    ask: { prompt: "What does an electrician’s path show about careers?", options: ["You can earn more than the typical worker without a four-year degree", "Only jobs that need college pay well", "Training for a trade costs more than law school", "Jobs with paid training pay the least"], why: "Electricians earn more than the middle for all jobs. An apprenticeship pays you while you train." }
   },
   {
     topic: "7.1", name: "Typical weekly pay by education", value: "$#", unit: "a week", when: "2025",
