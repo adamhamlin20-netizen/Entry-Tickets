@@ -37,7 +37,7 @@ addFigures("us-history", 8, [
       { name: "1940", value: 80, why: "Many couples still felt the Depression and waited to have children." },
       { name: "1945", value: 86, why: "Millions of men were away in the war for most of the year." },
       { name: "1950", value: 106, why: "Veterans were home, jobs paid well, and the GI Bill helped families buy houses." },
-      { name: "1960", value: 118, why: "It was the height of the baby boom." },
+      { name: "1960", value: 118, why: "The baby boom was still near its peak." },
       { name: "1965", value: 96, why: "The boom had just ended, and more women were using the pill." },
       { name: "1970", value: 88, why: "More women were staying in college and working before having children." },
       { name: "1975", value: 66, why: "The economy was weak, and many women were building careers." }

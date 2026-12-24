@@ -83,7 +83,7 @@ addFigures("personal-finance", 8, [
       { name: "Colorado", value: 8.8, why: "It’s close to the average for the country, which was 8.4%." },
       { name: "California", value: 6.1, why: "The state runs its own marketplace and covers more people through Medicaid." },
       { name: "New York", value: 4.7, why: "It offers a low-cost plan for people who earn a little too much for Medicaid." },
-      { name: "Massachusetts", short: "Massa\u00adchusetts", value: 2.7, why: "It has required people to have insurance since 2006." }
+      { name: "Massachusetts", short: "Massa\u00adchusetts", value: 2.7, why: "A state law passed in 2006 requires most adults to have insurance." }
     ],
     ask: { prompt: "You’re 20, and your new job has no health insurance. What is often the cheapest way to get covered?", options: ["Stay on a parent’s plan until you turn 26", "Wait until you’re sick, then sign up", "Use your car insurance at the doctor", "Sign up for Medicare"], why: "Plans that cover children have to let them stay until 26. If that’s not an option, check Medicaid and the Marketplace." }
   }
