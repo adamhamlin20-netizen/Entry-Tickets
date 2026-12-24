@@ -1,0 +1,1564 @@
+# Personal Finance, Unit 5: Managing Credit
+# How to edit this file: content/README.md
+#
+# Update each year: average balances and car loan rates (Experian), in the charts.
+
+=== QUESTIONS ===
+
+# 5.1 Debt Management
+
+topic: 5.1
+question: What is the debt avalanche method?
+right: Paying extra on the debt with the highest interest rate first
+wrong: Paying extra on the debt with the smallest balance first
+wrong: Paying the same extra amount on every debt you have
+wrong: Taking out a new loan each month to pay the old ones
+why: Attacking the highest rate first saves the most interest.
+
+topic: 5.1
+question: What is the main strength of the debt snowball method?
+right: Paying off small debts first gives quick wins that keep you going
+wrong: Paying the highest rate first always saves you the most interest
+wrong: Paying one large debt first lets you skip the smaller payments
+wrong: Paying every debt equally makes all of them end on the same day
+why: Snowball may cost a bit more, but early wins help many people stick with it.
+
+topic: 5.1
+question: You owe $300 at 12%, $2,000 at 25% and $5,000 at 6%. Which do you attack first with the avalanche method?
+right: $2,000 at 25%
+wrong: $300 at 12%
+wrong: $5,000 at 6%
+wrong: All three equally
+why: Avalanche looks only at the interest rate, and 25% is the highest.
+
+topic: 5.1
+question: What should you do first if you can’t make a payment this month?
+right: Contact the lender before the due date
+wrong: Ignore the bill until you have the money
+wrong: Close your bank account
+wrong: Take out a payday loan
+why: Many lenders have hardship options, but you have to ask.
+
+topic: 5.1
+question: You earn $3,000 a month before taxes and pay $600 toward debts. What is your debt-to-income ratio?
+right: 20%
+wrong: 5%
+wrong: 50%
+wrong: 60%
+why: $600 divided by $3,000 is 0.20, or 20%.
+
+topic: 5.1
+question: You owe $300, $2,000 and $5,000. Which debt does the snowball method attack first?
+right: The $300 debt
+wrong: The $2,000 debt
+wrong: The $5,000 debt
+wrong: All three equally
+why: Snowball starts with the smallest balance, whatever the interest rate is.
+
+topic: 5.1
+question: You earn $4,000 a month before taxes and pay $1,400 toward debts. What is your debt-to-income ratio?
+right: 35%
+wrong: 14%
+wrong: 28%
+wrong: 65%
+why: $1,400 / $4,000 = 0.35, or 35%. Many lenders worry when this number gets high.
+
+topic: 5.1
+question: You owe $1,200 at 0% interest. How much must you pay each month to finish in one year?
+right: $100
+wrong: $120
+wrong: $12
+wrong: $200
+why: $1,200 / 12 months = $100.
+
+topic: 5.1
+question: You owe $3,000 at 20% all year. How much would you save in yearly interest if the rate were 12%?
+right: $240
+wrong: $360
+wrong: $600
+wrong: $80
+why: 20% is $600 and 12% is $360, so you’d save $240.
+
+topic: 5.1
+question: You pay $50 a month on Debt A and $80 on Debt B. Debt A is now paid off. With the snowball method, what do you pay on Debt B?
+right: $130
+wrong: $80
+wrong: $50
+wrong: $30
+why: You roll the $50 into the next debt: $80 + $50 = $130.
+
+topic: 5.1
+question: What is debt consolidation?
+right: Combining several debts into one, often at a lower rate
+wrong: Splitting one large debt into several smaller debts to pay
+wrong: Asking a judge to cancel all of the debts you owe
+wrong: Paying a friend to take over one of your debts
+why: It can save money and make things simpler, but only if you stop adding new debt.
+
+topic: 5.1
+question: You pay off three cards with a consolidation loan. What is the biggest risk?
+right: Running the cards up again and owing even more
+wrong: Having only one payment date to remember
+wrong: Paying a lower interest rate than you did before
+wrong: Getting fewer bills in the mail each month
+why: The loan fixes the payment, not the spending habit.
+
+topic: 5.1
+question: What does a nonprofit credit counselor usually do?
+right: Helps you make a budget and a plan to repay
+wrong: Pays off your debts with money from the state
+wrong: Removes true information from your report
+wrong: Lends you cash until your next payday
+why: The first visit is often free. Look for a nonprofit agency with a good reputation.
+
+topic: 5.1
+question: A company promises to erase your debt if you pay $800 up front. What should you do?
+right: Walk away, because this is a common scam
+wrong: Pay it, because the price is less than the debt
+wrong: Pay half now, and half when the debt is gone
+wrong: Give them your bank login to speed it up
+why: Honest help doesn’t start with a big fee and a guarantee.
+
+topic: 5.1
+question: What is wage garnishment?
+right: Part of your pay is taken to cover a debt
+wrong: Your boss gives you a raise to repay a debt
+wrong: Your pay is sent to savings every month
+wrong: Your hours are cut because of poor credit
+why: For most debts, the lender has to win in court first.
+
+topic: 5.1
+question: A debt collector calls about a debt you don’t recognize. What is the best first step?
+right: Ask for written proof of the debt
+wrong: Pay a little to make them stop
+wrong: Give them your bank account number
+wrong: Say that the debt is probably yours
+why: You have the right to written details, and you can dispute a debt you don’t owe.
+
+topic: 5.1
+question: Which of these is a debt collector NOT allowed to do?
+right: Threaten to have you arrested
+wrong: Send you a letter about the debt
+wrong: Call you in the middle of the day
+wrong: Ask you to set up a payment plan
+why: The Fair Debt Collection Practices Act bans threats, lies and harassment.
+
+topic: 5.1
+question: What usually happens in a Chapter 7 bankruptcy?
+right: Some property may be sold, and many debts are wiped out
+wrong: All debts are doubled and must be repaid in one year
+wrong: The court lends you money at a low interest rate
+wrong: Your credit report is cleared and starts over
+why: It gives a fresh start, but it hurts your credit for years.
+
+topic: 5.1
+question: Which debt is usually the hardest to wipe out in bankruptcy?
+right: Student loans
+wrong: Credit card debt
+wrong: Medical bills
+wrong: Personal loans
+why: You have to prove that repaying student loans would cause undue hardship.
+
+topic: 5.1
+question: What is the clearest sign that someone has too much debt?
+right: Using one card to make the payment on another
+wrong: Paying the full balance on a credit card each month
+wrong: Comparing APRs before taking out a loan
+wrong: Having a car loan with four payments left
+why: Borrowing to pay for borrowing means the debt is growing, not shrinking.
+
+topic: 5.1
+question: What is debt settlement?
+right: Agreeing with a lender to pay less than you owe
+wrong: Paying a debt early to earn a small reward
+wrong: Moving a debt into your parent’s name
+wrong: Adding a missed payment to the end of a loan
+why: It can hurt your credit, and the forgiven amount may count as taxable income.
+
+topic: 5.1
+question: With both the avalanche and the snowball methods, what do you do about your other debts?
+right: Keep paying at least the minimum on each one
+wrong: Stop paying them until the first one is gone
+wrong: Pay them only when the lender sends a letter
+wrong: Move them all to a new credit card each month
+why: Skipping the others would add late fees and hurt your credit.
+
+topic: 5.1
+question: You get a $600 tax refund and have a card balance at 27% APR. Which choice saves the most money?
+right: Pay down the card with all of it
+wrong: Put it all in savings at 4%
+wrong: Pay for a weekend trip
+wrong: Buy something with 5% cash back
+why: Paying off 27% debt saves far more than a 4% account earns.
+
+topic: 5.1
+question: What usually happens first when you miss a loan payment by a few days?
+right: You’re charged a late fee
+wrong: Your wages are garnished
+wrong: You must file for bankruptcy
+wrong: Your account is sold to a collector
+why: Act quickly. After 30 days, the missed payment can show up on your credit report.
+
+topic: 5.1
+question: Tia wants quick wins to stay motivated, and Raj wants to pay the least interest. Which methods fit them?
+right: Tia: snowball. Raj: avalanche
+wrong: Tia: avalanche. Raj: snowball
+wrong: Both of them: avalanche
+wrong: Both of them: snowball
+why: Snowball gives early wins. Avalanche costs the least. The best plan is one you’ll stick with.
+
+# 5.2 Your Credit Report
+
+topic: 5.2
+question: What is a credit report?
+right: A record of how you have borrowed and repaid
+wrong: A list of everything you bought last year
+wrong: A three-digit number that lenders use to judge you
+wrong: A summary of your savings and investments
+why: The report is the history. The score is a number worked out from that history.
+
+topic: 5.2
+question: Which site is authorized to give you free credit reports under federal law?
+right: AnnualCreditReport.com
+wrong: IdentityTheft.gov
+wrong: StudentAid.gov
+wrong: SocialSecurity.gov
+why: You can get reports from all three national bureaus there.
+
+topic: 5.2
+question: Which of these would you expect to find on a credit report?
+right: A late car loan payment
+wrong: Your final grades in school
+wrong: The pay on your last job
+wrong: Your medical test results
+why: Reports cover borrowing and repaying, along with details that identify you.
+
+topic: 5.2
+question: You find an account on your credit report that isn’t yours. What should you do?
+right: Dispute it with the credit bureau
+wrong: Pay it off to be on the safe side
+wrong: Wait a year for it to disappear
+wrong: Close all of your own accounts
+why: You have the right to dispute mistakes, and a strange account can be a sign of identity theft.
+
+topic: 5.2
+question: Which three companies are the national credit bureaus?
+right: Equifax, Experian and TransUnion
+wrong: Visa, Mastercard and Discover
+wrong: Chase, Citi and Wells Fargo
+wrong: Fidelity, Schwab and Vanguard
+why: Each bureau keeps its own report on you, so check all three.
+
+topic: 5.2
+question: How long can most late payments stay on your credit report?
+right: About 7 years
+wrong: About 6 months
+wrong: About 2 years
+wrong: The rest of your life
+why: They matter less as they get older, especially if you pay on time afterward.
+
+topic: 5.2
+question: How long can a Chapter 7 bankruptcy stay on your credit report?
+right: Up to 10 years
+wrong: Up to 1 year
+wrong: Up to 3 years
+wrong: Up to 25 years
+why: That’s longer than most other negative items.
+
+topic: 5.2
+question: After you dispute an error, about how long does a credit bureau usually have to investigate?
+right: 30 days
+wrong: 24 hours
+wrong: 6 months
+wrong: 1 year
+why: Federal law usually gives the bureau 30 days. It can take a bit longer in some cases.
+
+topic: 5.2
+question: Why might your three credit reports be different?
+right: Some lenders don’t report to all three bureaus
+wrong: Each bureau covers a different part of the country
+wrong: The bureaus each choose which bills to keep secret
+wrong: Two of the three are only for people over 50
+why: That’s why you should check all three.
+
+topic: 5.2
+question: A landlord wants to check your credit. Why?
+right: To see how likely you are to pay the rent on time
+wrong: To find out how much furniture you’ll bring with you
+wrong: To learn what grades you earned in high school
+wrong: To decide how much property tax you should pay
+why: Landlords can check your credit when you apply to rent.
+
+topic: 5.2
+question: What must an employer usually do before checking your credit report?
+right: Get your written permission
+wrong: Ask your last boss first
+wrong: Pay you for your time
+wrong: Hire you for one month
+why: Federal law requires your permission. Some states limit these checks even more.
+
+topic: 5.2
+question: You’re turned down for a card because of your credit report. What are you entitled to?
+right: A free copy of the report, if you ask within 60 days
+wrong: A new card with a lower limit from the same company
+wrong: A cash payment from the bureau that made the report
+wrong: A credit score that is raised by at least 50 points
+why: The lender’s letter tells you which bureau it used, so you can check for errors.
+
+topic: 5.2
+question: Your report shows a late payment that you really made on time. What should you send with your dispute?
+right: Proof, such as a bank statement
+wrong: A letter from a close friend
+wrong: A new credit card application
+wrong: A photo of your credit card
+why: Copies of records make your case stronger. Keep the originals.
+
+topic: 5.2
+question: You find a true late payment on your report. Can you have it removed right away?
+right: No, true negative items can stay for years
+wrong: Yes, if you pay a credit repair company
+wrong: Yes, if you dispute it enough times
+wrong: Yes, if you close the account it’s on
+why: Only wrong or outdated items have to be removed. Time and good habits help the most.
+
+topic: 5.2
+question: What part of a credit report lists companies that looked at it?
+right: Inquiries
+wrong: Accounts
+wrong: Collections
+wrong: Personal information
+why: An inquiry you don’t recognize could mean someone applied in your name.
+
+topic: 5.2
+question: Which mistake on a report should worry you the most?
+right: A loan you never took out
+wrong: A middle initial left off
+wrong: An old phone number
+wrong: A street name that’s misspelled
+why: An unknown loan could be identity theft. Report it and dispute it right away.
+
+topic: 5.2
+question: Which of these is usually NOT on a credit report?
+right: Your checking account balance
+wrong: Your car loan balance
+wrong: Your credit card limit
+wrong: Your mortgage payments
+why: Credit reports track borrowing, not how much money you have.
+
+topic: 5.2
+question: When is it most important to check your credit reports?
+right: A few months before you apply for a big loan
+wrong: The day after you’ve been approved for a loan
+wrong: Only after you’ve turned 40 years old
+wrong: Only when you get a letter from a bureau
+why: Checking early leaves time to fix mistakes before a lender looks.
+
+topic: 5.2
+question: Who sends information about your accounts to the credit bureaus?
+right: Lenders, such as banks and card companies
+wrong: Teachers, coaches and school counselors
+wrong: The stores where you pay with cash
+wrong: The state office that issues licenses
+why: They usually send updates about once a month.
+
+topic: 5.2
+question: Two people named James Lee have their accounts mixed up on one report. What should James do?
+right: Dispute the accounts that aren’t his
+wrong: Pay the other person’s bills as well
+wrong: Change his name with the state
+wrong: Stop using credit until it’s sorted out
+why: This is called a mixed file. It happens most often to people with similar names.
+
+topic: 5.2
+question: What does it cost to freeze your credit at each bureau?
+right: Nothing
+wrong: $10 a month
+wrong: $50 one time
+wrong: 1% of your debts
+why: Federal law makes freezing and unfreezing free.
+
+topic: 5.2
+question: A website offers a “free” credit report but asks for your card number. What might happen?
+right: You could be signed up for a paid monthly service
+wrong: Your credit score could be raised by accident
+wrong: Your bank could close your checking account
+wrong: You could be given someone else’s report
+why: The official site, AnnualCreditReport.com, doesn’t need a card for your free reports.
+
+topic: 5.2
+question: What does “30 days past due” on a credit report mean?
+right: A payment was at least 30 days late
+wrong: The account was opened 30 days ago
+wrong: The loan will be paid off in 30 days
+wrong: A dispute must be sent within 30 days
+why: Lenders usually report a late payment once it’s 30 days late.
+
+topic: 5.2
+question: How can a parent check that no one is using their child’s identity?
+right: Ask the bureaus whether the child has a report
+wrong: Open a credit card in the child’s name to test it
+wrong: Post the child’s information and see who replies
+wrong: Wait until the child applies for a first job
+why: Most children shouldn’t have a credit report at all, so finding one is a warning sign.
+
+topic: 5.2
+question: Who has a right to see your credit report?
+right: Businesses with a valid reason, such as a lender
+wrong: Anyone who knows your full name and address
+wrong: Your neighbors, if they ask the bureau in writing
+wrong: Any store where you have ever paid with cash
+why: The Fair Credit Reporting Act limits who can look and why.
+
+topic: 5.2
+picture: credit-report.svg
+describe: A credit report for Maya Torres, born 2006, dated March 1, 2027. Northside card: opened 2025, balance $150, paid on time. Valley Auto loan: opened 2019, balance $8,400, 60 days late. Student loan: opened 2024, balance $5,500, not due yet. Companies that looked at this report: Northside Bank in 2025 and Lakeview Apartments in 2026.
+credit: Sample credit report made for this site. The person and the companies are made up.
+question: Which line on Maya’s report is most likely a mistake or a sign of identity theft?
+right: The Valley Auto loan
+wrong: The Northside card
+wrong: The student loan
+wrong: The Lakeview Apartments check
+why: The loan was opened in 2019, when Maya was about 13. A child can’t take out a car loan.
+
+topic: 5.2
+picture: credit-report.svg
+describe: A credit report for Maya Torres, born 2006, dated March 1, 2027. Northside card: opened 2025, balance $150, paid on time. Valley Auto loan: opened 2019, balance $8,400, 60 days late. Student loan: opened 2024, balance $5,500, not due yet. Companies that looked at this report: Northside Bank in 2025 and Lakeview Apartments in 2026.
+credit: Sample credit report made for this site. The person and the companies are made up.
+question: Which line is hurting Maya’s credit the most right now?
+right: The loan that is 60 days late
+wrong: The card with a $150 balance
+wrong: The loan that isn’t due yet
+wrong: The check by an apartment company
+why: Payment history matters most in a credit score, so an account marked 60 days late does the most damage. That makes the mistake urgent to fix.
+
+topic: 5.2
+picture: credit-report.svg
+describe: A credit report for Maya Torres, born 2006, dated March 1, 2027. Northside card: opened 2025, balance $150, paid on time. Valley Auto loan: opened 2019, balance $8,400, 60 days late. Student loan: opened 2024, balance $5,500, not due yet. Companies that looked at this report: Northside Bank in 2025 and Lakeview Apartments in 2026.
+credit: Sample credit report made for this site. The person and the companies are made up.
+question: Why would Lakeview Apartments have looked at Maya’s report?
+right: To decide whether to rent to her
+wrong: To lend her money for college
+wrong: To raise the limit on her card
+wrong: To correct a mistake on the report
+why: Landlords often check credit to see whether a person pays on time.
+
+# 5.3 Your Credit Score
+
+topic: 5.3
+question: What counts the most in a FICO score?
+right: Your payment history
+wrong: Your age and income
+wrong: The bank that you use
+wrong: The number of cards
+why: Payment history is about 35% of a FICO score.
+
+topic: 5.3
+question: You have a $1,000 limit and a $300 balance. What is your credit utilization?
+right: 30%
+wrong: 3%
+wrong: 70%
+wrong: 300%
+why: $300 divided by $1,000 is 30%. Lower is generally better for your score.
+
+topic: 5.3
+question: What range do most FICO scores fall in?
+right: 300 to 850
+wrong: 0 to 100
+wrong: 1 to 10
+wrong: 1,000 to 5,000
+why: A higher score tells lenders you are more likely to repay.
+
+topic: 5.3
+question: Why does a higher credit score save you money on a loan?
+right: Lenders usually offer you a lower interest rate
+wrong: Lenders usually let you skip the principal
+wrong: The government usually pays part of the loan
+wrong: The bank usually lowers the income taxes that you owe
+why: Lower risk for the lender usually means a lower rate for you.
+
+topic: 5.3
+question: What happens when you check your own credit score?
+right: It does not lower your score
+wrong: It lowers your score a lot
+wrong: It resets your score to zero
+wrong: It closes your oldest card
+why: Checking your own credit is a soft inquiry. Applying for new credit is a hard inquiry.
+
+topic: 5.3
+question: Which factor is the second largest in a FICO score?
+right: How much you owe
+wrong: How old you are
+wrong: Where you live
+wrong: How many jobs you’ve had
+why: Amounts owed make up about 30%, just behind payment history at about 35%.
+
+topic: 5.3
+question: You have two cards with limits of $1,000 and $3,000. Your balances add up to $800. What is your total utilization?
+right: 20%
+wrong: 80%
+wrong: 27%
+wrong: 8%
+why: $800 / $4,000 = 0.20, or 20%.
+
+topic: 5.3
+question: Your card has a $1,500 limit and a $600 balance. How much must you pay to bring utilization down to 20%?
+right: $300
+wrong: $120
+wrong: $600
+wrong: $480
+why: 20% of $1,500 is $300, and $600 - $300 = $300.
+
+topic: 5.3
+question: Your balance is $500, and your limit goes up from $1,000 to $2,000. What happens to your utilization?
+right: It drops from 50% to 25%
+wrong: It rises from 25% to 50%
+wrong: It stays at 50%
+wrong: It drops from 50% to 5%
+why: $500 / $1,000 is 50%, and $500 / $2,000 is 25%. It helps only if you don’t spend more.
+
+topic: 5.3
+question: You owe $1,000 across cards with $5,000 in total limits. You close a card with a $2,000 limit. What happens?
+right: Utilization rises from 20% to about 33%
+wrong: Utilization drops from 20% to about 10%
+wrong: Utilization stays at 20%
+wrong: Utilization drops to zero
+why: $1,000 / $5,000 is 20%, but $1,000 / $3,000 is about 33%.
+
+topic: 5.3
+question: Two buyers get the same 60-month car loan. One pays $380 a month and the other, with a lower score, pays $420. How much more does the second one pay in all?
+right: $2,400
+wrong: $40
+wrong: $480
+wrong: $4,000
+why: $40 x 60 months = $2,400. That’s the price of a lower score.
+
+topic: 5.3
+question: Is it true that carrying a card balance from month to month helps your score?
+right: No, it just costs you interest
+wrong: Yes, but only on store cards
+wrong: Yes, if it’s more than half the limit
+wrong: Yes, but only for people under 25
+why: Using a card and paying it in full shows good habits without the interest.
+
+topic: 5.3
+question: Which FICO score would most lenders call “good”?
+right: 700
+wrong: 500
+wrong: 560
+wrong: 610
+why: FICO calls scores from 670 to 739 good. Each lender sets its own cutoffs.
+
+topic: 5.3
+question: Which of these does NOT count in your credit score?
+right: Your salary
+wrong: Your late payments
+wrong: Your card balances
+wrong: Your new accounts
+why: Lenders may ask about income on an application, but it isn’t in the score.
+
+topic: 5.3
+question: Two people get married. What happens to their credit scores?
+right: Each person keeps their own score
+wrong: The two scores are added together
+wrong: Both scores change to the average
+wrong: The lower score is deleted
+why: A joint account can affect both people, but the reports stay separate.
+
+topic: 5.3
+question: You compare car loans from four lenders in the same week. How do scores usually treat the inquiries?
+right: As one inquiry, because you’re shopping for one loan
+wrong: As four times the usual damage to your credit score
+wrong: As proof that you were turned down by each of them
+wrong: As a reason to close the credit cards you have now
+why: Scoring models usually group car loan or mortgage inquiries made within a short period.
+
+topic: 5.3
+question: What does “credit mix” mean?
+right: Having different types of credit, such as a card and a loan
+wrong: Having the same type of card from many different banks
+wrong: Sharing one account with several members of a family
+wrong: Using cash for some purchases and a card for others
+why: It’s only about 10% of a FICO score, so don’t borrow just to improve it.
+
+topic: 5.3
+question: Why might closing your oldest card hurt your score over time?
+right: It can shorten your history and lower your total limit
+wrong: It adds a late payment to all three of your reports
+wrong: It turns the balance on your other cards into a new loan
+wrong: It tells lenders that you’ve declared bankruptcy
+why: If the card has no annual fee, keeping it open is often better.
+
+topic: 5.3
+question: What effect does using a debit card have on your credit score?
+right: None, because you aren’t borrowing
+wrong: It raises your score a little each time
+wrong: It lowers your score a little each time
+wrong: It counts as a hard inquiry each time
+why: Debit purchases come straight from your bank account, so there’s nothing to report.
+
+topic: 5.3
+question: Why might you see different credit scores on the same day?
+right: There are several scoring models and three bureaus
+wrong: Your score changes each time you look at it
+wrong: Banks make up a number for each customer
+wrong: Scores are picked at random every morning
+why: FICO and VantageScore use different formulas, and each bureau has its own data.
+
+topic: 5.3
+question: Which action would likely raise a score the fastest for someone with maxed-out cards?
+right: Paying down the balances
+wrong: Opening three new cards
+wrong: Closing all of the cards
+wrong: Checking the score daily
+why: High utilization hurts, and scores can improve soon after lower balances are reported.
+
+topic: 5.3
+question: Besides loans, what can a low credit score make more expensive in many states?
+right: Car insurance
+wrong: Groceries
+wrong: Sales tax
+wrong: School lunches
+why: Many insurers use credit information to set prices, though some states don’t allow it.
+
+topic: 5.3
+question: One card has a $1,000 limit. What is the highest balance that keeps utilization under the common 30% guideline?
+right: Just under $300
+wrong: Just under $30
+wrong: Just under $700
+wrong: Just under $1,000
+why: 30% of $1,000 is $300. Lower is even better.
+
+topic: 5.3
+question: Which person likely has the highest credit score?
+right: Ali: 8 years of on-time payments, 10% utilization
+wrong: Bea: 2 years of history, 85% utilization
+wrong: Cal: 6 years of history, two recent late payments
+wrong: Dee: no accounts, and pays for everything in cash
+why: Ali does well on the two largest factors, payment history and amounts owed.
+
+topic: 5.3
+question: About how much of a FICO score comes from payment history?
+right: 35%
+wrong: 10%
+wrong: 15%
+wrong: 75%
+why: It’s the largest single factor, so paying on time matters the most.
+
+# 5.4 Building Credit From Scratch
+
+topic: 5.4
+question: Which is the best way for a beginner to build credit?
+right: Use a secured card for small purchases and pay it in full
+wrong: Open five new cards in one week and use each of them once
+wrong: Spend up to the limit so lenders see that you use the card
+wrong: Avoid every kind of account until you want to buy a house
+why: Small purchases paid on time create a record of good payments.
+
+topic: 5.4
+question: What does a credit-builder loan do?
+right: Holds the money while you make payments, then gives it to you
+wrong: Gives you cash now, and never asks for any payments back
+wrong: Takes late payments off your report after one year
+wrong: Pays your credit card bill for you when you’re short
+why: Your on-time payments are reported, which helps build a history.
+
+topic: 5.4
+question: What is it called when someone has too little credit history to get a score?
+right: Being credit invisible
+wrong: Being bankrupt
+wrong: Being overdrawn
+wrong: Being prequalified
+why: Many young adults start here because they haven’t borrowed yet.
+
+topic: 5.4
+question: How can becoming an authorized user help someone new to credit?
+right: The account’s good history may show on their report
+wrong: They get a loan in their own name with no payments
+wrong: Their parent’s income is added to their own report
+wrong: They can remove old debts from the main user’s report
+why: It helps only if the main user pays on time, because problems can show up too.
+
+topic: 5.4
+question: Why might paying rent help build credit?
+right: Some services report on-time rent to the bureaus
+wrong: Landlords set the score of everyone who rents
+wrong: Rent payments replace the need for a credit card
+wrong: Every landlord must report rent by federal law
+why: It isn’t automatic, so ask your landlord or a rent-reporting service.
+
+topic: 5.4
+question: A lender turns down a 20-year-old for having no credit history. What is the best next step?
+right: Apply for a secured card at a credit union
+wrong: Apply for ten more cards on the same day
+wrong: Pay a company to create a new identity
+wrong: Use a friend’s information on the form
+why: A secured card is made for people who are just starting out.
+
+topic: 5.4
+question: What happens to your deposit when you close a secured card in good standing?
+right: You get it back
+wrong: It becomes a fee
+wrong: It goes to the bureau
+wrong: It pays your taxes
+why: The deposit is a safety net for the lender. It’s returned if you’ve paid what you owe.
+
+topic: 5.4
+question: A secured card has a $300 limit. How much can you owe at 30% utilization?
+right: $90
+wrong: $30
+wrong: $270
+wrong: $300
+why: 30% of $300 is $90. A small limit fills up quickly.
+
+topic: 5.4
+question: A credit-builder loan has 12 payments of $50. At the end you receive $570. What did it cost you?
+right: $30
+wrong: $50
+wrong: $570
+wrong: $600
+why: 12 x $50 = $600, and $600 - $570 = $30. You also end up with savings.
+
+topic: 5.4
+question: About how long do you need an open account before you can have a FICO score?
+right: Six months
+wrong: One week
+wrong: Five years
+wrong: Ten years
+why: You usually need at least one account that’s six months old and has recent activity.
+
+topic: 5.4
+question: Before you open a secured card, what should you check about the bureaus?
+right: That the card reports to all three
+wrong: That the card reports to none of them
+wrong: That the bureaus chose the card’s color
+wrong: That the bureaus set the card’s fees
+why: If your payments aren’t reported, the card can’t help you build credit.
+
+topic: 5.4
+question: What does it mean when a secured card “graduates”?
+right: It becomes a regular card and your deposit is returned
+wrong: It stops working because you have finished high school
+wrong: It turns into a loan with a set number of payments
+wrong: It moves to your parent’s name after the first year
+why: This often happens after several months of on-time payments.
+
+topic: 5.4
+question: Which of these does NOT help you build credit by itself?
+right: Paying for groceries with a debit card
+wrong: Paying a credit card on time
+wrong: Repaying a student loan on time
+wrong: Repaying a credit-builder loan
+why: Debit card purchases aren’t reported to the credit bureaus.
+
+topic: 5.4
+question: What is the best use of a first credit card?
+right: A small purchase you’d make anyway, paid in full
+wrong: A large purchase that takes a year to pay off
+wrong: A cash advance, so you have money for the week
+wrong: A loan to a friend who can’t get a card
+why: You build a record of payments without paying interest.
+
+topic: 5.4
+question: Your mom’s card has a long history and no late payments. How could it help you build credit?
+right: She could add you as an authorized user
+wrong: She could send you a copy of her report
+wrong: She could tell a lender about her score
+wrong: She could give you her old, expired card
+why: Many card companies report the account for authorized users too. Ask first.
+
+topic: 5.4
+question: Which person would make the worst choice to be an authorized user with?
+right: A cousin who often pays late
+wrong: An aunt who pays in full each month
+wrong: A parent with a 15-year-old account
+wrong: A grandparent who keeps low balances
+why: Their late payments and high balances could show up on your report.
+
+topic: 5.4
+question: A company sells you a new nine-digit number to use in place of your Social Security number. What is this?
+right: A scam that could get you in legal trouble
+wrong: A fast and legal way to restart your credit
+wrong: A free service from the credit bureaus
+wrong: A normal part of getting a secured card
+why: These “credit privacy numbers” are often stolen. Using one on an application can be a crime.
+
+topic: 5.4
+question: Why can having no credit history be a problem?
+right: Lenders can’t tell how you handle debt
+wrong: Lenders must charge you a fine each year
+wrong: Lenders think that you’ve gone bankrupt
+wrong: Lenders share your name with collectors
+why: You might be turned down, charged more or asked for a deposit or a co-signer.
+
+topic: 5.4
+question: What is the simplest way to make sure your first card never has a late payment?
+right: Set up autopay for the full statement balance
+wrong: Pay only when you get a warning from the bank
+wrong: Ask a friend to remind you every few months
+wrong: Pay with a second card when the first is due
+why: Keep enough in checking to cover it, and still look over each statement.
+
+topic: 5.4
+question: You’ve had your first card for three months with no problems. What should you do next?
+right: Keep the same good habits and be patient
+wrong: Apply for four more cards to build credit faster
+wrong: Close it, since the history is complete
+wrong: Use the full limit to show you can
+why: Time is part of the score. A steady record is what builds it.
+
+topic: 5.4
+question: Which bill may help your credit if you sign up for a service that reports it?
+right: Your rent
+wrong: Your lunch
+wrong: Your taxes
+wrong: Your gas
+why: Some services add on-time rent, phone or utility payments to a report.
+
+topic: 5.4
+question: Which place is often a good choice for a first credit-builder loan?
+right: A local credit union
+wrong: A payday loan store
+wrong: A pawnshop
+wrong: A rent-to-own store
+why: Many credit unions offer small, low-cost loans made for building credit.
+
+topic: 5.4
+question: Sam has never borrowed and wants to rent an apartment. What might help most?
+right: Offer proof of income and a larger deposit, if allowed
+wrong: Tell the landlord that credit scores don’t matter
+wrong: Open five store cards on the day before applying
+wrong: Ask the landlord to skip the application process
+why: A co-signer or letters from past landlords can help too. States limit how big deposits can be.
+
+topic: 5.4
+question: A new student loan is in your name. How can it affect your credit?
+right: On-time payments can help build your history
+wrong: It can’t affect your credit until you turn 30
+wrong: It lowers your score to zero until it’s repaid
+wrong: It’s hidden from lenders while you’re in school
+why: It’s an installment loan, and it shows up on your report like other debts.
+
+topic: 5.4
+question: Which first step fits someone who tends to overspend?
+right: A credit-builder loan, because there’s no card to swipe
+wrong: A rewards card with the highest limit they can get
+wrong: A store card at the place where they shop the most
+wrong: Two cards, so that one is always ready as a backup
+why: It builds a payment record and savings without the temptation to spend.
+
+topic: 5.4
+question: What does “prequalified” mean on a card offer?
+right: You might be approved, but you still have to apply
+wrong: You already have the card and can start using it
+wrong: You don’t have to pay interest for the first year
+wrong: You’ve been approved for the highest credit limit
+why: Checking whether you prequalify is usually a soft inquiry, so it doesn’t lower your score.
+
+=== TERMS ===
+
+# 5.1 Debt Management
+
+topic: 5.1
+term: Debt avalanche
+meaning: Paying off the highest interest rate first
+
+topic: 5.1
+term: Debt snowball
+meaning: Paying off the smallest balance first
+
+topic: 5.1
+term: Collections
+meaning: Where unpaid bills go when a company sends someone to recover the money
+
+topic: 5.1
+term: Bankruptcy
+meaning: A legal process for people who can’t repay what they owe
+
+topic: 5.1
+term: Minimum due
+meaning: The least you must pay each month to stay on time
+
+topic: 5.1
+term: Debt-to-income ratio
+meaning: The share of monthly pay that goes to what you owe
+
+topic: 5.1
+term: Debt consolidation
+meaning: Combining several balances into one loan
+
+topic: 5.1
+term: Credit counselor
+meaning: A trained helper who works with you on a budget and repayment plan
+
+topic: 5.1
+term: Debt settlement
+meaning: A deal to pay less than the full amount you owe
+
+topic: 5.1
+term: Wage garnishment
+meaning: When part of your paycheck is taken to repay what you owe
+
+topic: 5.1
+term: Debt collector
+meaning: A company that tries to get you to pay an overdue bill
+
+topic: 5.1
+term: Delinquent
+meaning: Late on a payment
+
+topic: 5.1
+term: Charge-off
+meaning: When a lender gives up on being repaid and marks the account as a loss
+
+topic: 5.1
+term: Hardship plan
+meaning: A lender’s temporary help, such as lower payments, when money is tight
+
+topic: 5.1
+term: Overextended
+meaning: Having more payments than your income can handle
+
+# 5.2 Your Credit Report
+
+topic: 5.2
+term: Credit report
+meaning: A record of your borrowing and repaying
+
+topic: 5.2
+term: Credit bureau
+meaning: A company that collects your borrowing history
+
+topic: 5.2
+term: Dispute
+meaning: A formal request to fix a mistake on your record
+
+topic: 5.2
+term: Identity check
+meaning: Making sure a new account really belongs to you
+
+topic: 5.2
+term: Fraud alert
+meaning: A free notice on your report asking lenders to confirm who you are
+
+topic: 5.2
+term: Credit freeze
+meaning: A free lock that keeps new lenders from seeing your report
+
+topic: 5.2
+term: Mixed file
+meaning: A report that includes another person’s accounts by mistake
+
+topic: 5.2
+term: Negative mark
+meaning: A late payment or other problem on your report
+
+topic: 5.2
+term: Creditor
+meaning: A company you owe money to
+
+topic: 5.2
+term: Closed account
+meaning: A loan or card you no longer use that can still show on your report
+
+topic: 5.2
+term: Investigation
+meaning: What a bureau does after you report a mistake
+
+topic: 5.2
+term: Past due
+meaning: Not paid by the date it was owed
+
+topic: 5.2
+term: Public record
+meaning: Information from a court, such as a bankruptcy
+
+topic: 5.2
+term: Bureau
+meaning: Equifax, Experian or TransUnion, for example
+
+# 5.3 Your Credit Score
+
+topic: 5.3
+term: Credit score
+meaning: A three-digit number that predicts how likely you are to repay
+
+topic: 5.3
+term: Utilization
+meaning: The share of your card limits you are using
+
+topic: 5.3
+term: Hard inquiry
+meaning: A check made when you apply for a loan or card
+
+topic: 5.3
+term: Payment history
+meaning: Your record of paying on time or late, the biggest part of a FICO score
+
+topic: 5.3
+term: Soft inquiry
+meaning: A check that doesn’t affect your number, such as looking up your own
+
+topic: 5.3
+term: FICO score
+meaning: The three-digit number most lenders use, from 300 to 850
+
+topic: 5.3
+term: VantageScore
+meaning: A rival to the FICO formula, created by the three bureaus
+
+topic: 5.3
+term: Credit mix
+meaning: Having different types of borrowing, such as a card and a car loan
+
+topic: 5.3
+term: Credit age
+meaning: How long your accounts have been open
+
+topic: 5.3
+term: Amounts owed
+meaning: The second largest part of a FICO score
+
+topic: 5.3
+term: Rate shopping
+meaning: Comparing loan offers within a short time so they count as one check
+
+topic: 5.3
+term: Subprime
+meaning: Describes borrowers with low scores who are charged higher rates
+
+topic: 5.3
+term: New credit
+meaning: The part of a FICO score that looks at recent applications
+
+topic: 5.3
+term: Maxed out
+meaning: Having a balance that has reached the limit
+
+topic: 5.3
+term: Score range
+meaning: The lowest to highest numbers possible, such as 300 to 850
+
+# 5.4 Building Credit From Scratch
+
+topic: 5.4
+term: Secured card
+meaning: A beginner’s way to borrow, backed by a cash deposit
+
+topic: 5.4
+term: Credit invisible
+meaning: Having too little borrowing history to get a score
+
+topic: 5.4
+term: Credit-builder loan
+meaning: Borrowing where the lender holds the money until you finish paying
+
+topic: 5.4
+term: Authorized user
+meaning: Someone added to another person’s card who isn’t responsible for the bill
+
+topic: 5.4
+term: Thin file
+meaning: A report with too few accounts to say much about you
+
+topic: 5.4
+term: Autopay
+meaning: A setting that sends your payment by itself each month
+
+topic: 5.4
+term: Rent reporting
+meaning: A service that tells bureaus you paid your landlord on time
+
+topic: 5.4
+term: Good standing
+meaning: When an account is open, paid on time and has no problems
+
+topic: 5.4
+term: Primary cardholder
+meaning: The main person on an account, who owes the whole bill
+
+topic: 5.4
+term: Prequalify
+meaning: To check whether you might be approved, without a hard inquiry
+
+topic: 5.4
+term: Refundable deposit
+meaning: Money you get back when you close a secured card with nothing owed
+
+topic: 5.4
+term: Starter card
+meaning: A basic card for people with little or no history
+
+topic: 5.4
+term: Track record
+meaning: Your history of doing what you agreed to do
+
+=== SORTS (for Sorting Office) ===
+
+topic: 5.1
+sort: Which payoff plan does this describe?
+group: Avalanche
+item: Pays the highest interest rate first
+why: It targets the most expensive debt.
+item: Usually saves the most money
+why: High-rate debt is gone sooner.
+item: Sorts debts by interest rate
+why: The order is highest to lowest.
+group: Snowball
+item: Pays the smallest balance first
+why: It targets quick wins.
+item: Gives early wins to keep you going
+why: Finishing a debt feels good.
+item: Sorts debts by size
+why: The order is smallest to largest.
+
+topic: 5.1
+sort: Is this debt help you can trust or a warning sign?
+group: Trust it
+item: A nonprofit agency offers a free first meeting
+why: Many good counseling agencies do this.
+item: A counselor looks at your whole budget
+why: Real help starts with your full situation.
+item: Your lender offers a written hardship plan
+why: It’s official, and you can keep a copy.
+group: Warning sign
+item: A caller guarantees to erase all of your debt
+why: No one can promise that.
+item: A company wants a large fee before it helps
+why: This is a common sign of a scam.
+item: A website says to stop talking to your lenders
+why: Silence can lead to late fees and lawsuits.
+
+topic: 5.1
+sort: Is a debt collector allowed to do this?
+group: Allowed
+item: Mail you a notice about the debt
+why: Collectors must give you details about the debt.
+item: Call you at 2 in the afternoon
+why: Calls are usually allowed from 8 a.m. to 9 p.m.
+item: Offer you a payment plan
+why: You can also suggest one yourself.
+group: Not allowed
+item: Say they’ll have you arrested
+why: Threats like this are illegal.
+item: Pretend to be a police officer
+why: Collectors can’t lie about who they are.
+item: Call over and over to annoy you
+why: Harassment is illegal.
+
+topic: 5.2
+sort: Would this appear on your credit report?
+group: Yes
+item: Credit card payment history
+why: Card companies report your payments.
+item: Balance on a student loan
+why: Loans are reported.
+item: A past bankruptcy
+why: It stays on the report for years.
+group: No
+item: Your grades
+why: Schools don’t report grades to bureaus.
+item: Your bank account balance
+why: Reports cover debts, not savings.
+item: Your religion
+why: Personal beliefs aren’t included.
+
+topic: 5.2
+sort: You’re reading your credit report. Is this normal, or should you dispute it?
+group: Normal
+item: Your car loan with the right balance
+why: Correct accounts belong there.
+item: A card you closed two years ago
+why: Closed accounts can stay on for years.
+item: A soft inquiry from when you checked your own credit
+why: It doesn’t affect your score.
+group: Dispute it
+item: A credit card you never opened
+why: It could be a mistake or identity theft.
+item: A late payment for a bill you paid on time
+why: Send proof that you paid on time.
+item: A paid-off loan that still shows a balance
+why: The lender may not have updated it.
+item: A late payment from 12 years ago
+why: Most negative items must come off after about 7 years.
+
+topic: 5.3
+sort: Is this more likely to help or hurt a credit score?
+group: Helps
+item: Paying every bill on time
+why: Payment history matters most.
+item: Keeping card balances low
+why: Low utilization helps.
+item: Keeping an old no-fee card open
+why: A longer history helps.
+group: Hurts
+item: Missing a loan payment
+why: Late payments can stay on a report for years.
+item: Using nearly all of your credit limit
+why: High utilization looks risky.
+item: Applying for many cards at once
+why: Each application can add a hard inquiry.
+item: Having a bill go to collections
+why: It shows a debt wasn’t paid as agreed.
+
+topic: 5.3
+sort: Which part of a FICO score does this affect the most?
+group: Payment history
+item: Paying your card on time for a year
+why: On-time payments build this part.
+item: Missing a car payment by 45 days
+why: Late payments are recorded here.
+group: Amounts owed
+item: Charging a card up to its limit
+why: This raises your utilization.
+item: Paying a balance down from $900 to $100
+why: This lowers your utilization.
+group: New credit
+item: Applying for three cards in one month
+why: Each one can add a hard inquiry.
+item: Opening a store card at checkout
+why: It’s a brand-new account.
+
+topic: 5.4
+sort: Is this a good or bad way to start building credit?
+group: Good
+item: Using a secured card and paying it in full
+why: It builds a record of on-time payments.
+item: Joining a parent’s well-managed card
+why: Their good history may help you.
+item: Taking a small credit-builder loan
+why: On-time payments are reported.
+group: Bad
+item: Paying a company that promises an instant 800 score
+why: No one can do that honestly.
+item: Applying for many cards at once
+why: Each one can add a hard inquiry.
+item: Skipping payments to save money
+why: Late payments hurt your score.
+
+topic: 5.4
+sort: Does this build your credit history by itself?
+group: Builds it
+item: Paying a secured card on time
+why: The payments are reported.
+item: Repaying a credit-builder loan
+why: That is what the loan is for.
+item: Repaying a student loan
+why: It’s an installment loan on your report.
+group: Doesn’t build it
+item: Paying with cash
+why: No one reports cash purchases.
+item: Loading money on a prepaid card
+why: You’re spending your own money.
+item: Keeping $1,000 in savings
+why: Savings aren’t on a credit report.
+item: Paying with a debit card
+why: You aren’t borrowing.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 5.3
+group: Parts of a FICO score
+words: Payment history, Amounts owed, Length of history, Credit mix
+why: New credit is the fifth part. Payment history counts the most.
+group: Not used in a credit score
+words: Income, Age, Job title, Savings
+why: Lenders may ask about some of these, but they aren’t in the score.
+group: Things that can lower a score
+words: Missed payment, Maxed-out card, Many applications, Loan default
+why: Each one makes a borrower look riskier.
+group: FICO score ratings
+words: Poor, Fair, Good, Exceptional
+why: “Very good” is the fifth rating. The scale goes from 300 to 850.
+
+topic: 5.2
+group: Shown on a credit report
+words: Loan balances, Card accounts, Late payments, Past bankruptcy
+why: A report covers how you borrow and repay.
+group: Not shown on a credit report
+words: Grades, Salary, Religion, Exercise habits
+why: These have nothing to do with how you repay debts.
+group: May check it when you apply
+words: Lender, Landlord, Insurer, Phone company
+why: Each needs a valid reason to look.
+group: Steps to fix a mistake
+words: Get your report, Mark the error, Gather proof, File a dispute
+why: The bureau usually has 30 days to investigate.
+
+topic: 5.1
+group: Ways to tackle debt
+words: Avalanche, Snowball, Consolidation, Balance transfer
+why: Each one changes the order, the rate or the number of payments.
+group: Ways to free up money
+words: Sell unused items, Cut subscriptions, Work extra hours, Cook at home
+why: Extra cash can go toward what you owe.
+group: Signs of too much debt
+words: Hiding bills, Maxed-out cards, Paying only minimums, Borrowing for food
+why: Spotting these early gives you more choices.
+group: What can follow a default
+words: Collection calls, Lawsuit, Garnished wages, Charge-off
+why: These come after payments have been missed for a long time.
+
+topic: 5.4
+group: Ways to start building credit
+words: Secured card, Student card, Credit-builder loan, Authorized user
+why: These are made for people with little or no credit history.
+group: Ways to pay that don’t build it
+words: Debit card, Cash, Prepaid card, Gift card
+why: You’re using your own money, so there’s no borrowing to report.
+group: Bills a service might report
+words: Rent, Phone, Electricity, Streaming
+why: You usually have to sign up for a service that adds them to your report.
+group: Good credit habits
+words: Pay on time, Keep balances low, Check your report, Apply rarely
+why: Together these protect the biggest parts of your score.
+
+topic: 5.1, 5.2, 5.3
+group: Kinds of debt
+words: Mortgage, Car loan, Student loan, Medical bill
+why: Each one is money you owe.
+group: Signs of identity theft
+words: Unknown account, Surprise bill, Strange inquiry, Unfamiliar address
+why: Check your reports so that you catch these early.
+group: Ways to protect yourself
+words: Fraud alert, Security freeze, Strong password, Paper shredder
+why: These make it harder for a thief to use your information.
+group: Words that go after “credit”
+words: Score, Bureau, Limit, History
+why: Each pair is a term you’ll see when you manage credit.
+
+=== CHARTS (for Skyline) ===
+
+topic: 5.1
+chart: Average balance, by type of debt
+number: $#
+unit: owed
+when: September 2025
+credit: Experian
+think: What did the money pay for? Big purchases mean big balances. Mortgages aren’t here because they’re far larger than the rest, at about $261,000.
+bar: Home equity line of credit
+short: Home equity line
+amount: 49517
+why: Homeowners borrow against the value of their house, often to fix it up.
+bar: Student loans
+amount: 33255
+why: Several years of college can add up to a lot of borrowing.
+bar: Car loan
+amount: 24731
+why: Cars cost a lot, but people pay the loan down every month.
+bar: Personal loan
+amount: 19333
+why: People often use these to combine other debts into one payment.
+bar: Credit cards
+amount: 6768
+why: The balance is smaller, but the interest rate is usually much higher.
+bar: Store credit cards
+amount: 1190
+why: These have low limits, but some of the highest interest rates.
+question: Credit cards have a smaller balance than most debts here. Why can they still be a serious problem?
+right: Their interest rates are much higher
+wrong: They have to be paid off within a year
+wrong: They can’t be paid early
+wrong: They are backed by your house
+why: Card rates are often above 20%, so even a small balance grows quickly if you only pay the minimum.
+
+topic: 5.1
+chart: Cost of paying off $8,000 in two years
+number: $#
+unit: in interest or fees
+credit: Worked out with 24 equal payments. Made-up offers, with rates like the ones lenders advertise
+think: Consolidating means moving debts into one new loan. It helps only if the new loan costs less. Look at the rate, and watch for fees.
+bar: High-cost online loan at 36%
+short: Online loan, 36%
+amount: 3337
+why: Some lenders advertise to people with low scores and charge far more than a card.
+bar: Store card at 30%
+short: Store card, 30%
+amount: 2735
+why: Store cards often have higher rates than regular credit cards.
+bar: Credit card at 22%
+short: Credit card, 22%
+amount: 1961
+why: This is close to a typical card rate.
+bar: Personal loan at 12%
+short: Personal loan, 12%
+amount: 1038
+why: Moving card debt here cuts the cost roughly in half.
+bar: Credit union loan at 9%
+short: Credit union, 9%
+amount: 771
+why: Credit unions belong to their members and often charge lower rates.
+bar: Balance transfer at 0% with a 3% fee
+short: Balance transfer, 0%
+amount: 240
+why: There’s no interest for the two years, but the 3% fee costs $240.
+question: What should you check before you consolidate your debts?
+right: That the new rate and fees cost less than you pay now
+wrong: That the new loan has the longest time to pay
+wrong: That the new payment starts as late as possible
+wrong: That your old cards can still be used right away
+why: A longer loan can lower the payment but raise the total cost. Running up the old cards again leaves you with even more debt.
+
+topic: 5.1
+chart: Interest on a $5,000 credit card balance
+number: $#
+unit: in total interest
+credit: Worked out at 22% interest with the same payment every month and no new charges
+think: At 22%, the first month’s interest is about $92. Anything you pay above that brings the balance down. What happens if you pay just a little more than $92?
+bar: Paying $110 a month
+short: $110 a month
+amount: 5849
+why: It takes more than 8 years, and the interest is more than the $5,000 you borrowed.
+bar: Paying $125 a month
+short: $125 a month
+amount: 4095
+why: Just $15 more a month saves about $1,750. It takes a little over 6 years.
+bar: Paying $150 a month
+short: $150 a month
+amount: 2798
+why: It takes a little over 4 years.
+bar: Paying $200 a month
+short: $200 a month
+amount: 1750
+why: It takes a little under 3 years.
+bar: Paying $250 a month
+short: $250 a month
+amount: 1286
+why: It takes a little over 2 years.
+bar: Paying $300 a month
+short: $300 a month
+amount: 1022
+why: It takes a little under 2 years.
+bar: Paying $500 a month
+short: $500 a month
+amount: 574
+why: The debt is gone in a year.
+question: Why does paying a little more each month save so much?
+right: The extra all goes to the balance, so interest shrinks
+wrong: The bank lowers your rate when you pay more
+wrong: Interest is charged only on the first payment
+wrong: The extra payment removes old late fees
+why: Once the month’s interest is covered, every extra dollar lowers the balance. A lower balance means less interest next month.
+
+topic: 5.1
+chart: One year of interest on each debt
+number: $#
+unit: in interest
+credit: Made-up debts. Worked out as balance × interest rate for one year with no payments
+think: Multiply the balance by the rate. The biggest debt doesn’t always cost the most. The debt avalanche pays off the highest rate first, and the debt snowball pays off the smallest balance first.
+bar: Credit card: $6,000 at 24%
+short: Credit card
+amount: 1440
+why: The high rate makes it cost more than a loan more than three times its size.
+bar: Student loan: $20,000 at 6%
+short: Student loan
+amount: 1200
+why: It’s a big balance, but the rate is low.
+bar: Car loan: $12,000 at 7%
+short: Car loan
+amount: 840
+why: Cars are collateral, which keeps the rate lower than a card’s.
+bar: Personal loan: $5,000 at 12%
+short: Personal loan
+amount: 600
+why: The rate is about half of what the credit card charges.
+bar: Store card: $1,500 at 30%
+short: Store card
+amount: 450
+why: It has the highest rate, so the avalanche method pays it off first.
+bar: Loan from a relative: $1,000 at 3%
+short: Family loan
+amount: 30
+why: It’s the smallest balance, so the snowball method pays it off first.
+question: Which method of paying off debt costs the least interest?
+right: Avalanche: pay the highest rate first
+wrong: Snowball: pay the smallest balance first
+wrong: Pay the largest balance first
+wrong: Pay the same extra amount on every debt
+why: Every extra dollar saves the most where the rate is highest. The snowball costs more, but quick wins help some people stick with it.
+
+topic: 5.3
+chart: Interest on a $25,000 car loan, by credit score
+number: $#
+unit: in total interest
+when: 2026
+credit: Worked out for 5 years at average rates from Experian, spring 2026
+think: Lenders charge more when they think a loan is risky. A lower score raises the rate. So does a used car, because it’s worth less if the lender has to take it back.
+bar: New car, score of 781 or more
+short: New, 781+
+amount: 2903
+why: The average rate for these borrowers was about 4.4%.
+bar: New car, score of 661 to 780
+short: New, 661 to 780
+amount: 4104
+why: The average rate for these borrowers was about 6.2%.
+bar: Used car, score of 661 to 780
+short: Used, 661 to 780
+amount: 5999
+why: The average rate for these borrowers was about 8.8%.
+bar: New car, score of 601 to 660
+short: New, 601 to 660
+amount: 6657
+why: The average rate for these borrowers was about 9.7%.
+bar: New car, score of 501 to 600
+short: New, 501 to 600
+amount: 9530
+why: The average rate for these borrowers was about 13.5%.
+bar: Used car, score of 601 to 660
+short: Used, 601 to 660
+amount: 9848
+why: The average rate for these borrowers was about 13.9%.
+bar: Used car, score of 501 to 600
+short: Used, 501 to 600
+amount: 13993
+why: The average rate for these borrowers was about 19.1%.
+bar: Used car, score of 500 or less
+short: Used, 500 or less
+amount: 16105
+why: At about 21.6%, the interest is almost two thirds of what was borrowed.
+question: What would do the most to raise a low credit score before buying a car?
+right: Paying every bill on time and lowering card balances
+wrong: Applying for several new credit cards
+wrong: Closing your oldest credit card
+wrong: Checking your own credit report less often
+why: Payment history and the amount you owe count the most. Checking your own report never lowers your score.
+
+topic: 5.4
+chart: Credit utilization on a card
+number: #%
+unit: of the limit
+credit: Made-up cards. Worked out as balance ÷ credit limit
+think: Utilization is how much of your limit you’re using. Divide the balance by the limit. A big balance on a big limit can be a smaller share than a small balance on a small limit.
+bar: Owing $450 with a $500 limit
+short: $450 of $500
+amount: 90
+why: The balance is small, but the card is almost maxed out.
+bar: Owing $600 with an $800 limit
+short: $600 of $800
+amount: 75
+why: Three quarters of the limit is used up.
+bar: Owing $900 with a $1,500 limit
+short: $900 of $1,500
+amount: 60
+why: More than half of the limit is used.
+bar: Owing $1,500 with a $5,000 limit
+short: $1,500 of $5,000
+amount: 30
+why: This is right at the 30% that experts often say to stay under.
+bar: Owing $2,000 with a $10,000 limit
+short: $2,000 of $10,000
+amount: 20
+why: It’s the largest balance in the group, but the limit is large too.
+bar: Owing $200 with a $2,000 limit
+short: $200 of $2,000
+amount: 10
+why: Staying this low helps a credit score.
+bar: Owing $300 with a $7,500 limit
+short: $300 of $7,500
+amount: 4
+why: Only a small slice of the limit is used.
+question: Your first card has a $500 limit. What is the best way to build credit with it?
+right: Charge a little and pay it all on time each month
+wrong: Charge the full $500 and pay the minimum
+wrong: Keep it in a drawer and never use it
+wrong: Open three more cards in the same month
+why: Small charges paid on time build a good payment history and keep your utilization low.

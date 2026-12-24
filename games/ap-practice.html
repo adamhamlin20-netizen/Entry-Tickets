@@ -141,9 +141,8 @@
         function play(pack) {
           let s,
             t0,
-            left = []; // s: {set, log, tried, step, answer, first, ticks}. A set comes from content/ap: see content/README.md
+            left = []; // s: {set, log, tried, step, answer, first, ticks}. A set comes from the question bank: see games/README.md
           $("#unit").textContent = pack.courseName;
-          box.dataset.c = pack.course;
           function begin() {
             if (!left.length) left = mix(pack.sets);
             const set = left.pop();

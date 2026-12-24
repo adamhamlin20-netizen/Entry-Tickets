@@ -317,7 +317,7 @@
     <script>
       {
         const $ = i => document.getElementById(i),
-          esc = t => String(t).replace(/[&<>"']/g, c => "&#" + c.charCodeAt() + ";"),
+          esc = EntryTicket.esc,
           count = (n, w) => n + " " + (n === 1 ? w : w + "s");
         const date = (d, o) => d.toLocaleDateString("en-US", o),
           dayName = d => date(new Date(d), { timeZone: "UTC", weekday: "short", month: "short", day: "numeric" });

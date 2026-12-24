@@ -1,0 +1,1886 @@
+# Human Geography, Unit 1: Thinking Geographically
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 1.1 Introduction to Maps
+
+topic: 1.1
+question: A map uses darker shades to show counties with higher average income. Which type of map is it?
+right: Choropleth map
+wrong: Dot distribution map
+wrong: Cartogram
+wrong: Reference map
+why: A choropleth map uses shades or colors to show how a value changes from area to area.
+
+topic: 1.1
+question: On a certain world map, countries with more people are drawn larger, whatever their land area. Which type of map is it?
+right: Cartogram
+wrong: Isoline map
+wrong: Topographic map
+wrong: Road map
+why: A cartogram changes the size of places to match the data being shown.
+
+topic: 1.1
+question: Greenland looks about as big as Africa on a Mercator map, but Africa is about 14 times larger. Why?
+right: The projection stretches areas near the poles
+wrong: The map uses old measurements of Greenland
+wrong: Greenland has grown because of ice
+wrong: The map shows population instead of land
+why: Every flat map distorts something. The Mercator projection keeps direction true but stretches areas far from the equator.
+
+topic: 1.1
+question: Which of these is a reference map?
+right: A map that shows roads and city names
+wrong: A map that shades states by income
+wrong: A map with one dot for every 500 cows
+wrong: A map that resizes countries by population
+why: Reference maps show where things are. Thematic maps show data about a topic.
+
+topic: 1.1
+question: On a map of fast-food restaurants, most dots are bunched together near highways. Which spatial pattern is this?
+right: Clustering
+wrong: Dispersal
+wrong: Elevation
+wrong: Absolute direction
+why: Clustered features are close together. Dispersed features are spread out.
+
+topic: 1.1
+question: A map uses lines to join places that get the same amount of rain. Which type of map is it?
+right: Isoline map
+wrong: Cartogram
+wrong: Dot distribution map
+wrong: Reference map
+why: Isolines connect points of equal value. Weather maps and elevation maps often use them.
+
+topic: 1.1
+question: A ship’s captain needs a map on which compass directions stay true. Which projection was made for this?
+right: Mercator
+wrong: Robinson
+wrong: Gall-Peters
+wrong: Goode homolosine
+why: Mercator made his 1569 map for sailors. A straight line on it follows one compass direction, but land near the poles looks too large.
+
+topic: 1.1
+question: A teacher wants a world map that shows the true size of countries compared with one another. Which should the teacher pick?
+right: An equal-area projection
+wrong: A Mercator projection
+wrong: A map with no projection
+wrong: A subway map
+why: Equal-area projections, such as Gall-Peters, keep size true but change the shape of the land.
+
+topic: 1.1
+question: Why does every flat world map have some distortion?
+right: A round surface can’t be flattened without stretching
+wrong: Mapmakers don’t have exact measurements of the land
+wrong: The continents move quickly from one year to the next
+wrong: Most maps are printed on paper that is too small
+why: Every projection changes shape, area, distance or direction. Mapmakers choose which one to keep true.
+
+topic: 1.1
+question: A map shows one dot for every 1,000 people. What does it show best?
+right: Where people cluster and where they are spread out
+wrong: The exact address of every person who lives in the area
+wrong: How the population has changed over 100 years
+wrong: Which direction people travel to get to work
+why: Dot distribution maps make patterns such as clustering easy to see.
+
+topic: 1.1
+question: “The airport is 12 miles from downtown.” What kind of distance is this?
+right: Absolute distance
+wrong: Relative distance
+wrong: Distance decay
+wrong: Relative direction
+why: Absolute distance is measured in units such as miles or kilometers.
+
+topic: 1.1
+question: “The airport is a 40-minute drive from downtown.” What kind of distance is this?
+right: Relative distance
+wrong: Absolute distance
+wrong: Absolute direction
+wrong: Elevation
+why: Relative distance uses time, cost or effort. It can change with traffic, but the number of miles does not.
+
+topic: 1.1
+question: Which of these is an absolute direction?
+right: North
+wrong: Up the street
+wrong: To the left
+wrong: Out West
+why: Compass directions are the same for everyone. “Left” depends on which way you are facing, and “out West” depends on where you are.
+
+topic: 1.1
+question: A map of a city’s crime leaves out thefts that were never reported. What should readers remember?
+right: Every map leaves out some information
+wrong: Every map is made to fool its readers
+wrong: Maps can never show data about people
+wrong: A map with dots is always complete
+why: Maps are selective. Readers should ask what was left out, who made the map and why.
+
+topic: 1.1
+question: A choropleth map shades big, nearly empty counties dark red. How could this mislead readers?
+right: Large areas stand out even if few people live there
+wrong: Dark colors make small counties look much too large
+wrong: Red may be used only on maps of temperature
+wrong: The map can’t show any difference between counties
+why: On a choropleth map, land area catches the eye. A cartogram or dot map can show where people really are.
+
+# 1.2 Geographic Data
+
+topic: 1.2
+question: Which technology stores map data in layers so that a user can compare them?
+right: Geographic information system (GIS)
+wrong: Global positioning system (GPS)
+wrong: Remote sensing
+wrong: Field interviews
+why: A GIS lets people stack and study layers, such as roads, flood zones and schools.
+
+topic: 1.2
+question: Scientists use satellite images to measure how much forest has been lost. What is this method called?
+right: Remote sensing
+wrong: Field observation
+wrong: Census taking
+wrong: Triangulation
+why: Remote sensing collects information about Earth from a distance, often by satellite.
+
+topic: 1.2
+question: Which of these is an example of qualitative data?
+right: Interviews about why families moved to a town
+wrong: The number of families who moved to a town
+wrong: The average age of people in a town
+wrong: The distance from a town to the nearest city
+why: Qualitative data describes ideas and experiences in words. Quantitative data uses numbers.
+
+topic: 1.2
+question: Your phone uses signals from space to find where you are. Which technology is this?
+right: Satellite navigation system
+wrong: Geographic information system
+wrong: Remote sensing camera
+wrong: Online census
+why: Satellite navigation systems, such as GPS, give the exact position of a device.
+
+topic: 1.2
+question: A student walks through a neighborhood and writes down what each building is used for. How is the student gathering data?
+right: Field observation
+wrong: Remote sensing
+wrong: Satellite navigation
+wrong: Map projection
+why: Field observation means collecting information in person at the place being studied.
+
+topic: 1.2
+question: Which question would a GIS answer best?
+right: Which homes are inside the flood zone and near a hospital?
+wrong: How do the people who live nearby feel about the new hospital?
+wrong: Who was the first person to settle near the river?
+wrong: Why did the town choose its name so long ago?
+why: A GIS compares layers of data that are tied to locations.
+
+topic: 1.2
+question: How is remote sensing different from field observation?
+right: The data is collected from far away
+wrong: The data is collected by interviewing people
+wrong: The data is always written in words
+wrong: The data can show only one small place
+why: Satellites and aircraft collect data from a distance. Field observers go to the place.
+
+topic: 1.2
+question: A scientist wants to know how people in a village decide what to plant. Which method would work best?
+right: Interviewing farmers
+wrong: Counting fields on a satellite image
+wrong: Using GPS to measure the village
+wrong: Reading a census of the whole country
+why: Reasons and decisions are qualitative. People have to explain them.
+
+topic: 1.2
+question: Which of these is geospatial data?
+right: Coordinates of every fire station in a county
+wrong: A list of the most common names in a county
+wrong: The total budget of the county government
+wrong: The date when the county was founded
+why: Geospatial data is tied to a location on Earth.
+
+topic: 1.2
+question: Drivers share where traffic is slow, and an app shows it on a map right away. Which technology is this?
+right: Online mapping
+wrong: A paper atlas
+wrong: A field interview
+wrong: A map projection
+why: Online maps can combine satellite navigation with reports from many users.
+
+topic: 1.2
+question: A geographer reads a 200-year-old travel diary to learn about a town. Why should the geographer be careful?
+right: The writer’s own views may shape the description
+wrong: Diaries contain only numbers and measurements
+wrong: Written accounts can’t give any information about places
+wrong: The town must look exactly the same today
+why: Travel narratives are useful, but they show one person’s point of view.
+
+topic: 1.2
+question: Which sources would best show how a coastline has changed in 50 years?
+right: Aerial photos and satellite images from different years
+wrong: One recent photo taken by a tourist on the beach
+wrong: A survey that asks visitors for their favorite beach
+wrong: A list of hotels that are now open on the coast
+why: Comparing images of the same place over time shows change.
+
+topic: 1.2
+question: A student studies old photos of a street to learn how land was used. What is this method called?
+right: Photographic interpretation
+wrong: Satellite navigation
+wrong: Remote interviewing
+wrong: Census sampling
+why: Photos hold clues about buildings, transportation and daily life.
+
+topic: 1.2
+question: Who collects geographic data?
+right: Governments, companies, groups and individuals
+wrong: Only scientists who work for a government
+wrong: Only companies that make and sell maps
+wrong: Only the people who own a satellite or a drone
+why: Data can come from a national census, a business survey or a student on a walk.
+
+topic: 1.2
+question: A phone app records the path of a hiker. Which technology gives it the hiker’s position?
+right: Satellite navigation
+wrong: Landscape analysis
+wrong: Aerial photography
+wrong: Census data
+why: GPS and similar systems use signals from satellites to find a position.
+
+# 1.3 The Power of Geographic Data
+
+topic: 1.3
+question: A city uses census data to decide where to build a new elementary school. Which fact would help most?
+right: Where the most young children live
+wrong: Which streets are the oldest
+wrong: How many tourists visit each year
+wrong: Where the tallest buildings are
+why: Governments use geographic data to place services near the people who need them.
+
+topic: 1.3
+question: A coffee company wants to open a new shop. Which geographic data would help it choose a spot?
+right: Foot traffic and the number of nearby coffee shops
+wrong: The height of the nearest mountain above sea level
+wrong: The number of countries that grow coffee beans
+wrong: The year when the city was first founded
+why: Businesses use location data to find customers and avoid too much competition.
+
+topic: 1.3
+question: Emergency workers compare satellite images from before and after a hurricane. What is the best use of these images?
+right: Finding which areas were damaged the most
+wrong: Learning how residents feel about the storm
+wrong: Deciding the names of future hurricanes
+wrong: Counting how many people live in the country
+why: Before-and-after images quickly show where help is needed.
+
+topic: 1.3
+question: How is the US census used in government?
+right: To divide House seats and plan public services
+wrong: To decide which laws break the Constitution
+wrong: To choose who will be the next president
+wrong: To set the price of food and gasoline
+why: Census counts affect how many House seats a state has and how some public money is shared.
+
+topic: 1.3
+question: A family looks at a flood map before buying a house. At what level is geographic data being used here?
+right: A personal decision
+wrong: A national policy
+wrong: A global agreement
+wrong: A military plan
+why: People, businesses and governments all use geographic data to make choices.
+
+topic: 1.3
+question: A city maps where asthma is most common and compares the map with truck routes. What decision could this help with?
+right: Where to limit truck traffic
+wrong: How to name new streets
+wrong: When to hold the next election
+wrong: Which team should play downtown
+why: Overlaying two maps can show where a problem and a possible cause overlap.
+
+topic: 1.3
+question: A hospital group sees that a town’s share of people over 65 is growing. What is it most likely to add there?
+right: More care for older adults
+wrong: More baby delivery rooms
+wrong: A larger school nurse program
+wrong: A clinic for summer visitors
+why: Data on age helps organizations plan services.
+
+topic: 1.3
+question: An online store sends you ads for snow shovels after you share your location. What is the store using?
+right: Geographic data for a business decision
+wrong: Census data for a government decision
+wrong: Satellite images for a military decision
+wrong: Field notes for a scientific study
+why: Companies use location to guess what customers need.
+
+topic: 1.3
+question: Farmers use satellite data to see which parts of a field are too dry. What decision does this help them make?
+right: Where to send water
+wrong: When to sell the farm
+wrong: Which language to use
+wrong: How many roads to build
+why: Better data lets farmers use less water and fertilizer.
+
+topic: 1.3
+question: Phone companies know where millions of people go each day. What concern does this raise?
+right: Privacy
+wrong: Map distortion
+wrong: Distance decay
+wrong: Overfishing
+why: Location data is useful, but it can reveal a lot about a person’s life.
+
+topic: 1.3
+question: A census misses many people in one neighborhood. What is the most likely effect?
+right: The area gets less money and fewer services than it should
+wrong: The area gets more seats in Congress than it should
+wrong: The streets in the area will be left off all maps made in the future
+wrong: The area’s population will begin to fall
+why: Many programs share money by population, so an undercount hurts a community.
+
+topic: 1.3
+question: Two companies look at the same data but pick different places for a store. Why might this happen?
+right: They value different things, such as rent or traffic
+wrong: Geographic data gives a new answer each time it is read
+wrong: One of them must have used a map with no scale
+wrong: Data is of no use when a company picks a location
+why: Data supports decisions, but people decide which factors matter most.
+
+topic: 1.3
+question: A wildlife group tracks elephants with GPS collars. Which decision would the data help most?
+right: Where to place a protected corridor
+wrong: How to teach elephants new paths
+wrong: What to charge zoo visitors
+wrong: Which country should own the elephants
+why: Knowing where animals move helps planners keep roads and farms out of their way.
+
+topic: 1.3
+question: During a disease outbreak, officials map each new case. What is the main reason?
+right: To find where the disease is spreading
+wrong: To learn what the disease is called
+wrong: To show that it can’t be stopped
+wrong: To decide who should be blamed
+why: In 1854, Dr. John Snow mapped cholera deaths in London and traced them to one water pump.
+
+topic: 1.3
+question: Which decision uses geographic data at the national scale?
+right: A government plans new highways between states
+wrong: A student picks the fastest way to walk to school
+wrong: A family looks for a house near a good park
+wrong: A baker opens a shop on a busy corner
+why: Governments use data for large areas. The other choices are personal or local.
+
+# 1.4 Spatial Concepts
+
+topic: 1.4
+question: “It is two blocks north of the library.” Which kind of location is this?
+right: Relative location
+wrong: Absolute location
+wrong: Site
+wrong: Formal region
+why: Relative location describes a place by its position compared with other places.
+
+topic: 1.4
+question: Which of these gives an absolute location?
+right: 40° N, 105° W
+wrong: Just past the river
+wrong: An hour from Denver
+wrong: South of Wyoming
+why: Coordinates name one exact point on Earth.
+
+topic: 1.4
+question: People tend to visit a store near home more often than one far away. Which idea explains this?
+right: Distance decay
+wrong: Time-space compression
+wrong: Possibilism
+wrong: Clustering
+why: Distance decay means that interaction between places drops as the distance between them grows.
+
+topic: 1.4
+question: Jet travel makes it feel as if New York and London are closer than they were in 1850. What is this called?
+right: Time-space compression
+wrong: Distance decay
+wrong: Environmental determinism
+wrong: Map projection
+why: Better transportation and communication shrink the time it takes to connect distant places.
+
+topic: 1.4
+question: Thousands of people travel into a city each morning and leave each evening. Which spatial concept is this movement?
+right: Flow
+wrong: Site
+wrong: Scale
+wrong: Projection
+why: Flows are movements of people, goods or ideas between places.
+
+topic: 1.4
+question: What is the difference between space and place in geography?
+right: A place has meaning to people
+wrong: A space is always indoors
+wrong: A place has no exact location
+wrong: A space must have a name
+why: Place includes the physical and human features that make somewhere special. Space is the area between and around things.
+
+topic: 1.4
+question: A city’s murals, food and mountain views give it a feeling unlike any other city. Which concept is this?
+right: Sense of place
+wrong: Absolute location
+wrong: Distance decay
+wrong: Time-space compression
+why: Sense of place is the meaning and feeling that people connect with a location.
+
+topic: 1.4
+question: Two towns are 20 miles apart, but a canyon lies between them. Why might they have little contact?
+right: Friction of distance is high
+wrong: Their absolute location is unknown
+wrong: Time-space compression is strong
+wrong: Both towns are functional regions
+why: Friction of distance is the time and effort needed to overcome distance. Physical barriers raise it.
+
+topic: 1.4
+question: Which change would weaken distance decay for a clothing store?
+right: Selling online with free shipping
+wrong: Closing its parking lot
+wrong: Moving to a smaller town
+wrong: Raising the price of delivery to other states
+why: When distance costs less, customers who are far away are more likely to buy.
+
+topic: 1.4
+question: A map uses arrows of different widths to show trade between countries. What does it show?
+right: Flows
+wrong: Elevation
+wrong: Absolute location
+wrong: Map distortion
+why: Flow maps show how much moves and where it goes.
+
+topic: 1.4
+question: Farms are laid out in a perfect grid of squares. Which spatial concept describes this arrangement?
+right: Pattern
+wrong: Flow
+wrong: Scale
+wrong: Place
+why: Pattern is how things are arranged in space, such as in a grid, a line or a cluster.
+
+topic: 1.4
+question: “Denver is just east of the Rocky Mountains.” Why might this description be more useful than coordinates?
+right: It explains the city’s connection to its surroundings
+wrong: It gives the exact position of the city on the globe
+wrong: It tells how many people live in the city today
+wrong: It will stay true even if the city is moved
+why: Relative location shows how a place is linked to others.
+
+topic: 1.4
+question: How did the telephone and the internet change relationships between places?
+right: Distant places can share ideas at once
+wrong: Distant places have less contact than before
+wrong: The number of miles between places became smaller
+wrong: Every place now has the same culture
+why: This is time-space compression. The distance is the same, but the time needed to connect has dropped.
+
+topic: 1.4
+question: A new bridge cuts the trip between two cities from three hours to one. What changed?
+right: Their relative distance
+wrong: Their absolute distance from the equator
+wrong: Their absolute location
+wrong: Their latitude
+why: Relative distance can be measured in time. The cities themselves have not moved.
+
+topic: 1.4
+question: Which example best shows distance decay?
+right: Fewer people use a local word the farther you go from its home area
+wrong: People all over the world watch the same video on the same day
+wrong: A company has offices in 40 countries on six continents
+wrong: A plane flies the same route twice each day in all seasons
+why: Contact and influence usually drop as you move away from the source.
+
+# 1.5 Human–Environmental Interaction
+
+topic: 1.5
+question: “A hot climate decides how a society will develop.” Which idea does this statement show?
+right: Environmental determinism
+wrong: Possibilism
+wrong: Sustainability
+wrong: Cultural relativism
+why: Environmental determinism claims that the physical environment controls human societies. Geographers today largely reject it.
+
+topic: 1.5
+question: People in a dry region build canals so that they can farm. Which idea does this support?
+right: Possibilism
+wrong: Environmental determinism
+wrong: Distance decay
+wrong: Ethnocentrism
+why: Possibilism says the environment sets some limits, but people can adapt and make choices.
+
+topic: 1.5
+question: Which action is the best example of sustainability?
+right: Planting a new tree for each one that is cut
+wrong: Cutting down a forest as quickly as possible
+wrong: Pumping water faster than rain replaces it
+wrong: Using up a mine before anyone else can
+why: Sustainable use leaves enough resources for people in the future.
+
+topic: 1.5
+question: Which of these is a renewable natural resource?
+right: Wind
+wrong: Coal
+wrong: Oil
+wrong: Natural gas
+why: Wind does not run out when it is used. Fossil fuels take millions of years to form.
+
+topic: 1.5
+question: Why do most geographers today reject environmental determinism?
+right: It ignores the choices people make and was used to justify racism
+wrong: It gives people too much credit for shaping the land around them
+wrong: It says that climate has no effect at all on how people live
+wrong: It can be used only to study large cities in wealthy countries
+why: People in similar environments often live in very different ways, so the environment alone cannot explain culture.
+
+topic: 1.5
+question: A society builds snowplows, heaters and indoor walkways to live in a cold place. Which idea does this fit?
+right: Possibilism
+wrong: Environmental determinism
+wrong: Distance decay
+wrong: Perceptual region
+why: The climate sets challenges, but people find ways to live with them.
+
+topic: 1.5
+question: Why was environmental determinism popular among European empires in the 1800s?
+right: It seemed to excuse ruling people in warm climates
+wrong: It showed that every culture has the same worth
+wrong: It proved that climate has no effect on farming
+wrong: It argued that empires should give up colonies
+why: Empires used the idea to claim that they were naturally superior. Geographers now reject it.
+
+topic: 1.5
+question: What does the term land use mean?
+right: How people make use of an area, such as farming or housing
+wrong: How much an area of land is worth when it is sold
+wrong: How many people in a country own a home or a piece of farmland
+wrong: How land was formed by wind and water
+why: Land use changes as people’s needs change, such as when a farm becomes a shopping center.
+
+topic: 1.5
+question: Which is a nonrenewable resource?
+right: Coal
+wrong: Sunlight
+wrong: Wind
+wrong: Timber
+why: Coal takes millions of years to form, so it can run out. Forests can grow back if they are managed well.
+
+topic: 1.5
+question: A fishing town catches fish faster than they can reproduce. What is the most likely result?
+right: The fish population will collapse
+wrong: The fish will grow to a larger size
+wrong: The town will run out of boats
+wrong: The ocean water will become fresh
+why: Unsustainable use of a renewable resource can still use it up.
+
+topic: 1.5
+question: Deserts cover much of Israel, yet it exports fruits and vegetables. Which statement best explains this?
+right: Technology such as drip irrigation overcomes limits
+wrong: The climate decides what each country can sell
+wrong: Desert soil is better than any other kind of soil
+wrong: Countries with deserts always export food
+why: Drip irrigation sends small amounts of water right to the roots. This supports possibilism.
+
+topic: 1.5
+question: People cut trees on a hillside, and soon mudslides block the road. What does this show?
+right: Human actions change the environment, which affects people
+wrong: The environment controls every choice that people make
+wrong: People have no effect on the land around them
+wrong: Mudslides happen only in places without people
+why: Human and environmental systems affect each other.
+
+topic: 1.5
+question: Which question would a geographer ask about human-environmental interaction?
+right: How does a new dam change farming along the river?
+wrong: Which president signed the law that built the dam?
+wrong: How many words did the engineers write about it?
+wrong: What was the score of the game played that day?
+why: This field looks at how people use, change and adapt to the environment.
+
+topic: 1.5
+question: Which plan is most sustainable for a town that depends on underground water?
+right: Pumping no more than rain puts back each year
+wrong: Pumping as much as possible in dry years
+wrong: Selling the water to the highest bidder
+wrong: Digging deeper wells whenever one runs dry
+why: If use stays below the rate of refill, the water can last.
+
+topic: 1.5
+question: Two islands have the same climate. One has fishing villages, and the other has beach resorts. What does this suggest?
+right: Culture and choices matter as well as environment
+wrong: The environment always leads to the same way of life
+wrong: One of the islands must have no natural resources
+wrong: Climate can’t be measured on small islands
+why: If the environment controlled everything, the islands would be alike.
+
+# 1.6 Scales of Analysis
+
+topic: 1.6
+question: A report compares unemployment in each county of Colorado. Which scale of analysis is it using?
+right: Local
+wrong: Global
+wrong: National
+wrong: World regional
+why: The scale of analysis is the level at which data is grouped. County data is local.
+
+topic: 1.6
+question: A country’s average income is high, but a map by county shows several very poor areas. What does this show?
+right: Patterns can change when the scale of analysis changes
+wrong: National averages are always calculated incorrectly
+wrong: County data is always less accurate than national data
+wrong: Income cannot be shown on a map
+why: Averages for a large area can hide differences that show up when the data is broken into smaller areas.
+
+topic: 1.6
+question: A map compares birth rates in Africa, Europe and Asia. Which scale of analysis is it using?
+right: World regional
+wrong: Local
+wrong: National
+wrong: Neighborhood
+why: The data is grouped by large parts of the world, so the scale is regional.
+
+topic: 1.6
+question: A map shows one average income figure for each country in the world. At which scale is its data grouped?
+right: National
+wrong: Local
+wrong: County
+wrong: Neighborhood
+why: The map covers the whole world, but each piece of data describes one country.
+
+topic: 1.6
+question: You want to know why one neighborhood has worse air than the next. Which scale of data would help most?
+right: Local
+wrong: Global
+wrong: National
+wrong: World regional
+why: Differences between neighborhoods can be seen only in local data.
+
+topic: 1.6
+question: A news story says, “Average rainfall in the country was normal,” but one region had a drought. What went wrong?
+right: The national scale hid a regional difference
+wrong: The story used a map that was too detailed
+wrong: The rainfall was measured with satellites
+wrong: The region was left out of the country
+why: Data grouped at a large level can hide important differences inside it.
+
+topic: 1.6
+question: Which map gives the most detail about small areas?
+right: Income by neighborhood
+wrong: Income by country
+wrong: Income by continent
+wrong: Income by state
+why: Smaller units of data show more variation.
+
+topic: 1.6
+question: A map shows the whole world, with each country shaded by literacy rate. Which statement is correct?
+right: It is a global map with a national scale of analysis
+wrong: It is a national map with a local scale of analysis
+wrong: It is a local map with a global scale of analysis
+wrong: It is a regional map with no scale of analysis
+why: The map’s extent is the whole world, but the data is grouped by country.
+
+topic: 1.6
+question: Why might a governor and a mayor read the same state data differently?
+right: They are looking at different scales
+wrong: They must use different languages
+wrong: They can’t both be shown the data
+wrong: They live at different latitudes
+why: A pattern that matters for the state may not match what is happening in one city.
+
+topic: 1.6
+question: At the global scale, birth rates are falling. In a few countries, they are still high. What does this show?
+right: Trends differ from one scale to another
+wrong: Global data must have been made up
+wrong: High birth rates cause low ones
+wrong: Only the global scale is ever correct
+why: Each scale can be accurate and still tell a different story.
+
+topic: 1.6
+question: A map has a scale of 1 inch to 1 mile. What does this tell you?
+right: How distance on the map matches distance on the ground
+wrong: How the data was grouped, such as by state or by county
+wrong: How many people live in each square mile
+wrong: How old the information on the map is
+why: This is map scale. Scale of analysis is a different idea: the level at which data is grouped.
+
+topic: 1.6
+question: Which map covers the smallest area in the most detail?
+right: A map of a school campus
+wrong: A map of Colorado
+wrong: A map of North America
+wrong: A map of the world
+why: Cartographers call this a large-scale map, because objects are drawn large.
+
+topic: 1.6
+question: A company’s sales are up in the country as a whole. What should it check before opening a store in Denver?
+right: Sales data for the Denver area
+wrong: Sales data for the whole world
+wrong: The average for all 50 states
+wrong: The number of countries it sells in
+why: The right scale depends on the question. A local decision needs local data.
+
+topic: 1.6
+question: Which topic is best studied at the global scale?
+right: The warming of the Earth’s climate
+wrong: The route of a new school bus
+wrong: The price of homes on one street
+wrong: The voting results in one county
+why: Some processes affect the whole planet, though their effects differ from place to place.
+
+topic: 1.6
+question: Census data can be shown by state, by county or by block. Why would a school district choose blocks?
+right: To see where children live inside the district
+wrong: To compare the district with other countries
+wrong: To make the district’s population look larger
+wrong: To find the average age in the whole state
+why: Block data is detailed enough to draw school boundaries and plan bus routes.
+
+# 1.7 Regional Analysis
+
+topic: 1.7
+question: The area reached by one pizza shop’s delivery drivers is which type of region?
+right: Functional region
+wrong: Formal region
+wrong: Vernacular region
+wrong: Climate region
+why: A functional region is organized around a central point, or node.
+
+topic: 1.7
+question: People disagree about exactly where “the Midwest” begins and ends. Which type of region is it?
+right: Perceptual region
+wrong: Functional region
+wrong: Formal region
+wrong: Nodal region
+why: A perceptual region is based on people’s feelings and ideas, so its edges are not exact.
+
+topic: 1.7
+question: Which of these is a formal region?
+right: The state of Texas
+wrong: The area served by an airport
+wrong: The area reached by a radio station
+wrong: “The South” as people picture it
+why: A formal region has a shared trait or official boundary across the whole area.
+
+topic: 1.7
+question: Why are the edges of a language region often hard to draw?
+right: People near the edge may speak both languages
+wrong: Languages are used only inside of cities
+wrong: Every language follows a line of latitude
+wrong: Governments keep language maps secret
+why: Regional boundaries are often zones of change, where traits overlap.
+
+topic: 1.7
+question: What makes an area a region?
+right: It has a shared trait or pattern of activity
+wrong: It has a coast on at least two of its sides
+wrong: It has the same number of people as its neighbor
+wrong: It has been given a name by the United Nations
+why: Geographers define regions by what unites them.
+
+topic: 1.7
+question: What makes an airport and the cities its flights reach a functional region?
+right: They are tied together by activity around a hub
+wrong: They have the same climate and language
+wrong: They are inside one state’s official border
+wrong: They are a region only in people’s minds
+why: Functional regions are organized around a node and the connections to it.
+
+topic: 1.7
+question: Which example is a formal region based on a physical trait?
+right: The Sahara Desert
+wrong: The area served by a hospital
+wrong: “Dixie”
+wrong: The Denver bus system
+why: A desert is defined by a trait found throughout it, very low rainfall.
+
+topic: 1.7
+question: Students are asked to draw “the Middle East” on a map, and every drawing is different. What does this show?
+right: Perceptual regions have no exact borders
+wrong: Formal regions have no shared traits
+wrong: Functional regions have no center
+wrong: Students used different map projections
+why: Perceptual regions depend on people’s ideas, which come from experience and the media.
+
+topic: 1.7
+question: India and China both claim the same mountain land. What does this show about regional boundaries?
+right: They can be contested
+wrong: They always follow rivers
+wrong: They never change
+wrong: They are the same for everyone
+why: Regions and their borders are made by people, so people may disagree about them.
+
+topic: 1.7
+question: Can one place belong to more than one region?
+right: Yes, regions can overlap
+wrong: No, each place has only one region
+wrong: Yes, but only if it is on a coast
+wrong: No, unless the government allows it
+why: Denver, for example, is in Colorado, in the Mountain West and in many functional regions.
+
+topic: 1.7
+question: A pizza shop closes for good. What happens to its delivery region?
+right: It disappears, because its center is gone
+wrong: It becomes a formal region with a border
+wrong: It grows, because no one is in charge
+wrong: It stays the same for many years
+why: A functional region depends on its node.
+
+topic: 1.7
+question: The Corn Belt is an area where many farms grow corn. How would a geographer classify it?
+right: A formal region
+wrong: A functional region
+wrong: A physical barrier
+wrong: An absolute location
+why: The area is defined by a shared activity found across it.
+
+topic: 1.7
+question: Why do geographers divide the world into regions?
+right: To organize information and compare places
+wrong: To decide which countries in the world are best
+wrong: To show that all places are the same
+wrong: To remove borders between countries
+why: Regions are a tool. The same area can be divided in many ways, depending on the question.
+
+topic: 1.7
+question: Traveling south through Texas toward Mexico, you hear more and more Spanish. What does this show about regions?
+right: Their edges can be gradual
+wrong: Their edges are always walls
+wrong: They exist only on paper
+wrong: They must follow state lines
+why: One culture region often blends into the next in a zone of transition.
+
+topic: 1.7
+question: A group studies how well schools in the Southwest do compared with those in New England. What is it doing?
+right: Regional analysis
+wrong: Remote sensing
+wrong: Local field observation
+wrong: Map projection
+why: Regional analysis compares areas that are grouped by shared traits.
+
+# 1.1 Introduction to Maps
+
+topic: 1.1
+picture: map-types.svg
+describe: Four small maps of the same area. A: each part of the area is shaded from light to dark blue. B: black dots are scattered, with many in the upper right. C: curved lines are labeled 10, 20, 30, 40 and 50, with 50 near the upper right. D: the parts are drawn as orange squares of very different sizes, and the largest are in the upper right.
+credit: Diagram made for this site. The area is made up.
+question: Which map changes the size of each area to match the data?
+right: D
+wrong: A
+wrong: B
+wrong: C
+why: D is a cartogram. A is a choropleth map, B is a dot distribution map and C is an isoline map.
+
+topic: 1.1
+picture: map-types.svg
+describe: Four small maps of the same area. A: each part of the area is shaded from light to dark blue. B: black dots are scattered, with many in the upper right. C: curved lines are labeled 10, 20, 30, 40 and 50, with 50 near the upper right. D: the parts are drawn as orange squares of very different sizes, and the largest are in the upper right.
+credit: Diagram made for this site. The area is made up.
+question: All four maps show population. Which conclusion do they share?
+right: Most people live in the upper right part
+wrong: People are spread evenly across the area
+wrong: Most people live along the lower edge
+wrong: The lower left part has the most people
+why: Darker shades, more dots, higher lines and bigger squares all point to the same place.
+
+topic: 1.1
+picture: two-projections.svg
+describe: Two flat world maps with Greenland in orange and Africa in blue. On map A, Greenland looks about as large as Africa. On map B, Greenland is a small, flattened strip at the top, and Africa is many times larger.
+credit: Maps made for this site. Borders: Natural Earth, public domain.
+question: Why might a teacher use map B to compare the size of countries?
+right: It keeps area true, but it changes shapes
+wrong: It keeps shapes true, but it changes area
+wrong: It keeps direction, area and shape all true
+wrong: It shows only places that have many people
+why: B is an equal-area projection. A is the Mercator projection, which stretches land near the poles.
+
+topic: 1.1
+picture: hill-elevation.svg
+describe: Map of a hill with five curved lines labeled 500, 600, 700, 800 and 900 feet. A dashed path runs from point A on the west to the top and on to point B on the east. The lines are close together between A and the top. They are far apart between the top and B.
+credit: Diagram made for this site.
+question: Which side of the hill is steeper, and how can you tell?
+right: The A side, because the lines are close together
+wrong: The B side, because the lines are far apart
+wrong: The A side, because its lines have higher numbers
+wrong: The B side, because its path to the top is longer
+why: Close lines mean that the height changes quickly over a short distance.
+
+topic: 1.1
+picture: store-patterns.svg
+describe: Three maps of towns with a dot for each store. A: all of the dots are bunched together in one spot. B: the dots are far apart all over the town. C: the dots form a line beside a road.
+credit: Diagram made for this site.
+question: Which words describe the patterns in A and B?
+right: A is clustered, and B is dispersed
+wrong: A is dispersed, and B is clustered
+wrong: A is linear, and B is clustered
+wrong: A is dispersed, and B is linear
+why: Clustered means close together, and dispersed means spread out. C is a linear pattern.
+
+topic: 1.1
+picture: town-map.svg
+describe: Map of a small town with a north arrow and a scale. The library is in the northwest. The school is 2 blocks south of the library. The park is 4 miles east of the library. The station is 3 miles east of the school.
+credit: Diagram made for this site.
+question: Using the scale, what is the absolute distance from the school to the station?
+right: 3 miles
+wrong: 1 mile
+wrong: 6 miles
+wrong: 10 minutes
+why: The scale shows that each block is 1 mile wide. A time, such as 10 minutes, would be a relative distance.
+
+# 1.2 Geographic Data
+
+topic: 1.2
+picture: aral-sea.jpg
+describe: Two satellite images of the Aral Sea in Central Asia. In 1989, it is a large body of water. In 2014, most of the water is gone and dry, pale land covers the area.
+credit: NASA images of the Aral Sea, 1989 and 2014. Public domain.
+question: How was the information in this image collected?
+right: Remote sensing
+wrong: Field interviews
+wrong: A national census
+wrong: A travel narrative
+why: Satellites collect images from space. Comparing two dates shows how a place has changed.
+
+topic: 1.2
+picture: map-layers.svg
+describe: Three grids of the same town, with columns A to D and rows 1 to 4. Flood zone: A1, B1, C1 and A2. Children, in hundreds: B1 3, C1 3, D2 3, D3 3, A2 2, C3 2, and 1 each in B2, A4 and D4. Bus line: all of row 3 and all of column C.
+credit: Diagram made for this site. The town is made up.
+question: Which technology lets a planner stack these maps to compare them?
+right: A geographic information system
+wrong: A satellite navigation system
+wrong: An equal-area projection
+wrong: A travel narrative
+why: A GIS stores data in layers and shows how they overlap.
+
+# 1.3 The Power of Geographic Data
+
+topic: 1.3
+picture: map-layers.svg
+describe: Three grids of the same town, with columns A to D and rows 1 to 4. Flood zone: A1, B1, C1 and A2. Children, in hundreds: B1 3, C1 3, D2 3, D3 3, A2 2, C3 2, and 1 each in B2, A4 and D4. Bus line: all of row 3 and all of column C.
+credit: Diagram made for this site. The town is made up.
+question: A school should be near many children, on the bus line and out of the flood zone. Which square is best?
+right: D3
+wrong: C1
+wrong: D2
+wrong: A2
+why: D3 has 300 children and the bus line, and it does not flood. C1 floods, and D2 is not on the bus line.
+
+topic: 1.3
+picture: house-seats-2020.svg
+describe: Map of US states after the 2020 census. States that gained seats in the House: Texas, Colorado, Florida, Montana, North Carolina and Oregon. States that lost a seat: California, Illinois, Michigan, New York, Ohio, Pennsylvania and West Virginia.
+credit: Map made for this site. Data: US Census Bureau, public domain. Borders: Natural Earth, public domain.
+question: What was the most likely reason that some states gained seats?
+right: Their populations grew faster than the nation’s
+wrong: Their land area grew larger than other states’
+wrong: Their voters asked Congress for more seats
+wrong: Their populations were the largest in the nation
+why: The number of House seats stays at 435. Census counts decide how the states share them.
+
+topic: 1.3
+picture: aral-sea.jpg
+describe: Two satellite images of the Aral Sea in Central Asia. In 1989, it is a large body of water. In 2014, most of the water is gone and dry, pale land covers the area.
+credit: NASA images of the Aral Sea, 1989 and 2014. Public domain.
+question: Officials study images like these over time. Which decision could they help with most?
+right: How much river water farms may take
+wrong: Which language nearby schools should teach
+wrong: How to count the people in each village
+wrong: Where to hold a meeting of world leaders
+why: The images show that water use upstream must change if the lake is to survive.
+
+# 1.4 Spatial Concepts
+
+topic: 1.4
+picture: store-distance.svg
+describe: Line graph of shoppers each day by distance from one store. 1 mile: 410. 2 miles: 260. 4 miles: 140. 6 miles: 80. 8 miles: 45. 10 miles: 25.
+credit: Diagram made for this site. The numbers are an example.
+question: Which concept does the graph show?
+right: Distance decay
+wrong: Absolute location
+wrong: Sense of place
+wrong: Possibilism
+why: The farther people live from the store, the less they visit it.
+
+topic: 1.4
+picture: atlantic-crossing.svg
+describe: Column chart of the time to cross the Atlantic between Britain and New York on fast ships and planes. 1838: 15.5 days. 1907: 4.5 days. 1952: 3.5 days. 1958: 7 hours.
+credit: Chart made for this site. Data: Hugill, 1993, and Stopford, 2009, through The Geography of Transport Systems.
+question: Which concept does the chart show?
+right: Time-space compression
+wrong: Friction of distance rising
+wrong: Environmental determinism
+wrong: Absolute distance shrinking
+why: The ocean is as wide as ever, but faster travel makes the two places feel closer.
+
+topic: 1.4
+picture: world-coordinates.svg
+describe: World map with lines of latitude and longitude every 30 degrees and four marked points. W is in the southern United States, near 30 degrees north and 90 degrees west. X is in northern Egypt, in the northern and eastern half of the map. Y is in South America, south of the equator and west of 0 degrees longitude. Z is in eastern Australia, south of the equator.
+credit: Map made for this site. Borders: Natural Earth, public domain.
+question: A place is near 30° N, 30° E. Which letter marks it?
+right: X
+wrong: W
+wrong: Y
+wrong: Z
+why: X is in Egypt, north of the equator and east of the prime meridian. Coordinates give an absolute location.
+
+topic: 1.4
+picture: town-map.svg
+describe: Map of a small town with a north arrow and a scale. The library is in the northwest. The school is 2 blocks south of the library. The park is 4 miles east of the library. The station is 3 miles east of the school.
+credit: Diagram made for this site.
+question: Which statement gives a relative location?
+right: The school is just south of the library
+wrong: The park is at 40.1° N, 105.2° W
+wrong: The station’s address is 300 Third Street
+wrong: The library is at 12 First Avenue
+why: Relative location describes a place by its position near other places. Coordinates and addresses are absolute.
+
+# 1.5 Human–Environmental Interaction
+
+topic: 1.5
+quote: People are therefore more vigorous in cold climates. … This superiority of strength must produce a great many effects; for instance, a greater boldness, that is, more courage …
+credit: Montesquieu, The Spirit of Laws, 1748 (translated)
+question: Which idea about people and the environment does this writer show?
+right: Environmental determinism
+wrong: Possibilism
+wrong: Sustainability
+wrong: Time-space compression
+why: Montesquieu claimed that climate shapes character. Geographers reject this idea, which was later used to justify racism and empire.
+
+topic: 1.5
+picture: rice-terraces.jpg
+describe: Photo of a hillside in China cut into many narrow, level steps. Each step holds a thin pool of water behind a low bank.
+credit: David Stanley, Yuanyang Rice Terraces, 2019. License: CC BY 2.0. Resized.
+question: Which idea does this landscape best support?
+right: Possibilism, because people changed a steep slope to farm it
+wrong: Determinism, because steep land kept people from farming
+wrong: Possibilism, because the land was flat before people came
+wrong: Determinism, because the climate built the steps by itself
+why: The hills made farming hard, but people found a way to grow rice there.
+
+topic: 1.5
+picture: dust-bowl.jpg
+describe: Black and white photo from South Dakota in 1936. Beside a barn, farm machines and wheels are partly buried in drifts of dry soil.
+credit: US Department of Agriculture, Dallas, South Dakota, May 13, 1936. Public domain.
+question: What does this photo show about how people and the environment affect each other?
+right: Farming changed the land, and then the land hurt farmers
+wrong: The land never changes, no matter how people farm it
+wrong: People can control the wind if they have enough machines
+wrong: Farming has no effect on soil unless there is a flood
+why: Farmers plowed up prairie grass. When drought came, the loose soil blew away and ruined farms.
+
+# 1.6 Scales of Analysis
+
+topic: 1.6
+picture: income-scales.svg
+describe: Two maps of one state showing average household income in thousands of dollars. Map A shows one number for the whole state: 60. Map B shows nine counties: 82, 74 and 51 in the top row, 66, 95 and 38 in the middle row, and 41, 58 and 35 in the bottom row.
+credit: Diagram made for this site. The state is made up.
+question: What does Map B show that Map A hides?
+right: Large differences between counties
+wrong: The average for the whole state
+wrong: The number of people in the state
+wrong: The income of each household
+why: Both maps use the same data. The county scale shows variation that the state average hides.
+
+topic: 1.6
+picture: income-scales.svg
+describe: Two maps of one state showing average household income in thousands of dollars. Map A shows one number for the whole state: 60. Map B shows nine counties: 82, 74 and 51 in the top row, 66, 95 and 38 in the middle row, and 41, 58 and 35 in the bottom row.
+credit: Diagram made for this site. The state is made up.
+question: A program wants to help the poorest areas first. Why is Map A a poor choice for this decision?
+right: Its scale of analysis is too broad
+wrong: Its colors are too light to read
+wrong: It was made with a projection
+wrong: It leaves out part of the state
+why: One number for the whole state can’t show which counties need help most.
+
+topic: 1.6
+picture: born-abroad.svg
+describe: Bar chart of the percent of people born in another country. London: 40.6 percent. All of England and Wales: 16.8 percent. New York City: 37.5 percent. All of the United States: 14.3 percent.
+credit: Chart made for this site. Data: UK Office for National Statistics, 2021; New York City Department of City Planning, 2023.
+question: What does the chart show about scale of analysis?
+right: A city can differ greatly from its country’s average
+wrong: A country’s average is always wrong about its cities
+wrong: A city and its country always show the same pattern
+wrong: A country has fewer people than its largest city
+why: National data alone would hide how many migrants live in the largest cities.
+
+# 1.7 Regional Analysis
+
+topic: 1.7
+picture: region-types.svg
+describe: Three small maps of regions. A: a block of shaded counties, labeled every county where most people speak Spanish at home. B: lines run out from one building to many houses, labeled homes that get one city’s newspaper. C: four curved lines cross the map in different places, labeled where four people say that the South begins.
+credit: Diagram made for this site.
+question: Which kind of region is B?
+right: Functional
+wrong: Formal
+wrong: Perceptual
+wrong: Vernacular
+why: B is organized around a node, the newspaper’s office. A is formal, and C is perceptual.
+
+topic: 1.7
+picture: region-types.svg
+describe: Three small maps of regions. A: a block of shaded counties, labeled every county where most people speak Spanish at home. B: lines run out from one building to many houses, labeled homes that get one city’s newspaper. C: four curved lines cross the map in different places, labeled where four people say that the South begins.
+credit: Diagram made for this site.
+question: Why don’t the lines in C match?
+right: Each person has a different idea of the region
+wrong: Each person used a different map projection
+wrong: The region is defined by an official border
+wrong: The region’s center has moved over the years
+why: Perceptual regions come from people’s ideas and experiences.
+
+topic: 1.7
+picture: census-midwest.svg
+describe: Map of the United States titled One map of the Midwest, as the US Census Bureau draws it. Twelve states are shaded: Ohio, Michigan, Indiana, Wisconsin, Illinois, Minnesota, Iowa, Missouri, North Dakota, South Dakota, Nebraska and Kansas.
+credit: Map made for this site. Data: US Census Bureau, public domain. Borders: Natural Earth, public domain.
+question: People often argue about whether Ohio or Kansas is “really” in the Midwest. Why doesn’t this map end the argument?
+right: It shows one official definition, not how people see it
+wrong: It leaves out states that have the largest populations
+wrong: It is a functional region with its center in Chicago
+wrong: It shows regions that no longer exist in the country
+why: The Census Bureau needs exact lines to report data. In people’s minds, the Midwest is a perceptual region.
+
+=== TERMS ===
+
+# 1.1 Introduction to Maps
+
+topic: 1.1
+term: Cartogram
+meaning: A map that changes the size of places to match data such as population
+
+topic: 1.1
+term: Choropleth map
+meaning: A map that uses shades or colors to show data by area
+
+topic: 1.1
+term: Map projection
+meaning: A way of showing the round Earth on a flat surface
+
+topic: 1.1
+term: Thematic map
+meaning: One that shows data about a single topic, such as rainfall
+
+topic: 1.1
+term: Reference map
+meaning: One that shows where places are, such as roads and cities
+
+topic: 1.1
+term: Isoline map
+meaning: One that uses lines to join places with the same value
+
+topic: 1.1
+term: Mercator projection
+meaning: A world map that keeps direction true but makes land near the poles look too large
+
+topic: 1.1
+term: Dot distribution map
+meaning: One that uses points to show where something is found
+
+topic: 1.1
+term: Distortion
+meaning: Stretching or bending that happens when the round Earth is drawn flat
+
+topic: 1.1
+term: Elevation
+meaning: Height above sea level
+
+topic: 1.1
+term: Clustering
+meaning: A pattern in which things are bunched close together
+
+topic: 1.1
+term: Dispersal
+meaning: A pattern in which things are spread far apart
+
+topic: 1.1
+term: Absolute distance
+meaning: How far apart two places are, in miles or kilometers
+
+topic: 1.1
+term: Relative distance
+meaning: How far apart two places are in time, cost or effort
+
+topic: 1.1
+term: Topographic map
+meaning: One that shows hills and valleys with lines of equal height
+
+# 1.2 Geographic Data
+
+topic: 1.2
+term: Remote sensing
+meaning: Collecting information about Earth from satellites or aircraft
+
+topic: 1.2
+term: Qualitative data
+meaning: Information in words, such as interviews and descriptions
+
+topic: 1.2
+term: Quantitative data
+meaning: Information in numbers, such as counts and measurements
+
+topic: 1.2
+term: Field observation
+meaning: Collecting information in person at the place being studied
+
+topic: 1.2
+term: Satellite navigation
+meaning: Finding an exact position with signals from space
+
+topic: 1.2
+term: Geospatial data
+meaning: Information tied to a location on Earth
+
+topic: 1.2
+term: Travel narrative
+meaning: A written account of a trip that describes places
+
+topic: 1.2
+term: Landscape analysis
+meaning: Studying what an area looks like to learn about it
+
+topic: 1.2
+term: Field interview
+meaning: Asking people questions in the place being studied
+
+topic: 1.2
+term: Map layer
+meaning: One set of data in a GIS that can be placed over others
+
+# 1.3 The Power of Geographic Data
+
+topic: 1.3
+term: Census data
+meaning: Facts about a population from an official count
+
+topic: 1.3
+term: Satellite imagery
+meaning: Pictures of Earth taken from space
+
+topic: 1.3
+term: Undercount
+meaning: When a census misses some of the people who live in an area
+
+topic: 1.3
+term: Site selection
+meaning: Using location data to choose where to open a business
+
+topic: 1.3
+term: Policy document
+meaning: A government paper that explains a plan or rule
+
+topic: 1.3
+term: Location data
+meaning: Records of where people, phones or vehicles have been
+
+# 1.4 Spatial Concepts
+
+topic: 1.4
+term: Absolute location
+meaning: The exact position of a place, such as its coordinates
+
+topic: 1.4
+term: Relative location
+meaning: Where a place is compared with other places
+
+topic: 1.4
+term: Distance decay
+meaning: The drop in contact between places as they get farther apart
+
+topic: 1.4
+term: Time-space compression
+meaning: The feeling that the world is smaller because travel and messages are faster
+
+topic: 1.4
+term: Sense of place
+meaning: The meaning and feeling people connect with somewhere
+
+topic: 1.4
+term: Latitude
+meaning: Distance north or south of the equator, in degrees
+
+topic: 1.4
+term: Longitude
+meaning: Distance east or west of the prime meridian, in degrees
+
+topic: 1.4
+term: Friction of distance
+meaning: The time, effort and cost of overcoming the space between places
+
+topic: 1.4
+term: Flow
+meaning: The movement of people, goods or ideas between places
+
+topic: 1.4
+term: Spatial pattern
+meaning: The way things are arranged across an area
+
+topic: 1.4
+term: Prime meridian
+meaning: The line at zero degrees that divides east from west
+
+topic: 1.4
+term: Toponym
+meaning: The name given to a location
+
+# 1.5 Human–Environmental Interaction
+
+topic: 1.5
+term: Possibilism
+meaning: The idea that people can adapt to the limits of their environment
+
+topic: 1.5
+term: Sustainability
+meaning: Using resources today in a way that leaves enough for the future
+
+topic: 1.5
+term: Natural resource
+meaning: Something from the environment that people use, such as water or timber
+
+topic: 1.5
+term: Determinism
+meaning: The rejected idea that climate and land control how societies develop
+
+topic: 1.5
+term: Land use
+meaning: What people do with an area, such as farming or housing
+
+topic: 1.5
+term: Nonrenewable resource
+meaning: Something that can run out, such as coal or oil
+
+topic: 1.5
+term: Renewable resource
+meaning: Something that nature replaces, such as wind or timber
+
+topic: 1.5
+term: Conservation
+meaning: Protecting nature and using it with care
+
+topic: 1.5
+term: Deforestation
+meaning: The clearing of trees from a large area
+
+# 1.6 Scales of Analysis
+
+topic: 1.6
+term: Scale of analysis
+meaning: The level at which data is grouped, such as local or national
+
+topic: 1.6
+term: Map scale
+meaning: How distance on paper compares with distance on the ground
+
+topic: 1.6
+term: Global scale
+meaning: A view that looks at the whole world at once
+
+topic: 1.6
+term: Local scale
+meaning: A view that looks at a city, neighborhood or smaller area
+
+topic: 1.6
+term: National scale
+meaning: A view that groups data by country
+
+topic: 1.6
+term: Aggregation
+meaning: Combining data from small areas into larger ones
+
+# 1.7 Regional Analysis
+
+topic: 1.7
+term: Formal region
+meaning: An area with a shared trait or an official boundary
+
+topic: 1.7
+term: Functional region
+meaning: An area organized around a central point
+
+topic: 1.7
+term: Perceptual region
+meaning: An area based on people’s feelings and ideas about a place
+
+topic: 1.7
+term: Vernacular region
+meaning: Another name for an area defined by how people think of it
+
+topic: 1.7
+term: Node
+meaning: The central point of a functional region
+
+topic: 1.7
+term: Transition zone
+meaning: An area where one region gradually becomes another
+
+topic: 1.7
+term: Uniform region
+meaning: Another name for an area that shares one trait throughout
+
+=== SORTS (for Sorting Office) ===
+
+topic: 1.1
+sort: Is each one a reference map or a thematic map?
+group: Reference map
+item: A street map of Denver
+why: It shows where roads are.
+item: A map of national parks and highways
+why: It helps people find places.
+item: A map of countries and capitals
+why: It shows where places are.
+group: Thematic map
+item: A map that shades counties by age
+why: It shows data about one topic.
+item: A dot map of dairy farms
+why: It shows the pattern of one topic.
+item: A map with countries sized by wealth
+why: It shows data about one topic.
+item: A map of average rainfall
+why: It shows data about one topic.
+
+topic: 1.1
+sort: What does each statement about a map describe?
+group: Distance
+item: The lake is 5 miles away
+why: Miles measure distance.
+item: It takes 20 minutes to get there
+why: This is relative distance.
+group: Direction
+item: The town is southwest of here
+why: Southwest is a compass direction.
+item: Turn left at the bridge
+why: Left is a relative direction.
+group: Pattern
+item: Homes are bunched near the river
+why: This is clustering.
+item: Farms are spread far apart
+why: This is dispersal.
+item: Shops form a line beside the road
+why: This is a linear pattern.
+
+topic: 1.2
+sort: Is each piece of data quantitative or qualitative?
+group: Quantitative (numbers)
+item: A city’s population count
+why: A count is a number.
+item: Average yearly rainfall
+why: Rainfall is measured in numbers.
+item: The percentage of people who rent their homes
+why: A percentage is a number.
+item: The distance between two towns
+why: Distance is measured in numbers.
+group: Qualitative (descriptions)
+item: An interview with a farmer
+why: An interview records ideas in words.
+item: A photograph of a neighborhood
+why: A photograph describes a place without numbers.
+item: A travel writer’s description of a market
+why: It describes a place in words.
+item: Residents’ stories about how their street changed
+why: Stories record experiences in words.
+
+topic: 1.2
+sort: How was each kind of information collected?
+group: Remote sensing
+item: Satellite pictures of a burned forest
+why: The satellite is far above the forest.
+item: Photos of a coast taken from an airplane
+why: The camera is far from the ground.
+group: Field work
+item: Notes from a walk through a market
+why: The observer was there in person.
+item: Interviews with farmers in a village
+why: The researcher met people in person.
+group: Census
+item: A count of every household in the country
+why: A census tries to count everyone.
+item: The number of children on each block
+why: Census data is reported for small areas.
+
+topic: 1.3
+sort: Who is most likely to use geographic data in each way?
+group: Individual
+item: Checking a map for the fastest way to school
+why: This is a personal choice.
+item: Looking up crime data before renting a home
+why: This is a personal choice.
+group: Business
+item: Choosing a corner for a new coffee shop
+why: The company wants customers.
+item: Sending ads to phones near a store
+why: The store wants to sell more.
+group: Government
+item: Drawing new voting districts
+why: States do this after each census.
+item: Deciding where to build a fire station
+why: Cities provide this service.
+item: Sharing out money for schools by population
+why: Public money often follows census counts.
+
+topic: 1.4
+sort: Is each one an absolute location or a relative location?
+group: Absolute
+item: 51° N, 0° longitude
+why: Coordinates give an exact point.
+item: 1600 Pennsylvania Avenue, Washington, D.C.
+why: An address names one exact place.
+item: The point where 40° N meets 105° W
+why: Two lines meet at one exact point.
+group: Relative
+item: Next door to the gym
+why: It depends on where the gym is.
+item: Two hours south of Denver
+why: It is described by its distance from Denver.
+item: Across the river from the airport
+why: It is described by its position near other places.
+item: Between Kansas and Utah
+why: It is described by its neighbors.
+
+topic: 1.5
+sort: Does each statement show environmental determinism or possibilism?
+group: Environmental determinism
+item: “Hot climates make people lazy.”
+why: It wrongly claims that climate controls behavior.
+item: “Only mild climates can create great civilizations.”
+why: It claims that climate decides success.
+item: “Mountain people are always independent because of the land.”
+why: It claims that land controls character.
+group: Possibilism
+item: “Dubai cools its buildings so that people can live in a desert.”
+why: People use technology to adapt.
+item: “The Dutch built dikes to farm land below sea level.”
+why: People changed the land to meet their needs.
+item: “Farmers cut terraces so they can plant on steep hills.”
+why: People found a way around a limit.
+
+topic: 1.5
+sort: Is each resource renewable or nonrenewable?
+group: Renewable
+item: Sunlight
+why: It does not run out when it is used.
+item: Wind
+why: It does not run out when it is used.
+item: Timber from a replanted forest
+why: Trees can grow back.
+item: Fish caught at a slow rate
+why: Fish can reproduce.
+group: Nonrenewable
+item: Coal
+why: It takes millions of years to form.
+item: Natural gas
+why: It takes millions of years to form.
+item: Copper ore
+why: The amount in the ground is limited.
+
+topic: 1.6
+sort: At which scale is the data in each example grouped?
+group: Local
+item: Test scores for each school in one city
+why: It compares places within a city.
+item: Rents in each neighborhood of Denver
+why: It compares neighborhoods.
+group: National
+item: Life expectancy in Mexico compared with Canada
+why: It compares whole countries.
+item: One unemployment rate for the whole United States
+why: It describes one country.
+group: Global
+item: The total population of the world
+why: It describes the whole planet.
+item: The average temperature of the Earth each year
+why: It describes the whole planet.
+
+topic: 1.7
+sort: Which type of region is each one?
+group: Formal
+item: The country of Mexico
+why: It has an official boundary.
+item: An area where most people speak French
+why: The whole area shares one trait.
+group: Functional
+item: The area served by a subway system
+why: It is organized around stations and lines.
+item: The delivery area of a restaurant
+why: It is organized around one central point.
+item: The area a TV station’s signal reaches
+why: It is centered on the station.
+group: Perceptual
+item: “The Midwest”
+why: People draw its edges in different places.
+item: “Upstate New York”
+why: There is no official line where it begins.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 1.4
+year: 150
+event: Ptolemy writes Geography, with places listed by latitude and longitude
+why: European and Muslim mapmakers used his system for centuries.
+
+topic: 1.2
+year: 1154
+event: Al-Idrisi finishes a world map for King Roger II of Sicily
+why: It drew on reports from many travelers and was among the best maps of its time.
+
+topic: 1.2
+year: 1355
+event: Ibn Battuta’s stories of his travels across Africa and Asia are written down
+why: His travel narrative is a rich source of qualitative data.
+
+topic: 1.1
+year: 1492
+event: Martin Behaim makes one of the oldest globes that still exists
+why: A globe shows the Earth with less distortion than a flat map.
+
+topic: 1.1
+year: 1569
+event: Gerardus Mercator publishes a world map for sailors
+why: It keeps compass direction true but stretches land near the poles.
+
+topic: 1.4
+year: 1761
+event: John Harrison’s sea clock is tested on a voyage to Jamaica
+why: Knowing the exact time let sailors find their longitude.
+
+topic: 1.3
+year: 1790
+event: The United States takes its first national census
+why: The count is used to divide seats in the House of Representatives.
+
+topic: 1.3
+year: 1854
+event: Dr. John Snow maps cholera deaths in London
+why: The map helped him trace the disease to one water pump.
+
+topic: 1.2
+year: 1858
+event: A photographer named Nadar takes the first aerial photo, from a balloon near Paris
+why: It was an early step toward remote sensing.
+
+topic: 1.4
+year: 1884
+event: Delegates from 25 countries choose Greenwich, England, for the prime meridian
+why: The whole world could now use one line for zero degrees longitude.
+
+topic: 1.5
+year: 1911
+event: Ellen Churchill Semple publishes a book that spreads environmental determinism in the US
+why: Later geographers rejected its claim that environment controls culture.
+
+topic: 1.5
+year: 1925
+event: Carl Sauer’s essay argues that culture shapes the landscape
+why: It turned many American geographers away from determinism.
+
+topic: 1.4
+year: 1958
+event: Passenger jets begin regular flights between London and New York
+why: The trip took hours, not days, a clear case of time-space compression.
+
+topic: 1.2
+year: 1963
+event: Roger Tomlinson starts work on the first computer GIS, in Canada
+why: It mapped land use in layers so that planners could compare them.
+
+topic: 1.2
+year: 1972
+event: NASA launches the first Landsat satellite
+why: Landsat images show how land has changed over many decades.
+
+topic: 1.2
+year: 1995
+event: The US satellite navigation system GPS becomes fully operational
+why: It was built for the military and is now in almost every phone.
+
+topic: 1.3
+year: 2005
+event: Google Maps goes online
+why: Online mapping put geographic data in the hands of millions of people.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 1.1, 1.2, 1.5, 1.6
+group: Scales of analysis
+words: Global, Regional, National, Local
+why: These are the levels at which data can be grouped.
+group: Natural resources
+words: Water, Timber, Coal, Soil
+why: People take these from the environment.
+group: Kinds of thematic maps
+words: Choropleth, Cartogram, Isoline, Dot distribution
+why: Each one shows data about a topic in a different way.
+group: Geospatial technologies
+words: GIS, GPS, Remote sensing, Online mapping
+why: These tools collect or show location data.
+
+topic: 1.1, 1.4
+group: What a projection can distort
+words: Shape, Area, Distance, Direction
+why: No flat map keeps all four true.
+group: World map projections
+words: Mercator, Robinson, Gall-Peters, Winkel tripel
+why: Each one makes different trade-offs.
+group: Parts of a map
+words: Title, Legend, Compass rose, Scale bar
+why: These help readers use a map.
+group: Imaginary lines on the Earth
+words: Equator, Prime meridian, Tropic of Cancer, Arctic Circle
+why: They help give the location of places.
+
+topic: 1.2, 1.3
+group: Qualitative sources
+words: Interview, Diary, Photograph, Field notes
+why: They describe places without counting.
+group: Quantitative data
+words: Rainfall, Population, Median age, Rent prices
+why: These are numbers.
+group: Uses of satellite images
+words: Track storms, Map wildfires, Measure ice, Check crops
+why: Images from space show change over large areas.
+group: Government uses of data
+words: Draw districts, Plan schools, Fix roads, Fund hospitals
+why: Public decisions depend on where people live.
+
+topic: 1.4, 1.7
+group: Functional region centers
+words: Airport, TV station, Bank branch, Subway hub
+why: Each is a node with an area around it.
+group: Perceptual regions of the US
+words: The South, The Midwest, The Heartland, Dixie
+why: People draw their borders in different places.
+group: Formal regions
+words: Texas, France, Utah, Japan
+why: Each has an official border.
+group: Things that flow between places
+words: Migrants, Money, Ideas, Freight
+why: Flows connect places.
+
+topic: 1.5, 1.6
+group: Nonrenewable resources
+words: Coal, Oil, Copper, Uranium
+why: The supply in the ground is limited.
+group: Renewable resources
+words: Sunlight, Wind, Timber, Tides
+why: Nature replaces them.
+group: Local areas
+words: Block, Neighborhood, City, School zone
+why: Data for these areas shows fine detail.
+group: Ways people adapt to climate
+words: Air conditioning, Irrigation, Dikes, Insulation
+why: Possibilism points to examples like these.
+
+topic: 1.1, 1.2, 1.4
+group: Spatial patterns
+words: Clustered, Dispersed, Linear, Grid
+why: These words describe how things are arranged.
+group: Relative location clues
+words: Next to, Across from, Near, North of
+why: Each one needs another place as a guide.
+group: Ways to collect data from above
+words: Satellite, Drone, Airplane, Balloon
+why: These are used for remote sensing.
+group: What isolines can join
+words: Same height, Same rainfall, Same temperature, Same pressure
+why: Each isoline joins points of equal value.
+
+topic: 1.5, 1.7
+group: Land uses
+words: Housing, Farming, Parks, Factories
+why: People choose how to use land.
+group: Climate-based regions
+words: Tundra, Desert, Rain forest, Savanna
+why: Each is a formal region with a shared climate.
+group: Signs of unsustainable use
+words: Overfishing, Soil erosion, Dry wells, Clear-cutting
+why: Resources are used faster than they return.
+group: Words for types of regions
+words: Formal, Functional, Perceptual, Vernacular
+why: Perceptual and vernacular mean the same thing.
+
+topic: 1.2, 1.4, 1.6
+group: GIS layers for a city
+words: Roads, Zoning, Flood zones, Water pipes
+why: A GIS can stack these to compare them.
+group: What makes a place unique
+words: Food, Murals, Landmarks, Accents
+why: These help create a sense of place.
+group: Shrinks relative distance
+words: Jet plane, Bridge, Internet, High-speed rail
+why: Each one cuts the time needed to connect.
+group: Scales larger than a city
+words: County, Nation, Continent, World
+why: Data can be grouped at any of these levels.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 1.4
+picture: ap-store-visits.svg
+describe: Column chart of how many times a year people visit one grocery store, by how far away they live. 1 mile: 62 visits. 3 miles: 40. 6 miles: 18. 10 miles: 7. 20 miles: 1.
+credit: Chart made for this site. The store and its numbers are made up.
+question: Which concept does the chart show?
+right: Distance decay
+wrong: Space-time compression
+wrong: Environmental determinism
+wrong: Relative location
+why: Distance decay means that places interact less as the distance between them grows.
+question: Which change would most likely flatten the pattern, so distance mattered less?
+right: The store starts to deliver online orders
+wrong: A second store opens beside this one
+wrong: The price of gas doubles in one year
+wrong: The road to the store is closed for repairs
+why: Delivery removes the trip. Technology that makes distance matter less is an example of space-time compression.
+question: A new store opens 6 miles away. Which customers will this store most likely lose?
+right: Those who live closer to the new store
+wrong: Those who live within 1 mile of this store
+wrong: Those who have shopped here the longest
+wrong: Those who visit more than once each week
+why: People tend to choose the nearest place that meets their needs, because a shorter trip costs less time and money.
+write: Explain ONE way that modern technology has reduced the effect of distance on how people or businesses interact.
+earns: Names a specific technology, such as video calls, container ships or online shopping
+earns: Explains how it makes distance matter less
+example: Video calls let people in different countries work together at the same time. A company in Denver can hire a designer in India and meet every day, so the distance between them hardly affects their work.
+
+topic: 1.3
+text: A city wants to open two health clinics. A planner uses a computer program to stack several maps of the city: where people without cars live, where the bus routes run, how old residents are and where clinics already exist. The planner also visits three neighborhoods and asks people what makes it hard to see a doctor.
+credit: Example written for this site, based on how city planners work
+question: Which tool stacks maps in layers like this?
+right: A geographic information system
+wrong: A global positioning system
+wrong: A satellite sensor
+wrong: A paper reference map
+why: A geographic information system, or GIS, stores data in layers so people can look for patterns among them.
+question: Which part of the planner’s work collects qualitative data?
+right: Asking residents what makes it hard to see a doctor
+wrong: Counting the people without cars in each area
+wrong: Mapping the number of bus stops on each street
+wrong: Finding the average age of people on each block
+why: Residents’ own words describe experiences. Counts and averages are quantitative data.
+question: Which spot would the layers most likely suggest for a new clinic?
+right: On a bus route, near many older residents without cars
+wrong: Beside a clinic that is already open and easy to reach
+wrong: At the edge of the city, where the land costs the least
+wrong: In an area where most people own at least two cars
+why: Putting the layers together shows where the need is high and people can still get there.
+write: Explain ONE way that a government could use geographic data to help people after a natural disaster.
+earns: Names a specific kind of data, such as satellite images or population maps
+earns: Explains the decision that the data would help the government make
+example: After a hurricane, a government can compare satellite images from before and after the storm. The images show which roads and homes are flooded, so leaders know where to send boats, food and doctors first.
+
+topic: 1.7
+text: Region 1 is the state of Colorado, where everyone follows the same state laws. Region 2 is the area around Denver where people watch the city’s TV news. It is strongest near the city and fades farther out. Region 3 is “the Midwest.” People disagree about which states belong to it.
+credit: Descriptions written for this site
+question: What type of region is Region 2?
+right: Functional
+wrong: Formal
+wrong: Perceptual
+wrong: Physical
+why: A functional, or nodal, region is organized around a central point, such as a city’s TV stations.
+question: Why do people disagree about the borders of Region 3?
+right: It is based on feelings and ideas
+wrong: It is based on laws that often change
+wrong: Its borders are set by each state
+wrong: It has never been shown on a map
+why: A perceptual, or vernacular, region exists in people’s minds, so its edges depend on whom you ask.
+question: Which is another example of the same type of region as Region 1?
+right: The country of Brazil
+wrong: The delivery area of a pizza shop
+wrong: The part of town people call “uptown”
+wrong: The area an airport serves
+why: A formal region shares a measured trait across its whole area, such as one government or one main language.
+write: Explain ONE way that looking at a different scale, such as a county in place of a country, can change what a map shows.
+earns: Gives a specific example with two scales
+earns: Explains what shows up at one scale but is hidden at the other
+example: A map of income by country can make the United States look wealthy everywhere. A map by county shows areas with high poverty, such as parts of Appalachia, that the national average hides.

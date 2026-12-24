@@ -1,0 +1,2779 @@
+# US History, Period 7: 1890–1945
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 7.1 Contextualizing Period 7
+
+topic: 7.1
+question: Which trend helped shape the United States between 1890 and 1945?
+right: More Americans came to live in cities than in rural areas
+wrong: Most Americans left factory work for jobs on western farms
+wrong: The federal government became much smaller and less active
+wrong: The country avoided all wars outside its borders
+why: The 1920 census was the first to show more people living in urban than rural areas.
+
+topic: 7.1
+question: Which pattern best sums up the nation’s economy from 1890 to 1945?
+right: Growth, then depression, then recovery
+wrong: Steady decline with little recovery
+wrong: Slow growth led mainly by farming
+wrong: Constant growth, helped by the war years
+why: The Great Depression ended as the nation geared up for World War II.
+
+topic: 7.1
+question: How did the federal government’s role in the economy change from 1900 to 1940?
+right: It took on more regulation and more aid to citizens
+wrong: It handed most regulation of business to the states
+wrong: It gave up its power to collect income taxes
+wrong: It stopped enforcing antitrust laws
+why: Progressive reforms and the New Deal both expanded its role.
+
+topic: 7.1
+question: Which hardship did Americans face in both the 1890s and the 1930s?
+right: A severe economic depression
+wrong: A world war fought in Europe
+wrong: A nationwide ban on alcohol
+wrong: A foreign attack on a US naval base
+why: The Panic of 1893 and the Great Depression both cost huge numbers of people their jobs.
+
+topic: 7.1
+question: How did the place of the US in the world change between 1890 and 1945?
+right: It grew from a regional power into a global leader
+wrong: It fell from a global leader to a minor power
+wrong: It stayed neutral in every major conflict overseas
+wrong: It gave up all of its overseas territories
+why: Victory in two world wars, along with a huge economy, raised its influence.
+
+topic: 7.1
+question: How did many Americans change where they lived in the early 1900s?
+right: They left farms for work in cities
+wrong: They left cities for homesteads in the West
+wrong: They left the North for jobs on cotton farms
+wrong: They left the US for new colonies in Asia
+why: Factories and other city jobs drew people from rural areas, and World War I sped up the move.
+
+# 7.2 Imperialism: Debates
+
+topic: 7.2
+question: Which argument did supporters of American expansion make in the 1890s?
+right: The US needed overseas markets and naval bases
+wrong: The Constitution required the US to gain colonies
+wrong: Expansion would let the US cut its navy
+wrong: New territories would become states right away
+why: Writers such as Alfred Thayer Mahan linked national power to a strong navy and overseas bases.
+
+topic: 7.2
+question: What did the Anti-Imperialist League argue?
+right: Ruling other peoples without consent broke US ideals
+wrong: The US should take over Canada before moving into Asia
+wrong: Colonies should be shared with Great Britain
+wrong: The navy was too small to win a war
+why: Members included Mark Twain and Andrew Carnegie.
+
+topic: 7.2
+question: How did the idea of a “closed” frontier affect the debate over expansion in the 1890s?
+right: Some argued the US needed new places to expand overseas
+wrong: Most people agreed that the US should stop trading with Asia
+wrong: Many settlers left the West and moved to eastern cities
+wrong: Congress gave some western land back to Mexico
+why: The 1890 census reported that a clear frontier line no longer existed.
+
+topic: 7.2
+question: What did Alfred Thayer Mahan say a great nation needed?
+right: A strong navy with bases around the world
+wrong: A large army kept at home during peacetime
+wrong: A small government with no debt
+wrong: A long border protected by forts
+why: His 1890 book influenced leaders such as Theodore Roosevelt.
+
+topic: 7.2
+question: What happened in Hawaii in 1893?
+right: American planters helped overthrow Queen Liliuokalani
+wrong: Queen Liliuokalani signed a treaty to join the US
+wrong: Native Hawaiians voted to become a US state
+wrong: Spain sold the islands to the US
+why: The US annexed Hawaii in 1898.
+
+topic: 7.2
+question: How did some imperialists of the 1890s use ideas about race?
+right: They claimed a duty to “civilize” other peoples
+wrong: They said other cultures should be left alone
+wrong: They argued for equal voting rights in every colony
+wrong: They said colonies should be freed at once
+why: Claims that some races were superior were used to justify ruling people without their consent.
+
+topic: 7.2
+question: Which older US policy did anti-imperialists of the 1890s often point to?
+right: Staying out of foreign entanglements
+wrong: Sharing colonies with European powers
+wrong: Keeping a large army in Asia
+wrong: Annexing land to spread slavery
+why: They argued that an overseas empire broke with a long tradition of isolationism.
+
+topic: 7.2
+question: Why did labor leaders such as Samuel Gompers oppose taking the Philippines?
+right: They feared competition from low-paid workers
+wrong: They wanted Spain to keep its empire in Asia
+wrong: They hoped to take over Canada instead
+wrong: They thought the war with Spain was still going on
+why: Some anti-imperialists argued from principle. Others worried about jobs, or held racist views of Filipinos.
+
+# 7.3 The Spanish–American War
+
+topic: 7.3
+question: What event in Havana harbor in 1898 pushed the US toward war with Spain?
+right: The explosion of the USS Maine
+wrong: The sinking of the passenger ship Lusitania
+wrong: The attack on Fort Sumter
+wrong: The capture of San Juan Hill
+why: Newspapers blamed Spain, though the cause of the explosion was never proved.
+
+topic: 7.3
+question: Which territories did the US gain from Spain after the 1898 war?
+right: Puerto Rico, Guam and the Philippines
+wrong: Hawaii, Alaska and the Panama Canal
+wrong: Cuba, Haiti and the Dominican Republic
+wrong: Florida, Texas and California
+why: Cuba became independent in name, but the US kept strong influence there.
+
+topic: 7.3
+question: What followed the US decision to keep the Philippines?
+right: A war with Filipinos who wanted independence
+wrong: A vote in Congress to make the islands a state
+wrong: A treaty handing the islands to Japan
+wrong: A peaceful return of the islands to Spain
+why: Emilio Aguinaldo led the fight for independence in a war that began in 1899.
+
+topic: 7.3
+question: What was “yellow journalism”?
+right: Exaggerated news stories meant to sell papers
+wrong: Reports written and approved by government officials
+wrong: Newspapers printed in several languages
+wrong: Articles by reformers about unsafe factories
+why: Such stories built public support for war with Spain in 1898.
+
+topic: 7.3
+question: What did the Open Door policy seek in China?
+right: Equal trading rights for the US and other powers
+wrong: A US colony in one of the port cities
+wrong: An end to all foreign trade in China
+wrong: A military alliance between China and Japan
+why: Secretary of State John Hay announced it in 1899.
+
+topic: 7.3
+question: What did the Platt Amendment of 1901 let the US do?
+right: Step into Cuban affairs
+wrong: Make the Philippines a state
+wrong: Buy Puerto Rico from Spain
+wrong: Ban trade with China
+why: Cuba had to accept the terms before US troops would leave. The US also got a naval base at Guantánamo Bay.
+
+topic: 7.3
+question: How did controlling the Philippines affect US interests in Asia?
+right: It gave the US a base for more trade and influence
+wrong: It ended US trade with China and Japan
+wrong: It made the US and Spain close allies in the Pacific
+wrong: It led the US to close its ports on the West Coast
+why: The US became more involved in Asia after 1898, including through the Open Door policy.
+
+# 7.4 The Progressives
+
+topic: 7.4
+question: What did muckrakers do?
+right: They exposed corruption and unsafe conditions in print
+wrong: They ran political machines in large cities
+wrong: They led labor unions in crowded factory districts
+wrong: They wrote advertisements for large companies
+why: Examples include Ida Tarbell on Standard Oil and Lincoln Steffens on city government.
+
+topic: 7.4
+question: Upton Sinclair’s novel “The Jungle” helped lead to which reform?
+right: Meat inspection
+wrong: The income tax
+wrong: Votes for women
+wrong: National parks
+why: Readers were shocked by its scenes of meatpacking plants. The Meat Inspection Act passed in 1906.
+
+topic: 7.4
+question: What did the 17th Amendment change?
+right: Voters began electing US senators directly
+wrong: Women gained the right to vote in all states
+wrong: The sale of alcohol was banned
+wrong: Congress could tax incomes
+why: State legislatures had chosen senators before 1913.
+
+topic: 7.4
+question: How did John Muir’s view of nature differ from Gifford Pinchot’s?
+right: Muir wanted to preserve wild land, and Pinchot wanted managed use
+wrong: Muir wanted to sell public land, and Pinchot wanted the states to run it
+wrong: Muir favored dams, and Pinchot opposed every one
+wrong: Muir ignored forests, and Pinchot ignored rivers
+why: This was the debate between preservation and conservation.
+
+topic: 7.4
+question: What was a common goal of Progressive reformers?
+right: Using government to fix social and economic problems
+wrong: Ending all government rules for business
+wrong: Returning to an economy of small, independent farms
+wrong: Giving political machines more control
+why: Many reformers were middle class, and many were women.
+
+topic: 7.4
+question: Which question divided Progressive reformers?
+right: Whether experts or ordinary voters should have more power
+wrong: Whether cities had serious social problems to solve
+wrong: Whether government should ever help solve problems
+wrong: Whether large trusts existed in the oil industry
+why: Some wanted more democracy, such as the initiative. Others trusted trained experts to run government well.
+
+topic: 7.4
+question: How did many white Progressives respond to segregation in the South?
+right: They supported it or ignored it
+wrong: They ended it with a federal law
+wrong: They made ending it their main goal
+wrong: They got the Supreme Court to overturn it
+why: Black reformers such as Ida B. Wells and W. E. B. Du Bois fought segregation, often without white Progressives’ help.
+
+topic: 7.4
+question: What did the 16th Amendment (1913) allow?
+right: A federal income tax
+wrong: Direct election of senators
+wrong: A ban on alcohol
+wrong: Votes for women
+why: It gave the federal government a new way to raise money besides tariffs.
+
+topic: 7.4
+question: What change followed the 1911 Triangle Shirtwaist factory fire?
+right: New York passed worker safety laws
+wrong: Congress banned factory work for women
+wrong: Most clothing makers left the country
+wrong: Cities closed their garment factories
+why: The fire killed 146 workers, most of them young immigrant women. Some exits had been locked.
+
+# 7.5 World War I: Military and Diplomacy
+
+topic: 7.5
+question: Which German action helped bring the US into World War I in 1917?
+right: Unrestricted submarine warfare
+wrong: The invasion of Poland
+wrong: The bombing of Pearl Harbor
+wrong: The building of the Berlin Wall
+why: Germany’s submarine attacks and the Zimmermann Telegram moved Congress to declare war.
+
+topic: 7.5
+question: What did the Zimmermann Telegram propose?
+right: An alliance between Germany and Mexico against the US
+wrong: A secret peace treaty between Germany and Great Britain
+wrong: A trade deal between Germany and Canada
+wrong: A British plan to blockade American ports
+why: Germany offered to help Mexico regain land lost to the US.
+
+topic: 7.5
+question: Why did the US Senate reject the Treaty of Versailles?
+right: Many senators feared the League of Nations
+wrong: Most senators thought it was too easy on Germany
+wrong: The treaty required the US to give up Hawaii
+wrong: Woodrow Wilson asked the Senate to vote it down
+why: Henry Cabot Lodge led critics who worried about being pulled into future wars.
+
+topic: 7.5
+question: What reason did Woodrow Wilson give for entering World War I?
+right: To make the world safe for democracy
+wrong: To win new colonies in Africa and Asia
+wrong: To punish Britain for its naval blockade
+wrong: To stop a communist revolution in Russia
+why: Wilson presented the war as a defense of democratic principles.
+
+topic: 7.5
+question: How did US entry into World War I affect the fighting?
+right: It helped tip the balance toward the Allies
+wrong: It gave Germany a quick victory in France
+wrong: It had little effect because few troops arrived
+wrong: It led Russia to rejoin the fighting
+why: Fresh troops and supplies arrived as both sides were worn out.
+
+topic: 7.5
+question: How did US policy toward Europe’s war change from 1914 to 1917?
+right: From neutrality to joining the Allies
+wrong: From joining Germany to staying neutral
+wrong: From fighting in France to seeking peace
+wrong: From an alliance with Russia to isolation
+why: Wilson called for neutrality in 1914 and asked Congress to declare war in April 1917.
+
+topic: 7.5
+question: What did the American Expeditionary Forces bring to the Allies in 1918?
+right: Fresh troops late in the war
+wrong: Command of all the Allied armies
+wrong: The first use of poison gas
+wrong: Most of the fighting since 1914
+why: The US role in combat was fairly limited, but its troops and supplies helped tip the balance.
+
+topic: 7.5
+question: Which part of Wilson’s peace plan made it into the Treaty of Versailles?
+right: A League of Nations
+wrong: An end to all colonies
+wrong: Freedom of the seas
+wrong: Peace without blaming Germany
+why: The treaty also blamed Germany for the war and made it pay, which Wilson had hoped to avoid.
+
+# 7.6 World War I: Home Front
+
+topic: 7.6
+question: What did the Espionage and Sedition Acts do during World War I?
+right: They punished speech that criticized the war effort
+wrong: They let the government seize factories during strikes
+wrong: They ended the military draft
+wrong: They protected newspapers from government control
+why: The Supreme Court upheld a conviction under the Espionage Act in Schenck v. United States.
+
+topic: 7.6
+question: What was the Great Migration of the early 1900s?
+right: Black Southerners moving to northern cities
+wrong: Farmers leaving the Plains during the Dust Bowl
+wrong: Europeans settling the first English colonies
+wrong: Families moving from cities to the suburbs
+why: People sought jobs in wartime industry and an escape from segregation and violence.
+
+topic: 7.6
+question: What was the First Red Scare of 1919 and 1920?
+right: Fear of communists and radicals
+wrong: Fear that Mexico would invade Texas
+wrong: Panic over falling stock prices
+wrong: Worry about the spread of influenza
+why: The Palmer Raids arrested thousands, often without proper evidence.
+
+topic: 7.6
+question: What did many Black migrants find in northern cities during World War I?
+right: Better-paying jobs but continued discrimination
+wrong: Homes in suburbs that were open to all
+wrong: An end to racial segregation
+wrong: The same low pay they had earned on farms
+why: Race riots broke out in several cities, including Chicago in 1919.
+
+topic: 7.6
+question: How did the government build public support for World War I?
+right: Through posters, speeches and films
+wrong: By promising a quick end to the draft
+wrong: By letting voters decide on the war
+wrong: By cutting income taxes
+why: The Committee on Public Information ran the campaign.
+
+topic: 7.6
+question: How did World War I affect immigration from Europe?
+right: The number of arrivals dropped sharply
+wrong: The number of arrivals reached a record high
+wrong: Most arrivals were soldiers from Germany
+wrong: Congress paid people to come from Italy
+why: Immigration peaked just before the war. After the war, new quotas kept the numbers low.
+
+topic: 7.6
+question: Why did many Americans distrust strikers in 1919?
+right: They linked unions with radicals and revolution
+wrong: They thought the strikes would help Germany win
+wrong: They believed that workers already owned the factories
+wrong: They feared that strikes would bring back the draft
+why: The Russian Revolution of 1917 made many people afraid that communism would spread.
+
+# 7.7 1920s: Innovations in Communication and Technology
+
+topic: 7.7
+question: How did mass production change life in the 1920s?
+right: Cars and appliances became affordable to more families
+wrong: Most families made their own goods at home
+wrong: Most factories closed because goods lasted longer
+wrong: Prices of cars rose beyond the reach of middle-class families
+why: The moving assembly line cut the cost of Ford’s Model T.
+
+topic: 7.7
+question: How did radio and movies affect American culture in the 1920s?
+right: They spread a shared national culture
+wrong: They ended regional newspapers
+wrong: They kept rural areas cut off from cities
+wrong: They were available only to the wealthy
+why: People across the country heard the same programs and followed the same stars.
+
+topic: 7.7
+question: How did many families in the 1920s pay for cars and appliances?
+right: On credit, with monthly payments
+wrong: With checks from Social Security
+wrong: By trading in farm crops
+wrong: With money from the GI Bill
+why: Installment buying raised sales and also raised household debt.
+
+topic: 7.7
+question: What did advertising in the 1920s encourage people to do?
+right: Buy new consumer goods
+wrong: Save more of their income
+wrong: Make clothing at home
+wrong: Move back to small farms
+why: Ads linked products to success, beauty and modern life.
+
+topic: 7.7
+question: How did the automobile change daily life in the 1920s?
+right: It made living outside the city easier
+wrong: It ended the use of railroads for freight
+wrong: It made cities smaller within a few years
+wrong: It kept rural families more isolated
+why: It also supported new businesses such as gas stations and roadside hotels.
+
+topic: 7.7
+question: What did the spread of electricity to homes in the 1920s make possible?
+right: A boom in home appliances
+wrong: The first telegraph messages
+wrong: An end to work in factories
+wrong: Cheap land on the Great Plains
+why: Families bought radios, irons, vacuum cleaners and washing machines. Most farms still lacked electric power.
+
+topic: 7.7
+question: Which group shared the least in the consumer boom of the 1920s?
+right: Farmers facing low crop prices
+wrong: Workers in Detroit’s car industry
+wrong: Middle-class families in suburbs
+wrong: Owners of radio stations
+why: Crop prices fell after World War I, and many farmers were stuck with debt.
+
+topic: 7.7
+question: How did assembly lines change the work of many factory workers?
+right: They repeated one small task all day
+wrong: They built each product from start to finish
+wrong: They set their own hours and speed
+wrong: They needed years of training for each job
+why: The work was faster and often dull. Henry Ford raised pay to $5 a day partly to keep workers from quitting.
+
+# 7.8 1920s: Cultural and Political Controversies
+
+topic: 7.8
+question: What was the Harlem Renaissance?
+right: A flowering of Black art, music and writing
+wrong: A program to rebuild New York’s harbor
+wrong: A religious revival led by traveling preachers
+wrong: A strike by garment workers in New York
+why: Langston Hughes and Zora Neale Hurston were among its writers.
+
+topic: 7.8
+question: What did the immigration quota laws of 1921 and 1924 do?
+right: They limited arrivals from southern and eastern Europe
+wrong: They ended all limits on immigration from Asia
+wrong: They gave free land to immigrants from Italy
+wrong: They set equal limits for every country
+why: The 1924 law also barred nearly all immigration from Asia.
+
+topic: 7.8
+question: What was the 1925 Scopes Trial about?
+right: Teaching evolution in a public school
+wrong: Selling alcohol during Prohibition
+wrong: Joining a communist group
+wrong: Teaching a banned foreign language
+why: The Tennessee trial showed the clash between modern and traditional religious views.
+
+topic: 7.8
+question: What did the 18th Amendment begin?
+right: Prohibition
+wrong: Women’s suffrage
+wrong: The income tax
+wrong: Social Security
+why: The ban on alcohol led to illegal sales and organized crime. It was repealed in 1933.
+
+topic: 7.8
+question: Why did many people see “flappers” as a challenge to tradition in the 1920s?
+right: They broke older rules for women
+wrong: They moved from cities back to farms
+wrong: They led the fight for Prohibition
+wrong: They urged women to have large families
+why: They were a sign of wider debates about gender roles.
+
+topic: 7.8
+question: Whom did the revived Ku Klux Klan of the 1920s target?
+right: Black Americans, immigrants, Catholics and Jews
+wrong: Factory owners who cut the pay of white workers
+wrong: Women who joined the temperance movement
+wrong: Business leaders who supported Prohibition
+why: The Klan grew to millions of members, including many in the North and Midwest.
+
+topic: 7.8
+question: Which best describes the cultural debates of the 1920s?
+right: Modern ideas clashed with traditional values
+wrong: Imperialists clashed with anti-imperialists
+wrong: Supporters of silver clashed with bankers
+wrong: Hawks clashed with doves over a war
+why: Americans argued about gender roles, science, religion, race and immigration.
+
+topic: 7.8
+question: How did the Great Migration help bring about the Harlem Renaissance?
+right: It brought many Black artists and audiences to New York
+wrong: It moved most Black writers from New York to the South
+wrong: It ended segregation in New York’s clubs and theaters
+wrong: It gave Harlem a city government of its own
+why: People from the South and the Caribbean built a large community in Harlem.
+
+# 7.9 The Great Depression
+
+topic: 7.9
+question: Which was a cause of the Great Depression?
+right: Banks and investors had taken on too much debt
+wrong: The government spent heavily on Social Security
+wrong: Too few goods were being made for eager buyers
+wrong: The US had lost its colonies in a war
+why: Weak banks, overproduction and stock speculation made the 1929 crash much worse.
+
+topic: 7.9
+question: What were “Hoovervilles”?
+right: Shantytowns where homeless people lived
+wrong: Towns built for the workers at Hoover Dam
+wrong: New suburbs with low-cost homes
+wrong: Camps where young men planted trees
+why: The name mocked President Herbert Hoover, whom many blamed for the Depression.
+
+topic: 7.9
+question: What happened when many people tried to take their money out of banks at the same time in the early 1930s?
+right: Many banks ran out of cash and failed
+wrong: Banks paid higher interest to every customer
+wrong: The government closed the stock market for good
+wrong: Prices rose quickly across the country
+why: People without insured deposits lost their savings.
+
+topic: 7.9
+question: What made the Dust Bowl of the 1930s so severe?
+right: Drought combined with farming that left soil bare
+wrong: Floods that washed away crops along the rivers
+wrong: A huge volcanic eruption in the Rocky Mountains
+wrong: Heavy bombing during wartime
+why: Many families left the southern Plains, and many went to California.
+
+topic: 7.9
+question: How did President Hoover first respond to the Depression?
+right: He relied mainly on voluntary action
+wrong: He created Social Security in his first month
+wrong: He took control of the nation’s banks
+wrong: He sent monthly checks to every family
+why: He later approved some federal programs, but critics said they did too little.
+
+topic: 7.9
+question: What did many families who left the Dust Bowl find in California?
+right: Low-paid farm work and hostility
+wrong: Free land under the Homestead Act
+wrong: Steady factory jobs at high pay
+wrong: Farms without any owners
+why: Many moved from farm to farm picking crops. Locals often insulted them as “Okies”.
+
+topic: 7.9
+question: Why did the “Bonus Army” go to Washington, DC, in 1932?
+right: To ask for early payment of a veterans’ bonus
+wrong: To protest US entry into World War II
+wrong: To demand higher pay for soldiers in Europe
+wrong: To support Hoover’s run for a second term
+why: They were World War I veterans who needed the money. The Army drove them out, which hurt Hoover’s image.
+
+topic: 7.9
+question: Why did hundreds of thousands of people of Mexican descent leave the US in the 1930s?
+right: Officials pressured or forced many to go
+wrong: The Bracero Program sent them home
+wrong: Mexico was not affected by the Depression
+wrong: A new treaty moved the border north
+why: Many were blamed for taking scarce jobs. Many of those who left were US citizens.
+
+# 7.10 The New Deal
+
+topic: 7.10
+question: What was the main purpose of New Deal programs such as the CCC and WPA?
+right: To give jobs to unemployed people
+wrong: To train soldiers for war in Europe
+wrong: To lower taxes on large companies
+wrong: To sell public land to farmers
+why: Workers built roads, parks, schools and other public projects.
+
+topic: 7.10
+question: What did the Social Security Act of 1935 create?
+right: Support for older people and the unemployed
+wrong: Free health care for every American citizen
+wrong: A national system of public universities
+wrong: Insurance for money kept in banks
+why: Bank deposits were insured by the FDIC, a separate program.
+
+topic: 7.10
+question: Which long-term change came from the New Deal?
+right: People expected more economic help from government
+wrong: The federal government stopped regulating banks
+wrong: Labor unions were banned from most industries
+wrong: The two-party system came to an end
+why: The New Deal did not end the Depression, but it left lasting agencies and programs.
+
+topic: 7.10
+question: Why did Franklin Roosevelt try to add justices to the Supreme Court in 1937?
+right: The Court had struck down parts of the New Deal
+wrong: Several justices had resigned at the same time
+wrong: The Constitution required 15 justices
+wrong: Congress had asked for a much larger Court
+why: The plan failed, but the Court became more willing to uphold New Deal laws.
+
+topic: 7.10
+question: How did the New Deal change party loyalty?
+right: Many working-class voters became Democrats
+wrong: Most Black voters became Republicans
+wrong: Most farmers joined the Socialist Party
+wrong: Most business leaders became Democrats
+why: This New Deal coalition shaped elections for decades.
+
+topic: 7.10
+question: What did critics such as Huey Long say about the New Deal?
+right: It did too little to help the poor
+wrong: It gave far too much help to unions
+wrong: It spent too much money on the navy
+wrong: It should have left the banks alone
+why: Long wanted to tax the rich heavily and share the wealth. Critics on the right said the New Deal went too far.
+
+topic: 7.10
+question: What did the Wagner Act of 1935 protect?
+right: Workers’ right to form unions
+wrong: Farmers’ right to free land
+wrong: Banks’ right to set their own rules
+wrong: Companies’ right to fire strikers
+why: Union membership grew quickly after it passed.
+
+topic: 7.10
+question: How did conservatives in Congress and the Supreme Court affect the New Deal?
+right: They limited how far it went
+wrong: They doubled what it spent
+wrong: They wrote most of its programs
+wrong: They ended Social Security
+why: The Court struck down the NRA and the first AAA, and Congress blocked some later plans.
+
+# 7.11 Interwar Foreign Policy
+
+topic: 7.11
+question: What was the purpose of the Neutrality Acts of the 1930s?
+right: To keep the US out of foreign wars
+wrong: To build an alliance with Germany
+wrong: To send troops to help China
+wrong: To take control of the Panama Canal
+why: Many Americans thought entering World War I had been a mistake.
+
+topic: 7.11
+question: What did the Lend-Lease Act of 1941 allow?
+right: The US could supply weapons to the Allies
+wrong: The US could rent land to homeless farmers
+wrong: Banks could lend money to Germany and Italy
+wrong: Britain could draft American citizens
+why: The program helped Britain, and later the Soviet Union, before the US entered the war.
+
+topic: 7.11
+question: What was a common US approach to world affairs in the 1920s?
+right: Acting alone and avoiding binding alliances
+wrong: Taking a leading role in the League of Nations
+wrong: Sending armies to defend France
+wrong: Ending all trade and investment overseas
+why: The US still used treaties, investment and some military action.
+
+topic: 7.11
+question: What did the Good Neighbor Policy of the 1930s promise Latin America?
+right: Less US military interference
+wrong: Statehood for Caribbean islands
+wrong: A shared army with the US
+wrong: Free land in the US
+why: Franklin Roosevelt withdrew troops from places such as Haiti.
+
+topic: 7.11
+question: What brought the US fully into World War II?
+right: Japan’s attack on Pearl Harbor
+wrong: Germany’s invasion of Poland
+wrong: Germany’s sinking of the Lusitania
+wrong: Italy’s invasion of Ethiopia
+why: Congress declared war on Japan the next day, December 8, 1941.
+
+topic: 7.11
+question: How did most Americans respond to the rise of fascism in Europe in the late 1930s?
+right: They were concerned but opposed going to war
+wrong: They called for sending US troops right away
+wrong: They wanted an alliance with Italy and Germany
+wrong: They asked the League of Nations to defend the US
+why: That view held until the attack on Pearl Harbor in December 1941.
+
+topic: 7.11
+question: What did the “cash and carry” policy of 1939 let Britain and France do?
+right: Buy US weapons if they paid and shipped them
+wrong: Borrow US warships without paying for them
+wrong: Hire US soldiers to serve in their armies
+wrong: Trade their colonies for loans from US banks
+why: It let the US help them while trying to avoid attacks on American ships.
+
+# 7.12 World War II: Mobilization
+
+topic: 7.12
+question: How did World War II affect many women in the US?
+right: They took industrial jobs once held mostly by men
+wrong: They lost the right to work outside the home during the war
+wrong: They were drafted into combat units
+wrong: They were moved from cities to farms by law
+why: “Rosie the Riveter” became a symbol of women in war industries.
+
+topic: 7.12
+question: What did Executive Order 9066 lead to in 1942?
+right: The forced removal of Japanese Americans to camps
+wrong: The end of racial segregation in the armed forces
+wrong: The building of the first atomic bomb
+wrong: The rationing of gasoline and sugar
+why: About 120,000 people were held, and most were US citizens.
+
+topic: 7.12
+question: What did the “Double V” campaign call for?
+right: Victory over fascism abroad and racism at home
+wrong: Victory in both Europe and the Pacific by 1943
+wrong: Twice as many war bonds sold each year
+wrong: Two terms for every US president
+why: A Black newspaper, the Pittsburgh Courier, promoted the campaign.
+
+topic: 7.12
+question: What was the Bracero Program?
+right: A plan to bring in Mexican farmworkers
+wrong: A plan to train women as military pilots
+wrong: A camp system for prisoners of war
+wrong: A program to build new homes
+why: It began in 1942 to fill wartime labor shortages.
+
+topic: 7.12
+question: How did World War II affect the Great Depression?
+right: War production ended mass unemployment
+wrong: War spending caused the Depression to begin
+wrong: The war closed most American factories
+wrong: The war had no effect on jobs
+why: Factories hired millions of workers to make weapons and supplies.
+
+topic: 7.12
+question: Why did many Americans move to the West Coast during World War II?
+right: To work in shipyards and aircraft plants
+wrong: To escape fighting on the East Coast
+wrong: To claim free farmland from the government
+wrong: To take jobs in new car factories
+why: Government contracts brought war industries and jobs to cities such as Los Angeles and Seattle.
+
+topic: 7.12
+question: What did the Supreme Court decide in Korematsu v. United States (1944)?
+right: The removal of Japanese Americans was allowed
+wrong: The removal of Japanese Americans had to stop
+wrong: War factories had to pay women and men equally
+wrong: Segregated Army units broke the Constitution
+why: In 1988, Congress apologized and paid survivors of the camps.
+
+# 7.13 World War II: Military
+
+topic: 7.13
+question: What was the goal of the D-Day invasion of June 1944?
+right: To open a western front and free France
+wrong: To capture islands close enough to bomb Japan
+wrong: To rescue the US fleet at Pearl Harbor
+wrong: To push Germany out of North Africa
+why: Allied troops landed on the beaches of Normandy.
+
+topic: 7.13
+question: What was the US strategy of “island hopping” in the Pacific?
+right: Taking key islands while skipping others
+wrong: Moving civilians from island to island for safety
+wrong: Bombing every island held by Japan
+wrong: Trading islands with Japan for peace
+why: Captured islands gave the US bases closer and closer to Japan.
+
+topic: 7.13
+question: Who were the Navajo Code Talkers?
+right: Marines who sent coded messages
+wrong: Spies who worked inside Germany
+wrong: Scientists who built the atomic bomb
+wrong: Pilots who trained in Alabama
+why: The Japanese military never broke the code.
+
+topic: 7.13
+question: What did Allied troops learn more about as they freed parts of Europe in 1945?
+right: The Holocaust
+wrong: The Zimmermann Telegram
+wrong: The Marshall Plan
+wrong: The Berlin Airlift
+why: Nazi Germany murdered six million Jews and millions of other people.
+
+topic: 7.13
+question: Why does the use of atomic bombs on Japan in 1945 remain debated?
+right: They helped end the war but killed many civilians
+wrong: They were dropped after Japan had surrendered
+wrong: They were used without any effect on the war’s end
+wrong: They were used without the president’s approval
+why: Historians still argue about whether other choices could have ended the war.
+
+topic: 7.13
+question: How did Black Americans’ military service in World War II affect the debate over segregation?
+right: It strengthened calls to end segregation
+wrong: It ended segregation in the South by 1945
+wrong: It led most leaders to drop the issue
+wrong: It brought about the first Jim Crow laws
+why: More than a million Black Americans served, mostly in segregated units. The armed forces were ordered to desegregate in 1948.
+
+topic: 7.13
+question: Which goal did US and British leaders agree to put first in World War II?
+right: Defeating Germany
+wrong: Defeating Japan
+wrong: Freeing the Philippines
+wrong: Protecting Hawaii
+why: Leaders saw Germany as the greater danger, but the US fought in both Europe and the Pacific.
+
+# 7.14 Postwar Diplomacy
+
+topic: 7.14
+question: What position did the US hold at the end of World War II?
+right: It was one of the world’s most powerful nations
+wrong: It was deep in an economic depression
+wrong: It had lost most of its factories to enemy bombing
+wrong: It had one of the smallest armies among the Allies
+why: Much of Europe and Asia was in ruins, while US industry had grown.
+
+topic: 7.14
+question: What did leaders discuss at the Yalta Conference in 1945?
+right: How to organize Europe after the war
+wrong: How to end the war in Vietnam
+wrong: Whether the US should enter World War II
+wrong: How to pay for the New Deal
+why: Roosevelt, Churchill and Stalin attended.
+
+topic: 7.14
+question: What was the purpose of the United Nations when it was founded in 1945?
+right: To help prevent future wars
+wrong: To set world prices for oil and food
+wrong: To rebuild the German army
+wrong: To unite the world’s communist countries
+why: The US became a permanent member of its Security Council.
+
+topic: 7.14
+question: Why did US power grow so much compared with other nations by 1945?
+right: Its factories and cities had not been destroyed
+wrong: It had stayed neutral for nearly all of the war
+wrong: It had gained new colonies in Europe
+wrong: It had the world’s largest population
+why: War had devastated much of Europe and Asia.
+
+topic: 7.14
+question: What did the Potsdam Declaration of July 1945 demand?
+right: The surrender of Japan
+wrong: The surrender of Italy
+wrong: The return of Alaska to Russia
+wrong: The end of the United Nations
+why: It warned of “prompt and utter destruction”. The first atomic bomb was used 11 days later.
+
+topic: 7.14
+question: What did the 1944 Bretton Woods conference help create?
+right: The World Bank and the International Monetary Fund
+wrong: The NATO alliance and the Warsaw Pact
+wrong: The League of Nations and the World Court
+wrong: The Federal Reserve and the FDIC
+why: They were meant to steady the world economy, and they gave the US a leading role in it.
+
+topic: 7.14
+question: What role did the US play in Japan after the war?
+right: It led the occupation and pushed for democracy
+wrong: It split Japan with the Soviet Union and China
+wrong: It left right away and stayed out of Japan’s affairs
+wrong: It made Japan a US territory like Guam
+why: Under Douglas MacArthur, Japan got a new constitution that gave women the vote and gave up war.
+
+# 7.15 Comparison in Period 7
+
+topic: 7.15
+question: How did US involvement after World War II differ from after World War I?
+right: The US joined a world peace organization
+wrong: The US refused to sign any peace agreement
+wrong: The US ended all trade with Europe
+wrong: The US gave up its army and navy
+why: The US stayed out of the League of Nations but helped found the United Nations.
+
+topic: 7.15
+question: What did the Progressive Era and the New Deal have in common?
+right: Both expanded government action to address problems
+wrong: Both began during a world war
+wrong: Both ended all racial segregation
+wrong: Both cut the size of the federal government sharply
+why: The New Deal went much further in giving direct aid.
+
+topic: 7.15
+question: Which event broke most clearly with the US tradition of staying out of Europe’s wars?
+right: Entering World War I
+wrong: Annexing Hawaii
+wrong: Passing the Neutrality Acts
+wrong: Announcing the Open Door policy
+why: Before 1917, the US had not sent an army to fight in a war between European powers.
+
+topic: 7.15
+question: What did the Red Scare of 1919 and the wartime removal of Japanese Americans have in common?
+right: Fear led the government to limit civil liberties
+wrong: Both mainly targeted the owners of big factories
+wrong: Congress ended both with a constitutional amendment
+wrong: Most Americans spoke out against both at the time
+why: In both cases, people were punished without proof that they had done anything wrong.
+
+topic: 7.15
+question: How was the economy of the 1930s most different from that of the 1920s?
+right: Jobs were much harder to find
+wrong: Factories used assembly lines
+wrong: Farm crops sold for low prices
+wrong: Families listened to the radio
+why: Low farm prices, assembly lines and radio were part of both decades. Mass unemployment was new.
+
+topic: 7.15
+question: What did Black Southerners who moved north during both world wars have in common?
+right: They sought factory jobs and safer lives
+wrong: They were ordered to move by the government
+wrong: They were moving to claim homesteads
+wrong: They found an end to discrimination
+why: Both waves were part of the Great Migration, which lasted until about 1970.
+
+topic: 7.15
+question: Which change came to many women during both world wars?
+right: Taking jobs once held mostly by men
+wrong: Gaining the right to vote for the first time
+wrong: Fighting in combat units on the front lines
+wrong: Being drafted to work in war factories
+why: Many were pushed out of these jobs when the men came home, but ideas about women’s work were changing.
+
+# 7.1 Contextualizing Period 7
+
+topic: 7.1
+picture: us-urban-share.svg
+describe: Column chart titled Americans living in cities and towns, as a percent of the US population. 1890: 35.1. 1900: 39.6. 1910: 45.6. 1920: 51.2. 1930: 56.1. 1940: 56.5.
+credit: Chart made for this site. Data: US Census Bureau.
+question: Which long-term change does the chart show?
+right: The US became a mostly urban nation
+wrong: The US lost population after 1930
+wrong: Most new cities were built in the West
+wrong: Farm families moved back from the cities
+why: In 1920, for the first time, more than half of Americans lived in urban areas.
+
+# 7.2 Imperialism: Debates
+
+topic: 7.2
+quote: We hold that the policy known as imperialism is hostile to liberty and tends toward militarism …
+credit: American Anti-Imperialist League, platform, 1899
+question: Which event were these writers most likely reacting to?
+right: The US taking control of the Philippines
+wrong: The US joining the League of Nations
+wrong: The opening of the Panama Canal
+wrong: The sinking of the Lusitania
+why: They said that ruling Filipinos by force went against American ideals of self-government.
+
+topic: 7.2
+picture: uncle-sam-crossroads.jpg
+describe: Political cartoon from 1898. Uncle Sam stands with a suitcase and a cane where a road splits in two, looking unsure. The wide road is labeled Imperial Highway. The narrow path is labeled Monroe Doctrine.
+credit: Clifford Berryman, “Whither?,” The Washington Post, July 13, 1898. National Archives. Public domain.
+question: What choice does the cartoon show the US facing?
+right: Whether to build an overseas empire
+wrong: Whether to fight a second civil war
+wrong: Whether to open new roads to the West
+wrong: Whether to become a British colony again
+why: The wide road is labeled Imperial Highway. The narrow one stands for the older policy of keeping out of affairs beyond the Americas.
+
+# 7.3 The Spanish–American War
+
+topic: 7.3
+picture: uncle-sam-expanded.jpg
+describe: Political cartoon from 1899. Uncle Sam sits back from a dinner table with a huge, full stomach. A paper on the floor, titled Expansion Menu, lists Hawaiian, Puerto Rican and Philippine dishes. Worried men holding bottles of medicine crowd the doorway under a banner that says Anti-Expansionists.
+credit: Clifford Berryman, “Too late, my boys, I’ve already expanded,” The Washington Post, September 14, 1899. National Archives. Public domain.
+question: Which event did the most to cause the growth this cartoon jokes about?
+right: Victory in a war with Spain
+wrong: The purchase of Alaska from Russia
+wrong: The opening of the Panama Canal
+wrong: The end of the war with Mexico
+why: The US annexed Hawaii during the 1898 war and gained Puerto Rico, Guam and the Philippines from Spain. The people at the door opposed expansion.
+
+# 7.4 The Progressives
+
+topic: 7.4
+picture: standard-oil-octopus.jpg
+describe: Political cartoon. A storage tank labeled Standard Oil is drawn as a giant octopus with angry eyes. Its arms wrap around the US Capitol, a state house, ships and factories. In a lower corner, one arm holds a crowd of struggling men. Another arm reaches toward the White House.
+credit: Udo Keppler, “Next!,” Puck, September 7, 1904. Public domain.
+question: Which goal of Progressive reformers does the cartoon support?
+right: Breaking up powerful trusts
+wrong: Letting business run without rules
+wrong: Protecting ocean wildlife
+wrong: Ending the income tax
+why: The octopus shows Standard Oil controlling industry and government. The Supreme Court ordered the company broken up in 1911.
+
+topic: 7.4
+quote: Dam Hetch Hetchy! As well dam for water-tanks the people’s cathedrals and churches, for no holier temple has ever been consecrated by the heart of man.
+credit: John Muir, The Yosemite, 1912
+question: Which view of nature does Muir express?
+right: Wild places should be left untouched
+wrong: Forests should be managed for steady use
+wrong: Rivers should power nearby cities
+wrong: Public land should be sold to farmers
+why: Muir was a preservationist. Conservationists such as Gifford Pinchot backed the dam, and Congress approved it in 1913.
+
+topic: 7.4
+picture: womens-suffrage-1918.svg
+describe: Map of women’s voting rights by state in 1918. States where women could vote in all elections: Washington, Oregon, California, Nevada, Idaho, Montana, Wyoming, Utah, Colorado, Arizona, South Dakota, Kansas, Oklahoma, Michigan and New York. In the other 33 states, women could not vote in all elections.
+credit: Map made for this site. Data: Center for American Women and Politics, Rutgers University.
+question: Which pattern does the map show?
+right: Western states led in giving women full voting rights
+wrong: Southern states gave women the vote before other regions
+wrong: Women could vote everywhere on the Atlantic coast
+wrong: No state let women vote before a national amendment
+why: Wyoming, Colorado, Utah and Idaho acted before 1900. The 19th Amendment covered the whole country in 1920.
+
+# 7.5 World War I: Military and Diplomacy
+
+topic: 7.5
+quote: … make war together, make peace together, generous financial support and an understanding on our part that Mexico is to reconquer the lost territory in Texas, New Mexico, and Arizona.
+credit: Arthur Zimmermann, German foreign secretary, coded telegram, January 1917
+question: How did this message affect the United States?
+right: It increased support for war against Germany
+wrong: It led the US to invade and occupy Mexico City
+wrong: It convinced Congress to pass new neutrality laws
+wrong: It caused the US to leave the League of Nations
+why: The British decoded it and shared it with the US. Newspapers printed it on March 1, 1917, a month before Congress declared war.
+
+topic: 7.5
+quote: The world must be made safe for democracy. Its peace must be planted upon the tested foundations of political liberty.
+credit: Woodrow Wilson, speech to Congress, April 2, 1917
+question: Which criticism would an opponent of the League of Nations most likely make of this goal?
+right: It could pull the US into distant conflicts
+wrong: It would give new colonies to Germany
+wrong: It would end trade with Great Britain
+wrong: It would keep the US out of world affairs
+why: Senators such as Henry Cabot Lodge worried that the League would limit America’s freedom to act and lead to more wars.
+
+# 7.6 World War I: Home Front
+
+topic: 7.6
+quote: The question in every case is whether the words used are used in such circumstances and are of such a nature as to create a clear and present danger …
+credit: Justice Oliver Wendell Holmes Jr., US Supreme Court, 1919
+question: Which government action did this decision support?
+right: Punishing people who urged others to resist the draft
+wrong: Protecting newspapers from government control
+wrong: Ending the draft after World War I
+wrong: Letting radicals speak freely in wartime
+why: In Schenck v. United States, the Court upheld the Espionage Act conviction of a man who mailed leaflets against the draft.
+
+topic: 7.6
+picture: us-black-population-south.svg
+describe: Column chart titled Black Americans living in the South, as a percent of all Black Americans. 1900: 90. 1910: 89. 1920: 85. 1930: 79. 1940: 77.
+credit: Chart made for this site. Data: US Census Bureau.
+question: Which development does the chart best show?
+right: The Great Migration
+wrong: The Dust Bowl
+wrong: The Bracero Program
+wrong: The growth of the Sun Belt
+why: Many Black Southerners moved to northern and western cities for jobs and to escape segregation and violence.
+
+topic: 7.6
+picture: food-will-win-the-war.jpg
+describe: Color poster. People in traditional European clothing stand on the deck of a ship and look toward the Statue of Liberty and New York. One man waves his hat. The words say: Food will win the war. You came here seeking freedom. You must now help to preserve it. Wheat is needed for the allies. Waste nothing. United States Food Administration.
+credit: Charles Chambers, US Food Administration, 1917. National Archives. Public domain.
+question: What was the main purpose of this poster?
+right: To get immigrants to support the war effort
+wrong: To warn immigrants not to come to the US
+wrong: To raise the wages of American farmworkers
+wrong: To sell more American wheat to Germany
+why: The government asked people to save wheat for troops and the Allies. This poster told newcomers that they owed it to the country.
+
+# 7.7 1920s: Innovations in Communication and Technology
+
+topic: 7.7
+picture: us-cars.svg
+describe: Column chart titled Cars registered in the United States, in millions. 1910: 0.5. 1915: 2.3. 1920: 8.1. 1925: 17.5. 1930: 23.0.
+credit: Chart made for this site. Data: Federal Highway Administration.
+question: Which change best helps explain the growth after 1915?
+right: Lower prices from mass production
+wrong: A government gift of cars to veterans
+wrong: A drop in the number of paved roads
+wrong: The end of buying on credit
+why: Moving assembly lines cut the price of cars, and installment plans let families pay over time.
+
+# 7.8 1920s: Cultural and Political Controversies
+
+topic: 7.8
+quote: I, too, sing America.
+I am the darker brother.
+They send me to eat in the kitchen
+When company comes …
+credit: Langston Hughes, “I, Too,” The Weary Blues, 1926
+question: Which idea of the Harlem Renaissance does the poem express?
+right: Black Americans are fully American and deserve equality
+wrong: Black writers should avoid the subject of race
+wrong: Black Americans should leave the US for Africa
+wrong: Black artists should copy European styles
+why: Hughes and other writers showed pride in Black life while protesting segregation.
+
+topic: 7.8
+picture: us-immigration-quotas.svg
+describe: Bar chart titled Yearly immigration limits, 1925 to 1927: the most people allowed to move to the US each year. Germany: 51,227. Great Britain: 34,007. Ireland: 28,567. Poland: 5,982. Italy: 3,845. Russia: 2,248. Greece: 100.
+credit: Chart made for this site. Data: Statistical Abstract of the United States, 1929.
+question: What was a main goal of these limits?
+right: To reduce immigration from southern and eastern Europe
+wrong: To treat every European country in the same way
+wrong: To bring in more workers from Italy and Greece
+wrong: To end immigration from Germany and Great Britain
+why: The 1924 law based each country’s number on the 1890 census, taken before most southern and eastern Europeans had arrived.
+
+# 7.9 The Great Depression
+
+topic: 7.9
+picture: us-unemployment.svg
+describe: Column chart titled Unemployment in the United States, as a percent of workers without a job. 1929: 3. 1931: 16. 1933: 25. 1935: 20. 1937: 14. 1939: 17. 1941: 10. 1943: 2.
+credit: Chart made for this site. Data: US Census Bureau, Historical Statistics of the United States.
+question: About what share of US workers had no job in 1933?
+right: One in four
+wrong: One in ten
+wrong: One in two
+wrong: One in twenty
+why: The rate was close to 25 percent, the highest of the Great Depression.
+
+topic: 7.9
+picture: migrant-mother.jpg
+describe: Black and white photograph of a tired-looking woman sitting in a rough shelter. She rests her hand on her chin and looks into the distance. Two young children lean on her shoulders with their faces turned away, and a baby lies in her lap. Their clothes are worn and dirty.
+credit: Dorothea Lange, photograph of a farmworker’s family, Nipomo, California, 1936. Public domain.
+question: Why did a government agency most likely want photographs like this one?
+right: To show why poor families needed aid
+wrong: To advertise jobs on California farms
+wrong: To prove that the Depression had ended
+wrong: To recruit women for war factories
+why: Dorothea Lange took it for a New Deal agency. Her pictures helped build support for programs to aid poor farm families.
+
+# 7.10 The New Deal
+
+topic: 7.10
+quote: Our greatest primary task is to put people to work. This is no unsolvable problem if we face it wisely and courageously.
+credit: Franklin Roosevelt, first inaugural address, March 4, 1933
+question: Which New Deal program best fits the goal in this quote?
+right: The Civilian Conservation Corps
+wrong: The Federal Deposit Insurance Corporation
+wrong: The Securities and Exchange Commission
+wrong: The Agricultural Adjustment Act
+why: The CCC hired young men to plant trees, build trails and fight soil erosion.
+
+topic: 7.10
+picture: us-unemployment.svg
+describe: Column chart titled Unemployment in the United States, as a percent of workers without a job. 1929: 3. 1931: 16. 1933: 25. 1935: 20. 1937: 14. 1939: 17. 1941: 10. 1943: 2.
+credit: Chart made for this site. Data: US Census Bureau, Historical Statistics of the United States.
+question: Which claim about the New Deal does the chart best support?
+right: Unemployment fell but stayed high
+wrong: Unemployment ended by 1935
+wrong: Unemployment rose every year after 1933
+wrong: Unemployment was back to its 1929 level by 1937
+why: The New Deal began in 1933. It brought relief, but full recovery came only with war production.
+
+# 7.11 Interwar Foreign Policy
+
+topic: 7.11
+quote: We must be the great arsenal of democracy. For us this is an emergency as serious as war itself.
+credit: Franklin Roosevelt, radio address, December 29, 1940
+question: What was Roosevelt asking Americans to do?
+right: Supply weapons to countries fighting the Axis
+wrong: Send US troops to Europe right away
+wrong: Stop trading with Great Britain
+wrong: Cut back on making weapons
+why: Congress passed the Lend-Lease Act less than three months later.
+
+topic: 7.11
+quote: The High Contracting Parties … condemn recourse to war for the solution of international controversies, and renounce it, as an instrument of national policy …
+credit: Kellogg-Briand Pact, signed by the US and other countries, 1928
+question: What was the main weakness of this agreement?
+right: It had no way to stop a country that broke it
+wrong: It was signed only by the United States
+wrong: It made countries end trade with one another
+wrong: It required countries to join wars in Europe
+why: Japan, Italy and Germany all signed it and later attacked other countries.
+
+# 7.12 World War II: Mobilization
+
+topic: 7.12
+quote: … there shall be no discrimination in the employment of workers in defense industries or government because of race, creed, color, or national origin …
+credit: Executive Order 8802, June 25, 1941
+question: What helped push Roosevelt to issue this order?
+right: Black leaders’ plan for a march on Washington
+wrong: A Supreme Court ruling against segregated schools
+wrong: A strike by white workers in southern factories
+wrong: A request from Japanese American business owners
+why: A. Philip Randolph called off the march after the order was signed.
+
+topic: 7.12
+picture: us-unemployment.svg
+describe: Column chart titled Unemployment in the United States, as a percent of workers without a job. 1929: 3. 1931: 16. 1933: 25. 1935: 20. 1937: 14. 1939: 17. 1941: 10. 1943: 2.
+credit: Chart made for this site. Data: US Census Bureau, Historical Statistics of the United States.
+question: What best explains the change between 1939 and 1943?
+right: Factories and the military needed millions of people
+wrong: New Deal agencies hired most of the workforce
+wrong: Many workers went back to farming their own land
+wrong: Companies moved their factories overseas
+why: War production and the draft ended the mass unemployment of the 1930s.
+
+topic: 7.12
+picture: iseri-drugstore-1942.jpg
+describe: Black and white photograph of a handwritten sign in a store window, above bottles and boxes of medicine. It says: Many thanks for your patronage. Hope to serve you in near future. God be with you till we meet again. Mr. and Mrs. K. Iseri.
+credit: Photograph of a drugstore in the Little Tokyo neighborhood of Los Angeles, April 11, 1942. National Archives. Public domain.
+question: Which wartime policy most likely explains why this sign was posted?
+right: The removal of Japanese Americans
+wrong: The rationing of medicine
+wrong: The Bracero Program
+wrong: Lend-Lease
+why: Executive Order 9066 led to the forced removal of about 120,000 people of Japanese descent, most of them citizens. Many lost their businesses.
+
+# 7.13 World War II: Military
+
+topic: 7.13
+picture: pacific-landings.svg
+describe: Map of US landings in the Pacific. Guadalcanal, August 1942. Tarawa, November 1943. Saipan, June 1944. Iwo Jima, February 1945. Okinawa, April 1945. A dotted line joins them, moving from islands near Australia north and west to islands near Japan.
+credit: Map made for this site with borders from Natural Earth.
+question: Which strategy does the map show?
+right: Taking selected islands to get closer to Japan
+wrong: Capturing every island held by Japan
+wrong: Protecting the US West Coast from invasion
+wrong: Attacking Japan by land through China
+why: This was called island hopping. Captured islands became bases for ships and bombers.
+
+# 7.14 Postwar Diplomacy
+
+topic: 7.14
+quote: … to save succeeding generations from the scourge of war, which twice in our lifetime has brought untold sorrow to mankind …
+credit: Charter of the United Nations, 1945
+question: What does the US decision to join this organization show?
+right: A move away from isolationism
+wrong: A return to the policies of the 1920s
+wrong: A plan to govern Europe alone
+wrong: A refusal to make alliances
+why: After World War I, the US had stayed out of the League of Nations. After World War II, it helped lead the UN.
+
+# 7.15 Comparison in Period 7
+
+topic: 7.15
+quote: The object of government is the welfare of the people.
+credit: Theodore Roosevelt, “New Nationalism” speech, 1910
+question: Which later program was most similar in spirit to this idea?
+right: The New Deal
+wrong: The Open Door policy
+wrong: The Neutrality Acts
+wrong: The Red Scare
+why: Progressives and New Dealers both believed that government should act to improve people’s lives.
+
+=== TERMS ===
+
+# 7.1 Contextualizing Period 7
+
+topic: 7.1
+term: Mass culture
+meaning: Music, movies and products shared by people across the whole nation
+
+topic: 7.1
+term: Modern liberalism
+meaning: The belief that government should act to improve people’s economic lives
+
+# 7.2 Imperialism: Debates
+
+topic: 7.2
+term: Imperialism
+meaning: A policy of gaining control over other lands and peoples
+
+topic: 7.2
+term: Isolationism
+meaning: Staying out of other countries’ conflicts and alliances
+
+topic: 7.2
+term: Self-determination
+meaning: The right of a people to choose their own government
+
+topic: 7.2
+term: Annexation
+meaning: Adding a territory to a country
+
+# 7.3 The Spanish–American War
+
+topic: 7.3
+term: Yellow journalism
+meaning: Exaggerated news reporting meant to sell papers
+
+topic: 7.3
+term: Open Door policy
+meaning: US call for equal trading rights in China
+
+topic: 7.3
+term: Rough Riders
+meaning: Volunteer cavalry led by Theodore Roosevelt in Cuba
+
+topic: 7.3
+term: Protectorate
+meaning: A weaker country partly controlled by a stronger one
+
+topic: 7.3
+term: Platt Amendment
+meaning: Terms that let the US step into Cuban affairs after 1901
+
+topic: 7.3
+term: Roosevelt Corollary
+meaning: Claim that the US could act as a police power in Latin America
+
+# 7.4 The Progressives
+
+topic: 7.4
+term: Muckrakers
+meaning: Journalists who exposed corruption and unsafe conditions
+
+topic: 7.4
+term: Conservation
+meaning: Careful, planned use of natural resources
+
+topic: 7.4
+term: Preservation
+meaning: Protecting wilderness from being used or developed
+
+topic: 7.4
+term: Initiative
+meaning: A process that lets citizens propose a law and vote on it
+
+topic: 7.4
+term: Referendum
+meaning: A direct vote by citizens on a law or policy
+
+topic: 7.4
+term: Recall
+meaning: A vote to remove an elected official before the term ends
+
+topic: 7.4
+term: Direct primary
+meaning: Election in which voters, not party leaders, choose the candidates
+
+topic: 7.4
+term: Trust-busting
+meaning: Using the law to break up companies that crush competition
+
+topic: 7.4
+term: Federal Reserve
+meaning: The central banking system the US created in 1913
+
+# 7.5 World War I: Military and Diplomacy
+
+topic: 7.5
+term: Zimmermann Telegram
+meaning: German message offering Mexico an alliance against the US
+
+topic: 7.5
+term: League of Nations
+meaning: Peace organization that Wilson proposed and the US never joined
+
+topic: 7.5
+term: Fourteen Points
+meaning: Woodrow Wilson’s plan for peace after World War I
+
+topic: 7.5
+term: Neutrality
+meaning: Not taking sides in a war
+
+topic: 7.5
+term: U-boat
+meaning: A German submarine
+
+topic: 7.5
+term: Armistice
+meaning: An agreement to stop fighting
+
+topic: 7.5
+term: Reparations
+meaning: Payments a defeated country makes for war damage
+
+topic: 7.5
+term: Treaty of Versailles
+meaning: Agreement that ended World War I between the Allies and Germany
+
+# 7.6 World War I: Home Front
+
+topic: 7.6
+term: Great Migration
+meaning: Movement of Black Southerners to cities in the North and West
+
+topic: 7.6
+term: Espionage Act
+meaning: Law of 1917 used to punish people who spoke against the war
+
+topic: 7.6
+term: Red Scare
+meaning: Period of intense fear of communists and radicals
+
+topic: 7.6
+term: Propaganda
+meaning: Messages designed to shape what the public thinks
+
+topic: 7.6
+term: Palmer Raids
+meaning: Mass arrests of suspected radicals in 1919 and 1920
+
+# 7.7 1920s: Innovations in Communication and Technology
+
+topic: 7.7
+term: Assembly line
+meaning: Method in which a product moves past workers who each do one task
+
+topic: 7.7
+term: Installment plan
+meaning: Buying something now and paying for it in monthly parts
+
+topic: 7.7
+term: Mass production
+meaning: Making large amounts of identical goods quickly and cheaply
+
+topic: 7.7
+term: Consumer goods
+meaning: Products that people buy for their own use
+
+# 7.8 1920s: Cultural and Political Controversies
+
+topic: 7.8
+term: Harlem Renaissance
+meaning: A flowering of Black art, music and literature in the 1920s
+
+topic: 7.8
+term: Prohibition
+meaning: The period when making and selling alcohol was illegal
+
+topic: 7.8
+term: Quota
+meaning: A set limit, such as on the number of immigrants from a country
+
+topic: 7.8
+term: Flapper
+meaning: A young woman of the 1920s who challenged older rules of dress and behavior
+
+topic: 7.8
+term: Fundamentalism
+meaning: Religious movement that defends a literal reading of the Bible
+
+topic: 7.8
+term: Speakeasy
+meaning: A secret bar that sold alcohol illegally
+
+# 7.9 The Great Depression
+
+topic: 7.9
+term: Bank run
+meaning: When many customers withdraw their money at the same time
+
+topic: 7.9
+term: Hooverville
+meaning: A shantytown built by homeless people during the Depression
+
+topic: 7.9
+term: Dust Bowl
+meaning: Region of the Plains hit by drought and huge clouds of blowing soil
+
+topic: 7.9
+term: Speculation
+meaning: Making risky investments in the hope of a quick profit
+
+topic: 7.9
+term: Overproduction
+meaning: Making more goods than people are able to buy
+
+topic: 7.9
+term: Buying on margin
+meaning: Paying for stock partly with borrowed money
+
+# 7.10 The New Deal
+
+topic: 7.10
+term: New Deal
+meaning: Franklin Roosevelt’s programs for relief, recovery and reform
+
+topic: 7.10
+term: Social Security
+meaning: Program that provides income to older and disabled people
+
+topic: 7.10
+term: Welfare state
+meaning: A system in which government provides a basic level of economic security
+
+topic: 7.10
+term: Court packing
+meaning: Franklin Roosevelt’s failed plan to add Supreme Court justices
+
+topic: 7.10
+term: Deficit spending
+meaning: When a government spends more money than it takes in
+
+topic: 7.10
+term: Fireside chats
+meaning: Radio talks in which Franklin Roosevelt explained his policies
+
+topic: 7.10
+term: Wagner Act
+meaning: Law of 1935 that protected workers’ right to form unions
+
+# 7.11 Interwar Foreign Policy
+
+topic: 7.11
+term: Neutrality Acts
+meaning: Laws of the 1930s meant to keep the US out of foreign wars
+
+topic: 7.11
+term: Lend-Lease
+meaning: Program that supplied weapons to countries fighting the Axis
+
+topic: 7.11
+term: Fascism
+meaning: Rule by a dictator who glorifies the nation and crushes opponents
+
+topic: 7.11
+term: Appeasement
+meaning: Giving in to an aggressive country’s demands to avoid war
+
+topic: 7.11
+term: Axis powers
+meaning: Germany, Italy and Japan in World War II
+
+# 7.12 World War II: Mobilization
+
+topic: 7.12
+term: Rationing
+meaning: Limiting how much of a scarce item each person can buy
+
+topic: 7.12
+term: Internment
+meaning: Confining a group of people in camps, as was done to Japanese Americans
+
+topic: 7.12
+term: Bracero Program
+meaning: Agreement that brought Mexican farmworkers to the US during the war
+
+topic: 7.12
+term: Zoot Suit Riots
+meaning: Attacks on young Mexican Americans in Los Angeles in 1943
+
+topic: 7.12
+term: War bonds
+meaning: Loans that people made to the government to help pay for fighting
+
+# 7.13 World War II: Military
+
+topic: 7.13
+term: Normandy invasion
+meaning: Allied landing on the beaches of France in June 1944
+
+topic: 7.13
+term: Island hopping
+meaning: Capturing key Pacific bases while skipping others
+
+topic: 7.13
+term: Manhattan Project
+meaning: Secret program that built the first atomic bombs
+
+topic: 7.13
+term: Holocaust
+meaning: Nazi Germany’s murder of six million Jews and millions of others
+
+topic: 7.13
+term: Genocide
+meaning: The planned destruction of a whole group of people
+
+topic: 7.13
+term: Tuskegee Airmen
+meaning: Black pilots who flew in segregated units in World War II
+
+# 7.14 Postwar Diplomacy
+
+topic: 7.14
+term: United Nations
+meaning: Organization founded in 1945 to help keep world peace
+
+topic: 7.14
+term: Superpower
+meaning: A nation with worldwide military and political influence
+
+topic: 7.14
+term: Occupation
+meaning: Control of a country by foreign troops
+
+# 7.15 Comparison in Period 7
+
+topic: 7.15
+term: Interventionism
+meaning: Taking an active part in the affairs of other countries
+
+=== SORTS (for Sorting Office) ===
+
+topic: 7.1
+sort: Did each grow or shrink in the US from 1890 to 1945?
+group: Grew
+item: Share of people living in cities
+why: It passed half by 1920.
+item: Size of the federal government
+why: Two wars and the New Deal added many agencies.
+item: US territory overseas
+why: Hawaii, Guam and Puerto Rico were all added.
+item: Number of cars on the road
+why: Mass production made them affordable.
+group: Shrank
+item: Share of workers on farms
+why: Machines and city jobs drew people off the land.
+item: Immigration from Europe after 1924
+why: Quotas and then the Depression cut it.
+item: Share of children working in factories
+why: State laws, schooling and a 1938 federal law reduced it.
+
+topic: 7.2
+sort: Who would have made each argument about overseas expansion?
+group: Imperialists
+item: The US needs new markets for its goods
+why: Factories were producing more than Americans bought.
+item: A strong navy needs bases overseas
+why: Ships had to refuel on long trips.
+item: European powers will get ahead if we wait
+why: Competition with other empires worried them.
+group: Anti-imperialists
+item: People have a right to govern themselves
+why: They pointed to the Declaration of Independence.
+item: Holding colonies will drag us into foreign wars
+why: They favored the older policy of staying out.
+item: The Constitution was not made for ruling colonies
+why: They questioned governing people without a vote.
+
+topic: 7.3
+sort: Was each a cause or an effect of the Spanish-American War?
+group: Cause
+item: The explosion of the USS Maine
+why: Many Americans blamed Spain for it.
+item: Newspaper stories about Spanish cruelty
+why: Yellow journalism stirred up anger at Spain.
+item: Cuba’s fight for independence
+why: Many Americans sympathized with the rebels.
+group: Effect
+item: US control of Puerto Rico and Guam
+why: Spain gave them up in the peace treaty.
+item: A war against Filipino independence fighters
+why: Filipinos had wanted freedom, not a new ruler.
+item: The Platt Amendment
+why: It let the US step into Cuban affairs.
+
+topic: 7.4
+sort: What did each Progressive reform mainly target?
+group: Democracy
+item: Direct election of senators
+why: The 17th Amendment moved the choice to voters.
+item: Initiative and referendum
+why: Citizens could propose laws and vote on them.
+item: Women’s suffrage
+why: The 19th Amendment doubled the possible electorate.
+group: Business
+item: Breaking up trusts
+why: Reformers wanted fair competition.
+item: Creating the Federal Trade Commission
+why: It watched for unfair business practices.
+group: Social conditions
+item: Limits on child labor
+why: States passed laws on age and hours.
+item: Building codes for tenements
+why: Cities required light, air and fire escapes.
+
+topic: 7.5
+sort: Did each push the US toward World War I or away from it?
+group: Toward war
+item: Submarine attacks on ships
+why: Americans died on ships such as the Lusitania.
+item: The Zimmermann Telegram
+why: Germany offered Mexico an alliance against the US.
+item: Large loans and sales to the Allies
+why: They tied the US economy to an Allied victory.
+group: Away from war
+item: A long tradition of staying out of Europe’s conflicts
+why: Many leaders still valued it.
+item: Wilson’s campaign slogan, “He kept us out of war”
+why: It helped him win in 1916.
+item: Loyalties divided among immigrant groups
+why: Many Americans had ties to Germany or Ireland.
+
+topic: 7.6
+sort: Did each result from wartime needs or from fear of radicals and foreigners?
+group: Wartime needs
+item: Selling Liberty Bonds
+why: The money helped pay for the war.
+item: Hiring women and Black workers in factories
+why: Soldiers had left jobs open.
+item: “Meatless” and “wheatless” days
+why: Saved food went to troops and the Allies.
+group: Fear
+item: The Palmer Raids
+why: Agents rounded up suspected radicals.
+item: Renaming sauerkraut “liberty cabbage”
+why: Many people turned against German culture.
+item: The immigration quota law of 1921
+why: Many voters wanted fewer newcomers from Europe.
+
+topic: 7.7
+sort: Match each effect to the 1920s technology behind it
+group: Automobile
+item: Growth of suburbs away from streetcar lines
+why: People could drive to work.
+item: New roadside motels and gas stations
+why: Drivers needed fuel and rest.
+item: Higher demand for rubber, steel and glass
+why: Each car used all three.
+group: Radio
+item: Fans across the country following one live game
+why: Broadcasts carried games into homes.
+item: Ads that reached living rooms
+why: Companies paid for popular shows.
+item: Jazz spreading to small towns
+why: People could hear it without going to a club.
+
+topic: 7.8
+sort: Did each reflect new or traditional values in the 1920s?
+group: New
+item: Jazz clubs
+why: The music spread with radio and records.
+item: Flappers
+why: They challenged rules about how women should act.
+item: Teaching evolution
+why: Modern science was changing school lessons.
+group: Traditional
+item: Prohibition
+why: Many supporters linked alcohol to moral decline.
+item: Religious fundamentalism
+why: Believers defended a literal reading of the Bible.
+item: Immigration quotas
+why: Supporters wanted to keep the population as it was.
+
+topic: 7.9
+sort: Did each help cause the Great Depression or result from it?
+group: Cause
+item: Heavy buying of stocks with borrowed money
+why: Prices rose far above what companies were worth.
+item: Factories making more than people could buy
+why: Unsold goods led to layoffs.
+item: Low farm prices in the 1920s
+why: Farmers could not repay banks.
+group: Result
+item: Hoovervilles
+why: People who lost their homes built shacks.
+item: About a quarter of workers without jobs
+why: Unemployment peaked in 1933.
+item: The election of Franklin Roosevelt
+why: Voters turned against Hoover in 1932.
+
+topic: 7.10
+sort: Relief, recovery or reform: what was the main goal of each New Deal program?
+group: Relief
+item: Civilian Conservation Corps jobs
+why: It gave young men paid work right away.
+item: Works Progress Administration jobs
+why: It hired millions of unemployed people.
+group: Recovery
+item: Paying farmers to grow less
+why: The AAA tried to raise crop prices.
+item: Industry codes under the NRA
+why: They aimed to restart business activity.
+group: Reform
+item: Insuring bank deposits
+why: The FDIC made banks safer for the long term.
+item: Watching over the stock market
+why: The SEC was created to prevent fraud.
+item: Social Security
+why: It set up lasting economic protection.
+
+topic: 7.11
+sort: Did each step keep the US out of world affairs or draw it in?
+group: Kept it out
+item: Staying out of the League of Nations
+why: The Senate never approved joining.
+item: The Neutrality Acts
+why: They banned arms sales to countries at war.
+item: High tariffs in 1930
+why: They cut trade with other countries.
+group: Drew it in
+item: Lend-Lease
+why: The US supplied countries fighting the Axis.
+item: Trading destroyers for British bases
+why: It was a clear step toward helping Britain.
+item: Cutting off oil sales to Japan
+why: It answered Japan’s expansion in Asia.
+
+topic: 7.12
+sort: Did each expand opportunity or limit rights on the World War II home front?
+group: Expanded opportunity
+item: Women hired in shipyards and aircraft plants
+why: War industries needed workers.
+item: An order banning discrimination in defense jobs
+why: Executive Order 8802 came after A. Philip Randolph planned a march.
+item: Mexican Americans finding work in war plants
+why: Labor shortages opened new jobs.
+group: Limited rights
+item: The forced removal of Japanese Americans
+why: Families lost homes and businesses.
+item: Segregated military units
+why: Black soldiers served in separate units.
+item: Attacks on young Mexican Americans in Los Angeles
+why: The Zoot Suit Riots took place in 1943.
+
+topic: 7.13
+sort: Did each happen in the war in Europe or in the Pacific?
+group: Europe
+item: D-Day
+why: Troops landed on the coast of France.
+item: The Battle of the Bulge
+why: It was Germany’s last big attack in the west.
+item: Freeing prisoners from Nazi camps
+why: Allied troops saw proof of the Holocaust.
+group: Pacific
+item: The Battle of Midway
+why: The US sank four Japanese aircraft carriers.
+item: Island hopping
+why: Each island brought US forces closer to Japan.
+item: Navajo Code Talkers sending messages
+why: They served with the Marines fighting Japan.
+
+topic: 7.14
+sort: Did each help make the US a leading power after World War II, or limit its power?
+group: Helped
+item: Factories untouched by bombing
+why: Its rivals had to rebuild theirs.
+item: A permanent seat on the UN Security Council
+why: It can veto UN action.
+item: Being the only country with atomic bombs in 1945
+why: No other country had them until 1949.
+item: Holding most of the world’s gold
+why: The dollar became the main currency for trade.
+group: Limited
+item: Soviet armies in control of Eastern Europe
+why: The US could not decide the region’s future.
+item: Public pressure to bring troops home quickly
+why: The armed forces shrank fast after 1945.
+
+topic: 7.15
+sort: Was each part of the Progressive Era or the New Deal?
+group: Progressive Era
+item: The Meat Inspection Act
+why: It passed in 1906, soon after “The Jungle”.
+item: The direct election of senators
+why: The 17th Amendment was approved in 1913.
+item: The creation of the Federal Reserve
+why: Congress set it up in 1913.
+group: New Deal
+item: Social Security
+why: It became law in 1935.
+item: The Works Progress Administration
+why: It hired unemployed people from 1935 to 1943.
+item: Federal insurance for bank deposits
+why: The FDIC began in 1933.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 7.2
+year: 1893
+event: American planters help overthrow Hawaii’s queen
+why: Queen Liliuokalani had tried to strengthen Native Hawaiian power. The US annexed the islands five years later.
+
+topic: 7.3
+year: 1898
+event: The United States defeats Spain and gains island territories
+why: The US took control of Puerto Rico, Guam and the Philippines.
+
+topic: 7.3
+year: 1899
+event: Filipinos begin a war for independence from the United States
+why: Emilio Aguinaldo’s forces had fought Spain and expected freedom, not US rule.
+
+topic: 7.4
+year: 1906
+event: “The Jungle” shocks readers and Congress passes food safety laws
+why: Upton Sinclair’s novel exposed filthy meatpacking plants.
+
+topic: 7.7
+year: 1908
+event: Henry Ford’s company introduces the Model T
+why: It became affordable to many families after Ford began using a moving assembly line.
+
+topic: 7.4
+year: 1913
+event: Amendments allow an income tax and let voters elect senators
+why: The 16th and 17th Amendments were both Progressive goals.
+
+topic: 7.5
+year: 1917
+event: The United States enters World War I
+why: Submarine attacks and the Zimmermann Telegram moved Congress to act.
+
+topic: 7.5
+year: 1919
+event: The Senate rejects the Treaty of Versailles
+why: Critics feared that the League of Nations would pull the US into future wars.
+
+topic: 7.4
+year: 1920
+event: The 19th Amendment gives women the right to vote nationwide
+why: It followed more than 70 years of organized effort.
+
+topic: 7.8
+year: 1924
+event: Congress sets strict national quotas on immigration
+why: The law targeted people from southern and eastern Europe and barred most from Asia.
+
+topic: 7.8
+year: 1925
+event: A Tennessee teacher is tried for teaching evolution
+why: The Scopes Trial showed the clash between modern and traditional views.
+
+topic: 7.7
+year: 1927
+event: “The Jazz Singer” brings recorded speech to a hit movie
+why: Movies and radio helped create a shared mass culture.
+
+topic: 7.9
+year: 1929
+event: The stock market crashes
+why: The crash helped set off the Great Depression.
+
+topic: 7.9
+year: 1932
+event: Army troops drive the “Bonus Army” out of Washington, DC
+why: The veterans wanted an early bonus payment. The scene hurt President Hoover’s image.
+
+topic: 7.10
+year: 1933
+event: Franklin Roosevelt begins the New Deal
+why: Congress passed a wave of laws in his first hundred days.
+
+topic: 7.10
+year: 1935
+event: Social Security becomes law
+why: It created pensions and unemployment insurance.
+
+topic: 7.11
+year: 1939
+event: Germany invades Poland and World War II begins in Europe
+why: The US stayed out at first but began to sell weapons to Britain and France.
+
+topic: 7.11
+year: 1941
+event: Japan attacks Pearl Harbor
+why: The attack brought the US into World War II.
+
+topic: 7.12
+year: 1942
+event: An executive order leads to the removal of Japanese Americans
+why: About 120,000 people were sent to camps.
+
+topic: 7.13
+year: 1944
+event: Allied troops land in Normandy
+why: The invasion opened a western front against Germany.
+
+topic: 7.13
+year: 1945
+event: Atomic bombs are dropped on Hiroshima and Nagasaki
+why: Japan surrendered within days of the second bomb.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 7.4, 7.7, 7.8, 7.10, 7.13
+group: Signs of the 1920s
+words: Jazz, Flappers, Speakeasies, Model T
+why: Culture and technology changed quickly during the decade.
+group: Places of key World War II battles
+words: Normandy, Midway, Stalingrad, Iwo Jima
+why: These battles helped turn or end the war.
+group: New Deal programs and agencies
+words: CCC, WPA, FDIC, TVA
+why: They provided jobs, safer banks and electric power.
+group: Writers who exposed problems
+words: Tarbell, Sinclair, Steffens, Riis
+why: Their work built support for reform.
+
+topic: 7.2, 7.3
+group: Places the US took control of around 1898
+words: Guam, Puerto Rico, Hawaii, Philippines
+why: Hawaii was annexed during the war, and Spain gave up the others.
+group: Reasons given for expansion
+words: New markets, Naval bases, Closed frontier, Racial theories
+why: Imperialists used economic, military and racist arguments.
+group: Causes of the war with Spain
+words: USS Maine, Yellow journalism, Cuban revolt, De Lôme letter
+why: Each one turned more Americans against Spain.
+group: People who took sides on imperialism
+words: Mahan, Twain, Beveridge, Carnegie
+why: Mahan and Beveridge were for expansion. Twain and Carnegie were against it.
+
+topic: 7.4
+group: National Progressive leaders
+words: Roosevelt, Taft, Wilson, La Follette
+why: Three were presidents. Robert La Follette was a governor and senator from Wisconsin.
+group: Problems reformers attacked
+words: Child labor, Slums, Unsafe food, Long workdays
+why: Fast industrial growth had made these problems worse.
+group: Ways to give voters more power
+words: Initiative, Referendum, Recall, Direct primary
+why: These reforms weakened party bosses.
+group: Federal laws and agencies
+words: Clayton Act, Meat Inspection Act, Federal Reserve, Trade Commission
+why: They regulated business, food and banking.
+
+topic: 7.5, 7.6
+group: Allied countries in World War I
+words: Britain, France, Russia, Italy
+why: Russia left the war after its revolution in 1917.
+group: Reasons the US entered the war
+words: Submarine attacks, Zimmermann Telegram, Loans to the Allies, Lusitania deaths
+why: These pushed the US away from neutrality.
+group: Ways Americans supported the war
+words: Liberty Bonds, Saving food, Posters, Joining the army
+why: The government asked everyone to take part.
+group: Limits on speech and protest
+words: Espionage Act, Sedition Act, Palmer Raids, Schenck case
+why: Fear of disloyalty and radicals led to these limits.
+
+topic: 7.7, 7.8
+group: New goods in many 1920s homes
+words: Radio, Refrigerator, Vacuum cleaner, Washing machine
+why: Electric power and credit helped them spread.
+group: Harlem Renaissance artists
+words: Hughes, Hurston, Armstrong, Ellington
+why: Two were writers and two were jazz musicians.
+group: Ways companies made and sold more
+words: Assembly lines, Advertising, Installment plans, Chain stores
+why: They lowered prices or made buying easier.
+group: Signs of a backlash against change
+words: Immigration quotas, Prohibition, Klan revival, Fundamentalism
+why: Many Americans feared that modern life threatened older values.
+
+topic: 7.9, 7.10
+group: Sights of the Great Depression
+words: Breadlines, Hoovervilles, Dust storms, Soup kitchens
+why: They show how hard daily life became.
+group: Causes of the Great Depression
+words: Weak banks, Overproduction, Stock speculation, Too much debt
+why: These problems built up during the 1920s.
+group: New Deal agencies
+words: NRA, SEC, AAA, PWA
+why: They dealt with industry, the stock market, farming and public works.
+group: Critics or opponents of the New Deal
+words: Huey Long, Father Coughlin, Liberty League, Supreme Court
+why: Some said it did too little and others said it went too far.
+
+topic: 7.11, 7.12
+group: Axis leaders
+words: Hitler, Mussolini, Hirohito, Tojo
+why: They led Germany, Italy and Japan.
+group: How civilians helped the war effort
+words: War bonds, Ration books, Victory gardens, Scrap drives
+why: They saved money, food and metal for the war.
+group: US steps toward helping the Allies
+words: Cash and carry, Lend-Lease, Destroyers for bases, Atlantic Charter
+why: All came before the attack on Pearl Harbor.
+group: Struggles over rights at home
+words: Double V, Korematsu case, Zoot Suit Riots, Executive Order 9066
+why: The war raised hard questions about equal treatment.
+
+topic: 7.13, 7.14
+group: Allied leaders in World War II
+words: Roosevelt, Churchill, Stalin, Truman
+why: Truman became president when Roosevelt died in April 1945.
+group: Pacific islands where US troops landed
+words: Saipan, Guadalcanal, Okinawa, Iwo Jima
+why: Each brought US forces closer to Japan.
+group: Wartime science and technology
+words: Radar, Penicillin, Atomic bomb, Sonar
+why: Research helped the Allies win and saved lives.
+group: Plans for the postwar world
+words: Yalta, Potsdam, United Nations, World Bank
+why: Allied leaders tried to prevent another depression and another war.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 7.2
+quote: Chronic wrongdoing, or an impotence which results in a general loosening of the ties of civilized society, may in America, as elsewhere, ultimately require intervention by some civilized nation, and in the Western Hemisphere the adherence of the United States to the Monroe Doctrine may force the United States … to the exercise of an international police power.
+credit: President Theodore Roosevelt, message to Congress, December 1904
+question: What does Roosevelt claim the United States may do?
+right: Step into unstable Latin American countries
+wrong: Help Latin American colonies win independence
+wrong: Send troops to stop wars between European powers
+wrong: Give up the Monroe Doctrine to avoid new conflicts
+why: He says “chronic wrongdoing” could force the United States to act as “an international police power” in the Western Hemisphere.
+question: How did this message change the Monroe Doctrine of 1823?
+right: It turned a warning to Europe into a reason for US intervention
+wrong: It invited European navies to collect debts in the Caribbean
+wrong: It extended the same protection to countries in Asia and Africa
+wrong: It promised that US troops would stay out of Latin America
+why: Monroe told Europe to stay out. Roosevelt added that the United States could step in itself.
+question: Which action best fits the policy in this passage?
+right: Sending US troops to occupy Haiti in 1915
+wrong: Joining the League of Nations in 1919
+wrong: Buying Alaska from Russia in 1867
+wrong: Limiting immigration in 1924
+why: The United States used this reasoning to send troops to Haiti, the Dominican Republic and Nicaragua in the early 1900s.
+write: Briefly explain ONE reason that some Americans supported a larger US role overseas between 1890 and 1914.
+earns: Gives a specific reason, such as new markets, naval bases or beliefs about race
+earns: Explains how that reason led people to support expansion
+example: Many business leaders worried that factories made more goods than Americans could buy. They supported expansion because colonies and naval bases in the Pacific would open markets in China and protect American trade.
+
+topic: 7.10
+picture: us-unemployment.svg
+describe: Column chart titled Unemployment in the United States, as a percent of workers without a job. 1929: 3. 1931: 16. 1933: 25. 1935: 20. 1937: 14. 1939: 17. 1941: 10. 1943: 2.
+credit: Chart made for this site. Data: US Census Bureau, Historical Statistics of the United States.
+question: Which statement about the New Deal does the chart best support?
+right: It eased unemployment but did not end the Depression
+wrong: It had no effect on unemployment before the war
+wrong: It brought unemployment back to its 1929 level by 1937
+wrong: It caused unemployment to rise in every year of the 1930s
+why: Unemployment fell from about 25 percent in 1933 to 14 percent in 1937, but it was still far above the 1929 level.
+question: What best explains the drop between 1941 and 1943?
+right: Factories and the military needed people for World War II
+wrong: Congress ended the Social Security program
+wrong: Prices on the stock market returned to normal
+wrong: Millions of immigrants left the United States
+why: War production and military service put nearly everyone to work.
+question: What best explains the rise between 1937 and 1939?
+right: The government cut spending too soon
+wrong: Banks closed for the first time
+wrong: The United States entered World War II
+wrong: The Supreme Court ended Social Security
+why: Roosevelt cut federal spending in 1937 to balance the budget, and the economy fell back into a recession.
+write: Briefly explain how ONE New Deal program changed the role of the federal government.
+earns: Names a specific program or law, such as Social Security, the CCC or the Wagner Act
+earns: Explains what the government now did that it had not done before
+example: The Social Security Act of 1935 paid pensions to older Americans and set up unemployment insurance. For the first time, the federal government took lasting responsibility for the economic security of ordinary people.
+
+topic: 7.8
+picture: us-immigration-quotas.svg
+describe: Bar chart titled Yearly immigration limits, 1925 to 1927: the most people allowed to move to the US each year. Germany: 51,227. Great Britain: 34,007. Ireland: 28,567. Poland: 5,982. Italy: 3,845. Russia: 2,248. Greece: 100.
+credit: Chart made for this site. Data: Statistical Abstract of the United States, 1929.
+question: Which people did these limits favor?
+right: People from northern and western Europe
+wrong: People from southern and eastern Europe
+wrong: People from the poorest countries in Europe
+wrong: People from all parts of Europe equally
+why: Germany, Great Britain and Ireland got most of the places. Italy, Russia and Greece got very few.
+question: Which belief of the 1920s best explains these limits?
+right: Newcomers from some places could not become true Americans
+wrong: The country needed more workers for its growing factories
+wrong: The United States should lead the League of Nations
+wrong: Every country should send the same number of people
+why: Nativists argued that southern and eastern Europeans were a threat to American culture, and Congress wrote that view into law.
+question: Which other development of the 1920s came from the same kind of thinking?
+right: The growth of a new Ku Klux Klan
+wrong: The spread of jazz on the radio
+wrong: The boom in sales of cars
+wrong: The passage of the Nineteenth Amendment
+why: The Klan of the 1920s attacked immigrants, Catholics and Jews as well as Black Americans.
+write: Briefly explain how ONE event or development from 1914 to 1924 helped lead to immigration limits like these.
+earns: Names a specific event or development, such as World War I or the Red Scare
+earns: Explains how it made Americans want fewer immigrants
+example: During the Red Scare of 1919 and 1920, a wave of bombings and strikes made many Americans fear that immigrants were bringing in radical ideas such as communism. That fear built support in Congress for strict quotas.
+
+topic: 7.12
+quote: … I hereby authorize and direct the Secretary of War, and the Military Commanders whom he may from time to time designate, whenever he or any designated Commander deems such action necessary or desirable, to prescribe military areas … from which any or all persons may be excluded …
+credit: President Franklin Roosevelt, Executive Order 9066, February 1942
+question: What power did this order give to the military?
+right: To remove people from places it chose
+wrong: To draft women into the armed forces
+wrong: To take over factories that went on strike
+wrong: To censor letters sent by US soldiers
+why: Commanders could name “military areas” and shut out “any or all persons” they chose.
+question: Whom did the military use this order against most?
+right: Japanese Americans on the West Coast
+wrong: German Americans in the Midwest
+wrong: African Americans in southern cities
+wrong: Mexican workers in the Southwest
+why: The order names no group, but about 120,000 people of Japanese descent, most of them US citizens, were forced into camps.
+question: How did the Supreme Court respond in Korematsu v. United States in 1944?
+right: It upheld the removal as a military need
+wrong: It ruled the removal unconstitutional
+wrong: It refused to hear a case during wartime
+wrong: It ordered payments to people in the camps
+why: The Court accepted the government’s claim of military need. Congress apologized and approved payments to survivors in 1988.
+write: Briefly explain ONE way that World War II created opportunities for a group of Americans at home.
+earns: Names a specific group and opportunity, such as women in war factories
+earns: Explains how the war made that opportunity possible
+example: Millions of men left for the military, so factories hired women to build ships and planes. Many women earned higher wages than before and took on skilled jobs that had been closed to them.
+
+=== CHARTS (for Skyline) ===
+
+topic: 7.4
+chart: Vote for Theodore Roosevelt’s Progressive Party
+number: #%
+unit: of the state’s vote
+when: 1912
+credit: Results by state, as listed on Wikipedia, 1912 United States presidential election
+think: Roosevelt left the Republicans and ran as a Progressive against Taft and Wilson. Think about where reform ideas were popular, and which party ran the South.
+bar: South Dakota
+amount: 50.6
+why: Progressives ran the Republican Party there, and Taft wasn’t even on the ballot.
+bar: California
+amount: 41.8
+why: Its reform governor, Hiram Johnson, was Roosevelt’s running mate.
+bar: Michigan
+amount: 39
+why: It was one of the six states that Roosevelt won.
+bar: Pennsylvania
+short: Pennsyl­vania
+amount: 36.5
+why: Roosevelt won this big industrial state.
+bar: New York
+amount: 24.6
+why: Republicans in his home state split between him and Taft, and Wilson won it.
+bar: Wisconsin
+amount: 15.6
+why: It was a reform state, but its own leader, Robert La Follette, refused to back Roosevelt.
+bar: Texas
+amount: 8.9
+why: Democrats controlled the South, so most votes went to Wilson.
+bar: South Carolina
+amount: 2.6
+why: Democrats controlled the state, and most Black citizens were kept from voting.
+question: How did Roosevelt’s run as a Progressive change the 1912 election?
+right: It split Republican voters, so Wilson won
+wrong: It won him the most electoral votes
+wrong: It turned the South away from the Democrats
+wrong: It gave Taft enough votes for a second term
+why: Roosevelt and Taft together got more votes than Wilson, but they divided the Republican vote. Wilson won 40 states.
+
+topic: 7.5
+chart: Soldiers and sailors who died in World War I
+unit: million (lowest estimate)
+when: 1914 to 1918
+credit: Lowest estimates listed on Wikipedia, World War I casualties. Historians’ totals differ
+think: Two things matter most: how long a country was in the war, and how much of the fighting its army did. When did the United States join?
+bar: Germany
+amount: 2.04
+why: It fought on two fronts for most of the war.
+bar: Russia
+amount: 1.7
+why: It lost huge numbers of men before revolution pulled it out of the war.
+bar: France
+amount: 1.36
+why: Much of the Western Front ran through France, and its army fought there all four years.
+bar: Austria-Hungary
+amount: 1.2
+why: It fought Serbia, Russia and Italy.
+bar: United Kingdom
+amount: 0.89
+why: It fought from 1914 to the end, mostly in the trenches of France and Belgium.
+bar: Italy
+amount: 0.46
+why: It joined the Allies in 1915 and fought Austria-Hungary in the mountains.
+bar: Ottoman Empire
+amount: 0.33
+why: Disease killed many of its soldiers, along with the fighting.
+bar: United States
+amount: 0.12
+why: It didn’t join until April 1917, and more of its troops died from disease than in battle.
+question: Why did the United States lose far fewer soldiers than France or Germany?
+right: It entered in 1917, after years of fighting
+wrong: Its soldiers never fought in the trenches
+wrong: It sent only supplies to the Allies
+wrong: It fought only against the Ottoman Empire
+why: The war began in 1914. The United States stayed neutral until 1917, and most of its troops reached the front in 1918.
+
+topic: 7.6
+chart: Growth in the Black share of a city’s people
+number: #×
+unit: its 1910 share
+when: 1910 to 1940
+credit: Worked out from census percentages on Wikipedia, Great Migration (African American)
+think: In the Great Migration, Black Southerners moved north for jobs and to get away from Jim Crow. This is growth, so look for new factory cities that had few Black residents in 1910.
+bar: Detroit
+amount: 7.7
+why: Car factories and war work drew people there. The share went from 1.2% to 9.2%.
+bar: Cleveland
+amount: 6.4
+why: Steel mills and factories hired new workers. The share went from 1.5% to 9.6%.
+bar: Chicago
+amount: 4.1
+why: Rail lines from Mississippi led straight there. The share went from 2.0% to 8.2%.
+bar: New York
+amount: 3.2
+why: Harlem became a center of Black life. The share went from 1.9% to 6.1%.
+bar: Philadelphia
+short: Phila­delphia
+amount: 2.4
+why: It already had an old, large Black community. The share went from 5.5% to 13.0%.
+bar: St. Louis
+amount: 2.1
+why: It started with the highest share in this group. It went from 6.4% to 13.3%.
+bar: Pittsburgh
+amount: 1.9
+why: Black workers were already in its steel mills. The share went from 4.8% to 9.3%.
+question: What opened factory jobs in northern cities to Black Southerners during World War I?
+right: Immigration dropped while war orders rose
+wrong: Congress banned segregation in factories
+wrong: Southern states paid workers to leave
+wrong: Northern unions welcomed all workers
+why: The war cut off immigration from Europe just as factories needed more workers, so employers recruited in the South.
+
+topic: 7.8
+chart: People allowed to immigrate each year
+unit: people a year
+when: 1925 to 1927
+credit: Statistical Abstract of the United States, 1929
+think: The Immigration Act of 1924 gave each country a quota based on who was living in the United States in 1890. That was before most southern and eastern Europeans arrived.
+bar: Germany
+amount: 51227
+why: Millions of Germans had come before 1890, so its quota was the largest.
+bar: Great Britain
+amount: 34007
+why: Congress favored northern and western Europe.
+bar: Ireland
+amount: 28567
+why: The huge Irish immigration of the mid 1800s counted toward its quota.
+bar: Poland
+amount: 5982
+why: Most Polish immigrants came after 1890, so few were counted.
+bar: Italy
+amount: 3845
+why: More than 200,000 Italians had come in some years before the war. Now fewer than 4,000 could.
+bar: Russia
+amount: 2248
+why: Fear of communism and of eastern European immigrants helped the law pass.
+bar: Greece
+amount: 100
+why: It got the smallest quota the law gave out.
+question: Why did Congress use the 1890 census instead of a newer one?
+right: To favor northern and western Europeans
+wrong: To let in more people from Italy and Russia
+wrong: To treat every country in Europe equally
+wrong: To bring in more workers from Asia
+why: In 1890 most immigrants were still from northern and western Europe. Using that year kept the quotas for Italy, Poland, Russia and Greece tiny.
+
+topic: 7.9
+chart: Workers without a job
+number: #%
+unit: of workers
+credit: US Census Bureau, Historical Statistics of the United States
+think: The stock market crashed in October 1929. The New Deal began in 1933. War production took off in the early 1940s.
+bar: 1929
+amount: 3.2
+why: Most of the year came before the crash.
+bar: 1931
+amount: 15.9
+why: Banks and businesses were failing across the country.
+bar: 1933
+amount: 24.9
+why: This was the worst year. About one worker in four had no job when Roosevelt took office.
+bar: 1935
+amount: 20.1
+why: New Deal programs had started, but one worker in five still had no job.
+bar: 1937
+amount: 14.3
+why: The economy had been getting better for four years.
+bar: 1939
+amount: 17.2
+why: The country was still recovering from a second slump that hit in 1937 and 1938.
+bar: 1941
+amount: 9.9
+why: Factories were hiring to make weapons for the Allies and for the United States.
+bar: 1943
+amount: 1.9
+why: Millions were in uniform, and war factories needed everyone they could get.
+question: What do these numbers suggest about how the Great Depression ended?
+right: The New Deal helped, but war production ended it
+wrong: The New Deal ended it by 1935
+wrong: It was over before Roosevelt took office
+wrong: The war brought high unemployment back
+why: Unemployment fell during the New Deal, but it was still about 17% in 1939. It dropped below 10% only with war production.
+
+topic: 7.10
+chart: What the Works Progress Administration built
+unit: new ones built
+when: 1935 to 1943
+credit: Counts from Wikipedia, Works Progress Administration. The number for bridges is “over 10,000”
+think: The WPA was the New Deal’s largest jobs program. It paid people without jobs to build things the public could use. Which would towns all over the country need the most?
+bar: Bridges
+amount: 10000
+why: Roads and bridges took more WPA workers than any other kind of project.
+bar: Gyms, auditoriums and recreation buildings
+short: Gyms and halls
+amount: 9300
+why: Towns used them for sports, meetings and shows.
+bar: Schools
+amount: 5900
+why: Some WPA schools are still open today.
+bar: Playgrounds
+short: Play­grounds
+amount: 3185
+why: They were quick to build and gave work to people nearby.
+bar: Parks
+amount: 1686
+why: Together these parks covered about 75,000 acres.
+bar: Libraries
+amount: 1000
+why: The WPA also paid librarians, including some who carried books on horseback in Kentucky.
+bar: Swimming pools
+amount: 805
+why: Many were large city pools.
+question: What was the main purpose of the WPA?
+right: To give jobs to people who were out of work
+wrong: To pay retired workers a monthly check
+wrong: To insure the money people kept in banks
+wrong: To help workers form unions
+why: The WPA hired about 8.5 million people. Pensions came from Social Security, and the FDIC insured bank accounts.
+
+topic: 7.11
+chart: Lend-Lease aid from the United States
+number: $#
+unit: billion
+when: 1941 to 1945
+credit: Totals from Wikipedia, Lend-Lease
+think: Lend-Lease began in March 1941, before the United States was in the war. It sent weapons, food and trucks to countries fighting the Axis. Who was already fighting?
+bar: British Empire
+amount: 31.4
+why: Britain was running out of money to buy weapons, so it was the first reason for the program.
+bar: Soviet Union
+amount: 11
+why: Germany invaded it in June 1941, and American trucks and food helped it fight back.
+bar: Free France
+amount: 3.2
+why: Germany had taken over France, but French forces fought on from overseas.
+bar: China
+amount: 1.6
+why: It had been fighting Japan since 1937, but supplies were hard to get in.
+bar: Brazil
+amount: 0.4
+why: It let the United States use its air bases, and later sent troops to Italy.
+question: What did Lend-Lease show about American foreign policy in early 1941?
+right: The country was moving away from neutrality
+wrong: The country had already declared war on Germany
+wrong: The country was going back to isolation
+wrong: The country wanted to stay out of all trade
+why: Earlier neutrality laws limited sales to countries at war. Lend-Lease openly helped one side, months before Pearl Harbor.
+
+topic: 7.12
+chart: Military planes built in the United States
+unit: planes
+credit: Totals from Wikipedia, United States aircraft production during World War II
+think: Factories needed time to switch from cars to planes. Production grew as the war went on. Watch for the two that cover only part of a year.
+bar: July to December 1940
+short: Late 1940
+amount: 3611
+why: The country was still neutral and was just starting to build up.
+bar: 1941
+amount: 18466
+why: Factories were building for the Allies and for the United States. Pearl Harbor came in December.
+bar: 1942
+amount: 46907
+why: In the first full year of war, car makers stopped making cars and switched to war goods.
+bar: 1943
+amount: 84853
+why: Huge new plants were running, with millions of women on the job.
+bar: 1944
+amount: 96270
+why: This was the peak, at more than 260 planes a day.
+bar: January to August 1945
+short: 1945, to August
+amount: 45852
+why: Orders were cut as victory got close, and Japan surrendered in August.
+question: How could the United States raise production this fast?
+right: The government ran the economy around the war
+wrong: It bought most of its planes from Britain
+wrong: It cut taxes and left factories alone
+wrong: It moved its factories to Europe
+why: Agencies such as the War Production Board turned factories over to war goods, and women and Black workers filled many of the new jobs.
+
+=== PEOPLE (for Mystery Portrait) ===
+
+# 7.4 The Progressives
+
+topic: 7.4
+person: Theodore Roosevelt
+lived: 1858–1919
+picture: theodore-roosevelt.webp
+clue: Had asthma as a child and later ran a cattle ranch in Dakota Territory
+clue: Was a police commissioner in New York City and later governor
+clue: Won the Nobel Peace Prize for helping end a war between Russia and Japan
+clue: Protected about 230 million acres of public land
+clue: Became president after William McKinley was killed, and promised a Square Deal
+why: Roosevelt used the power of the presidency to break up some trusts, regulate business and conserve land.
+
+# 7.5 World War I: Military and Diplomacy
+
+topic: 7.5
+person: Woodrow Wilson
+lived: 1856–1924
+picture: woodrow-wilson.webp
+clue: Was born in Virginia and grew up in the South during the Civil War
+clue: Was president of Princeton University and then governor of New Jersey
+clue: Signed the laws that set up the Federal Reserve and the Federal Trade Commission
+clue: Asked Congress to declare war in 1917 to make the world “safe for democracy”
+clue: Wrote the Fourteen Points and pushed for a League of Nations
+why: Wilson got his League into the Treaty of Versailles, but the US Senate never approved the treaty.
+
+# 7.4 The Progressives
+
+topic: 7.4
+person: Ida Tarbell
+lived: 1857–1944
+picture: ida-tarbell.webp
+clue: Grew up in the oil region of Pennsylvania
+clue: Saw a father’s business hurt by a secret deal between railroads and big refiners
+clue: Wrote popular magazine series about Napoleon and Abraham Lincoln
+clue: Was one of the best-known muckrakers at McClure’s Magazine
+clue: Wrote The History of the Standard Oil Company
+why: Tarbell’s careful research helped build the case against Standard Oil, which the Supreme Court broke up in 1911.
+
+topic: 7.4
+person: W. E. B. Du Bois
+lived: 1868–1963
+picture: w-e-b-du-bois.webp
+clue: Grew up in Great Barrington, Massachusetts
+clue: Was the first Black American to earn a doctorate from Harvard
+clue: Disagreed with Booker T. Washington and called for full civil rights
+clue: Wrote The Souls of Black Folk in 1903
+clue: Helped start the NAACP and edited its magazine, The Crisis
+why: Du Bois wanted Black Americans to have the vote, equal rights and access to higher education.
+
+topic: 7.4
+person: John Muir
+lived: 1838–1914
+picture: john-muir.webp
+clue: Came from Scotland as a child and grew up on a Wisconsin farm
+clue: Lost the ability to see for a while after a factory accident in 1867
+clue: Walked about 1,000 miles from Kentucky to Florida
+clue: Fought the plan to dam the Hetch Hetchy Valley
+clue: Helped start the Sierra Club and worked to protect Yosemite
+why: Muir was a preservationist who wanted wild land left alone. Conservationists wanted to manage it and use it wisely.
+
+# 7.2 Imperialism: Debates
+
+topic: 7.2
+person: Queen Liliuokalani
+lived: 1838–1917
+picture: queen-liliuokalani.webp
+clue: Went to London in 1887 for Queen Victoria’s Golden Jubilee
+clue: Was a songwriter whose best-known song is “Aloha Oe”
+clue: Tried to bring in a new constitution in 1893
+clue: Was overthrown in 1893 by a group that wanted the US to take over, while US Marines were ashore
+clue: Was the last monarch of Hawaii
+why: The US annexed Hawaii in 1898, during the Spanish-American War, even though many Native Hawaiians had signed petitions against it.
+
+# 7.4 The Progressives
+
+topic: 7.4
+person: Carrie Chapman Catt
+lived: 1859–1947
+picture: carrie-chapman-catt.webp
+clue: Was a school superintendent in Mason City, Iowa
+clue: Took over from Susan B. Anthony as head of a national group in 1900
+clue: Founded the League of Women Voters in 1920
+clue: Announced the “Winning Plan,” which worked on the states and Congress at the same time
+clue: Led NAWSA, the largest suffrage group, when the 19th Amendment passed
+why: Catt’s group used lobbying and state campaigns, while Alice Paul’s group used protests.
+
+topic: 7.4
+person: Alice Paul
+lived: 1885–1977
+picture: alice-paul.webp
+clue: Was raised in a Quaker family in New Jersey
+clue: Joined protests in Britain and was sent to jail there
+clue: Organized a big parade in Washington the day before Wilson’s inauguration in 1913
+clue: Helped write the Equal Rights Amendment
+clue: Led the National Woman’s Party, which picketed the White House for the vote
+why: Paul was jailed and force-fed after picketing, and news of how the women were treated built support for the 19th Amendment.
+
+# 7.5 World War I: Military and Diplomacy
+
+topic: 7.5
+person: Henry Cabot Lodge
+lived: 1850–1924
+picture: henry-cabot-lodge.webp
+clue: Earned a doctorate from Harvard and wrote history books
+clue: Was a close friend of Theodore Roosevelt and favored overseas expansion
+clue: Was a senator from Massachusetts for more than 30 years
+clue: Was chairman of the Senate Foreign Relations Committee in 1919
+clue: Led the fight in the Senate against Wilson’s League of Nations
+why: Lodge and other Republicans feared the League could pull the US into wars without a vote by Congress.
+
+# 7.7 1920s: Innovations in Communication and Technology
+
+topic: 7.7
+person: Henry Ford
+lived: 1863–1947
+picture: henry-ford.webp
+clue: Grew up on a farm in Michigan and liked to take watches apart
+clue: Worked as an engineer for an electric company in Detroit
+clue: Began paying many workers $5 a day in 1914, more than double the old rate
+clue: Used a moving assembly line to make a product faster and cheaper
+clue: Built about 15 million Model T cars
+why: Mass production made cars cheap enough for many families, which changed where Americans lived and worked.
+
+# 7.8 1920s: Cultural and Political Controversies
+
+topic: 7.8
+person: Langston Hughes
+lived: 1901–1967
+picture: langston-hughes.webp
+clue: Was born in Missouri and lived with a grandmother in Lawrence, Kansas
+clue: Worked on a ship that sailed to West Africa
+clue: Impressed a famous writer while working as a busboy in a Washington hotel
+clue: Used the rhythms of jazz and blues in writing
+clue: Was a leading poet of the Harlem Renaissance
+why: Hughes wrote about the everyday lives of Black Americans with pride.
+
+topic: 7.8
+person: Louis Armstrong
+lived: 1901–1971
+picture: louis-armstrong.webp
+clue: Grew up poor in New Orleans and learned music at a home for boys in trouble
+clue: Moved to Chicago in 1922 to join King Oliver’s band
+clue: Made records in the 1920s that showed off long solos
+clue: Helped make scat singing popular
+clue: Played the trumpet, sang, and became one of the most famous people in jazz
+why: Jazz moved north with the Great Migration and spread by radio and records in the 1920s.
+
+# 7.9 The Great Depression
+
+topic: 7.9
+person: Herbert Hoover
+lived: 1874–1964
+picture: herbert-hoover.webp
+clue: Lost both parents by about age 9 and was sent to live with relatives in Oregon
+clue: Got rich as a mining engineer
+clue: Ran food relief for Belgium during World War I
+clue: Believed that charities and local groups, not direct federal aid, should help the unemployed
+clue: Was president when the stock market crashed in 1929
+why: The camps where homeless people lived were nicknamed “Hoovervilles,” because many people blamed the president.
+
+# 7.10 The New Deal
+
+topic: 7.10
+person: Franklin D. Roosevelt
+lived: 1882–1945
+picture: franklin-d-roosevelt.webp
+clue: Grew up on an estate in Hyde Park, New York
+clue: Was assistant secretary of the navy during World War I
+clue: Lost the use of both legs after an illness in 1921
+clue: Talked to Americans on the radio in “fireside chats”
+clue: Started the New Deal and was elected president four times
+why: Roosevelt’s New Deal made the federal government responsible for relief, recovery and reform.
+
+topic: 7.10
+person: Frances Perkins
+lived: 1880–1965
+picture: frances-perkins.webp
+clue: Taught school near Chicago and spent time at Hull House
+clue: Saw the Triangle Shirtwaist factory fire in 1911
+clue: Worked to make New York’s factories safer
+clue: Helped create Social Security and the federal minimum wage
+clue: Was the first woman in a president’s cabinet
+why: Perkins was secretary of labor for all 12 years of Franklin Roosevelt’s presidency.
+
+topic: 7.10
+person: Eleanor Roosevelt
+lived: 1884–1962
+picture: eleanor-roosevelt.webp
+clue: Lost both parents by age 10 and went to school near London
+clue: Held press conferences and usually let in only women reporters
+clue: Wrote a newspaper column six days a week
+clue: Quit a club in 1939 because it would not let the Black singer Marian Anderson perform in its hall
+clue: Was first lady during the New Deal and World War II
+why: Eleanor Roosevelt pushed for the New Deal to include women, young people and Black Americans, who were often left out.
+
+# 7.13 World War II: Military
+
+topic: 7.13
+person: Dwight D. Eisenhower
+lived: 1890–1969
+picture: dwight-d-eisenhower.webp
+clue: Grew up in Abilene, Kansas
+clue: Finished West Point in 1915 but never fought overseas in World War I
+clue: Commanded the Allied landings in North Africa in 1942
+clue: Was elected president in 1952
+clue: Commanded the Allied forces that landed in France on D-Day
+why: The D-Day invasion in June 1944 put Allied armies in western Europe while the Soviets pushed from the east. Germany surrendered in May 1945.
+
+# 7.3 The Spanish–American War
+
+topic: 7.3
+person: William McKinley
+lived: 1843–1901
+picture: william-mckinley.webp
+clue: Joined the Union army at 18 as a private
+clue: Was governor of Ohio
+clue: Won in 1896 by speaking to visitors from the front porch
+clue: Was shot in Buffalo, New York, in 1901
+clue: Was president during the Spanish-American War
+why: The war in 1898 left the United States with Puerto Rico, Guam and the Philippines, and made it an overseas power.
+
+# 7.7 1920s: Innovations in Communication and Technology
+
+topic: 7.7
+person: Charles Lindbergh
+lived: 1902–1974
+picture: charles-lindbergh.webp
+clue: Flew the mail between St. Louis and Chicago
+clue: Had a baby son who was kidnapped and killed in 1932
+clue: Spoke against entering World War II for the America First Committee
+clue: Won a $25,000 prize in 1927
+clue: Was the first person to fly alone nonstop across the Atlantic
+why: Radio, newspapers and newsreels made Lindbergh a national hero in the 1920s, a sign of the new mass culture.
+
+# 7.13 World War II: Military
+
+topic: 7.13
+person: Douglas MacArthur
+lived: 1880–1964
+picture: douglas-macarthur.webp
+clue: Finished first in the class at West Point in 1903
+clue: Was Army chief of staff when troops drove the Bonus Army out of Washington in 1932
+clue: Promised “I shall return” after leaving the Philippines in 1942
+clue: Commanded Allied forces in the Southwest Pacific
+clue: Accepted Japan’s surrender in 1945 and led the occupation
+why: MacArthur’s forces fought from island to island toward Japan, then the general oversaw rebuilding Japan as a democracy.
+
+# 7.4 The Progressives
+
+topic: 7.4
+person: Upton Sinclair
+lived: 1878–1968
+picture: upton-sinclair.webp
+clue: Paid for college by writing jokes and dime novels
+clue: Spent about seven weeks among Chicago’s workers in 1904
+clue: Lost a race for governor of California in 1934
+clue: Hoped readers would care about workers, but they worried about their food
+clue: Described meatpacking plants in The Jungle
+why: The Jungle helped lead to the Meat Inspection Act and the Pure Food and Drug Act in 1906.
+
+# 7.2 Imperialism: Debates
+
+topic: 7.2
+person: Alfred Thayer Mahan
+lived: 1840–1914
+picture: alfred-thayer-mahan.webp
+clue: Was born at West Point, where a parent taught
+clue: Served on Union ships during the Civil War
+clue: Was president of the Naval War College
+clue: Said the US needed a strong navy and a canal between the Atlantic and the Pacific
+clue: Wrote The Influence of Sea Power upon History
+why: Leaders such as Theodore Roosevelt read Mahan and used the same ideas to argue for a bigger navy and overseas expansion.
+
+# 7.6 World War I: Home Front
+
+topic: 7.6
+person: A. Mitchell Palmer
+lived: 1872–1936
+picture: a-mitchell-palmer.webp
+clue: Was a Quaker from Pennsylvania who served in the House of Representatives
+clue: Turned down the job of secretary of war
+clue: Took charge of property that Germans owned in the US during World War I
+clue: Had a bomb go off on the front porch in 1919
+clue: Was the attorney general who ordered mass arrests during the Red Scare
+why: The Palmer Raids rounded up thousands of immigrants and suspected radicals, often without warrants.
+
+# 7.8 1920s: Cultural and Political Controversies
+
+topic: 7.8
+person: Marcus Garvey
+lived: 1887–1940
+picture: marcus-garvey.webp
+clue: Was born in Jamaica and learned the printing trade
+clue: Started a weekly newspaper in New York in 1918
+clue: Was convicted of mail fraud and sent out of the country in 1927
+clue: Started the Black Star Line, a shipping company owned by Black investors
+clue: Led the Universal Negro Improvement Association and called for Black pride and a return to Africa
+why: Garvey’s message is called Black nationalism. It appealed to many Black Americans who faced racism in northern cities too.
+
+# 7.12 World War II: Mobilization
+
+topic: 7.12
+person: A. Philip Randolph
+lived: 1889–1979
+picture: a-philip-randolph.webp
+clue: Grew up in Jacksonville, Florida, and moved to New York City in 1911
+clue: Helped start a magazine called The Messenger
+clue: Organized the men who worked as porters on railroad sleeping cars
+clue: Later pressed President Truman to end segregation in the military
+clue: Planned a march on Washington in 1941 to demand equal hiring in defense jobs
+why: To stop the march, Franklin Roosevelt signed an order banning discrimination in defense industries.

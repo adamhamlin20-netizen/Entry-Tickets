@@ -865,22 +865,15 @@
       </section>
     </main>
 
-    <!-- The events come from the question bank: see content/README.md. -->
+    <!-- The events come from the question bank: see games/README.md. -->
     <script src="../content/courses.js"></script>
     <script src="../shared/unit.js"></script>
     <script src="../shared/results.js"></script>
     <script>
       {
         const $ = i => document.getElementById(i);
-        const esc = s => String(s).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
-        const shuffle = a => {
-          a = [...a];
-          for (let i = a.length - 1; i > 0; i--) {
-            const j = Math.floor(Math.random() * (i + 1));
-            [a[i], a[j]] = [a[j], a[i]];
-          }
-          return a;
-        };
+        const esc = EntryTicket.esc;
+        const shuffle = EntryTicket.mix;
         const show = id => {
           for (const s of ["start", "play", "write", "shared", "results", "broken"]) $(s).hidden = s !== id;
           scrollTo(0, 0);
@@ -893,7 +886,8 @@
         const used = () => EntryTicket.played(S.started) - S.moved - moving();
         let GAME; // filled in from the question bank at the bottom of this script
         let S = null; // S holds the game in progress; events are stored by their index in GAME.events
-        const E = i => GAME.events[i];
+        const E = i => GAME.events[i],
+          when = i => (E(i).year < 0 ? -E(i).year + " BCE" : String(E(i).year));
         const shared = typeof window.EntryTicket?.showResults === "function";
         $("home").hidden = !shared; // the link only works inside the website
 
@@ -954,12 +948,12 @@
           const a = S.line[k - 1],
             b = S.line[k];
           return a === undefined
-            ? "Before " + E(b).year
+            ? "Before " + when(b)
             : b === undefined
-              ? "After " + E(a).year
+              ? "After " + when(a)
               : E(a).year === E(b).year
-                ? "Also in " + E(a).year
-                : "Between " + E(a).year + " and " + E(b).year;
+                ? "Also in " + when(a)
+                : "Between " + when(a) + " and " + when(b);
         }
         async function place(k) {
           if (S.placed || S.busy) return;
@@ -1071,7 +1065,7 @@
             .forEach(a => a.cancel());
           document.querySelectorAll(".star").forEach(e => e.remove());
           $("ticket").innerHTML = S.placed
-            ? `<div role="status"><p class="verdict">${S.ok ? "Correct! It was " + e.year + "." : S.second ? "Not quite. It was " + e.year + "." : "Not quite."}</p><p class="why">${S.ok || S.second ? esc(e.why || "") : used() < LAST_RETRY_AFTER ? "You’ll get another shot at this car at the end." : ""}</p></div><button class="go" id="next">${S.n + 1 < T || (!S.second && S.missed.length) ? "Next car" : "Finish the line"}</button>`
+            ? `<div role="status"><p class="verdict">${S.ok ? "Correct! It was " + when(c) + "." : S.second ? "Not quite. It was " + when(c) + "." : "Not quite."}</p><p class="why">${S.ok || S.second ? esc(e.why || "") : used() < LAST_RETRY_AFTER ? "You’ll get another shot at this car at the end." : ""}</p></div><button class="go" id="next">${S.n + 1 < T || (!S.second && S.missed.length) ? "Next car" : "Finish the line"}</button>`
             : `<div><small>${S.second ? "Second try. " : ""}Where does this car go?</small><p class="verdict">Tap a + on the train</p></div>`;
           const off = S.placed && S.line.includes(c); // the crane has let go of the car
           $("thead").textContent = e.event;
@@ -1083,7 +1077,7 @@
             const m = S.marks[i];
             h +=
               gap(k) +
-              `<li class="stop mv ${m === undefined ? "" : m ? "ok" : "no"} ${off && i === c ? "new" : ""}"><div class="box" style="--c:${PAINT[i % PAINT.length]}"><b>${E(i).year}</b>${m === undefined ? "" : m ? "<em>Correct</em>" : "<em>Missed</em>"}<br>${esc(E(i).event)}</div>${WHEELS}</li>`;
+              `<li class="stop mv ${m === undefined ? "" : m ? "ok" : "no"} ${off && i === c ? "new" : ""}"><div class="box" style="--c:${PAINT[i % PAINT.length]}"><b>${when(i)}</b>${m === undefined ? "" : m ? "<em>Correct</em>" : "<em>Missed</em>"}<br>${esc(E(i).event)}</div>${WHEELS}</li>`;
           });
           h += gap(S.line.length);
           if (S.placed) $("track").dataset.read = "";
@@ -1311,7 +1305,7 @@
           $("answer").value = S.written;
           $("nudge").textContent = S.timeUp ? "Time’s up for placing cars, but you can still answer this." : "";
           S.nudged = 0;
-          $("recap").innerHTML = S.line.map(i => `<li>${E(i).year}: ${esc(E(i).event)}</li>`).join("");
+          $("recap").innerHTML = S.line.map(i => `<li>${when(i)}: ${esc(E(i).event)}</li>`).join("");
           show("write");
           document.querySelector("#write h1").focus({ preventScroll: true });
         }
@@ -1333,7 +1327,7 @@
               questions: S.log.map(a => ({
                 prompt: E(a.i).event,
                 studentAnswer: a.said,
-                correctAnswer: String(E(a.i).year),
+                correctAnswer: when(a.i),
                 correct: a.ok,
                 note: E(a.i).why || "",
                 secondAnswer: a.again?.said,
@@ -1361,7 +1355,7 @@
           $("missed").innerHTML = S.missed
             .map(
               m =>
-                `<li><b>${E(m.i).year}</b><h3>${esc(E(m.i).event)}</h3><p>You placed it: ${m.said.toLowerCase()}. ${esc(E(m.i).why || "")}</p></li>`,
+                `<li><b>${when(m.i)}</b><h3>${esc(E(m.i).event)}</h3><p>You placed it: ${m.said.toLowerCase()}. ${esc(E(m.i).why || "")}</p></li>`,
             )
             .join("");
           $("saidbox").hidden = !GAME.writtenQuestion;

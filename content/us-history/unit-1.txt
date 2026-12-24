@@ -1,0 +1,1898 @@
+# US History, Period 1: 1491–1607
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 1.1 Contextualizing Period 1
+
+topic: 1.1
+question: What was North America like before Europeans arrived?
+right: Home to many different and complex societies
+wrong: An empty land with almost no people living in it
+wrong: One large empire ruled from a single capital
+wrong: Small groups that all lived only by hunting
+why: Peoples adapted to very different environments, so their ways of life varied widely.
+
+topic: 1.1
+question: What major change began in 1492?
+right: Lasting contact between Europe and the Americas
+wrong: The first human settlement of North America
+wrong: The founding of the English colony at Jamestown
+wrong: The end of slavery in Europe and Africa
+why: Columbus’s voyage linked peoples, plants, animals and diseases across the Atlantic.
+
+topic: 1.1
+question: What years does Period 1 of US History cover?
+right: 1491 to 1607
+wrong: 1607 to 1754
+wrong: 1754 to 1800
+wrong: 1800 to 1848
+why: It begins just before Columbus arrived and ends when the English founded Jamestown.
+
+topic: 1.1
+question: Which three worlds came into lasting contact after 1492?
+right: Europe, Africa and the Americas
+wrong: Europe, Australia and Japan
+wrong: Africa, India and Russia
+wrong: China, Canada and Arabia
+why: People, goods, ideas and diseases began to move among all three.
+
+topic: 1.1
+question: Why did Native societies in North America differ so much from one another?
+right: They lived in very different environments
+wrong: They had arrived from different parts of Europe
+wrong: They were ruled by different Spanish governors
+wrong: They had all copied the Aztec way of life
+why: People adapted to deserts, forests, plains and coasts.
+
+topic: 1.1
+question: What allowed some Native societies to build large towns before 1492?
+right: Growing crops such as maize
+wrong: Trading with ships from Spain
+wrong: Raising cattle and pigs
+wrong: Mining iron and coal
+why: A steady food supply let more people live in one place.
+
+topic: 1.1
+question: Which statement about the Americas in 1491 is accurate?
+right: Tens of millions of people lived there
+wrong: Almost no one lived there
+wrong: Most people there spoke one language
+wrong: Most people there had come from Africa
+why: Historians disagree on the exact number, but the population was large.
+
+topic: 1.1
+question: How had Native peoples changed the land before Europeans came?
+right: They cleared and burned land
+wrong: They had left it completely untouched
+wrong: They had built railroads and mills
+wrong: They had fenced it into private farms
+why: Many forests and grasslands had been shaped by people for centuries.
+
+topic: 1.1
+question: What was happening in Europe that helped lead to exploration in the 1400s?
+right: Kingdoms wanted more trade and power
+wrong: Kingdoms were giving up trade to focus on farming
+wrong: The Roman Empire was taking over new lands
+wrong: Factories were making goods that no one could buy
+why: New ships and tools for sailing also made long voyages possible.
+
+# 1.2 Native American Societies Before European Contact
+
+topic: 1.2
+question: Which crop spread north from Mexico and supported settled life in the Southwest?
+right: Maize
+wrong: Wheat
+wrong: Sugarcane
+wrong: Coffee
+why: Maize, or corn, supported larger populations and led to irrigation and trade.
+
+topic: 1.2
+question: Why did many peoples of the western Great Plains and Great Basin move often?
+right: Dry land made farming hard, so they followed food
+wrong: Wars with Spain kept pushing them farther west
+wrong: They followed the seasons to trade in coastal cities
+wrong: Laws banned villages from staying in one place
+why: The grasslands and dry regions supported mobile ways of life.
+
+topic: 1.2
+question: How did many peoples of the Pacific Northwest get their food before 1492?
+right: Fishing, hunting and gathering
+wrong: Herding cattle and sheep
+wrong: Growing rice in flooded fields
+wrong: Trading furs for European grain
+why: The rich resources of the ocean supported permanent villages.
+
+topic: 1.2
+question: How did many societies in the Northeast and Mississippi Valley live before European contact?
+right: They farmed and hunted, often in permanent villages
+wrong: They lived by trading across the Atlantic by sea
+wrong: They herded horses across wide grasslands
+wrong: They raised cattle and wheat on large plantations near the coast
+why: Mixed farming and hunting supported large settlements such as Cahokia.
+
+topic: 1.2
+question: What helped the Pueblo peoples farm in the dry Southwest?
+right: Irrigation
+wrong: Iron plows
+wrong: Horses
+wrong: Windmills
+why: They directed scarce water to fields of maize, beans and squash.
+
+topic: 1.2
+question: What was Cahokia?
+right: A large Native city of mounds
+wrong: A Spanish fort on the coast of Florida
+wrong: A mountain village built by the Inca
+wrong: A fishing camp in the Pacific Northwest
+why: It had huge earth mounds and perhaps 10,000 people or more around the year 1100.
+
+topic: 1.2
+question: What are the “Three Sisters”?
+right: Maize, beans and squash grown together
+wrong: Three nations that formed the Iroquois Confederacy
+wrong: The ships that Columbus sailed in 1492
+wrong: Three rivers that meet near St. Louis
+why: The plants helped one another grow and gave people a good diet.
+
+topic: 1.2
+question: How did the Haudenosaunee (Iroquois) of the Northeast often live?
+right: In longhouses with many families
+wrong: In cliff houses made of stone
+wrong: In tents that moved with bison herds
+wrong: In igloos near the Arctic coast
+why: Family ties in these homes were traced through the mother.
+
+topic: 1.2
+question: What role did women have in many farming societies of the Northeast?
+right: They farmed and helped choose leaders
+wrong: They were not allowed to work in the fields
+wrong: They served as the only soldiers
+wrong: They ran trading posts for the Spanish
+why: Clan mothers had real power among the Iroquois.
+
+topic: 1.2
+question: What did the ancestors of the Pueblo build in places such as Mesa Verde and Chaco Canyon?
+right: Large homes of stone and adobe
+wrong: Earth mounds beside a great river
+wrong: Wooden ships for ocean fishing
+wrong: Longhouses covered with bark
+why: Some had several stories and hundreds of rooms.
+
+topic: 1.2
+question: Why could people of the Pacific Northwest live in permanent villages without farming?
+right: The sea and rivers were full of fish
+wrong: They bought grain from the Aztec Empire
+wrong: They raised large herds of cattle
+wrong: They ate mostly food sent from Asia
+why: Salmon was so plentiful that people could store it for the winter.
+
+topic: 1.2
+question: How did people of the Great Basin mostly get their food?
+right: By gathering seeds and hunting
+wrong: By growing maize in wet river valleys
+wrong: By fishing for salmon from large canoes
+wrong: By herding sheep and horses
+why: The land was too dry for much farming, so small groups moved often.
+
+topic: 1.2
+question: How did people hunt bison on the Great Plains before the Spanish came?
+right: On foot, with spears and bows
+wrong: On horses, using long metal spears
+wrong: From boats on the Missouri River
+wrong: With guns traded from the French
+why: Horses came only after Europeans brought them.
+
+topic: 1.2
+question: How did maize change life as it spread north from Mexico?
+right: It led to larger, settled towns
+wrong: It ended all trade among Native nations
+wrong: It made people give up building homes
+wrong: It drew Spanish settlers to Mexico
+why: Farming also led to more social classes in some societies.
+
+topic: 1.2
+question: What does the wide trade in shells, copper and stone show?
+right: Native societies were linked by trade
+wrong: Native societies had no contact with one another
+wrong: European traders had arrived long before 1492
+wrong: Every Native society used gold coins
+why: Goods from the Gulf Coast have been found near the Great Lakes.
+
+# 1.3 European Exploration in the Americas
+
+topic: 1.3
+question: Which reasons best explain European exploration in the late 1400s?
+right: Wealth, competition and spreading Christianity
+wrong: A need for land to house a fast-growing empire
+wrong: A wish to spread democracy to other lands
+wrong: A plan to end all trade with Asia and Africa
+why: Historians often sum this up as “God, gold and glory”.
+
+topic: 1.3
+question: What were European explorers such as Columbus first hoping to find by sailing west?
+right: A sea route to Asia
+wrong: New land for growing tobacco
+wrong: A place to send prisoners
+wrong: Allies for a war against England
+why: Asian spices, silk and other goods brought large profits.
+
+topic: 1.3
+question: Which kingdom paid for Columbus’s 1492 voyage?
+right: Spain
+wrong: England
+wrong: France
+wrong: The Netherlands
+why: Ferdinand and Isabella hoped to gain wealth and compete with Portugal.
+
+topic: 1.3
+question: Why did rivalry among European kingdoms encourage exploration?
+right: Each wanted more wealth and power than the others
+wrong: Each had promised the Pope to share new lands equally
+wrong: Each hoped to avoid contact with other peoples
+wrong: Each had promised to stop building ships
+why: New lands and trade routes could make a kingdom stronger.
+
+topic: 1.3
+question: What did the Treaty of Tordesillas (1494) do?
+right: Divided new lands between Spain and Portugal
+wrong: Ended slavery in the Spanish and Portuguese empires
+wrong: Gave England control of the Caribbean
+wrong: Set up trade between Mexico and Japan
+why: It ignored the peoples who already lived on those lands.
+
+topic: 1.3
+question: Which Portuguese explorer sailed around Africa to India in 1498?
+right: Vasco da Gama
+wrong: Hernán Cortés
+wrong: John Cabot
+wrong: Hernando de Soto
+why: Portugal won a sea route to Asia, which pushed Spain to look west.
+
+topic: 1.3
+question: What new tools helped Europeans sail farther in the 1400s?
+right: Better ships and maps
+wrong: Steam engines and iron hulls
+wrong: Telegraphs and long railroads
+wrong: Radios and paper money
+why: The caravel could sail against the wind.
+
+topic: 1.3
+question: Why did Europeans want a sea route to Asia?
+right: To buy spices and silk for less money
+wrong: To find workers for their new factories
+wrong: To sell large amounts of maize and potatoes
+wrong: To escape wars with Native American nations
+why: Goods that came by land passed through many hands, so they cost a lot.
+
+topic: 1.3
+question: What did Queen Isabella and King Ferdinand do in 1492, besides pay for a voyage?
+right: Drove Muslim rulers out of Spain
+wrong: Founded the first colony in Virginia
+wrong: Ended the power of the Catholic Church
+wrong: Signed a treaty with the Aztec Empire
+why: They wanted to spread Catholic power, and exploration was one way to do it.
+
+topic: 1.3
+question: What did John Cabot do for England in 1497?
+right: Reached the coast of Canada
+wrong: Conquered the Inca Empire in Peru
+wrong: Founded a lasting colony at Jamestown
+wrong: Sailed around the tip of Africa
+why: England later used his voyage to claim land in North America.
+
+topic: 1.3
+question: What were explorers looking for when they searched for the Northwest Passage?
+right: A water route through North America to Asia
+wrong: A land route from Mexico to Peru
+wrong: A safe harbor for Spanish treasure ships
+wrong: A pass through the Appalachian Mountains
+why: No easy route existed, because Arctic ice blocked the way.
+
+topic: 1.3
+question: How did the Protestant Reformation affect the race for colonies?
+right: Rival kingdoms competed to spread their faith
+wrong: Every kingdom agreed to stop sending missionaries
+wrong: Protestant kingdoms gave their ships to Spain
+wrong: The Pope ordered all explorers to return home
+why: England was Protestant, while Spain and France were Catholic.
+
+topic: 1.3
+question: Which phrase sums up why many Spanish explorers came to the Americas?
+right: God, gold and glory
+wrong: Life, liberty and property
+wrong: Peace, land and bread
+wrong: Forty acres and a mule
+why: They wanted to spread religion, get rich and become famous.
+
+# 1.4 Columbian Exchange, Spanish Exploration, and Conquest
+
+topic: 1.4
+question: What was the Columbian Exchange?
+right: The movement of plants, animals, people and diseases across the Atlantic
+wrong: A market in Spain where explorers sold gold and maps
+wrong: A treaty that let Columbus govern the Caribbean
+wrong: A yearly trade of prisoners between Spain and England
+why: It changed diets, environments and populations around the world.
+
+topic: 1.4
+question: Why did Native populations fall so sharply after European contact?
+right: Diseases such as smallpox
+wrong: Long droughts across both continents
+wrong: A mass move to Europe and Africa
+wrong: Wars among Native nations
+why: People in the Americas had no earlier exposure to these diseases. War and forced labor added to the deaths.
+
+topic: 1.4
+question: How did crops from the Americas affect Europe?
+right: They helped the population grow
+wrong: They ended the need for cattle and wheat
+wrong: They replaced all trade with Asia
+wrong: They made diseases spread faster
+why: Maize and potatoes provided more calories per acre than many older crops.
+
+topic: 1.4
+question: Which animal brought by the Spanish changed life on the Great Plains?
+right: The horse
+wrong: The bison
+wrong: The turkey
+wrong: The llama
+why: Horses made hunting, travel and warfare faster for many Plains peoples.
+
+topic: 1.4
+question: What was a joint-stock company?
+right: A business funded by many investors who shared the risk
+wrong: A ship built with parts from two different countries
+wrong: A company owned and run by a king to control all overseas trade
+wrong: A store that sold cattle and other farm animals
+why: This way of raising money helped pay for costly voyages and colonies.
+
+topic: 1.4
+question: Which foods went from the Americas to Europe, Africa and Asia?
+right: Potatoes, maize and tomatoes
+wrong: Wheat, rice and bananas
+wrong: Coffee, sugar and oats
+wrong: Pork, beef and chicken
+why: These foods helped the population grow in many parts of the world.
+
+topic: 1.4
+question: Why were Native peoples hit so hard by smallpox and measles?
+right: They had never been exposed to these diseases
+wrong: They refused to use medicines from Spain
+wrong: They lived closer to rivers than Europeans did
+wrong: They caught the diseases from bison
+why: Without any immunity, whole communities could die in a few weeks.
+
+topic: 1.4
+question: How did horses change the lives of Plains peoples?
+right: They could hunt bison and travel far more easily
+wrong: They gave up hunting and became wheat farmers
+wrong: They moved to cities along the Atlantic coast
+wrong: They no longer had conflicts with other nations
+why: Horses spread north from Spanish settlements in the 1600s and 1700s.
+
+topic: 1.4
+question: How did wealth from the Americas affect Europe’s economy?
+right: It helped Europe move from feudalism to capitalism
+wrong: It returned Europe to an older system of lords and serfs
+wrong: It ended trade between European countries
+wrong: It made silver more rare than it had been before
+why: More money and trade gave power to merchants and banks.
+
+topic: 1.4
+question: What did the search for wealth in the Americas do to rivalry in Europe?
+right: It made kingdoms compete even more
+wrong: It led every kingdom to share its colonies
+wrong: It brought two hundred years of peace
+wrong: It made sea power less important
+why: Spain’s riches made England and France want colonies too.
+
+topic: 1.4
+question: Which crop from Europe and Asia was grown on large Caribbean plantations?
+right: Sugarcane
+wrong: Maize
+wrong: Cacao
+wrong: Squash
+why: Sugar plantations used the forced labor of Native people and then of enslaved Africans.
+
+topic: 1.4
+question: How did investors in a joint-stock company lower their risk?
+right: Each person put in only part of the money
+wrong: The king paid back anyone who lost money
+wrong: The ships never left European waters
+wrong: The sailors worked without any pay
+why: If a voyage failed, no one lost everything.
+
+topic: 1.4
+question: Which was a result of new crops such as cassava and maize reaching Africa?
+right: Populations grew in some regions
+wrong: Farming ended along the coast
+wrong: Slavery came to an end
+wrong: Rice disappeared from the diet
+why: These crops produced a lot of food, even in poor soil.
+
+topic: 1.4
+question: What was one environmental change caused by Europeans in the Americas?
+right: Cattle and pigs damaged fields and forests
+wrong: Bison were brought over from Spain
+wrong: The climate became too cold for maize
+wrong: Rivers were moved to make canals
+why: Animals from Europe often ate or trampled Native crops.
+
+# 1.5 Labor, Slavery, and Caste in the Spanish Colonial System
+
+topic: 1.5
+question: What was the encomienda system?
+right: Spanish colonists demanded labor from Native people
+wrong: Spanish priests ran elections for leaders in each village
+wrong: Native nations taxed Spanish ships that landed
+wrong: Farmers were paid high wages to grow sugar
+why: In theory colonists owed protection in return. In practice it was brutal forced labor.
+
+topic: 1.5
+question: Why did the Spanish begin bringing enslaved Africans to the Americas?
+right: To work on plantations and in mines
+wrong: To fight in wars against Portugal
+wrong: To explore the Pacific Northwest
+wrong: To set up trading posts for furs
+why: Disease and abuse had killed many of the Native people forced to work there.
+
+topic: 1.5
+question: What did the Spanish caste system do?
+right: Ranked people by ancestry
+wrong: Gave all people equal rights
+wrong: Chose leaders by a yearly vote
+wrong: Sorted workers by age
+why: People of mixed European, Native and African ancestry were given different legal and social positions.
+
+topic: 1.5
+question: Who were mestizos in Spanish America?
+right: People of mixed European and Native ancestry
+wrong: Priests who ran missions in California
+wrong: Spanish nobles born in Madrid
+wrong: Traders who came from West Africa
+why: Their numbers grew because many Spanish colonists were men who had children with Native women.
+
+topic: 1.5
+question: What did the Spanish Empire gain most from its mines in Mexico and Peru?
+right: Silver
+wrong: Coal
+wrong: Iron
+wrong: Diamonds
+why: Silver made Spain rich and fed trade with Europe and Asia.
+
+topic: 1.5
+question: Who received Native labor under the encomienda system?
+right: Spanish colonists
+wrong: Merchants from Great Britain
+wrong: Aztec nobles living in Spain
+wrong: African kings along the coast
+why: In return they were supposed to protect Native people and teach them Christianity.
+
+topic: 1.5
+question: What did the Spanish king try to do with the New Laws of 1542?
+right: Protect Native people from the worst abuse
+wrong: Send all Spanish colonists back to Spain
+wrong: Give Mexico its independence
+wrong: End the trade in silver
+why: Colonists fought the laws, and many abuses went on.
+
+topic: 1.5
+question: What work did many Native people do at Potosí in South America?
+right: They mined silver
+wrong: They built ships
+wrong: They grew cotton
+wrong: They sold spices
+why: The work was forced and very dangerous.
+
+topic: 1.5
+question: Why did the Spanish replace some Native workers with enslaved Africans?
+right: Disease had killed huge numbers of Native people
+wrong: Native people had all moved to North America
+wrong: African workers were paid much higher wages
+wrong: The Pope had ordered an end to farming
+why: Europeans also wrongly claimed that Africans could be enslaved because they were not Christian.
+
+topic: 1.5
+question: Which European country first traded enslaved Africans across the Atlantic?
+right: Portugal
+wrong: England
+wrong: France
+wrong: Sweden
+why: Portugal had trading posts on the West African coast and colonies in Brazil.
+
+topic: 1.5
+question: How did some West African leaders take part in the slave trade?
+right: They sold captives to European traders
+wrong: They sailed their own ships to Mexico
+wrong: They bought plantations in the Caribbean
+wrong: They sent colonists to live in Portugal
+why: Many other Africans resisted the trade.
+
+topic: 1.5
+question: Who was at the top of the Spanish caste system?
+right: People born in Spain
+wrong: People of mixed ancestry
+wrong: Native farmers
+wrong: Free Africans
+why: A person’s place depended on ancestry and birthplace.
+
+topic: 1.5
+question: Why did so many Spanish men marry Native women in the colonies?
+right: Few women came from Spain
+wrong: The king required every man to do so
+wrong: Native leaders had taken over the church
+wrong: Spanish law gave land only to Native women
+why: Their children, called mestizos, became a large part of the population.
+
+topic: 1.5
+question: What was a hacienda?
+right: A large farming estate
+wrong: A Spanish warship that guarded silver
+wrong: A tax paid to the king each year
+wrong: A school for the children of nobles
+why: These estates grew food and raised cattle for mining towns and cities.
+
+# 1.6 Cultural Interactions Between Europeans, Native Americans, and Africans
+
+topic: 1.6
+question: What did Bartolomé de las Casas argue?
+right: Native people should not be treated so cruelly
+wrong: Spain should give Mexico its independence
+wrong: Native people should be kept in slavery for life
+wrong: Priests should not try to convert Native people
+why: The Spanish priest described abuses and helped bring about new laws in 1542.
+
+topic: 1.6
+question: How did many Native peoples and Europeans differ in their ideas about land?
+right: Many Native peoples saw it as shared, not privately owned
+wrong: Europeans believed that land could never be bought or sold
+wrong: Many Native peoples measured land only in gold
+wrong: Europeans thought that only women should own land
+why: This difference led to misunderstandings and conflict.
+
+topic: 1.6
+question: How did some Europeans try to justify taking land and labor from others?
+right: They claimed to be bringing religion and civilization
+wrong: They claimed that Asian rulers had given them the land
+wrong: They claimed that Spain had settled the land centuries before
+wrong: They said that all people had agreed to equal shares
+why: Beliefs about race and religion were used to defend conquest and slavery.
+
+topic: 1.6
+question: What did Native peoples do to protect their way of life from Europeans?
+right: They used both diplomacy and armed resistance
+wrong: They gave up all contact with other nations
+wrong: They moved to Spain and Portugal in large numbers
+wrong: They joined together under one emperor
+why: They worked to keep their land, beliefs and independence.
+
+topic: 1.6
+question: What did Europeans and Native peoples each adopt from the other?
+right: Useful tools, foods and skills
+wrong: A single form of government
+wrong: A single common religion
+wrong: The same ideas about owning land
+why: Europeans grew maize, for example, and Native peoples used metal tools.
+
+topic: 1.6
+question: What did the Spanish priest Sepúlveda argue against Las Casas?
+right: Native people could be ruled by force
+wrong: Native people should govern themselves
+wrong: Native people should be sent to Spain as nobles
+wrong: Native people had better laws than Spain did
+why: The two debated in Spain in 1550 and 1551.
+
+topic: 1.6
+question: How did Spanish views of Native people help build the colonies?
+right: They were used to excuse forced labor
+wrong: They led to equal rights for all people
+wrong: They kept the Spanish from settling there
+wrong: They stopped priests from teaching religion
+why: Calling others less civilized made it easier to exploit them.
+
+topic: 1.6
+question: How did family life differ in many Native societies compared with Europe?
+right: Family was often traced through the mother
+wrong: Children were raised only by their fathers
+wrong: Families had to live apart from other relatives
+wrong: Only the oldest son could own a home
+why: This is called a matrilineal society.
+
+topic: 1.6
+question: How did many Native people respond to Christianity?
+right: They mixed parts of it with their own beliefs
+wrong: They accepted all of it and dropped every custom
+wrong: They had already been Christian before 1492
+wrong: They asked the Pope to rule their towns
+why: Blending beliefs is called syncretism.
+
+topic: 1.6
+question: What did the people of Acoma Pueblo do in 1598 and 1599?
+right: They fought against Spanish demands
+wrong: They sold their land to English settlers
+wrong: They sailed to Spain to meet the king
+wrong: They joined Spain in a war against France
+why: Juan de Oñate’s soldiers destroyed the town and punished the people cruelly.
+
+topic: 1.6
+question: How did trade affect early relations between Native peoples and Europeans?
+right: Each side gained goods it wanted
+wrong: Only Europeans gained anything useful from it
+wrong: It kept both sides from ever fighting
+wrong: It was controlled by the Aztec emperor
+why: Native people wanted metal tools. Europeans wanted furs, food and knowledge.
+
+topic: 1.6
+question: What happened to the first English settlers on Roanoke Island?
+right: They disappeared
+wrong: They built a city that became Boston
+wrong: They sailed home rich with gold
+wrong: They were captured by the Dutch Navy
+why: When a ship returned in 1590, only the word “CROATOAN” was left, carved on a post.
+
+topic: 1.6
+question: How did Europeans often misunderstand Native religions?
+right: They thought that people without churches had no religion
+wrong: They thought that Native people were Protestants
+wrong: They thought that Native priests worked for Spain
+wrong: They thought that Native people worshiped kings in Asia
+why: Many Native peoples saw spirits in animals, plants and places.
+
+# 1.7 Causation in Period 1
+
+topic: 1.7
+question: Which was an effect of Spanish voyages across the Atlantic?
+right: Great wealth flowed to Spain
+wrong: The population of the Americas grew quickly
+wrong: Trade between Europe and Asia came to an end
+wrong: Spain lost its power in Europe right away
+why: The same voyages brought disaster to many Native societies.
+
+topic: 1.7
+question: Which cause best explains the rapid Spanish conquest of the Aztec Empire?
+right: Disease and Native allies helped the Spanish
+wrong: The Spanish army was larger than the Aztec army
+wrong: The Aztec had no cities or organized armies
+wrong: The Aztec had asked to join the Spanish Empire
+why: Thousands of the Aztecs’ rivals, such as the Tlaxcalans, fought beside Cortés.
+
+topic: 1.7
+question: Which cause led most directly to Spain’s empire in the Americas?
+right: The voyages of Columbus
+wrong: The founding of Jamestown
+wrong: The Protestant Reformation in Germany
+wrong: The invention of the steam engine
+why: Spain moved quickly to claim and conquer land after 1492.
+
+topic: 1.7
+question: What was the most deadly effect of contact for Native peoples?
+right: Diseases from Europe
+wrong: A change in the climate
+wrong: Shipwrecks in the Atlantic
+wrong: A lack of fresh water
+why: In some areas, up to 9 in 10 people died within about a century.
+
+topic: 1.7
+question: How did the fall of the Native population affect Africa?
+right: Europeans enslaved more Africans
+wrong: Europeans stopped sailing to the African coast
+wrong: Africans moved freely to the Americas for high wages
+wrong: African kingdoms took control of the Caribbean
+why: This was the start of the Atlantic slave trade.
+
+topic: 1.7
+question: Which change happened on both sides of the Atlantic after 1492?
+right: People began to eat new foods
+wrong: People began to ride horses
+wrong: People began to grow potatoes
+wrong: People began to vote in elections
+why: Europe gained maize and potatoes. The Americas gained wheat, pigs and cattle.
+
+topic: 1.7
+question: How did the Aztec and Inca Empires fall so fast?
+right: Disease and Native rivals helped Spain
+wrong: Spain sent an army of a million soldiers
+wrong: Both empires had no soldiers at all
+wrong: Both empires had already moved to the north
+why: Many peoples who disliked Aztec rule fought beside Cortés.
+
+topic: 1.7
+question: Which is an example of continuity for Native peoples after 1492?
+right: Many kept their languages and beliefs
+wrong: They all became citizens of Spain
+wrong: Their populations grew steadily
+wrong: They stopped trading with one another
+why: Native cultures survived in spite of great losses.
+
+topic: 1.7
+question: Which effect of the Columbian Exchange helped Europe the most?
+right: New crops fed a growing population
+wrong: New diseases spread from the Americas
+wrong: New animals replaced the horse
+wrong: New religions replaced Christianity
+why: Potatoes gave poor farmers more food from less land.
+
+topic: 1.7
+question: Why did England start colonies later than Spain did?
+right: It had less money and faced troubles at home
+wrong: It had no ships until the 1700s
+wrong: It did not want land or trade
+wrong: It had promised to stay out of the Atlantic
+why: Spain’s power also held England back until its fleet was defeated in 1588.
+
+# 1.1 Contextualizing Period 1
+
+topic: 1.1
+picture: native-regions.svg
+describe: Map of North America with labels: fish and cedar in the Pacific Northwest, seeds and small game in the Great Basin, irrigated maize in the Southwest, bison hunting on the Great Plains, mound towns in the Southeast, farming and hunting in the Northeast, and Aztec cities in Mexico.
+credit: Drawn for this site with Natural Earth borders
+question: What does this map show about North America before 1492?
+right: People adapted to where they lived
+wrong: Everyone lived by hunting bison
+wrong: Only the coasts had people living on them
+wrong: People everywhere lived in large cities
+why: Ways of life matched the land, water and climate.
+
+topic: 1.1
+quote: There is one square … where there are daily more than sixty thousand souls, buying and selling …
+credit: Hernán Cortés, letter to the Spanish king about Tenochtitlan, October 30, 1520
+question: What does this passage suggest about the Aztec Empire?
+right: It had a large economy with lots of trade
+wrong: It depended on goods from Spain
+wrong: It was a small village of farmers
+wrong: It had banned all buying and selling
+why: The writer was amazed by the size of the market.
+
+# 1.2 Native American Societies Before European Contact
+
+topic: 1.2
+picture: native-regions.svg
+describe: Map of North America with labels: fish and cedar in the Pacific Northwest, seeds and small game in the Great Basin, irrigated maize in the Southwest, bison hunting on the Great Plains, mound towns in the Southeast, farming and hunting in the Northeast, and Aztec cities in Mexico.
+credit: Drawn for this site with Natural Earth borders
+question: Which area on this map was home to the Pueblo peoples?
+right: The area labeled “irrigated maize”
+wrong: The area labeled “fish and cedar”
+wrong: The area labeled “mound towns”
+wrong: The area labeled “bison hunting”
+why: The Pueblo farmed the dry Southwest by bringing water to their fields.
+
+topic: 1.2
+picture: native-regions.svg
+describe: Map of North America with labels: fish and cedar in the Pacific Northwest, seeds and small game in the Great Basin, irrigated maize in the Southwest, bison hunting on the Great Plains, mound towns in the Southeast, farming and hunting in the Northeast, and Aztec cities in Mexico.
+credit: Drawn for this site with Natural Earth borders
+question: Why did people in the area labeled “seeds, small game” move often?
+right: The land was dry and food was spread out
+wrong: The land was covered with thick forests
+wrong: Their cities had been destroyed by war
+wrong: They followed large herds of cattle
+why: This is the Great Basin, between the Rocky Mountains and the Sierra Nevada.
+
+topic: 1.2
+quote: I am Dekanawidah and with the Five Nations’ Confederate Lords I plant the Tree of Great Peace.
+credit: The Great Law of Peace of the Iroquois, passed down by speech and written in English around 1900
+question: What was the purpose of the agreement described here?
+right: To bring peace among five nations
+wrong: To sell land to Dutch settlers
+wrong: To start a war with the Aztec
+wrong: To make one nation rule the others
+why: It joined the Mohawk, Oneida, Onondaga, Cayuga and Seneca. The Tuscarora joined later.
+
+topic: 1.2
+quote: They travel like the Arabs, with their tents and troops of dogs loaded with poles …
+credit: Pedro de Castañeda, writing about the Coronado expedition of 1540 to 1542
+question: Which people was this Spanish writer most likely describing?
+right: Bison hunters of the Great Plains
+wrong: Salmon fishers of the Pacific Northwest
+wrong: Farmers of the Pueblo villages
+wrong: Mound builders of Cahokia
+why: They used dogs to carry their tents because they did not yet have horses.
+
+# 1.3 European Exploration in the Americas
+
+topic: 1.3
+quote: … a boundary or straight line be determined and drawn north and south, from pole to pole, on the said Ocean Sea …
+credit: Treaty of Tordesillas, June 7, 1494
+question: What did this agreement try to prevent?
+right: A fight between Spain and Portugal
+wrong: A war between Native nations in Mexico
+wrong: A trade deal between England and France
+wrong: A voyage by Columbus to the Caribbean
+why: No one asked the people who already lived in the Americas.
+
+topic: 1.3
+picture: tordesillas.svg
+describe: Map of the Atlantic Ocean. A dashed line runs from north to south and cuts through eastern Brazil. Land to the west is labeled as claimed by Spain and land to the east as claimed by Portugal.
+credit: Drawn for this site with Natural Earth borders
+question: How does this map help explain why people in Brazil speak Portuguese today?
+right: Part of Brazil was on Portugal’s side
+wrong: Spain sold all of South America to Portugal
+wrong: Brazil was closer to Spain than to Portugal
+wrong: Portugal had won a war with the Inca
+why: Most of the rest of Latin America was on Spain’s side.
+
+topic: 1.3
+picture: tordesillas.svg
+describe: Map of the Atlantic Ocean. A dashed line runs from north to south and cuts through eastern Brazil. Land to the west is labeled as claimed by Spain and land to the east as claimed by Portugal.
+credit: Drawn for this site with Natural Earth borders
+question: Whose point of view is missing from the decision shown on this map?
+right: The peoples of the Americas
+wrong: The king and queen of Spain
+wrong: The king of Portugal
+wrong: The leaders of the Catholic Church
+why: Spain and Portugal divided lands that they did not own.
+
+# 1.4 Columbian Exchange, Spanish Exploration, and Conquest
+
+topic: 1.4
+picture: columbian-exchange.svg
+describe: Map of the Atlantic Ocean with two arrows. From the Americas to Europe: maize, potatoes, tomatoes, cacao and tobacco. From Europe to the Americas: horses, cattle, wheat, sugar and smallpox.
+credit: Drawn for this site with Natural Earth borders
+question: Which item in the orange group did the most harm to Native peoples?
+right: Smallpox
+wrong: Wheat
+wrong: Horses
+wrong: Sugar
+why: Smallpox and other diseases killed millions of people.
+
+topic: 1.4
+picture: columbian-exchange.svg
+describe: Map of the Atlantic Ocean with two arrows. From the Americas to Europe: maize, potatoes, tomatoes, cacao and tobacco. From Europe to the Americas: horses, cattle, wheat, sugar and smallpox.
+credit: Drawn for this site with Natural Earth borders
+question: What was one effect of the goods in the blue group on Europe?
+right: More food helped the population grow
+wrong: New diseases killed most farm animals
+wrong: Fewer ships crossed the Atlantic Ocean
+wrong: People stopped eating bread and meat
+why: Potatoes and maize produce a lot of food from a small piece of land.
+
+topic: 1.4
+picture: mexico-population.svg
+describe: Column chart of one estimate of the Native population of central Mexico, in millions: 25.2 in 1518, 16.8 in 1532, 6.3 in 1548, 2.7 in 1568 and 1.1 in 1605.
+credit: Data: estimate by historians Sherburne Cook and Woodrow Borah. Others give lower totals.
+question: What was the main cause of the change shown on this chart?
+right: Diseases such as smallpox
+wrong: A move to North America
+wrong: A long drought in Spain
+wrong: A drop in the price of silver
+why: War, forced labor and hunger made the losses even worse.
+
+# 1.5 Labor, Slavery, and Caste in the Spanish Colonial System
+
+topic: 1.5
+picture: mexico-population.svg
+describe: Column chart of one estimate of the Native population of central Mexico, in millions: 25.2 in 1518, 16.8 in 1532, 6.3 in 1548, 2.7 in 1568 and 1.1 in 1605.
+credit: Data: estimate by historians Sherburne Cook and Woodrow Borah. Others give lower totals.
+question: How did the Spanish respond to the change shown on this chart?
+right: They brought in enslaved Africans to work
+wrong: They closed their mines and went home
+wrong: They ended the encomienda system in 1518
+wrong: They paid Native workers high wages
+why: Spanish colonists still wanted workers for mines and plantations.
+
+topic: 1.5
+quote: Now the ultimate end and scope that incited the Spaniards to endeavor the Extirpation and Desolation of this People, was Gold only …
+credit: Bartolomé de las Casas, A Short Account of the Destruction of the Indies, 1552, translated in 1689
+question: What did the writer blame for the suffering of Native people?
+right: Spanish greed
+wrong: Bad weather
+wrong: Native leaders
+wrong: The slave trade in Africa
+why: Las Casas had once held an encomienda himself. He gave it up and spoke out.
+
+# 1.6 Cultural Interactions Between Europeans, Native Americans, and Africans
+
+topic: 1.6
+quote: Now the ultimate end and scope that incited the Spaniards to endeavor the Extirpation and Desolation of this People, was Gold only …
+credit: Bartolomé de las Casas, A Short Account of the Destruction of the Indies, 1552, translated in 1689
+question: What did writing like this help bring about?
+right: Laws meant to protect Native people
+wrong: A Spanish retreat from the Americas
+wrong: An end to the search for gold
+wrong: Freedom for all enslaved Africans
+why: His reports helped lead to the New Laws of 1542, though they were poorly enforced.
+
+topic: 1.6
+quote: The city is as large as Seville or Cordoba. Its streets … are very broad and straight …
+credit: Hernán Cortés, letter to the Spanish king about Tenochtitlan, October 30, 1520
+question: How does this description challenge a common European belief of the time?
+right: It shows that Native people had built a great city
+wrong: It shows that Native people had no trade or towns
+wrong: It shows that Spain had the only large cities
+wrong: It shows that the Aztec had copied Spanish buildings
+why: Tenochtitlan was larger than almost every city in Europe.
+
+# 1.7 Causation in Period 1
+
+topic: 1.7
+quote: There is one square … where there are daily more than sixty thousand souls, buying and selling …
+credit: Hernán Cortés, letter to the Spanish king about Tenochtitlan, October 30, 1520
+question: Why should a historian read this source with care?
+right: The writer wanted to impress the king
+wrong: The writer had never been to Mexico
+wrong: The writer was an Aztec noble
+wrong: The writer lived two hundred years later
+why: Cortés had broken orders and hoped that the king would reward him.
+
+topic: 1.7
+picture: mexico-population.svg
+describe: Column chart of one estimate of the Native population of central Mexico, in millions: 25.2 in 1518, 16.8 in 1532, 6.3 in 1548, 2.7 in 1568 and 1.1 in 1605.
+credit: Data: estimate by historians Sherburne Cook and Woodrow Borah. Others give lower totals.
+question: Which statement about cause and effect does this chart support?
+right: Contact with Europe led to a huge loss of life
+wrong: New crops led to a larger Native population
+wrong: Spanish laws quickly ended the loss of life
+wrong: The population had been falling for centuries before 1518
+why: Contact began in 1519, when Cortés landed in Mexico.
+
+topic: 1.7
+picture: columbian-exchange.svg
+describe: Map of the Atlantic Ocean with two arrows. From the Americas to Europe: maize, potatoes, tomatoes, cacao and tobacco. From Europe to the Americas: horses, cattle, wheat, sugar and smallpox.
+credit: Drawn for this site with Natural Earth borders
+question: Which later event was a result of the orange arrow on this map?
+right: Plains peoples became skilled riders
+wrong: Europeans began to eat potatoes
+wrong: Italy began to cook with tomatoes
+wrong: Smoking spread across Europe
+why: Horses came with the Spanish and spread across the Great Plains.
+
+=== TERMS ===
+
+# 1.1 Contextualizing Period 1
+
+topic: 1.1
+term: Indigenous
+meaning: Belonging to the first peoples of a place
+
+topic: 1.1
+term: Environment
+meaning: The land, water, plants and climate of a place
+
+topic: 1.1
+term: Society
+meaning: A group of people who share a way of life and rules
+
+topic: 1.1
+term: Contact
+meaning: The meeting of peoples who had been apart, as in 1492
+
+topic: 1.1
+term: Adapt
+meaning: To change in order to live well in a place
+
+topic: 1.1
+term: Aztec Empire
+meaning: Powerful state in central Mexico that fell in 1521
+
+topic: 1.1
+term: Inca Empire
+meaning: Large state in the Andes Mountains conquered by Pizarro
+
+# 1.2 Native American Societies Before European Contact
+
+topic: 1.2
+term: Maize
+meaning: Corn, a crop first grown in Mexico
+
+topic: 1.2
+term: Nomadic
+meaning: Moving from place to place to find food
+
+topic: 1.2
+term: Irrigation
+meaning: Bringing water to dry fields
+
+topic: 1.2
+term: Three Sisters
+meaning: Corn, beans and squash grown together
+
+topic: 1.2
+term: Cahokia
+meaning: Large Native city near present-day St. Louis
+
+topic: 1.2
+term: Pueblo
+meaning: People of the Southwest who built towns of adobe and stone
+
+topic: 1.2
+term: Great Basin
+meaning: Dry region where people gathered seeds and moved often
+
+topic: 1.2
+term: Longhouse
+meaning: Bark-covered home shared by several related families in the Northeast
+
+topic: 1.2
+term: Bison
+meaning: Large animal hunted on the Great Plains
+
+topic: 1.2
+term: Adobe
+meaning: Sun-dried mud brick used for building in the Southwest
+
+topic: 1.2
+term: Mesa Verde
+meaning: Place in present-day Colorado known for its cliff homes
+
+topic: 1.2
+term: Mississippian culture
+meaning: Mound-building farm society of the Southeast and Midwest
+
+topic: 1.2
+term: Salmon
+meaning: Fish that fed many people of the Pacific Northwest
+
+topic: 1.2
+term: Chinook
+meaning: Native people of the Pacific Northwest known for trade
+
+topic: 1.2
+term: Tribute
+meaning: Payment that weaker peoples must give to a stronger one
+
+# 1.3 European Exploration in the Americas
+
+topic: 1.3
+term: Conquistador
+meaning: Spanish soldier who took over lands in the Americas
+
+topic: 1.3
+term: Caravel
+meaning: Small, fast ship used by early explorers
+
+topic: 1.3
+term: Northwest Passage
+meaning: Water route to Asia that explorers hoped to find through North America
+
+topic: 1.3
+term: Christopher Columbus
+meaning: Explorer who reached the Caribbean in 1492 for Spain
+
+topic: 1.3
+term: Vasco da Gama
+meaning: Portuguese sailor who reached India by going around Africa
+
+topic: 1.3
+term: Treaty of Tordesillas
+meaning: 1494 deal that divided new lands between two kingdoms
+
+topic: 1.3
+term: Compass
+meaning: Tool that shows direction and helps sailors find their way
+
+topic: 1.3
+term: Queen Isabella
+meaning: Spanish ruler who agreed to pay for the voyage of 1492
+
+topic: 1.3
+term: John Cabot
+meaning: Explorer who reached Canada for England in 1497
+
+topic: 1.3
+term: Reformation
+meaning: Movement that split Protestants from the Catholic Church
+
+topic: 1.3
+term: Spice trade
+meaning: Business in pepper and other flavorings that drew Europeans to Asia
+
+# 1.4 Columbian Exchange, Spanish Exploration, and Conquest
+
+topic: 1.4
+term: Columbian Exchange
+meaning: Movement of plants, animals and diseases across the Atlantic
+
+topic: 1.4
+term: Epidemic
+meaning: A disease that spreads quickly to many people
+
+topic: 1.4
+term: Smallpox
+meaning: Deadly disease that killed huge numbers of Native people
+
+topic: 1.4
+term: Joint-stock company
+meaning: Business paid for by many investors who share the profit and risk
+
+topic: 1.4
+term: Capitalism
+meaning: Economic system based on private ownership and profit
+
+topic: 1.4
+term: Immunity
+meaning: The body’s ability to resist a disease
+
+topic: 1.4
+term: Potato
+meaning: Root crop from South America that helped feed Europe
+
+topic: 1.4
+term: Horse
+meaning: Animal from Europe that changed hunting on the Great Plains
+
+topic: 1.4
+term: Cacao
+meaning: Plant from Mexico that is used to make chocolate
+
+topic: 1.4
+term: Sugarcane
+meaning: Crop brought to the Caribbean and grown with forced labor
+
+topic: 1.4
+term: Feudalism
+meaning: Older European system of lords who owned land and peasants who worked it
+
+topic: 1.4
+term: Investor
+meaning: Person who puts money into a business, hoping for a profit
+
+# 1.5 Labor, Slavery, and Caste in the Spanish Colonial System
+
+topic: 1.5
+term: Encomienda
+meaning: Spanish system that forced Native people to work for colonists
+
+topic: 1.5
+term: Caste system
+meaning: Ranking of people in Spanish colonies by ancestry
+
+topic: 1.5
+term: Mestizo
+meaning: Person of mixed European and Native ancestry
+
+topic: 1.5
+term: Plantation
+meaning: Large farm that grows one main crop for sale
+
+topic: 1.5
+term: New Spain
+meaning: Colony with its capital at Mexico City
+
+topic: 1.5
+term: Silver
+meaning: Metal from mines in Mexico and Peru that made one empire rich
+
+topic: 1.5
+term: New Laws
+meaning: 1542 rules meant to protect Native workers from abuse
+
+topic: 1.5
+term: Potosi
+meaning: Mountain mining town in South America known for its forced labor
+
+topic: 1.5
+term: Hacienda
+meaning: Large estate in the Spanish colonies
+
+topic: 1.5
+term: Atlantic slave trade
+meaning: Forced movement of millions of Africans to the Americas
+
+# 1.6 Cultural Interactions Between Europeans, Native Americans, and Africans
+
+topic: 1.6
+term: Mission
+meaning: Settlement where priests tried to convert Native people
+
+topic: 1.6
+term: Sovereignty
+meaning: A people’s right to govern themselves
+
+topic: 1.6
+term: Convert
+meaning: To persuade someone to change religions
+
+topic: 1.6
+term: Las Casas
+meaning: Priest who wrote about Spanish cruelty to Native people
+
+topic: 1.6
+term: Sepulveda
+meaning: Scholar who claimed that Spain could rule Native people by force
+
+topic: 1.6
+term: Matrilineal
+meaning: Tracing family through the mother’s side
+
+topic: 1.6
+term: Roanoke
+meaning: Island where an English settlement disappeared
+
+topic: 1.6
+term: Acoma
+meaning: Pueblo town attacked by Oñate’s soldiers in 1599
+
+topic: 1.6
+term: St Augustine
+meaning: Florida town founded by the Spanish in 1565
+
+topic: 1.6
+term: Diplomacy
+meaning: Using talks and agreements instead of war
+
+topic: 1.6
+term: Animism
+meaning: Belief that spirits live in animals, plants and places
+
+topic: 1.6
+term: Syncretism
+meaning: The mixing of different religious beliefs
+
+# 1.7 Causation in Period 1
+
+topic: 1.7
+term: Hernan Cortes
+meaning: Leader of the Spanish force that conquered the Aztec
+
+topic: 1.7
+term: Francisco Pizarro
+meaning: Leader of the Spanish force that conquered the Inca
+
+topic: 1.7
+term: Tenochtitlan
+meaning: Great city on a lake where Mexico City stands today
+
+topic: 1.7
+term: Depopulation
+meaning: A sharp drop in the number of people in a place
+
+topic: 1.7
+term: Conquest
+meaning: Taking control of a place by force
+
+topic: 1.7
+term: Cause and effect
+meaning: The link between an event and what it leads to
+
+=== SORTS (for Sorting Office) ===
+
+topic: 1.1
+sort: Before or after contact: when did each first appear in North America?
+group: Before 1492
+item: Farms growing maize
+why: It had spread from Mexico long before.
+item: Towns with large earth mounds
+why: Cahokia was the largest.
+item: Long-distance trade in shells and copper
+why: Goods moved across the continent.
+item: Bison hunting on foot
+why: People did this for thousands of years.
+group: After 1492
+item: Horses on the Great Plains
+why: The Spanish brought them.
+item: Smallpox
+why: Europeans carried it across the ocean.
+item: Fields of wheat
+why: Europeans brought the seeds.
+item: Iron tools for trade
+why: They came from Europe.
+
+topic: 1.2
+sort: Which region did each way of life fit best before 1492?
+group: Southwest
+item: Growing maize with irrigation
+why: Water was carried to dry fields.
+item: Building homes of adobe and stone
+why: Pueblo peoples used local materials.
+group: Pacific Northwest
+item: Catching salmon in large numbers
+why: Rivers and the sea provided plenty of food.
+item: Building long houses from cedar
+why: Thick forests supplied the wood.
+group: Great Plains
+item: Following herds of bison
+why: Herds supplied food, clothing and shelter.
+item: Living in tents that were easy to move
+why: Families moved with the animals they hunted.
+
+topic: 1.3
+sort: Why did European kingdoms explore? Match each example to a motive
+group: Wealth
+item: Finding a cheaper way to buy spices
+why: Merchants could make large profits.
+item: Searching for gold and silver
+why: Spain found both in the Americas.
+group: Religion
+item: Sending priests with the explorers
+why: They tried to convert Native people.
+item: Competing with Muslims and Protestants for followers
+why: Spain wanted to spread the Catholic faith.
+group: Power
+item: Claiming land before a rival did
+why: Spain and Portugal raced each other.
+item: Building a larger empire than other kings
+why: More land meant more influence.
+
+topic: 1.4
+sort: Which way did each travel in the Columbian Exchange?
+group: To Europe
+item: Maize
+why: It was first grown in Mexico.
+item: Potatoes
+why: They came from the Andes.
+item: Tomatoes
+why: They were unknown in Europe before 1492.
+item: Tobacco
+why: It became a valuable cash crop.
+group: To the Americas
+item: Horses
+why: The Spanish brought them.
+item: Wheat
+why: Europeans planted their familiar grain.
+item: Smallpox
+why: It killed huge numbers of Native people.
+item: Cattle
+why: Ranching spread through Spanish lands.
+
+topic: 1.4
+sort: Who gained and who lost? Sort each effect of the Columbian Exchange
+group: Helped Europeans
+item: New food crops
+why: Potatoes and maize fed more people.
+item: Gold and silver
+why: They paid for armies and ships.
+item: Land for sugar plantations
+why: Sugar sold for high prices.
+group: Harmed Native peoples
+item: Smallpox and measles
+why: Whole villages died.
+item: Forced labor in mines
+why: The work was deadly.
+item: Pigs and cattle in the cornfields
+why: The animals ate or trampled crops.
+
+topic: 1.5
+sort: Who does each describe in the Spanish colonies?
+group: Peninsulares
+item: Born in Spain
+why: The name refers to the Iberian Peninsula.
+item: Held the highest government jobs
+why: They were at the top of the caste system.
+group: Mestizos
+item: Had both European and Native ancestry
+why: Few Spanish women came to the colonies.
+item: Were in the middle of the caste system
+why: Many worked as traders or craftsmen.
+group: Enslaved Africans
+item: Were taken from their homes by force
+why: Traders carried them across the Atlantic.
+item: Worked on Caribbean sugar plantations
+why: Many died from the brutal work.
+
+topic: 1.6
+sort: Was each view more typical of Europeans or of many Native societies around 1500?
+group: Europeans
+item: Land can be bought and owned by one person
+why: Private ownership was central to European law.
+item: Christianity should replace other religions
+why: Conversion was a stated goal of Spain.
+item: Property should pass mainly through the father
+why: Most European families followed the male line.
+group: Many Native societies
+item: Land is shared and used by a community
+why: Many peoples held farming and hunting lands together.
+item: Family can be traced through the mother
+why: This was common among the Iroquois, for example.
+item: Many spirits are present in nature
+why: Beliefs varied, but this idea was widespread.
+
+topic: 1.7
+sort: Was it a cause or an effect of European contact with the Americas?
+group: Cause
+item: Europeans wanted a sea route to Asia
+why: Columbus sailed west to find one.
+item: Better ships and maps were made
+why: They made ocean voyages possible.
+item: Spain wanted to spread Christianity
+why: Priests went along with the soldiers.
+group: Effect
+item: Millions of Native people died of disease
+why: They had no immunity.
+item: Europe’s population grew
+why: New crops gave people more food.
+item: The Atlantic slave trade began
+why: Colonists wanted workers.
+item: Silver flowed to Spain
+why: It came from Mexico and Peru.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 1.3
+year: 1488
+event: Portuguese sailors reach the southern tip of Africa
+why: Bartolomeu Dias led the voyage.
+
+topic: 1.3
+year: 1492
+event: Columbus reaches the Caribbean
+why: His voyage began lasting contact between Europe and the Americas.
+
+topic: 1.3
+year: 1494
+event: Spain and Portugal divide new lands by treaty
+why: The Treaty of Tordesillas ignored the peoples living there.
+
+topic: 1.3
+year: 1497
+event: John Cabot reaches North America for England
+why: England later used his voyage to claim land.
+
+topic: 1.3
+year: 1498
+event: Vasco da Gama reaches India by sea
+why: He gave Portugal a rich trade in spices.
+
+topic: 1.5
+year: 1501
+event: Spain first allows enslaved Africans to be taken to the Caribbean
+why: The trade grew as Native people died from disease and overwork.
+
+topic: 1.3
+year: 1513
+event: Ponce de León lands in Florida and claims it for Spain
+why: He was the first known European leader to explore it.
+
+topic: 1.3
+year: 1519
+event: Magellan’s ships leave Spain on a trip around the world
+why: One ship made it back in 1522.
+
+topic: 1.4
+year: 1521
+event: Cortés and his Native allies defeat the Aztec Empire
+why: Smallpox had already weakened the capital, Tenochtitlan.
+
+topic: 1.5
+year: 1532
+event: Francisco Pizarro captures the Inca ruler Atahualpa
+why: Spain soon controlled Peru and its silver.
+
+topic: 1.3
+year: 1534
+event: Jacques Cartier begins to explore Canada for France
+why: He sailed up the St. Lawrence River on a later trip.
+
+topic: 1.6
+year: 1540
+event: Coronado sets out to search the Southwest for cities of gold
+why: He found Pueblo towns but no gold.
+
+topic: 1.5
+year: 1542
+event: Spain passes laws meant to limit abuse of Native workers
+why: Reformers such as Las Casas had called for change. Many colonists resisted.
+
+topic: 1.6
+year: 1550
+event: Las Casas and Sepúlveda begin a debate about the treatment of Native people
+why: It took place in Valladolid, Spain.
+
+topic: 1.6
+year: 1565
+event: The Spanish found St. Augustine in Florida
+why: It is the oldest lasting European-founded city in the continental US.
+
+topic: 1.3
+year: 1585
+event: English settlers first land at Roanoke Island
+why: The colony failed, and its later settlers disappeared.
+
+topic: 1.7
+year: 1588
+event: England defeats the Spanish Armada
+why: This made it easier for England to start colonies.
+
+topic: 1.6
+year: 1590
+event: An English ship finds the Roanoke settlement empty
+why: The colonists were never found.
+
+topic: 1.6
+year: 1598
+event: Juan de Oñate leads Spanish settlers into New Mexico
+why: His harsh rule led to conflict with the Pueblo peoples.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 1.2, 1.3, 1.4
+group: Foods first grown in the Americas
+words: Maize, Potatoes, Tomatoes, Cacao
+why: They crossed the Atlantic to Europe and changed diets there.
+group: Brought to the Americas by Europeans
+words: Horses, Wheat, Cattle, Smallpox
+why: These arrived as part of the Columbian Exchange.
+group: Explorers and conquerors
+words: Columbus, Cortés, Pizarro, Magellan
+why: All four sailed for Spain.
+group: Native peoples
+words: Aztec, Pueblo, Iroquois, Chinook
+why: Each built a society suited to its own environment.
+
+topic: 1.2, 1.3, 1.5
+group: Ways to get food
+words: Farming, Fishing, Hunting, Gathering
+why: Native societies used different mixes of these.
+group: Native homes
+words: Longhouse, Tepee, Pueblo, Igloo
+why: Each fit its own environment.
+group: Tools for sailing
+words: Compass, Astrolabe, Caravel, Map
+why: They helped Europeans cross the ocean.
+group: Spanish colonial society
+words: Mestizo, Peninsular, Encomienda, Hacienda
+why: All are tied to life in New Spain.
+
+topic: 1.3, 1.6, 1.7
+group: Explored for Spain
+words: Coronado, De Soto, Ponce de León, Oñate
+why: They led trips into North America.
+group: Explored for France or England
+words: Cartier, Cabot, Drake, Verrazzano
+why: They sailed for Spain’s rivals.
+group: European kingdoms
+words: Spain, Portugal, England, France
+why: They competed for land and trade.
+group: Goods from Asia
+words: Silk, Pepper, Cinnamon, Porcelain
+why: Europeans wanted these luxuries.
+
+topic: 1.1, 1.2, 1.4
+group: Aztec Empire
+words: Tenochtitlan, Montezuma, Tribute, Floating gardens
+why: All are tied to the empire in central Mexico.
+group: Diseases
+words: Smallpox, Measles, Influenza, Typhus
+why: Europeans carried them to the Americas.
+group: Animals from Europe
+words: Pigs, Sheep, Horses, Cattle
+why: None of these lived in the Americas in 1491.
+group: Crops of the Americas
+words: Beans, Squash, Peanuts, Maize
+why: Native farmers grew these first.
+
+topic: 1.2, 1.6
+group: Southwest
+words: Mesa Verde, Chaco Canyon, Adobe, Hopi
+why: All are tied to the Pueblo peoples and their ancestors.
+group: Mississippi Valley
+words: Cahokia, Mounds, Large towns, Maize fields
+why: All are tied to the Mississippian culture.
+group: Pacific Northwest
+words: Salmon, Cedar, Totem poles, Canoes
+why: The forests and sea supported life there.
+group: Great Plains
+words: Bison, Tents, Grassland, Dogs with poles
+why: People moved across the open land.
+
+topic: 1.3, 1.4, 1.5
+group: Motives for exploring
+words: Gold, God, Glory, Spices
+why: All of these sent ships across the ocean.
+group: Mining silver
+words: Potosí, Forced labor, Peru, Mexico
+why: All are tied to Spain’s great wealth.
+group: New economic ideas
+words: Capitalism, Investors, Profit, Joint-stock
+why: Trade changed how Europe did business.
+group: Sugar
+words: Caribbean, Plantation, Cane, Brazil
+why: It was grown with enslaved labor.
+
+topic: 1.5, 1.6, 1.7
+group: Columbus’s first voyage
+words: Niña, Pinta, Santa María, Hispaniola
+why: Three ships reached the Caribbean in 1492.
+group: Spanish towns in the Americas
+words: St. Augustine, Santa Fe, Mexico City, Havana
+why: Spain founded or rebuilt all of these.
+group: Debate over Native rights
+words: Las Casas, Sepúlveda, New Laws, Valladolid
+why: Spain argued over how to treat Native people.
+group: Resistance
+words: Acoma, Revolt, Escape, Diplomacy
+why: Native people used many ways to protect themselves.
+
+topic: 1.1, 1.2, 1.6
+group: Iroquois nations
+words: Mohawk, Oneida, Cayuga, Seneca
+why: They joined in the Great Law of Peace.
+group: Many Native beliefs
+words: Shared land, Nature spirits, Mother’s family, Oral history
+why: These ideas often differed from European ones.
+group: Common European beliefs
+words: Private land, One God, Father’s name, Written deeds
+why: These ideas shaped how colonists acted.
+group: Regions
+words: Great Basin, Southwest, Northeast, Great Plains
+why: Each had its own ways of life.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 1.4
+picture: crop-exchange.svg
+describe: Map of the Atlantic Ocean after 1492. Arrow 1 goes from the Americas to Europe. Arrow 2 goes from Africa to South America.
+credit: Map made for this site. Borders: Natural Earth, public domain.
+question: Which pair of crops moved along Arrow 1 and changed what Europeans ate?
+right: Corn and potatoes
+wrong: Wheat and sugar
+wrong: Rice and bananas
+wrong: Coffee and grapes
+why: Corn and potatoes were first grown in the Americas. The other crops came from Europe, Africa or Asia.
+question: What was one effect of the crops on Arrow 1 in Europe?
+right: Population growth
+wrong: The spread of smallpox
+wrong: The end of overseas trade
+wrong: The start of feudalism
+why: New crops gave more people enough to eat. More food and more wealth helped Europe shift from feudalism to capitalism.
+question: Which movement of people also followed the path of Arrow 2?
+right: Enslaved Africans taken to the Americas
+wrong: Spanish priests sent to convert Africans
+wrong: Native Americans forced to work in Africa
+wrong: French fur traders on their way to Canada
+why: Europeans took enslaved Africans across the Atlantic to work on plantations and in mines.
+write: Briefly explain ONE way that the Columbian Exchange affected Native American societies.
+earns: Names something specific that crossed the ocean, such as smallpox or horses
+earns: Explains how it changed Native American lives or societies
+example: Europeans brought smallpox and other diseases that Native Americans had no immunity to. Epidemics killed a large part of the population, which weakened empires such as the Aztec and made Spanish conquest easier.
+
+topic: 1.2
+text: Group A lives in a dry region and digs canals to water its fields of corn. Its people build permanent homes of clay and stone. Group B lives on a grassland with few trees. Its people move often to follow the animals they hunt. Group C lives on a northwest coast with thick forests. Its people build large wooden houses and catch enough salmon to store food for the winter.
+credit: Descriptions written for this site, based on three regions of North America before 1492
+question: Which region is Group A most likely from?
+right: The Southwest
+wrong: The Great Plains
+wrong: The Atlantic coast
+wrong: The Pacific Northwest
+why: Pueblo peoples and others in the Southwest used irrigation to grow corn in a dry land.
+question: What do the three descriptions show about Native societies before 1492?
+right: They adapted to different environments
+wrong: They all depended on farming corn
+wrong: They all lived in permanent villages
+wrong: They had no contact with other groups
+why: Each group used the resources of its own region, so their homes, food and ways of life were different.
+question: What effect did the spread of corn have as it moved north from Mexico?
+right: Permanent villages and more complex societies
+wrong: A shift from settled farming to hunting
+wrong: The first trade between Native groups
+wrong: A sharp fall in population across the Southwest
+why: Corn gave people a steady supply of food, so they could settle, build irrigation and divide up work.
+write: Briefly explain how the environment shaped ONE specific Native American society before 1492.
+earns: Names a specific society or region, such as the Pueblo, the Iroquois or the Great Plains
+earns: Explains how its people used or adapted to the land
+example: The Pueblo people lived in the dry Southwest. They built irrigation systems to bring water to their corn, and they made homes of adobe, a clay that stayed cool in the heat.
+
+topic: 1.6
+text: In 1550, two Spanish thinkers debated how Spain should treat Native Americans. Juan Ginés de Sepúlveda argued that Native Americans were less than fully civilized, so Spain could rule them by force. Bartolomé de las Casas, a priest who had seen the colonies, argued that they were fully human and able to reason, so Spain had no right to enslave them.
+credit: Summary written for this site. The debate took place in Valladolid, Spain.
+question: What did the two men disagree about?
+right: Whether Native Americans had the same rights as Europeans
+wrong: Whether Spain should send ships across the Atlantic
+wrong: Whether Spain or Portugal should control Brazil
+wrong: Whether silver should be used as money in Spain
+why: The debate was about whether Native Americans were equal human beings, and so whether conquest and forced labor were right.
+question: Which system was Las Casas most directly criticizing?
+right: The encomienda
+wrong: The joint-stock company
+wrong: Indentured servitude
+wrong: The headright system
+why: The encomienda gave Spanish colonists the right to demand labor from Native people in their area.
+question: How did Sepúlveda’s kind of argument affect the Spanish colonies?
+right: It helped colonists justify conquest and forced labor
+wrong: It convinced Spain to give up its American colonies
+wrong: It led Spain to ban African slavery in the Americas
+wrong: It gave Native Americans a vote in local government
+why: Beliefs about European superiority were used to defend taking land and labor.
+write: Briefly explain ONE way that Native Americans responded to Spanish colonization.
+earns: Describes a specific response, such as revolt, moving away or blending religions
+earns: Explains how it helped them resist or adapt to Spanish control
+example: Some Native Americans kept their own beliefs while taking part in Catholic services. By blending the two religions, they could avoid punishment from Spanish priests and still hold on to part of their culture.
+
+=== PEOPLE (for Mystery Portrait) ===
+
+# 1.3 European Exploration in the Americas
+
+topic: 1.3
+person: Prince Henry the Navigator
+lived: 1394–1460
+picture: prince-henry-the-navigator.webp
+clue: Was a son of King John I of Portugal
+clue: Helped capture the North African city of Ceuta in 1415
+clue: Did not go exploring in person, but paid for many voyages
+clue: Sent ships farther and farther down the west coast of Africa
+clue: Got a nickname that means a person who guides a ship
+why: Portugal’s trips along Africa started the search for new trade routes and the Atlantic trade in enslaved people.
+
+topic: 1.3
+person: Vasco da Gama
+lived: about 1460–1524
+picture: vasco-da-gama.webp
+clue: Was hired by King Manuel I of Portugal
+clue: Lost more than half the sailors, and many had scurvy from a lack of vitamin C
+clue: Left Lisbon with four ships in 1497
+clue: Sailed around the southern tip of Africa
+clue: Was the first European to reach India by sea
+why: Portugal controlled the route around Africa, so Spain had a reason to pay for voyages west across the Atlantic.
+
+topic: 1.3
+person: Christopher Columbus
+lived: 1451–1506
+picture: christopher-columbus.webp
+clue: Was born in Genoa, in what is now Italy
+clue: Was turned down by the king of Portugal
+clue: Was arrested in 1500 and sent back to Spain in chains
+clue: Never clearly said that the islands were not part of Asia
+clue: Crossed the Atlantic in 1492 with the Niña, the Pinta and the Santa María
+why: The 1492 voyage began lasting contact between Europe and the Americas, and with it the Columbian Exchange.
+
+topic: 1.3
+person: Amerigo Vespucci
+lived: 1454–1512
+picture: amerigo-vespucci.webp
+clue: Was born in Florence and worked for the Medici family
+clue: Helped supply ships for Columbus in Spain
+clue: Explored the coast of Brazil for Portugal
+clue: Was linked to letters saying that these lands were a “New World,” not Asia
+clue: Had a first name that a mapmaker used in 1507 to name two continents
+why: Printed letters and maps spread news of the voyages across Europe and made other countries want to explore.
+
+topic: 1.3
+person: Sebastian Cabot
+lived: about 1474–1557
+picture: sebastian-cabot.webp
+clue: Worked for both England and Spain
+clue: Explored the Río de la Plata in South America in the 1520s
+clue: Published a famous map of the world in 1544
+clue: Helped start a company in London that opened trade with Russia
+clue: Was the son of the explorer John, who reached North America for England in 1497
+why: England later used John Cabot’s 1497 voyage to claim land in North America.
+
+topic: 1.3
+person: Ferdinand Magellan
+lived: about 1480–1521
+picture: ferdinand-magellan.webp
+clue: Was born in Portugal, but sailed for Spain
+clue: Put down a mutiny on the coast of South America
+clue: Gave the Pacific Ocean its name
+clue: Was killed in a battle in the Philippines
+clue: Led the voyage that was the first to go all the way around the world
+why: One ship and about 18 men finished the trip in 1522. It showed how large the Pacific was.
+
+topic: 1.3
+person: Giovanni da Verrazzano
+lived: died 1528
+picture: giovanni-da-verrazzano.webp
+clue: Was an Italian who sailed for France
+clue: Thought that the water behind the Outer Banks was the Pacific Ocean
+clue: Explored the coast from the Carolinas to Newfoundland in 1524
+clue: Looked for a sea route through North America to Asia
+clue: Has a name on the long bridge at the entrance to New York Harbor
+why: This voyage gave France an early claim in North America, before the French settled Canada.
+
+topic: 1.3
+person: Juan Ponce de León
+lived: about 1474–1521
+picture: juan-ponce-de-leon.webp
+clue: Probably came to the Americas with Columbus in 1493
+clue: Was the first Spanish governor of Puerto Rico
+clue: Was hit by an arrow in a fight with the Calusa people and died in Cuba
+clue: Named a place after the Spanish words for the Easter season in 1513
+clue: Explored Florida and is linked to a legend about the Fountain of Youth
+why: This was the first official Spanish expedition to the mainland of what is now the United States.
+
+# 1.4 Columbian Exchange, Spanish Exploration, and Conquest
+
+topic: 1.4
+person: Vasco Núñez de Balboa
+lived: about 1475–1519
+picture: vasco-nunez-de-balboa.webp
+clue: Tried farming on Hispaniola and went into debt
+clue: Hid on a ship to get away from people who were owed money
+clue: Helped found a Spanish town in what is now Panama
+clue: Was accused of treason by a rival and beheaded
+clue: Crossed Panama in 1513 and saw the Pacific Ocean from its eastern shore
+why: The Spanish now knew that another ocean lay between the Americas and Asia.
+
+topic: 1.4
+person: Francisco Pizarro
+lived: about 1478–1541
+picture: francisco-pizarro.webp
+clue: Grew up poor in Spain and never learned to read
+clue: Crossed Panama with Balboa
+clue: Took a huge ransom in gold and silver, then had the prisoner killed
+clue: Founded the city of Lima
+clue: Conquered the Inca Empire with fewer than 200 soldiers at first
+why: Smallpox and a civil war had already weakened the Inca. Silver from the region made Spain rich.
+
+topic: 1.4
+person: Hernando de Soto
+lived: about 1500–1542
+picture: hernando-de-soto.webp
+clue: Got rich by helping to conquer the Inca
+clue: Landed near Tampa Bay in 1539 with about 600 people and hundreds of pigs
+clue: Fought a deadly battle with Chief Tuskaloosa’s people in what is now Alabama
+clue: Died of a fever and was buried in a river
+clue: Led the first Europeans known to have crossed the Mississippi River
+why: The army found no gold, but it brought violence and probably disease to the peoples of the Southeast.
+
+topic: 1.4
+person: Philip II
+lived: 1527–1598
+picture: philip-ii.webp
+clue: Was married to Queen Mary I of England
+clue: Built a palace and monastery called El Escorial
+clue: Has a name that lives on in a group of islands in Southeast Asia
+clue: Used silver from the Americas to pay for wars in Europe
+clue: Was the king of Spain who sent the Armada against England in 1588
+why: Spain was Europe’s strongest power in the 1500s because of the silver it took from its colonies.
+
+# 1.5 Labor, Slavery, and Caste in the Spanish Colonial System
+
+topic: 1.5
+person: Bartolomé de las Casas
+lived: 1484–1566
+picture: bartolome-de-las-casas.webp
+clue: Came to Hispaniola in 1502 and was given Native workers
+clue: Became a priest and gave those workers up
+clue: Debated Juan Ginés de Sepúlveda in Spain in 1550
+clue: Suggested bringing enslaved Africans instead, and later said that was wrong
+clue: Wrote a book about how cruelly the Spanish treated Native Americans
+why: This writing helped lead to the New Laws of 1542, which tried to limit the encomienda system.
+
+topic: 1.5
+person: Charles V
+lived: 1500–1558
+picture: charles-v.webp
+clue: Grew up in what is now Belgium and did not speak Spanish well at first
+clue: Was the grandson of Ferdinand and Isabella
+clue: Faced Martin Luther at the Diet of Worms in 1521
+clue: Approved the New Laws of 1542 to limit the encomienda system
+clue: Was both king of Spain and Holy Roman emperor when Cortés conquered Mexico
+why: Spain’s rulers tried to control the colonies from far away, but colonists often ignored laws that protected Native people.
+
+# 1.4 Columbian Exchange, Spanish Exploration, and Conquest
+
+topic: 1.4
+person: Pedro Menéndez de Avilés
+lived: 1519–1574
+picture: pedro-menendez-de-aviles.webp
+clue: Chased pirates as a young sailor from northern Spain
+clue: Commanded the fleets that carried treasure across the Atlantic
+clue: Killed French Protestants who had built Fort Caroline
+clue: Was the first Spanish governor of Florida
+clue: Founded St. Augustine in 1565
+why: St. Augustine is the oldest European settlement in the mainland US that people have lived in ever since.
+
+# 1.3 European Exploration in the Americas
+
+topic: 1.3
+person: Elizabeth I
+lived: 1533–1603
+picture: elizabeth-i.webp
+clue: Had a mother, Anne Boleyn, who was executed
+clue: Was locked in the Tower of London by a sister
+clue: Never married, so an American colony got the name Virginia
+clue: Let sea captains rob Spanish treasure ships
+clue: Was queen of England when the Spanish Armada was defeated
+why: Under this queen England became a sea power and first tried to start a colony in North America.
+
+topic: 1.3
+person: Francis Drake
+lived: about 1540–1596
+picture: francis-drake.webp
+clue: Sailed with a cousin, John Hawkins, on early voyages that sold enslaved Africans
+clue: Claimed land in California for England in 1579
+clue: Sailed a ship called the Golden Hind
+clue: Was knighted after becoming the first English captain to sail around the world
+clue: Raided Spanish ships and helped defeat the Armada
+why: English raids on Spanish treasure ships showed how much Europeans fought over the wealth of the Americas.
+
+topic: 1.3
+person: Walter Raleigh
+lived: about 1552–1618
+picture: walter-raleigh.webp
+clue: Helped make tobacco popular at the English court
+clue: Searched South America for the golden city of El Dorado
+clue: Wrote a history of the world while a prisoner in the Tower of London
+clue: Was beheaded under King James I
+clue: Paid for the lost colony at Roanoke
+why: Roanoke failed in the 1580s, but it prepared the way for Jamestown in 1607.

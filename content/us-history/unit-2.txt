@@ -1,0 +1,2198 @@
+# US History, Period 2: 1607–1754
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 2.1 Contextualizing Period 2
+
+topic: 2.1
+question: Why did European colonies in North America differ from one another?
+right: They had different goals and environments
+wrong: They were all ruled by the same distant king
+wrong: They were founded in the same year
+wrong: They were all founded by the same company
+why: Spain, France, the Netherlands and England wanted different things from the land and its peoples.
+
+topic: 2.1
+question: What happened to ties between Britain and its colonies from 1607 to 1754?
+right: Trade and culture linked them more closely
+wrong: The colonies cut off all trade with Britain
+wrong: Britain gave the colonies seats in Parliament
+wrong: The colonies traded more with Spain than with Britain
+why: At the same time, colonists grew used to governing themselves.
+
+topic: 2.1
+question: Which European countries set up colonies in North America in the 1600s?
+right: Spain, France, the Netherlands and England
+wrong: Germany, Russia, Italy and Austria
+wrong: Portugal, Greece, Norway and Belgium
+wrong: Scotland, Poland, Denmark and Hungary
+why: Each had its own goals and its own ways of dealing with Native peoples.
+
+topic: 2.1
+question: What did European empires compete for in North America?
+right: Land, trade and Native allies
+wrong: Seats in the English Parliament
+wrong: Control of the Pacific cotton trade
+wrong: Workers to build new railroads
+why: Rivalry led to a long series of wars.
+
+topic: 2.1
+question: How did the number of people in the British colonies change from 1607 to 1754?
+right: It grew from about a hundred to over a million
+wrong: It stayed small because few families came
+wrong: It rose and then fell after a war with Spain
+wrong: It was larger in 1607 than it was in 1754
+why: High birth rates, immigration and the slave trade all added to the population.
+
+topic: 2.1
+question: Which groups of people shaped life in the British colonies?
+right: Europeans, Africans and Native Americans
+wrong: Only settlers who came from England
+wrong: Europeans and people from East Asia
+wrong: Only people who shared one religion
+why: Their work, conflict and cultures all shaped the colonies.
+
+topic: 2.1
+question: What helped make slavery grow in the colonies during this period?
+right: The demand for crops such as tobacco and rice
+wrong: A law that ended all farming in New England
+wrong: The invention of the cotton gin
+wrong: The end of trade with the Caribbean
+why: The cotton gin came later, in 1793.
+
+topic: 2.1
+question: What did most British colonists think of themselves as in 1750?
+right: Loyal subjects of the king
+wrong: Citizens of a new nation
+wrong: Members of the French Empire
+wrong: People with no ruler at all
+why: Most were proud to be British. That changed after 1763.
+
+# 2.2 European Colonization
+
+topic: 2.2
+question: How did French colonists usually build relationships with Native peoples?
+right: Through trade and marriage
+wrong: Through forced labor in silver mines
+wrong: By avoiding all contact with them
+wrong: By founding large farming towns on their land
+why: Few French settlers came, and the fur trade depended on Native partners.
+
+topic: 2.2
+question: Which goal was most important to Spanish colonizers?
+right: Gaining wealth and converting Native people
+wrong: Building small family farms and town meetings
+wrong: Escaping from religious persecution in Spain
+wrong: Finding new markets for English wool
+why: Missions and forced labor were central to Spanish colonies.
+
+topic: 2.2
+question: How did English colonies differ from French and Dutch ones?
+right: They attracted many more settlers, including families
+wrong: They depended entirely on the fur trade for their income
+wrong: They banned settlers from owning farms or houses
+wrong: They made converting Native people their main goal
+why: Large numbers of farmers led to more conflict over land.
+
+topic: 2.2
+question: Why did the Dutch found New Netherland along the Hudson River?
+right: For trade, especially in furs
+wrong: To search for silver and gold
+wrong: To set up Catholic missions
+wrong: To grow sugar on plantations
+why: England took over the colony in 1664 and renamed it New York.
+
+topic: 2.2
+question: What was the first lasting English settlement in North America?
+right: Jamestown
+wrong: Plymouth
+wrong: Boston
+wrong: Roanoke
+why: It was founded in Virginia in 1607 by the Virginia Company.
+
+topic: 2.2
+question: Why did the French send few settlers to North America?
+right: Their main interest was the fur trade
+wrong: Their king had banned all sea travel
+wrong: They had no ships that could cross the ocean
+wrong: They had agreed to settle only in Africa
+why: Trade worked best with friendly Native partners, not with large farming towns.
+
+topic: 2.2
+question: Which river valley was the center of New France?
+right: The St. Lawrence
+wrong: The Hudson
+wrong: The Potomac
+wrong: The Chattahoochee
+why: Quebec was founded there in 1608.
+
+topic: 2.2
+question: What did Spanish missions try to do?
+right: Teach Native people Christianity and Spanish ways
+wrong: Sell furs to traders from New France and Holland
+wrong: Train Native soldiers to fight for England
+wrong: Grow tobacco for families in Virginia
+why: Many Native people were forced to live and work at the missions.
+
+topic: 2.2
+question: Who paid for the Jamestown settlement?
+right: Investors in the Virginia Company
+wrong: The Dutch West India Company
+wrong: The Catholic Church
+wrong: King Philip of Spain and his nobles
+why: Investors hoped to earn a profit, so this was a joint-stock company.
+
+topic: 2.2
+question: What happened to New Netherland in 1664?
+right: England took it over
+wrong: Spain burned it to the ground
+wrong: France bought it for a small price
+wrong: Its settlers moved back to Europe
+why: It gave England a line of colonies along the Atlantic coast.
+
+topic: 2.2
+question: Why did many English settlers come as whole families?
+right: They wanted land and a new permanent home
+wrong: They planned to return after one fur season
+wrong: They were ordered to convert Native people
+wrong: They came to fight in a war with Portugal
+why: Unlike many French traders, they usually stayed apart from Native communities.
+
+topic: 2.2
+question: How was life for the first settlers at Jamestown?
+right: Many died from hunger and disease
+wrong: Most became rich from gold mines
+wrong: Most lived in large brick houses
+wrong: Many moved to nearby French towns
+why: Only about 60 of 500 colonists lived through the winter of 1609 to 1610.
+
+topic: 2.2
+question: What did French and Dutch traders depend on most?
+right: Good relations with Native nations
+wrong: A large supply of enslaved miners
+wrong: Tobacco grown along the James River
+wrong: Taxes paid by English colonists
+why: Native hunters supplied the furs, and Native leaders controlled the land.
+
+topic: 2.2
+question: What did the headright system offer in Virginia?
+right: Land for paying for a worker’s trip
+wrong: Free tools for anyone who built a church
+wrong: A vote in Parliament for every farmer
+wrong: Silver for each Native ally who joined
+why: It drew workers to the colony and helped wealthy planters gain more land.
+
+# 2.3 The Regions of British Colonies
+
+topic: 2.3
+question: Which crop made the Chesapeake colonies profitable?
+right: Tobacco
+wrong: Cotton
+wrong: Rice
+wrong: Wheat
+why: Growing it took a great deal of labor and land.
+
+topic: 2.3
+question: What kind of economy did New England develop?
+right: Small farms, fishing and trade
+wrong: Large plantations that grew sugar
+wrong: Silver mines run by the crown
+wrong: Rice farms worked by enslaved people
+why: Rocky soil and a short growing season made large plantations impractical.
+
+topic: 2.3
+question: What were the middle colonies known for?
+right: Grain exports and a diverse population
+wrong: Tobacco plantations and few large towns
+wrong: One official church for all of the colonies
+wrong: Fur trading posts and few settlers
+why: Pennsylvania and New York drew settlers from many countries and faiths.
+
+topic: 2.3
+question: Why did Puritans settle Massachusetts Bay in the 1630s?
+right: To build a community based on their faith
+wrong: To allow complete freedom of religion
+wrong: To grow tobacco for sale in England
+wrong: To search for gold and silver
+why: They wanted a model society and often punished those who disagreed.
+
+topic: 2.3
+question: What did colonies in the Lower South and the British West Indies depend on?
+right: The labor of enslaved Africans
+wrong: Trade in beaver furs with France
+wrong: Small workshops run by families
+wrong: Wages paid to free English farmers
+why: Enslaved people were often the majority of the population there.
+
+topic: 2.3
+question: What did colonial assemblies and New England town meetings show?
+right: A habit of self-government
+wrong: Loyalty to the French crown
+wrong: The power of Spanish officials
+wrong: A lack of interest in local issues
+why: Distance and Britain’s loose control let colonists manage many of their own affairs.
+
+topic: 2.3
+question: Who first brought a new kind of tobacco to Virginia that sold well in England?
+right: John Rolfe
+wrong: John Winthrop
+wrong: William Penn
+wrong: Roger Williams
+why: Rolfe also married Pocahontas, the daughter of a powerful Native leader.
+
+topic: 2.3
+question: Why did Roger Williams leave Massachusetts and start Rhode Island?
+right: He wanted church and state kept apart
+wrong: He wanted to grow rice on a large plantation
+wrong: He had been chosen governor by the king
+wrong: He had lost all of his money in the fur trade
+why: Puritan leaders forced him out for his ideas.
+
+topic: 2.3
+question: Why was Anne Hutchinson put on trial in Massachusetts?
+right: She questioned Puritan ministers
+wrong: She refused to sell her land to the governor
+wrong: She helped enslaved people escape to Canada
+wrong: She led a tax protest at the port of Boston
+why: She held meetings in her home, and leaders thought a woman should not teach men.
+
+topic: 2.3
+question: What was special about how William Penn started Pennsylvania?
+right: He offered religious freedom and tried to be fair to Native people
+wrong: He allowed only members of the Church of England to settle
+wrong: He built it around large plantations that grew tobacco and rice
+wrong: He started it as a place where people in debt could be sent to work for him
+why: Penn was a Quaker. His colony drew many groups, including Germans.
+
+topic: 2.3
+question: Why was Georgia founded in 1732?
+right: To help poor people and guard against Spain
+wrong: To give Puritans a place to practice their faith
+wrong: To give Dutch traders a safe port in the South
+wrong: To give France a base near the Caribbean
+why: It stood between South Carolina and Spanish Florida.
+
+topic: 2.3
+question: Why was Maryland founded?
+right: As a safe place for Catholics
+wrong: As a home for freed prisoners
+wrong: As a center for the fur trade
+wrong: As a base to attack Spain
+why: Lord Baltimore, a Catholic, started it. Protestants soon outnumbered Catholics.
+
+topic: 2.3
+question: Which work was most common in New England’s port towns?
+right: Shipbuilding, fishing and trade
+wrong: Rice farming and cattle raising
+wrong: Silver mining and metal work
+wrong: Growing indigo and sugar
+why: Rocky soil and long winters made large plantations impossible.
+
+topic: 2.3
+question: What was an indentured servant?
+right: A person who worked for years to pay for a trip
+wrong: A person who was held in slavery for life by law
+wrong: A person who owned a plantation with many workers
+wrong: A person who served in the king’s army without pay
+why: Most served four to seven years and then became free.
+
+topic: 2.3
+question: Why were the middle colonies called the “bread colonies”?
+right: They grew a lot of wheat and grain
+wrong: They gave free food to all new settlers
+wrong: They had more bakers than New England had
+wrong: They were the first to grow maize
+why: Pennsylvania and New York had rich soil and a mild climate.
+
+topic: 2.3
+question: Why did people in New England tend to live longer than people in the Chesapeake?
+right: The climate was much healthier
+wrong: They had more doctors who had trained in France
+wrong: They did not have to do any farm work
+wrong: They had been given better houses by the king
+why: Diseases such as malaria killed many people in the Chesapeake.
+
+# 2.4 Transatlantic Trade
+
+topic: 2.4
+question: What was the Middle Passage?
+right: The forced voyage of enslaved Africans to the Americas
+wrong: The route that carried tobacco from Virginia to London
+wrong: The river route used by French fur traders in Canada
+wrong: A water route through North America to Asia
+why: Conditions were horrific, and many people died on the voyage.
+
+topic: 2.4
+question: What was the main idea of mercantilism?
+right: Colonies exist to make the home country richer
+wrong: Every country should trade freely with all others
+wrong: Farmers should grow food only for themselves
+wrong: Governments should stay out of the economy
+why: Britain wanted to export more than it imported.
+
+topic: 2.4
+question: What did the Navigation Acts require?
+right: Colonial trade had to benefit England
+wrong: Every colonist had to serve in the navy
+wrong: Colonists could trade freely with any country
+wrong: Colonies had to pay for British wars in Europe
+why: Many colonists got around the rules by smuggling.
+
+topic: 2.4
+question: What did the Atlantic trade network connect?
+right: Europe, Africa and the Americas
+wrong: North America, India and China
+wrong: Canada, Mexico and Peru
+wrong: Asia, Europe and Australia
+why: Goods and enslaved people moved among these regions.
+
+topic: 2.4
+question: How did trade with Europeans affect many Native communities?
+right: It brought new goods and deadly diseases
+wrong: It ended conflict between Native nations
+wrong: It had little effect on daily life
+wrong: It led most of them to give up farming
+why: Trade also increased competition and warfare over furs and land.
+
+topic: 2.4
+question: What did many ships carry from Europe to West Africa in the Atlantic trade?
+right: Cloth, guns and tools
+wrong: Tobacco, sugar and rice
+wrong: Furs, timber and fish
+wrong: Silver, maize and potatoes
+why: These goods were traded for people who were then enslaved.
+
+topic: 2.4
+question: Which goods did the colonies mostly send to Britain?
+right: Raw materials and crops
+wrong: Finished cloth and tools
+wrong: Books and fine furniture
+wrong: Guns and gunpowder
+why: Under mercantilism, colonies supplied materials and bought finished goods.
+
+topic: 2.4
+question: How did many colonists react to trade laws they did not like?
+right: They smuggled goods
+wrong: They stopped farming
+wrong: They moved to Spain
+wrong: They closed their ports for good
+why: Officials often looked the other way, so smuggling was common.
+
+topic: 2.4
+question: What was the Dominion of New England?
+right: A royal plan to control several colonies
+wrong: A group of colonies that united to fight for independence
+wrong: A company that traded furs with the Iroquois
+wrong: A church that joined Puritans and Quakers
+why: It was set up in 1686. Colonists overthrew its governor, Edmund Andros, in 1689.
+
+topic: 2.4
+question: Where did most enslaved Africans carried across the Atlantic end up?
+right: Brazil and the Caribbean
+wrong: New England and New York
+wrong: Virginia and Maryland
+wrong: Spain and Portugal
+why: Only about 4 in 100 were taken directly to mainland North America.
+
+topic: 2.4
+question: What made sugar islands such as Barbados so important to Britain?
+right: Sugar brought in great profits
+wrong: They supplied most of Britain’s wheat
+wrong: They were the source of its silver
+wrong: They had the safest climate for settlers
+why: Enslaved workers on sugar plantations died at terrible rates.
+
+topic: 2.4
+question: How did trade goods change life for many Native communities?
+right: They came to depend on European goods
+wrong: They stopped trading with one another
+wrong: They gave up hunting and moved to cities
+wrong: They began to sell their goods in London
+why: Competition for furs also led to wars between nations.
+
+topic: 2.4
+question: How did a wealthy colonist in the 1740s most likely show success?
+right: By buying the latest goods from Britain
+wrong: By wearing only clothes made at home
+wrong: By refusing to drink tea or coffee
+wrong: By giving up land to join a mission
+why: Growing trade is sometimes called a consumer revolution.
+
+topic: 2.4
+question: Why did Britain pass laws such as the Navigation Acts?
+right: To keep trade profits inside the empire
+wrong: To help Dutch merchants earn more money
+wrong: To let colonists trade with every country
+wrong: To end the use of enslaved workers
+why: The laws were aimed mainly at Dutch rivals.
+
+# 2.5 Interactions Between American Indians and Europeans
+
+topic: 2.5
+question: What was a main cause of Metacom’s War (King Philip’s War) in 1675?
+right: English settlers kept taking Native land
+wrong: France had invaded the English colonies
+wrong: Native leaders refused to buy English goods
+wrong: Spain had claimed all of New England
+why: The war was devastating and weakened Native power in southern New England.
+
+topic: 2.5
+question: What happened in the Pueblo Revolt of 1680?
+right: Pueblo peoples drove the Spanish out for 12 years
+wrong: Pueblo peoples joined the English in a war against France
+wrong: Spanish settlers rebelled against their own king
+wrong: Spanish priests moved the missions to Florida
+why: When the Spanish came back, they allowed more Pueblo religious practices.
+
+topic: 2.5
+question: Why did European powers seek alliances with Native nations?
+right: For help in trade and in war against rivals
+wrong: For votes in their colonial assemblies
+wrong: For workers to mine silver in New England
+wrong: For permission to trade with Asia
+why: Native nations also used these alliances for their own goals.
+
+topic: 2.5
+question: What did the Iroquois Confederacy often do in dealing with France and Britain?
+right: Played the two rivals against each other
+wrong: Refused to trade or speak with either of them
+wrong: Gave up all of its land in return for guns
+wrong: Joined with Spain to defeat them both
+why: This helped the Iroquois protect their power and independence.
+
+topic: 2.5
+question: What was a major result of Bacon’s Rebellion in 1676?
+right: Planters turned more to enslaved labor
+wrong: Virginia became a Spanish colony
+wrong: Slavery was ended in the Chesapeake
+wrong: Indentured servants took over the government
+why: Leaders worried about angry, landless former servants.
+
+topic: 2.5
+question: What did the Pequot War of 1636 to 1638 show?
+right: English settlers would use brutal force
+wrong: English settlers wanted to share land equally
+wrong: Native nations had joined with Spain
+wrong: Puritans refused to fight in any war
+why: Colonists and their Native allies burned a Pequot village and killed hundreds of people.
+
+topic: 2.5
+question: What was a major result of Metacom’s War?
+right: Native power in southern New England was broken
+wrong: English settlers gave back most of their land
+wrong: France took control of Boston for ten years
+wrong: The Puritans left and returned to England
+why: The war was one of the deadliest in American history for its size.
+
+topic: 2.5
+question: How did the Spanish change after the Pueblo Revolt?
+right: They let Pueblo people keep more beliefs
+wrong: They ended all of their missions in North America
+wrong: They forced every Pueblo person to move to Mexico
+wrong: They gave New Mexico to the French
+why: The Spanish came back in 1692 but demanded less labor and worship.
+
+topic: 2.5
+question: Who was Popé?
+right: A religious leader who planned the Pueblo Revolt
+wrong: A Spanish governor who founded Santa Fe
+wrong: A priest who defended Native people in Spain
+wrong: A trader who mapped the Mississippi River
+why: He helped villages that spoke different languages rise up on the same day.
+
+topic: 2.5
+question: Why did Virginia settlers follow Nathaniel Bacon in 1676?
+right: They were poor and wanted more land
+wrong: They were rich and wanted to end elections
+wrong: They were Quakers who wanted to stop all wars
+wrong: They were enslaved people who wanted to go to Florida
+why: They wanted the governor to attack Native people and open more land.
+
+topic: 2.5
+question: What were the Beaver Wars of the 1600s about?
+right: Control of the fur trade
+wrong: The price of tobacco
+wrong: The right to build missions
+wrong: A border between Virginia and Maryland
+why: The Iroquois fought other nations, some of them allied with France.
+
+topic: 2.5
+question: Why did Native nations sometimes fight beside Europeans?
+right: To gain goods and help against their own rivals
+wrong: To win the right to vote in colonial elections
+wrong: To help Europeans take all of the land
+wrong: To follow orders from one Native king
+why: Native leaders made alliances for their own reasons.
+
+topic: 2.5
+question: Who helped the English settlers at Jamestown survive, and later fought them?
+right: The Powhatan
+wrong: The Pueblo
+wrong: The Aztec
+wrong: The Cherokee
+why: The Powhatan traded food with the settlers, then fought as the English took more land.
+
+topic: 2.5
+question: How did most English colonists deal with Native peoples compared with the French?
+right: They were more likely to push them off the land
+wrong: They were more likely to marry into their families
+wrong: They were more likely to learn their languages
+wrong: They were more likely to depend on them for trade
+why: The English colonies had many more settlers who wanted farms.
+
+# 2.6 Slavery in the British Colonies
+
+topic: 2.6
+question: What did “chattel slavery” mean?
+right: People were treated as property for life
+wrong: People worked for seven years and then went free
+wrong: People were paid less than other workers
+wrong: People could leave after learning a trade
+why: Laws also made the children of enslaved mothers enslaved.
+
+topic: 2.6
+question: How did enslaved people resist slavery?
+right: By working slowly, escaping and rebelling
+wrong: By bringing lawsuits in Parliament
+wrong: By voting against slave owners in elections
+wrong: By forming legal unions on plantations
+why: They also resisted by keeping families, faiths and traditions alive.
+
+topic: 2.6
+question: What was the Stono Rebellion of 1739?
+right: An uprising of enslaved people in South Carolina
+wrong: A tax protest by farmers in western Pennsylvania
+wrong: A Puritan revolt against the governor of Boston
+wrong: A battle between French and British soldiers
+why: South Carolina passed harsher slave laws afterward.
+
+topic: 2.6
+question: Why did slavery grow in the southern colonies in the late 1600s?
+right: Planters wanted more workers for cash crops
+wrong: Colonial laws banned the use of indentured servants
+wrong: England ordered an end to tobacco farming
+wrong: New factories in the South needed workers
+why: Fewer indentured servants were arriving from England.
+
+topic: 2.6
+question: How did slavery in New England compare with slavery in the Lower South?
+right: It existed, but on a smaller scale
+wrong: It did not exist at any time
+wrong: It involved far more people
+wrong: It was limited to large rice farms
+why: All the British colonies took part in slavery or the slave trade in some way.
+
+topic: 2.6
+question: What did a Virginia law of 1662 say about the children of enslaved women?
+right: They would also be enslaved
+wrong: They would be free at birth
+wrong: They would be free at age 21
+wrong: They would be sent to England
+why: The law made slavery pass from one generation to the next.
+
+topic: 2.6
+question: How did laws in the late 1600s change the lives of Black people in the Chesapeake?
+right: They tied slavery to race and lasted for life
+wrong: They gave them the right to own plantations
+wrong: They ended slavery after seven years of work
+wrong: They allowed them to serve on juries
+why: Early on, a few Black Virginians had been able to gain freedom and land.
+
+topic: 2.6
+question: Which skill did many enslaved West Africans bring to South Carolina?
+right: Growing rice
+wrong: Mining silver
+wrong: Making maple sugar
+wrong: Whaling
+why: Planters made large profits from this knowledge.
+
+topic: 2.6
+question: How did enslaved people keep African culture alive?
+right: Through music, stories, food and faith
+wrong: Through schools paid for by planters
+wrong: Through yearly trips to West Africa
+wrong: Through laws passed by assemblies
+why: In the Lower South, some created their own language, called Gullah.
+
+topic: 2.6
+question: Why did planters turn from indentured servants to enslaved workers?
+right: Fewer servants were coming to Virginia
+wrong: Servants had all been called home to fight in a war
+wrong: Servants were given the right to vote by the king
+wrong: Enslaved workers were freed after a few years
+why: Bacon’s Rebellion also made planters fear poor freed servants.
+
+topic: 2.6
+question: What happened in South Carolina after the Stono Rebellion?
+right: It passed stricter slave laws
+wrong: The colony ended slavery
+wrong: The colony became part of Florida
+wrong: The colony stopped growing rice
+why: The Negro Act of 1740 limited travel, meetings and learning to write.
+
+topic: 2.6
+question: Where did some people escaping slavery in the Carolinas go to find freedom?
+right: Florida
+wrong: New England
+wrong: Barbados
+wrong: Jamaica
+why: Spain promised freedom to people who became Catholic and joined its side.
+
+topic: 2.6
+question: What work did many enslaved people do in northern cities such as New York?
+right: They worked in homes, shops and on the docks
+wrong: They worked mainly on large cotton farms
+wrong: They worked mainly in silver and coal mines
+wrong: They worked as judges and town leaders
+why: Slavery was legal in every British colony.
+
+topic: 2.6
+question: How did the work of enslaved people affect the British Empire?
+right: It created much of the empire’s wealth
+wrong: It had little effect outside of Virginia
+wrong: It cost the empire more than it earned
+wrong: It helped only small farmers in the North
+why: Sugar, tobacco and rice were among the most valuable goods in Atlantic trade.
+
+# 2.7 Colonial Society and Culture
+
+topic: 2.7
+question: What was the First Great Awakening?
+right: A wave of religious revivals
+wrong: A rebellion against British taxes
+wrong: A period of new inventions
+wrong: A movement to end slavery at once
+why: Preachers such as George Whitefield drew large crowds across the colonies.
+
+topic: 2.7
+question: How did the Great Awakening affect the colonies?
+right: It encouraged people to question authority
+wrong: It brought all colonists into one church
+wrong: It ended interest in starting new colleges
+wrong: It strengthened the power of the king
+why: New churches formed, and people made their own choices about faith.
+
+topic: 2.7
+question: Which idea came from the Enlightenment?
+right: People can use reason to improve society
+wrong: Kings are chosen by God and can never be questioned
+wrong: Faith is a better guide than science
+wrong: Colonies exist to make the home country rich
+why: John Locke’s ideas about natural rights influenced many colonists.
+
+topic: 2.7
+question: What does “Anglicization” of the colonies mean?
+right: They became more like England
+wrong: They became more like France
+wrong: They stopped importing goods
+wrong: They ended slavery as England did
+why: Colonists copied English political ideas, books, fashions and goods.
+
+topic: 2.7
+question: What was the policy of “salutary neglect”?
+right: Britain only loosely enforced its colonial laws
+wrong: Britain refused to defend the colonies in wartime
+wrong: Colonists ignored the needs of the poor
+wrong: Native nations avoided trade with colonists
+why: It allowed the colonies to grow used to running their own affairs.
+
+topic: 2.7
+question: Who was Jonathan Edwards?
+right: A minister whose sermons helped start a revival
+wrong: A printer who was tried for criticizing a governor
+wrong: A governor who ruled the Dominion of New England
+wrong: A scientist who studied electricity
+why: His best-known sermon warned listeners about hell.
+
+topic: 2.7
+question: What made George Whitefield’s sermons different?
+right: He preached outdoors to huge crowds with great emotion
+wrong: He spoke only in Latin to church leaders
+wrong: He read long lists of laws to small groups
+wrong: He taught that religion was less important than science
+why: He traveled through all of the colonies.
+
+topic: 2.7
+question: What did the trial of John Peter Zenger in 1735 support?
+right: The idea that printing the truth is not a crime
+wrong: The idea that governors may close any newspaper
+wrong: The idea that only churches may print books
+wrong: The idea that juries are not needed
+why: Zenger’s paper had criticized the governor of New York.
+
+topic: 2.7
+question: Which colonist became famous in Europe as a scientist and writer?
+right: Benjamin Franklin
+wrong: Nathaniel Bacon
+wrong: John Smith
+wrong: Cotton Mather
+why: Franklin’s work showed Enlightenment ideas at work in the colonies.
+
+topic: 2.7
+question: How did ideas spread between the colonies and Britain in the 1700s?
+right: Through books and letters sent by ship
+wrong: Through telegraph wires under the ocean
+wrong: Through free public schools in every town
+wrong: Through yearly meetings in Parliament
+why: This made the colonies part of a wider Atlantic world.
+
+topic: 2.7
+question: Why did different religious groups learn to live side by side in the middle colonies?
+right: Many faiths had settled there
+wrong: The king had banned all churches but one
+wrong: Most people there had no religion at all
+wrong: Each group was sent to its own separate colony
+why: New York and Pennsylvania had Quakers, Lutherans, Jews, Catholics and more.
+
+topic: 2.7
+question: What was one effect of the Great Awakening on enslaved and Native people?
+right: Some joined the new churches and shaped them
+wrong: All were given their freedom by church leaders
+wrong: None were allowed to hear the sermons
+wrong: Most were sent to England to become ministers
+why: Baptist and Methodist preachers later reached many enslaved people.
+
+topic: 2.7
+question: Which of these showed that colonists wanted to control their own affairs?
+right: Assemblies fought governors over taxes
+wrong: Their ships carried only goods from France
+wrong: Their churches took orders from the Pope
+wrong: Their towns were run by the British Army
+why: Assemblies used the “power of the purse” to limit royal governors.
+
+topic: 2.7
+question: Which British action in the 1730s and 1740s best shows salutary neglect?
+right: Officials let colonists get around trade laws
+wrong: Officials sent soldiers to collect a tea tax
+wrong: Officials closed all of the colonial assemblies
+wrong: Officials gave the colonies independence
+why: Britain was busy with other matters and the trade still made money.
+
+# 2.8 Comparison in Period 2
+
+topic: 2.8
+question: What did all the regions of the British colonies have in common?
+right: Ties to Britain through trade
+wrong: A single main crop
+wrong: Complete freedom of religion
+wrong: Equal numbers of enslaved people
+why: Regions differed in economy and society but were all part of the British Empire.
+
+topic: 2.8
+question: How did the Chesapeake and New England differ in the 1600s?
+right: New England had more families and towns
+wrong: New England had more tobacco plantations
+wrong: The Chesapeake had more town meetings
+wrong: The Chesapeake had healthier living conditions
+why: Early Chesapeake settlers were mostly young men seeking profit.
+
+topic: 2.8
+question: Which colonies depended the most on enslaved labor?
+right: South Carolina and the sugar islands
+wrong: Massachusetts and its neighbor Rhode Island
+wrong: Pennsylvania and New Jersey
+wrong: Connecticut and New Hampshire
+why: Enslaved people were the majority of the population in both.
+
+topic: 2.8
+question: Which two colonizers had the most similar goals in North America?
+right: France and the Netherlands
+wrong: Spain and England
+wrong: England and France
+wrong: Spain and the Netherlands
+why: Both cared most about trade in furs and sent few settlers.
+
+topic: 2.8
+question: How did geography shape the colonial regions?
+right: Soil and climate affected which crops people could grow
+wrong: All regions grew the same crops in the same way
+wrong: Mountains kept every colony from reaching the sea
+wrong: Cold weather kept slavery out of every northern colony
+why: Rocky New England turned to the sea, and the warm South to plantations.
+
+topic: 2.8
+question: What was a key difference between the Spanish and English colonies?
+right: Spanish colonies had a caste system
+wrong: Spanish colonies had elected assemblies in every town
+wrong: English colonies were run mainly by Catholic priests
+wrong: English colonies grew rich from silver mines
+why: English colonists were less likely to marry Native people.
+
+topic: 2.8
+question: What was one similarity between slavery and indentured service?
+right: Both supplied workers for tobacco fields
+wrong: Both lasted for a person’s whole life
+wrong: Both were passed down to children
+wrong: Both were limited to people from Africa
+why: Servants gained freedom after a few years. Enslaved people did not.
+
+topic: 2.8
+question: Which change came last?
+right: Religious revivals began to spread
+wrong: Settlers founded Jamestown
+wrong: Puritans settled in Massachusetts Bay
+wrong: England took New Netherland
+why: The Great Awakening came in the 1730s and 1740s.
+
+topic: 2.8
+question: How did the regions of the British colonies differ in religion?
+right: New England was mostly Puritan, while the middle colonies were mixed
+wrong: New England was mostly Catholic, while the South was mostly Quaker
+wrong: The middle colonies had one church, while the South had none
+wrong: The South was mostly Puritan, while New England was mixed
+why: The Church of England was the official church in much of the South.
+
+topic: 2.8
+question: What did colonists in every region buy more and more of by the 1750s?
+right: Goods made in Britain
+wrong: Furs from Russia
+wrong: Silver from Mexico
+wrong: Silk from their own farms
+why: Shared goods and tastes made the regions more alike.
+
+# 2.1 Contextualizing Period 2
+
+topic: 2.1
+picture: colonial-population.svg
+describe: Column chart of people in the British colonies, in thousands: 50 in 1650, 251 in 1700 and 1,171 in 1750. Native people are not counted.
+credit: Data: Historical Statistics of the United States
+question: What helps explain the change shown on this chart?
+right: Large families, immigration and the slave trade
+wrong: The end of every war with Native nations
+wrong: A gold rush in the Appalachian Mountains
+wrong: The arrival of settlers from China and Japan
+why: The number of colonists doubled about every 25 years.
+
+topic: 2.1
+picture: colonial-population.svg
+describe: Column chart of people in the British colonies, in thousands: 50 in 1650, 251 in 1700 and 1,171 in 1750. Native people are not counted.
+credit: Data: Historical Statistics of the United States
+question: How did the change on this chart most likely affect Native nations?
+right: Settlers put more pressure on their land
+wrong: Settlers moved away and gave land back
+wrong: Diseases stopped spreading to their towns
+wrong: They gained more power in New England
+why: More settlers meant more farms, which led to wars over land.
+
+# 2.2 European Colonization
+
+topic: 2.2
+quote: … covenant and combine ourselves together into a civil Body Politic … to enact, constitute, and frame, such just and equal Laws …
+credit: Mayflower Compact, 1620. Spelling is modern.
+question: How did the goal in this passage differ from the goal of most French colonists?
+right: These settlers planned to build lasting farm towns
+wrong: These settlers wanted only to trade for furs
+wrong: These settlers came to look for silver mines
+wrong: These settlers planned to marry into Native families
+why: English colonies attracted families who wanted land and self-government.
+
+# 2.3 The Regions of British Colonies
+
+topic: 2.3
+quote: For we must consider that we shall be as a city upon a hill. The eyes of all people are upon us.
+credit: John Winthrop, 1630. Spelling is modern.
+question: What did the speaker want the new colony to be?
+right: A model of a good Christian community
+wrong: A fort to protect the fur trade
+wrong: A place where all religions were equal
+wrong: A town that would soon break from England
+why: Winthrop thought that if the colony failed, the whole world would know.
+
+topic: 2.3
+quote: … covenant and combine ourselves together into a civil Body Politic … to enact, constitute, and frame, such just and equal Laws …
+credit: Mayflower Compact, 1620. Spelling is modern.
+question: What did the signers agree to do?
+right: Make fair laws together
+wrong: Obey only the leaders of the Dutch colony
+wrong: Give all of their land to the king
+wrong: Return to England after one year
+why: The Mayflower Compact was an early step toward self-government.
+
+topic: 2.3
+picture: colonial-regions.svg
+describe: Map of the British colonies in three colors. New England is blue. The middle colonies, from New York to Delaware, are green. The Chesapeake and southern colonies, from Maryland to Georgia, are orange.
+credit: Drawn for this site from historical boundary data
+question: Which colonies were known for exporting wheat and for their mix of people?
+right: The green colonies
+wrong: The blue colonies
+wrong: The orange colonies
+wrong: None of the colonies shown
+why: The middle colonies were New York, New Jersey, Pennsylvania and Delaware.
+
+topic: 2.3
+picture: colonial-regions.svg
+describe: Map of the British colonies in three colors. New England is blue. The middle colonies, from New York to Delaware, are green. The Chesapeake and southern colonies, from Maryland to Georgia, are orange.
+credit: Drawn for this site from historical boundary data
+question: Where on this map did plantations grow tobacco and rice for export?
+right: In the orange colonies
+wrong: In the blue colonies
+wrong: In the green colonies
+wrong: In the land with no color
+why: A long, warm growing season and enslaved labor shaped the southern economy.
+
+topic: 2.3
+quote: … no person … professing to believe in Jesus Christ, shall from henceforth be anyways troubled, molested … for or in respect of his or her religion …
+credit: Maryland Toleration Act, 1649. Spelling is modern.
+question: Who was protected by this law?
+right: Christians of different churches
+wrong: People of every religion
+wrong: Only Puritans
+wrong: People who had no religion
+why: The law helped Catholics in Maryland but did not protect Jews or others who were not Christian.
+
+# 2.4 Transatlantic Trade
+
+topic: 2.4
+quote: … no goods or commodities whatsoever shall be imported into or exported out of any lands … to his Majesty belonging … in any other ship … but in such ships or vessels as do truly and without fraud belong only to the people of England …
+credit: Navigation Act, 1660
+question: What was the goal of this law?
+right: To help England gain from trade
+wrong: To help Dutch ships carry more goods
+wrong: To let colonists sell to any country
+wrong: To stop people from moving to America
+why: This is an example of mercantilism.
+
+topic: 2.4
+picture: atlantic-trade.svg
+describe: Map of the Atlantic Ocean. Blue arrow from the colonies to Europe: tobacco, sugar, rice, fish and wood. Green arrows from Europe to the colonies and Africa: factory goods. Orange arrow from Africa to the Caribbean: enslaved people.
+credit: Drawn for this site with Natural Earth borders
+question: What part of the Atlantic trade does the orange arrow show?
+right: The Middle Passage
+wrong: The Columbian Exchange
+wrong: The fur trade
+wrong: The Northwest Passage
+why: Millions of Africans were forced across the ocean. Many died on the way.
+
+topic: 2.4
+picture: atlantic-trade.svg
+describe: Map of the Atlantic Ocean. Blue arrow from the colonies to Europe: tobacco, sugar, rice, fish and wood. Green arrows from Europe to the colonies and Africa: factory goods. Orange arrow from Africa to the Caribbean: enslaved people.
+credit: Drawn for this site with Natural Earth borders
+question: Which idea do the blue and green arrows show best?
+right: Mercantilism
+wrong: Free trade
+wrong: Self-government
+wrong: Salutary neglect
+why: The colonies sent raw materials to Britain and bought British goods in return.
+
+topic: 2.4
+picture: slave-trade-destinations.svg
+describe: Bar chart of where Africans who survived the voyage arrived, by percent: Brazil 45, Caribbean islands 37, Spanish mainland 12 and mainland North America 4.
+credit: Data: SlaveVoyages
+question: Why did so many people go to the first two places on this chart?
+right: Sugar plantations there needed many workers
+wrong: They were the only places where slavery was legal
+wrong: They were the closest places to West Africa by land
+wrong: Factories there needed skilled workers
+why: Work on sugar plantations was so deadly that planters kept buying more people.
+
+topic: 2.4
+quote: The stench of the hold while we were on the coast was so intolerably loathsome, that it was dangerous to remain there for any time …
+credit: Olaudah Equiano, Interesting Narrative, 1789
+question: What does the writer describe?
+right: Life on a slave ship
+wrong: Life on a small farm in New England
+wrong: A mission in Spanish New Mexico
+wrong: A visit to a market in London
+why: Equiano’s book, written in 1789, helped turn many people in Britain against the slave trade.
+
+# 2.5 Interactions Between American Indians and Europeans
+
+topic: 2.5
+quote: For having upon specious pretences of public works raised great unjust taxes upon the Commonality for the advancement of private favorites …
+credit: Nathaniel Bacon, Declaration of the People of Virginia, 1676. Spelling is modern.
+question: Which group most likely supported this statement?
+right: Poor settlers who wanted land
+wrong: Wealthy friends of the governor
+wrong: Leaders of nearby Native nations
+wrong: Quaker families in Pennsylvania
+why: Bacon and his followers accused the governor of helping his friends and of protecting Native people.
+
+topic: 2.5
+quote: For having upon specious pretences of public works raised great unjust taxes upon the Commonality for the advancement of private favorites …
+credit: Nathaniel Bacon, Declaration of the People of Virginia, 1676. Spelling is modern.
+question: What was one long-term result of the conflict this statement was part of?
+right: Planters relied more on slavery
+wrong: Virginia became a colony without a governor
+wrong: Native nations gained control of Jamestown
+wrong: Tobacco farming came to an end in Virginia
+why: Leaders feared another revolt by poor freed servants.
+
+# 2.6 Slavery in the British Colonies
+
+topic: 2.6
+picture: enslaved-share-1750.svg
+describe: Bar chart of Black people as a percent of the population in 1750: South Carolina 61, Virginia 44, New York 14, Pennsylvania 2 and Massachusetts 2. Most were enslaved.
+credit: Data: Historical Statistics of the United States
+question: What best explains the difference between the top and bottom of this chart?
+right: Plantation crops such as rice needed many workers
+wrong: Northern colonies had banned slavery by 1750
+wrong: Southern colonies had no European settlers
+wrong: Most ships could not reach northern ports
+why: Slavery was legal in every colony, but the plantation South depended on it.
+
+topic: 2.6
+picture: enslaved-share-1750.svg
+describe: Bar chart of Black people as a percent of the population in 1750: South Carolina 61, Virginia 44, New York 14, Pennsylvania 2 and Massachusetts 2. Most were enslaved.
+credit: Data: Historical Statistics of the United States
+question: Which fear did planters at the top of this chart have because of these numbers?
+right: A slave uprising
+wrong: An attack by the Dutch Navy
+wrong: A shortage of land for rice
+wrong: A loss of seats in Parliament
+why: After the Stono Rebellion of 1739, South Carolina passed very strict slave laws.
+
+topic: 2.6
+quote: Is there any that would be done or handled at this manner? viz., to be sold or made a slave for all the time of his life?
+credit: Germantown protest against slavery, 1688
+question: What were the writers arguing?
+right: No one would want slavery for themselves
+wrong: Slavery is wrong because it costs planters too much
+wrong: Slavery is right because the law allows it
+wrong: Slavery should be allowed only in the South
+why: Four Quakers in Germantown, Pennsylvania, wrote the first known protest against slavery in the English colonies.
+
+# 2.7 Colonial Society and Culture
+
+topic: 2.7
+quote: The God that holds you over the pit of hell, much in the same way as one holds a spider, or some loathsome insect over the fire, abhors you …
+credit: Jonathan Edwards, “Sinners in the Hands of an Angry God,” 1741
+question: What was the speaker trying to do?
+right: Get listeners to change
+wrong: Prove that hell was not real
+wrong: Explain a new law of science
+wrong: Ask listeners to obey the king
+why: Emotional sermons like this one were part of the First Great Awakening.
+
+topic: 2.7
+quote: … no Person or Persons … who shall confess and acknowledge One almighty God … shall be in any Case molested or prejudiced … because of his or their conscientious Persuasion or Practice …
+credit: William Penn, Charter of Privileges, 1701
+question: What did this kind of promise lead to in Pennsylvania?
+right: People of many faiths moved there
+wrong: Quakers were forced to leave
+wrong: One church took control of the government
+wrong: Few settlers wanted to live there
+why: Religious freedom drew Quakers, Lutherans, Mennonites and many others.
+
+# 2.8 Comparison in Period 2
+
+topic: 2.8
+quote: … no Person or Persons … who shall confess and acknowledge One almighty God … shall be in any Case molested or prejudiced … because of his or their conscientious Persuasion or Practice …
+credit: William Penn, Charter of Privileges, 1701
+question: How did Pennsylvania’s promise differ from early Massachusetts?
+right: Massachusetts leaders punished people with other beliefs
+wrong: Massachusetts leaders invited every religion to settle
+wrong: Massachusetts leaders had no church at all
+wrong: Massachusetts leaders were mostly Catholic
+why: Puritans forced out Roger Williams and Anne Hutchinson and even hanged four Quakers.
+
+topic: 2.8
+picture: colonial-regions.svg
+describe: Map of the British colonies in three colors. New England is blue. The middle colonies, from New York to Delaware, are green. The Chesapeake and southern colonies, from Maryland to Georgia, are orange.
+credit: Drawn for this site from historical boundary data
+question: Which comparison does this map support best?
+right: Neighbors often had similar economies
+wrong: Every colony had the same climate and crops
+wrong: The largest colonies were all in New England
+wrong: Only the southern colonies were on the coast
+why: Soil, climate and settlers’ goals gave each region its own way of life.
+
+=== TERMS ===
+
+# 2.1 Contextualizing Period 2
+
+topic: 2.1
+term: Colony
+meaning: A settlement ruled by a faraway country
+
+topic: 2.1
+term: Migration
+meaning: The movement of people from one place to live in another
+
+topic: 2.1
+term: Charter
+meaning: Official paper from a king that allowed a settlement to be started
+
+topic: 2.1
+term: Empire
+meaning: Many lands ruled by one powerful country
+
+topic: 2.1
+term: Settlement
+meaning: A place where people have come to live
+
+# 2.2 European Colonization
+
+topic: 2.2
+term: Fur trade
+meaning: Business that linked French and Dutch colonists with Native hunters
+
+topic: 2.2
+term: Jamestown
+meaning: First lasting English settlement, founded in Virginia in 1607
+
+topic: 2.2
+term: Headright system
+meaning: Virginia plan that gave land to people who paid for settlers’ passage
+
+topic: 2.2
+term: New France
+meaning: Land along the St. Lawrence River known for fur trading
+
+topic: 2.2
+term: New Netherland
+meaning: Dutch settlement that England took and renamed New York
+
+topic: 2.2
+term: Quebec
+meaning: City founded in 1608 as the center of French settlement
+
+topic: 2.2
+term: Virginia Company
+meaning: Group of investors that paid for the settlement at Jamestown
+
+topic: 2.2
+term: John Smith
+meaning: Leader who helped the Jamestown settlers survive
+
+topic: 2.2
+term: Santa Fe
+meaning: Capital of Spanish New Mexico, founded around 1610
+
+topic: 2.2
+term: Missionary
+meaning: Person sent to spread a religion
+
+# 2.3 The Regions of British Colonies
+
+topic: 2.3
+term: Puritans
+meaning: English Protestants who founded Massachusetts Bay
+
+topic: 2.3
+term: Indentured servant
+meaning: Person who worked for a set number of years to pay for passage to America
+
+topic: 2.3
+term: Cash crop
+meaning: A plant grown to be sold, such as tobacco
+
+topic: 2.3
+term: Town meeting
+meaning: Gathering where New England colonists voted on local matters
+
+topic: 2.3
+term: House of Burgesses
+meaning: Virginia’s elected assembly, started in 1619
+
+topic: 2.3
+term: Mayflower Compact
+meaning: 1620 agreement by the Pilgrims to make laws together
+
+topic: 2.3
+term: William Penn
+meaning: Quaker who started a colony with religious freedom
+
+topic: 2.3
+term: Roger Williams
+meaning: Minister forced out of Massachusetts who founded Rhode Island
+
+topic: 2.3
+term: Anne Hutchinson
+meaning: Woman put on trial for questioning Puritan ministers
+
+topic: 2.3
+term: Quakers
+meaning: Religious group that opposed war and believed in equality
+
+topic: 2.3
+term: Tobacco
+meaning: Crop that made the Chesapeake colonies rich
+
+topic: 2.3
+term: Chesapeake
+meaning: Region of Virginia and Maryland around a large bay
+
+topic: 2.3
+term: Pilgrims
+meaning: Settlers who left the Church of England and founded Plymouth
+
+topic: 2.3
+term: John Winthrop
+meaning: Governor who wanted Massachusetts to be “a city upon a hill”
+
+topic: 2.3
+term: Bread colonies
+meaning: Nickname for the middle region because of its wheat
+
+topic: 2.3
+term: Maryland Toleration Act
+meaning: 1649 law that protected most Christians in one colony
+
+# 2.4 Transatlantic Trade
+
+topic: 2.4
+term: Mercantilism
+meaning: Belief that colonies should make the home country richer
+
+topic: 2.4
+term: Navigation Acts
+meaning: English laws that controlled colonial trade
+
+topic: 2.4
+term: Middle Passage
+meaning: Voyage that carried enslaved Africans to the Americas
+
+topic: 2.4
+term: Smuggling
+meaning: Trading goods secretly to avoid laws or taxes
+
+topic: 2.4
+term: Triangular trade
+meaning: Shipping routes that linked Europe, Africa and the Americas
+
+topic: 2.4
+term: Raw materials
+meaning: Goods such as wood and furs that are used to make other things
+
+topic: 2.4
+term: Export
+meaning: Something sold to another country
+
+topic: 2.4
+term: Olaudah Equiano
+meaning: Author who described being kidnapped and enslaved
+
+topic: 2.4
+term: Consumer goods
+meaning: Items such as cloth and dishes that people buy for their own use
+
+topic: 2.4
+term: Dominion of New England
+meaning: Failed plan by James II to rule several colonies as one
+
+topic: 2.4
+term: Merchant
+meaning: Person who makes a living by buying and selling goods
+
+# 2.5 Interactions Between American Indians and Europeans
+
+topic: 2.5
+term: Pueblo Revolt
+meaning: Uprising of 1680 that drove the Spanish from New Mexico
+
+topic: 2.5
+term: Metacom
+meaning: Wampanoag leader who fought New England colonists in 1675
+
+topic: 2.5
+term: Iroquois Confederacy
+meaning: Alliance of Native nations in what is now New York
+
+topic: 2.5
+term: Nathaniel Bacon
+meaning: Leader of a 1676 revolt by angry Virginia settlers
+
+topic: 2.5
+term: Powhatan
+meaning: Native people and leader who lived near Jamestown
+
+topic: 2.5
+term: Alliance
+meaning: Agreement between nations to help each other
+
+topic: 2.5
+term: Beaver Wars
+meaning: Fights in the 1600s over control of the fur trade
+
+topic: 2.5
+term: Pequot War
+meaning: 1630s conflict in which settlers destroyed a Native village in Connecticut
+
+topic: 2.5
+term: Wampanoag
+meaning: Native people who first helped the Pilgrims and later fought the English
+
+topic: 2.5
+term: Conflict
+meaning: A struggle or fight between groups
+
+# 2.6 Slavery in the British Colonies
+
+topic: 2.6
+term: Chattel slavery
+meaning: System that treated people and their children as property
+
+topic: 2.6
+term: Stono Rebellion
+meaning: Uprising of enslaved people in South Carolina in 1739
+
+topic: 2.6
+term: Slave codes
+meaning: Laws that took away the rights of people held in bondage
+
+topic: 2.6
+term: Gullah
+meaning: Language and culture created by enslaved people on the Carolina coast
+
+topic: 2.6
+term: Rice
+meaning: Main crop of the South Carolina coast
+
+topic: 2.6
+term: Resistance
+meaning: Fighting back against unfair treatment, openly or in secret
+
+topic: 2.6
+term: Hereditary
+meaning: Passed from parents to children
+
+topic: 2.6
+term: Overseer
+meaning: Person who controlled enslaved workers in the fields
+
+# 2.7 Colonial Society and Culture
+
+topic: 2.7
+term: Great Awakening
+meaning: Religious revival of the 1730s and 1740s
+
+topic: 2.7
+term: Enlightenment
+meaning: Movement that stressed reason and natural rights
+
+topic: 2.7
+term: Salutary neglect
+meaning: Britain’s habit of loosely enforcing its laws in the colonies
+
+topic: 2.7
+term: Pluralism
+meaning: Different religious and ethnic groups living in one society
+
+topic: 2.7
+term: Jonathan Edwards
+meaning: Minister known for a frightening sermon about hell
+
+topic: 2.7
+term: George Whitefield
+meaning: English preacher who drew huge outdoor crowds in the colonies
+
+topic: 2.7
+term: John Peter Zenger
+meaning: Printer whose trial supported freedom of the press
+
+topic: 2.7
+term: Anglicization
+meaning: The process of becoming more like the English
+
+topic: 2.7
+term: Benjamin Franklin
+meaning: Printer, scientist and writer from Philadelphia
+
+topic: 2.7
+term: Autonomy
+meaning: Freedom to run one’s own affairs
+
+topic: 2.7
+term: Toleration
+meaning: Allowing people to hold beliefs that are different from your own
+
+topic: 2.7
+term: Revival
+meaning: Meeting meant to renew religious feeling
+
+# 2.8 Comparison in Period 2
+
+topic: 2.8
+term: Region
+meaning: An area whose places share similar features
+
+topic: 2.8
+term: Plantation economy
+meaning: System based on large farms, cash crops and forced labor
+
+topic: 2.8
+term: Diversity
+meaning: Having many different kinds of people in one place
+
+topic: 2.8
+term: Subsistence farming
+meaning: Growing just enough food to feed one’s own family
+
+=== SORTS (for Sorting Office) ===
+
+topic: 2.1
+sort: Which of these pushed people out of Europe, and which pulled them to the colonies?
+group: Push
+item: Religious persecution in England
+why: Many Puritans and Quakers left because of it.
+item: No jobs for poor workers
+why: England’s population was growing fast.
+item: Wars in the German states
+why: Many families fled to Pennsylvania.
+group: Pull
+item: The chance to own land
+why: Few people in England could buy any.
+item: Freedom of worship in Pennsylvania
+why: William Penn invited many faiths.
+item: Hopes of getting rich from tobacco
+why: It sold well in Europe.
+
+topic: 2.2
+sort: Which colonizing power does each describe best?
+group: Spanish
+item: Built missions to convert Native people
+why: Priests worked across the Southwest and Florida.
+item: Used forced labor to extract wealth
+why: Mines and ranches relied on it.
+group: French
+item: Traded furs along the St. Lawrence River
+why: Furs were shipped to Europe from Canada.
+item: Sent few settlers, and many married Native women
+why: These ties helped the fur trade.
+group: English
+item: Sent large numbers of families to farm
+why: Growing towns needed more and more land.
+item: Let colonists elect local assemblies
+why: Virginia’s first met in 1619.
+
+topic: 2.2
+sort: Which empire claimed each place around 1650?
+group: Spain
+item: Santa Fe
+why: It was the capital of New Mexico.
+item: St. Augustine
+why: It is in Florida.
+group: France
+item: Quebec
+why: It was founded in 1608.
+item: The St. Lawrence River valley
+why: Traders shipped furs from there.
+group: Netherlands
+item: New Amsterdam
+why: It later became New York City.
+item: The Hudson River valley
+why: Henry Hudson explored it for the Dutch.
+
+topic: 2.3
+sort: Match each detail to its colonial region
+group: New England
+item: Settled first by Puritans
+why: They wanted a community built on faith.
+item: Fishing and shipbuilding towns
+why: Rocky soil pushed people toward the sea.
+group: Middle
+item: Exported wheat and other grains
+why: They were sometimes called the breadbasket colonies.
+item: Founded in part by Quakers
+why: William Penn began Pennsylvania in 1681.
+item: Mix of many European groups
+why: Tolerance attracted a wide range of settlers.
+group: Southern
+item: Tobacco and rice plantations
+why: Long growing seasons suited cash crops.
+item: Largest population of enslaved workers
+why: Planters depended on forced labor.
+
+topic: 2.4
+sort: Which way did each cross the Atlantic in the 1700s?
+group: From the colonies to Europe
+item: Tobacco
+why: It came from Virginia and Maryland.
+item: Furs
+why: Native hunters supplied them.
+item: Rice and indigo
+why: They came from the Lower South.
+item: Lumber for ships
+why: New England had thick forests.
+group: From Europe to the colonies
+item: Fine cloth
+why: Colonists bought British fabric.
+item: Tools and guns
+why: British workshops made them.
+item: Printed books
+why: London was a center of printing.
+item: China dishes and tea sets
+why: Rich families wanted the latest styles.
+
+topic: 2.5
+sort: Match each detail to a conflict
+group: Metacom’s War
+item: Fought in New England
+why: It lasted from 1675 to 1676.
+item: The Wampanoag and their allies fought the English
+why: Metacom was their leader.
+group: Pueblo Revolt
+item: Led by Popé in New Mexico
+why: He planned it with many villages.
+item: Forced the Spanish out for 12 years
+why: They returned in 1692.
+group: Bacon’s Rebellion
+item: Poor Virginia settlers attacked Jamestown
+why: They burned the capital.
+item: Made planters fear freed servants
+why: Slavery grew afterward.
+
+topic: 2.6
+sort: Open or hidden resistance to slavery?
+group: Open
+item: Joining the Stono Rebellion
+why: People took up arms in South Carolina.
+item: Fighting back against an overseer
+why: Open defiance risked severe punishment.
+item: Refusing an order
+why: The enslaver could see this defiance at once.
+group: Hidden
+item: Working slowly on purpose
+why: It cut profits without open defiance.
+item: Breaking tools and blaming an accident
+why: It disrupted work.
+item: Passing on African stories and music
+why: It kept culture and identity alive.
+
+topic: 2.6
+sort: Indentured servant or enslaved person: which does each describe?
+group: Indentured servant
+item: Signed a contract to come to America
+why: It paid for the voyage.
+item: Became free after four to seven years
+why: Some then got land.
+item: Most came from Britain or Germany
+why: They were often young and poor.
+group: Enslaved person
+item: Was brought by force
+why: Most came from West Africa.
+item: Was held as property for life
+why: The law gave no end date.
+item: Had children who were also enslaved
+why: This was the law in Virginia from 1662.
+
+topic: 2.7
+sort: Did each tie the colonies closer to Britain or push them apart?
+group: Closer
+item: Buying English books and clothing
+why: Colonists followed English fashions.
+item: Protestant evangelical preachers crossing the Atlantic
+why: Shared revivals linked the two sides.
+item: Trading under British protection
+why: The navy guarded colonial ships.
+group: Apart
+item: Resentment of trade laws
+why: Colonists disliked limits on whom they could trade with.
+item: Long experience with elected assemblies
+why: Colonists expected to govern themselves.
+item: Anger over limits on taking new land
+why: Colonists and officials had different goals.
+
+topic: 2.7
+sort: Great Awakening or Enlightenment?
+group: Great Awakening
+item: Emotional outdoor sermons
+why: George Whitefield drew huge crowds.
+item: The idea that anyone can feel God’s call
+why: People did not need a trained minister.
+item: New churches such as the Baptists
+why: They split from older churches.
+group: Enlightenment
+item: Faith in reason and science
+why: People wanted proof.
+item: John Locke’s natural rights
+why: He wrote about life, liberty and property.
+item: Franklin’s experiments with electricity
+why: He flew a kite in a storm.
+
+topic: 2.8
+sort: Which region does each describe best?
+group: New England
+item: Town meetings
+why: Male church members or landowners voted.
+item: Rocky soil and small farms
+why: Many people turned to the sea.
+group: Middle colonies
+item: Quakers, Germans and Dutch living near one another
+why: It was the most diverse region.
+item: Fields of wheat for sale
+why: It was called the bread basket.
+group: Lower South
+item: More enslaved people than free people
+why: This was true in South Carolina.
+item: Large rice plantations
+why: The coast was warm and wet.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 2.2
+year: 1607
+event: Jamestown is founded in Virginia
+why: It became the first lasting English settlement in North America.
+
+topic: 2.2
+year: 1608
+event: The French found Quebec
+why: It became the center of the fur trade.
+
+topic: 2.3
+year: 1619
+event: Virginia’s House of Burgesses first meets
+why: The same year, the first recorded Africans in English Virginia were brought there.
+
+topic: 2.3
+year: 1620
+event: The Pilgrims land at Plymouth
+why: They agreed to govern themselves in the Mayflower Compact.
+
+topic: 2.3
+year: 1630
+event: Puritans begin a large settlement at Massachusetts Bay
+why: John Winthrop hoped it would be a model for the world.
+
+topic: 2.3
+year: 1636
+event: Roger Williams founds Providence in Rhode Island
+why: He had been forced out of Massachusetts.
+
+topic: 2.5
+year: 1637
+event: English settlers and their allies destroy a Pequot village in Connecticut
+why: Hundreds of Native people were killed.
+
+topic: 2.3
+year: 1649
+event: Maryland passes a law to protect most Christians
+why: It is called the Toleration Act.
+
+topic: 2.4
+year: 1660
+event: Parliament says that colonial trade must use English ships
+why: This was one of the Navigation Acts.
+
+topic: 2.6
+year: 1662
+event: Virginia makes slavery pass from mother to child
+why: The law made slavery last for generations.
+
+topic: 2.2
+year: 1664
+event: England takes over New Netherland
+why: The colony was renamed New York.
+
+topic: 2.5
+year: 1675
+event: Metacom leads a war against New England colonists
+why: It was one of the deadliest wars in colonial history for its size.
+
+topic: 2.5
+year: 1676
+event: Nathaniel Bacon leads a rebellion in Virginia
+why: Planters turned more to enslaved labor afterward.
+
+topic: 2.5
+year: 1680
+event: Pueblo peoples drive the Spanish from New Mexico
+why: The Spanish returned 12 years later and allowed more religious freedom.
+
+topic: 2.3
+year: 1681
+event: William Penn receives a charter for Pennsylvania
+why: The colony became known for religious tolerance.
+
+topic: 2.4
+year: 1686
+event: King James II joins several colonies into the Dominion of New England
+why: Colonists ended it three years later.
+
+topic: 2.6
+year: 1688
+event: Quakers in Germantown, Pennsylvania, write a protest against slavery
+why: It is the first known one in the English colonies.
+
+topic: 2.8
+year: 1692
+event: The Salem witch trials begin in Massachusetts
+why: Twenty people were put to death.
+
+topic: 2.3
+year: 1732
+event: King George II grants a charter for Georgia
+why: It was the last of the 13 colonies.
+
+topic: 2.7
+year: 1735
+event: A jury finds the printer John Peter Zenger not guilty
+why: The case supported freedom of the press.
+
+topic: 2.6
+year: 1739
+event: Enslaved people rebel along the Stono River
+why: South Carolina responded with harsher laws.
+
+topic: 2.7
+year: 1740
+event: George Whitefield’s preaching tour draws huge crowds
+why: His sermons helped spread the Great Awakening across the colonies.
+
+topic: 2.7
+year: 1741
+event: Jonathan Edwards gives his sermon about sinners and an angry God
+why: It is a famous example of the Great Awakening.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 2.3, 2.5, 2.6, 2.7
+group: English colonies
+words: Virginia, Pennsylvania, Georgia, Maryland
+why: They were among the 13 British colonies on the mainland.
+group: Cash crops
+words: Tobacco, Rice, Indigo, Sugar
+why: Planters grew these to sell overseas, mostly with enslaved labor.
+group: Religious groups
+words: Puritans, Quakers, Catholics, Anglicans
+why: The colonies held a mix of faiths.
+group: Uprisings and wars, by first word
+words: Stono, Pueblo, Bacon’s, Metacom’s
+why: The Stono Rebellion, Pueblo Revolt, Bacon’s Rebellion and Metacom’s War shook colonial society.
+
+topic: 2.2, 2.3, 2.5
+group: Colony founders
+words: Penn, Winthrop, Williams, Oglethorpe
+why: They led Pennsylvania, Massachusetts, Rhode Island and Georgia.
+group: Dutch or French towns
+words: Quebec, New Amsterdam, Montreal, Fort Orange
+why: They began as trading posts or river towns.
+group: Jamestown
+words: John Smith, Pocahontas, John Rolfe, Starving time
+why: All are tied to the first years of Virginia.
+group: Native peoples of the East
+words: Powhatan, Pequot, Wampanoag, Mohawk
+why: English settlers traded with and fought them.
+
+topic: 2.4, 2.6
+group: Atlantic trade goods
+words: Molasses, Rum, Furs, Cloth
+why: Ships carried these between continents.
+group: Types of workers
+words: Servant, Apprentice, Enslaved person, Sailor
+why: The colonial economy depended on them.
+group: Mercantilism
+words: Navigation Acts, Exports, Colonies, Balance of trade
+why: All are tied to the idea that trade builds a nation’s power.
+group: Quiet resistance
+words: Working slowly, Songs, Hiding tools, Secret meetings
+why: Enslaved people used these to resist.
+
+topic: 2.3, 2.7, 2.8
+group: New England
+words: Boston, Salem, Plymouth, Providence
+why: All were early New England towns.
+group: Middle colonies
+words: New York, New Jersey, Delaware, Pennsylvania
+why: They grew wheat and drew many groups.
+group: Southern colonies
+words: Virginia, Maryland, Georgia, South Carolina
+why: They grew tobacco, rice and other cash crops.
+group: Great Awakening
+words: Edwards, Whitefield, Sermon, New Lights
+why: All are tied to the revivals of the 1730s and 1740s.
+
+topic: 2.1, 2.2, 2.4
+group: Reasons to come
+words: Land, Religion, Wealth, Adventure
+why: Settlers came for many reasons.
+group: European empires
+words: Spain, France, England, Netherlands
+why: All four had colonies in North America.
+group: Dangers in early colonies
+words: Hunger, Malaria, Harsh winters, War
+why: Many early settlers died.
+group: Rivers
+words: Hudson, James, St. Lawrence, Delaware
+why: Colonists settled along these.
+
+topic: 2.3, 2.5, 2.6
+group: Rebels
+words: Bacon, Popé, Metacom, Jemmy
+why: Each led an uprising or a war.
+group: Pilgrims
+words: Mayflower, Plymouth, Separatists, Squanto
+why: All are tied to the settlers of 1620.
+group: Self-government
+words: Town meeting, Burgesses, Compact, Assembly
+why: Colonists used these to make their own rules.
+group: Punished for beliefs
+words: Hutchinson, Dyer, Roger Williams, Quakers
+why: Puritan leaders acted against all of them.
+
+topic: 2.4, 2.6, 2.8
+group: Caribbean islands
+words: Barbados, Jamaica, Hispaniola, Cuba
+why: European empires fought for these sugar islands.
+group: Crops
+words: Wheat, Tobacco, Rice, Indigo
+why: Colonists grew these to sell.
+group: African culture in America
+words: Banjo, Gullah, Basket weaving, Folktales
+why: Enslaved people kept these traditions alive.
+group: Colonial jobs
+words: Blacksmith, Cooper, Fisherman, Printer
+why: Free workers did these jobs in port towns.
+
+topic: 2.2, 2.5, 2.7
+group: Spanish colonies
+words: Mission, Presidio, Santa Fe, Pueblo
+why: All are tied to Spanish New Mexico.
+group: Philadelphia
+words: Franklin, Quakers, Penn, Brotherly love
+why: All are tied to Pennsylvania’s largest city.
+group: Enlightenment
+words: Reason, Locke, Science, Natural rights
+why: Thinkers trusted in human reason.
+group: Iroquois nations
+words: Mohawk, Oneida, Onondaga, Seneca
+why: They were part of the Iroquois Confederacy.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 2.3
+quote: For we must consider that we shall be as a city upon a hill. The eyes of all people are upon us. So that if we shall deal falsely with our God in this work we have undertaken, and so cause him to withdraw his present help from us, we shall be made a story and a by-word through the world.
+credit: John Winthrop, “A Model of Christian Charity,” 1630. Spelling updated.
+question: What does Winthrop want the new colony to be?
+right: A religious example for the world
+wrong: A source of gold and silver for England
+wrong: A place where all religions are equal
+wrong: A base for attacks on Spanish ships
+why: “A city upon a hill” is one that everyone can see. He wanted the Puritan colony to be a model of a godly society.
+question: Which feature of New England grew most directly from ideas like these?
+right: Close-knit towns built around a church
+wrong: Large plantations worked by enslaved people
+wrong: Trade in furs as the main source of income
+wrong: Colonies run by the Catholic Church
+why: Puritans settled as families in small towns, where the church and the town meeting were at the center of life.
+question: How did the settlers of the Chesapeake differ most from the group in this passage?
+right: Most came to make money by growing tobacco
+wrong: Most came to escape the Church of England
+wrong: Most came as large families with children
+wrong: Most came to teach Native Americans to read
+why: Virginia and Maryland drew mostly young men, many of them indentured servants, to work in tobacco fields.
+write: Briefly explain ONE way that a person or group challenged Puritan leaders in New England before 1700.
+earns: Names a specific person or group, such as Roger Williams, Anne Hutchinson or the Quakers
+earns: Explains what idea or rule they challenged
+example: Roger Williams argued that the government should not punish people for their religious beliefs. Puritan leaders forced him out of Massachusetts, and he founded Rhode Island, where people of different faiths could worship.
+
+topic: 2.4
+quote: The closeness of the place, and the heat of the climate, added to the number in the ship, which was so crouded that each had scarcely room to turn himself, almost suffocated us.
+credit: Olaudah Equiano, describing a slave ship, from his autobiography, 1789. “Crouded” is an old spelling of crowded.
+question: Which journey does Equiano describe?
+right: The Middle Passage from Africa to the Americas
+wrong: The voyage of indentured servants from England
+wrong: The forced march of enslaved people to the coast
+wrong: The return of formerly enslaved people to Africa
+why: The Middle Passage carried millions of enslaved Africans across the Atlantic. Many died from disease and cruel treatment.
+question: What was most likely one purpose of publishing this account in 1789?
+right: To win support for ending the slave trade
+wrong: To encourage people to move to the colonies
+wrong: To teach captains how to sail to Africa
+wrong: To ask the king for a grant of land
+why: Equiano lived in Britain and worked with the movement to end the slave trade. His story showed readers its cruelty.
+question: Which best explains the growth of the trade he describes during the 1700s?
+right: Demand for workers on plantations
+wrong: A shortage of ships in Europe
+wrong: A drop in the price of sugar
+wrong: The end of the tobacco trade
+why: Sugar, tobacco and rice planters wanted more workers, and fewer indentured servants were coming from England.
+write: Briefly explain ONE way that enslaved Africans resisted slavery in the British colonies.
+earns: Names a specific form of resistance, such as the Stono Rebellion, running away or keeping traditions
+earns: Explains how it pushed back against slavery
+example: In 1739, enslaved people near the Stono River in South Carolina took weapons and marched toward Spanish Florida, where they hoped to be free. The revolt was stopped, but it showed that they would fight for freedom.
+
+topic: 2.5
+quote: For having … raised great unjust taxes upon the commonalty for the advancement of private favorites … For having protected, favored, and emboldened the Indians against his Majesty’s loyal subjects …
+credit: Nathaniel Bacon, complaints against Governor William Berkeley of Virginia, 1676. Spelling updated. “Commonalty” means ordinary people.
+question: Which two complaints does Bacon make?
+right: Unfair taxes and weak action against Native Americans
+wrong: High tariffs and the arrest of colonial merchants
+wrong: Religious rules and the closing of colonial churches
+wrong: Slavery and the low wages paid to field workers
+why: He says the governor taxed ordinary people to help his friends and protected Native Americans instead of colonists.
+question: Who made up much of Bacon’s support?
+right: Poor farmers and former servants who wanted land
+wrong: Wealthy planters who were friends of the governor
+wrong: Puritan ministers from Massachusetts
+wrong: Merchants who traded furs with Native Americans
+why: Many former indentured servants had been pushed to the frontier, where they fought with Native Americans over land.
+question: Which change in Virginia sped up after this rebellion?
+right: Planters relied more on enslaved Africans
+wrong: Planters stopped growing tobacco for export
+wrong: The king gave former servants large farms
+wrong: Native Americans regained land near the coast
+why: Planters feared more uprisings by poor white servants, so they turned further toward enslaved labor and stricter slave laws.
+write: Briefly explain ONE cause of conflict between Native Americans and British colonists before 1754.
+earns: Names a specific cause or conflict, such as the demand for land or Metacom’s War
+earns: Explains how it led to fighting
+example: Colonists in New England kept taking land for farms as their population grew. The Wampanoag leader Metacom, called King Philip, led an alliance against them in 1675 because his people were losing land and independence.
+
+topic: 2.2
+text: Colony A sends few settlers. Its traders live near Native villages, buy furs and often marry into Native families. Colony B sends priests and soldiers. It converts Native people and makes them work on farms and in mines. Colony C sends many families who want land for farms. Its settlers mostly live apart from Native people and push them off the land.
+credit: Descriptions written for this site, based on three European empires in North America
+question: Which empire does Colony A describe?
+right: France
+wrong: England
+wrong: Spain
+wrong: Portugal
+why: The French sent few people and depended on Native partners for the fur trade.
+question: What best explains why Colony C fought with Native Americans over land so often?
+right: Its settlers came in large numbers to farm
+wrong: Its king banned all trade with Native people
+wrong: Its priests forced Native people into missions
+wrong: Its traders refused to buy furs from anyone
+why: English settlers wanted land for themselves and their families, and their population grew quickly.
+question: Which event was a response to a colony like Colony B?
+right: The Pueblo Revolt of 1680
+wrong: Bacon’s Rebellion in 1676
+wrong: The Salem witch trials of 1692
+wrong: The Stono Rebellion of 1739
+why: Pueblo people drove the Spanish out of New Mexico for 12 years. The Spanish were less strict about religion when they returned.
+write: Briefly explain ONE important difference between two European empires in their relations with Native Americans.
+earns: Names two empires and describes something each one did
+earns: Explains a clear difference, using a word such as while, but or unlike
+example: The French depended on Native Americans as trading partners in the fur trade, so they made alliances with them. The English, however, wanted land for farms and usually forced Native Americans to move away.
+
+=== PEOPLE (for Mystery Portrait) ===
+
+# 2.2 European Colonization
+
+topic: 2.2
+person: John Smith
+lived: 1580–1631
+picture: john-smith.webp
+clue: Fought against the Ottoman Turks and was sold into slavery
+clue: Explored and mapped Chesapeake Bay
+clue: Gave New England its name after a trip in 1614
+clue: Told settlers that people who would not work would not eat
+clue: Was a leader of Jamestown who told a famous story about Pocahontas
+why: Jamestown almost failed in its first years. Strict leaders and food from the Powhatan people kept it going.
+
+# 2.5 Interactions Between American Indians and Europeans
+
+topic: 2.5
+person: Pocahontas
+lived: about 1596–1617
+picture: pocahontas.webp
+clue: Had several names, including Matoaka and Amonute
+clue: Was captured by the English in 1613 and became a Christian
+clue: Married the tobacco planter John Rolfe
+clue: Traveled to London and died before the trip home
+clue: Was the daughter of Chief Powhatan
+why: The marriage brought about eight years of peace between the Powhatan people and the settlers in Virginia.
+
+# 2.2 European Colonization
+
+topic: 2.2
+person: Samuel de Champlain
+lived: about 1574–1635
+picture: samuel-de-champlain.webp
+clue: Drew careful maps of the coast of New England and Canada
+clue: Made friends with the Huron and Algonquin peoples
+clue: Fought the Iroquois in 1609
+clue: Has a name on a lake between New York and Vermont
+clue: Founded Quebec for France
+why: The French sent few settlers. They depended on trade and alliances with Native peoples for furs.
+
+topic: 2.2
+person: Robert de La Salle
+lived: 1643–1687
+picture: la-salle.webp
+clue: Left religious training with the Jesuits and moved to Montreal
+clue: Built a ship called the Griffin on the Great Lakes to carry furs
+clue: Was killed by followers during a failed trip to start a colony in Texas
+clue: Reached the Gulf of Mexico by going down the Mississippi River in 1682
+clue: Claimed Louisiana for France and named it after King Louis XIV
+why: This claim gave France the middle of the continent and led to conflict with Britain in the 1750s.
+
+# 2.3 The Regions of British Colonies
+
+topic: 2.3
+person: Miles Standish
+lived: about 1584–1656
+picture: miles-standish.webp
+clue: Was a soldier who had served in the Netherlands
+clue: Was made fun of for being short, with the name “Captain Shrimp”
+clue: Is the main character in a poem by Henry Wadsworth Longfellow
+clue: Led attacks on Native people that some settlers thought were too harsh
+clue: Came on the Mayflower and was the military leader of Plymouth
+why: Plymouth lived mostly in peace with the Wampanoag at first, but armed force was part of the colony from the start.
+
+topic: 2.3
+person: John Winthrop
+lived: 1588–1649
+picture: john-winthrop.webp
+clue: Was a lawyer from a wealthy family in England
+clue: Brought about 700 people across the Atlantic on 11 ships in 1630
+clue: Helped put Anne Hutchinson on trial
+clue: Said that the new colony would be “as a city upon a hill”
+clue: Was governor of the Massachusetts Bay Colony for much of its first 20 years
+why: The Puritans wanted to build a model religious community. They did not allow people to disagree with it.
+
+# 2.5 Interactions Between American Indians and Europeans
+
+topic: 2.5
+person: Metacom
+lived: about 1638–1676
+picture: metacom.webp
+clue: Was the son of Massasoit, who had helped the Pilgrims
+clue: Became a leader of the Wampanoag after a brother’s sudden death
+clue: Was angry about lost land and about the English hanging three Wampanoag men
+clue: Led an alliance that attacked about half the towns in New England
+clue: Was known to the English as King Philip
+why: King Philip’s War ended most Native resistance in southern New England.
+
+# 2.3 The Regions of British Colonies
+
+topic: 2.3
+person: William Penn
+lived: 1644–1718
+picture: william-penn.webp
+clue: Was thrown out of Oxford University for religious views
+clue: Received land because the king owed a debt to an admiral in the family
+clue: Paid the Lenape people for their land
+clue: Planned the city of Philadelphia
+clue: Founded a colony where Quakers and others could worship freely
+why: Religious freedom and good land brought many kinds of people to Pennsylvania.
+
+# 2.2 European Colonization
+
+topic: 2.2
+person: Charles II
+lived: 1630–1685
+picture: charles-ii.webp
+clue: Hid in an oak tree to escape after losing a battle in 1651
+clue: Became king when the monarchy was restored in 1660
+clue: Gave eight friends the land that became the Carolinas
+clue: Approved Navigation Acts that controlled colonial trade
+clue: Took New Netherland from the Dutch, and it became New York
+why: England gained several colonies in this king’s reign and began to tighten its control of trade.
+
+# 2.4 Transatlantic Trade
+
+topic: 2.4
+person: James II
+lived: 1633–1701
+picture: james-ii.webp
+clue: Led the English navy as a young man
+clue: Helped run a company that traded in enslaved Africans
+clue: Became a Catholic, which worried many people in England
+clue: Joined the New England colonies together under one hated governor, Edmund Andros
+clue: Was the Duke of York before becoming king, so New York has this title
+why: Colonists threw out Andros in 1689, after the king lost the throne in the Glorious Revolution.
+
+# 2.7 Colonial Society and Culture
+
+topic: 2.7
+person: William III
+lived: 1650–1702
+picture: william-iii.webp
+clue: Was born in The Hague and led the Dutch against France
+clue: Landed in England with an army in 1688
+clue: Accepted the English Bill of Rights
+clue: Is remembered in the name of the second oldest college in the US
+clue: Ruled England with Queen Mary II after the Glorious Revolution
+why: The Glorious Revolution limited the king’s power. Colonists later said they had the same rights as the English.
+
+topic: 2.7
+person: John Locke
+lived: 1632–1704
+picture: john-locke.webp
+clue: Studied medicine and was a doctor to an English lord
+clue: Helped write a plan of government for Carolina
+clue: Said that the mind at birth is like blank paper
+clue: Wrote Two Treatises of Government
+clue: Said that people have natural rights to life, liberty and property
+why: Enlightenment ideas spread to the colonies in the 1700s and later shaped the Declaration of Independence.
+
+# 2.3 The Regions of British Colonies
+
+topic: 2.3
+person: Increase Mather
+lived: 1639–1723
+picture: increase-mather.webp
+clue: Was a minister at Boston’s North Church
+clue: Was president of Harvard College
+clue: Went to England and came back with a new charter for Massachusetts
+clue: Wrote that it was better for ten suspected witches to go free than for one innocent person to die
+clue: Was given an unusual first name that is also a common verb
+why: The 1691 charter let people who owned property vote, not only church members.
+
+# 2.7 Colonial Society and Culture
+
+topic: 2.7
+person: Cotton Mather
+lived: 1663–1728
+picture: cotton-mather.webp
+clue: Went to Harvard at about age 11
+clue: Wrote almost 400 books and pamphlets
+clue: Learned about protection from smallpox from an enslaved man named Onesimus
+clue: Got Boston to try inoculation in 1721, even though many people were angry
+clue: Was a Puritan minister who defended the Salem witch trials
+why: This minister mixed Puritan religion with new science, which shows how the Enlightenment reached the colonies.
+
+# 2.2 European Colonization
+
+topic: 2.2
+person: James Oglethorpe
+lived: 1696–1785
+picture: james-oglethorpe.webp
+clue: Studied the terrible state of English prisons for Parliament
+clue: Planned the city of Savannah around public squares
+clue: Fought the Spanish in Florida
+clue: Did not allow slavery or rum in a new colony at first
+clue: Founded Georgia
+why: Georgia was meant to help poor people in Britain and to protect South Carolina from Spanish Florida.
+
+# 2.7 Colonial Society and Culture
+
+topic: 2.7
+person: Jonathan Edwards
+lived: 1703–1758
+picture: jonathan-edwards.webp
+clue: Studied spiders as a young man and wrote about them
+clue: Was a minister in Northampton, Massachusetts
+clue: Died after an inoculation for smallpox, soon after becoming a college president
+clue: Was a leader of the First Great Awakening
+clue: Preached “Sinners in the Hands of an Angry God”
+why: The Great Awakening spread across all the colonies and led some people to question church leaders.
+
+topic: 2.7
+person: George Whitefield
+lived: 1714–1770
+picture: george-whitefield.webp
+clue: Acted in plays as a boy and could make a crowd cry
+clue: Came to America from England seven times
+clue: Started a home for orphans in Georgia
+clue: Impressed Benjamin Franklin, who measured how far that loud voice carried
+clue: Preached outdoors to thousands during the First Great Awakening
+why: Large outdoor meetings gave people in different colonies a shared experience.
+
+# 2.5 Interactions Between American Indians and Europeans
+
+topic: 2.5
+person: Hendrick Theyanoguin
+lived: about 1692–1755
+picture: hendrick.webp
+clue: Was mixed up by historians for years with an older leader of the same name
+clue: Was a friend of William Johnson, a British official in New York
+clue: Spoke for the Mohawks at the Albany Congress in 1754
+clue: Told the British that they were weak “like women” for not building forts
+clue: Was a Mohawk leader who died fighting for the British at Lake George
+why: The Iroquois were powerful because both Britain and France wanted them as allies.
+
+# 2.6 Slavery in the British Colonies
+
+topic: 2.6
+person: Olaudah Equiano
+lived: about 1745–1797
+picture: olaudah-equiano.webp
+clue: Went on an expedition toward the North Pole in 1773
+clue: Worked for years on ships and was also called Gustavus Vassa
+clue: Bought freedom in 1766 for £40
+clue: Joined the campaign in Britain to end the slave trade
+clue: Wrote a life story that describes the Middle Passage
+why: This 1789 book helped turn people in Britain against the slave trade.

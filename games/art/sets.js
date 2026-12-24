@@ -37,17 +37,20 @@ window.ART_SETS = {
     "shopping-cart house-with-garden fuel-pump coin calendar clipboard fork-and-knife-with-plate bar-chart",
   "personal-finance-11":
     "shopping-bags label magnifying-glass-tilted-left mobile-phone package receipt megaphone shopping-cart",
+  // For a unit that isn't in this list
+  any: "books light-bulb compass globe-showing-americas pencil trophy scroll glowing-star",
 };
 
 window.Art = {
-  unit: (course, unit) => ART_SETS[course + "-" + unit].split(" "),
+  unit: (course, unit) => (ART_SETS[course + "-" + unit] || ART_SETS.any).split(" "),
   // Eight pictures from all over a course, for games that cover more than one unit
   course(course) {
-    const sets = Object.keys(ART_SETS)
+    const own = Object.keys(ART_SETS)
         .filter(k => k.startsWith(course + "-"))
         .map(k => ART_SETS[k].split(" ")),
+      sets = own.length ? own : [this.unit()],
       out = [];
-    for (let i = 0; out.length < 8; i++)
+    for (let i = 0; out.length < 8 && i < 8; i++)
       for (const s of sets) if (out.length < 8 && !out.includes(s[i])) out.push(s[i]);
     return out;
   },

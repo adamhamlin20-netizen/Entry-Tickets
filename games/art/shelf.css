@@ -1,12 +1,6 @@
 /* Pictures for a unit, listed in sets.js, which also draws them. On the opening screen they stand on shelves; during play each right answer adds one to the case */
 .board {
-  --case: var(--history);
-}
-.board[data-c="human-geography"] {
-  --case: var(--geography);
-}
-.board[data-c="personal-finance"] {
-  --case: var(--finance);
+  --case: var(--course); /* the color of the class, from content/courses.js */
 }
 .shelves {
   background: var(--case);

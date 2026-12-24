@@ -1,0 +1,2241 @@
+# Human Geography, Unit 2: Population and Migration Patterns and Processes
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 2.1 Population Distribution
+
+topic: 2.1
+question: Where do most people in the world live?
+right: Near coasts and rivers, on fairly flat land
+wrong: High in mountain ranges, far from the sea
+wrong: In deserts, close to oil fields
+wrong: In the far north, near the Arctic Circle
+why: Water, flat land and mild climates make it easier to farm, trade and build.
+
+topic: 2.1
+question: Egypt has a low arithmetic density but a very high physiological density. What does this tell you?
+right: Its people depend on a small amount of farmland
+wrong: Its people are spread evenly over the country
+wrong: It has more farmland than it needs
+wrong: It has very few people
+why: Physiological density counts people per unit of arable land. Most of Egypt is desert.
+
+topic: 2.1
+question: What does arithmetic density measure?
+right: Total people per unit of total land
+wrong: Farmers per unit of farmland
+wrong: Total people per unit of farmland
+wrong: Births per 1,000 people
+why: Arithmetic density divides the whole population by the whole land area.
+
+topic: 2.1
+question: What does agricultural density measure?
+right: Farmers per unit of farmland
+wrong: Total people per unit of total land
+wrong: Crops grown per person each year
+wrong: Farm animals per unit of pasture
+why: A high number can mean that farms use a lot of labor and few machines.
+
+topic: 2.1
+question: Which is a human factor that affects where people live?
+right: The location of jobs
+wrong: The height of mountains
+wrong: The amount of rainfall
+wrong: The length of winter
+why: Jobs, history, culture and politics are human factors. Climate, water and landforms are physical ones.
+
+topic: 2.1
+question: Why do few people live in the Sahara Desert?
+right: Too little water for farming
+wrong: Too few natural borders
+wrong: Too many large cities nearby
+wrong: Too much competition for jobs
+why: Climate and water are physical factors that shape where people live.
+
+topic: 2.1
+question: Four regions of the world hold more than half of its people. Which list is correct?
+right: East Asia, South Asia, Southeast Asia and Europe
+wrong: North America, Australia, Europe and North Africa
+wrong: South America, East Asia, Greenland and Russia
+wrong: Central Asia, the Middle East, Canada and Europe
+why: These clusters have long histories of farming, trade and industry.
+
+topic: 2.1
+question: A country has few farmers for each unit of farmland but grows a lot of food. What does this suggest?
+right: Its farms use machines and technology
+wrong: Its farms are too small to feed a family
+wrong: Its people grow only enough for themselves
+wrong: Its land is too dry to be used for crops
+why: Low agricultural density is common in more developed countries.
+
+topic: 2.1
+question: Which number would best show how much pressure a population puts on its farmland?
+right: Physiological density
+wrong: Arithmetic density
+wrong: Total population
+wrong: Sex ratio
+why: It divides all of the people by the land that can grow food.
+
+topic: 2.1
+question: A map of the US shows Colorado as evenly settled. A county map shows most people near Denver. Why do the maps differ?
+right: They use different scales of analysis
+wrong: They count different groups of people
+wrong: They show the state in different centuries
+wrong: They use different kinds of borders
+why: State data hides the cluster along the Front Range.
+
+topic: 2.1
+question: Which factor best explains why Russia’s population is clustered in the west?
+right: Milder climate and better soil
+wrong: Shorter distance to the Pacific Ocean
+wrong: A law against living in the east
+wrong: The largest oil fields in the world
+why: Siberia is cold, with a short growing season, so few people settled there.
+
+# 2.2 Consequences of Population Distribution
+
+topic: 2.2
+question: What is carrying capacity?
+right: The number of people an area can support without damage
+wrong: The number of people who move into an area during one year
+wrong: The weight that a road or bridge can hold
+wrong: The number of children in an average family
+why: When a population goes past its carrying capacity, resources such as water and soil can run short.
+
+topic: 2.2
+question: People in a remote area must drive two hours to reach a hospital. Which statement explains why?
+right: Low population density makes services costly to provide
+wrong: High population density makes hospitals too expensive to run
+wrong: Remote areas usually have younger people who never get sick
+wrong: Hospitals are built only in places with a mild climate
+why: Services need enough people nearby to support them.
+
+topic: 2.2
+question: Which problem is most likely in a city that grows faster than its water supply?
+right: The city passes its carrying capacity for water
+wrong: The city’s physiological density falls to zero
+wrong: The city’s dependency ratio disappears
+wrong: The city becomes a rural area
+why: A growing population puts pressure on limited resources.
+
+topic: 2.2
+question: What is one benefit of high population density in a city?
+right: Buses and trains can serve many people at once
+wrong: Each family can own a large amount of open land
+wrong: There is almost no noise or traffic
+wrong: Land costs less than in rural areas
+why: Dense areas have enough riders close together to support public transportation.
+
+topic: 2.2
+question: A state’s cities grow while its rural counties lose people. How might this affect politics in the state?
+right: Cities may gain more seats in the state legislature
+wrong: Rural counties may gain more seats in the legislature
+wrong: The state may lose the right to hold elections
+wrong: The state may have to join a neighboring state
+why: Voting districts are based on population, so power shifts when people move.
+
+topic: 2.2
+question: A city is so crowded that its rivers fill with sewage. Which idea does this show?
+right: Population density can harm the environment
+wrong: Carrying capacity rises as a city grows
+wrong: Crowded cities have no need for services
+wrong: Rural areas produce most of the pollution
+why: Many people in a small area can produce more waste than nature can absorb.
+
+topic: 2.2
+question: Which change could raise an area’s carrying capacity?
+right: Better irrigation and higher crop yields
+wrong: More people moving in from nearby towns
+wrong: A long drought that dries up the wells
+wrong: The loss of topsoil on steep hillsides
+why: Technology can help the same land support more people.
+
+topic: 2.2
+question: Why might a bus company add routes in a dense neighborhood but not in a rural one?
+right: More riders live near each stop
+wrong: Rural roads are always too narrow
+wrong: Dense areas have fewer jobs
+wrong: Rural riders pay higher fares
+why: Many riders close together cover the cost of the route.
+
+topic: 2.2
+question: Herders keep more cattle than the grassland can feed, and the land turns to dust. What happened?
+right: They went beyond the carrying capacity
+wrong: They lowered the arithmetic density
+wrong: They improved the physiological density
+wrong: They reached zero population growth
+why: Overgrazing can cause desertification, which lowers what the land can support in the future.
+
+# 2.3 Population Composition
+
+topic: 2.3
+question: A population pyramid has a very wide base and a narrow top. What does it suggest?
+right: The population is young and growing quickly
+wrong: The population is growing older and shrinking
+wrong: Births and deaths are both very low
+wrong: Most people in the country are retired
+why: A wide base means many children, which usually points to a high birth rate.
+
+topic: 2.3
+question: A town’s population pyramid shows a large bulge of people aged 18 to 22. What could best explain it?
+right: The town has a large university
+wrong: The town has a large retirement community
+wrong: The town has a very high birth rate
+wrong: The town has no schools
+why: A pyramid can show local causes, such as a college, a military base or a retirement community.
+
+topic: 2.3
+question: What does a sex ratio compare?
+right: The number of males and the number of females
+wrong: The number of births and the number of deaths
+wrong: The number of children and the number of adults
+wrong: The number of citizens and the number of migrants
+why: It is often written as the number of males for every 100 females.
+
+topic: 2.3
+question: A country in the Persian Gulf has far more men than women aged 20 to 50. What is the most likely reason?
+right: Many male guest workers moved there
+wrong: Many women reached retirement age
+wrong: Few boys were born in the past ten years
+wrong: Many men left to work in other countries
+why: Labor migration can leave a visible bulge on one side of a population pyramid.
+
+topic: 2.3
+question: A company sees that a city’s population pyramid is widest above age 65. Which business is most likely to do well there?
+right: Home health care
+wrong: Baby clothing
+wrong: Day care for toddlers
+wrong: School supplies
+why: Population pyramids can help predict demand for goods and services.
+
+topic: 2.3
+question: A population pyramid has nearly straight sides. What does this suggest?
+right: Slow or stable growth
+wrong: Very rapid growth
+wrong: A recent baby boom
+wrong: A large group of migrants
+why: Similar numbers in each age group mean that births are close to the level that replaces the population.
+
+topic: 2.3
+question: A population pyramid is narrower at the bottom than in the middle. What will probably happen?
+right: The population will shrink over time
+wrong: The population will double in ten years
+wrong: The number of retired people will drop
+wrong: The birth rate will rise above 40 per 1,000
+why: Fewer children now means fewer parents later.
+
+topic: 2.3
+question: A country has 118 boys born for every 100 girls. What might explain this?
+right: A cultural preference for sons
+wrong: A high rate of male migration
+wrong: A longer life expectancy for women
+wrong: A shortage of hospitals in cities
+why: The natural ratio is about 105 boys for every 100 girls. A much higher number suggests that some families choose sons.
+
+topic: 2.3
+question: Why do most population pyramids have more women than men at the top?
+right: Women tend to live longer than men
+wrong: More girls than boys are born each year
+wrong: Older men are not counted in a census
+wrong: Older women move in from other countries
+why: Women have a longer life expectancy in nearly every country.
+
+topic: 2.3
+question: A war killed many young men 60 years ago. How would this show on a population pyramid today?
+right: A gap among the oldest men
+wrong: A bulge among young children
+wrong: A gap among teenage girls
+wrong: A bulge among middle-aged women
+why: The effect moves up the pyramid as the group grows older.
+
+# 2.4 Population Dynamics
+
+topic: 2.4
+question: A country has a birth rate of 30 per 1,000 and a death rate of 10 per 1,000. What is its rate of natural increase?
+right: 2%
+wrong: 20%
+wrong: 3%
+wrong: 40%
+why: Subtract deaths from births: 30 minus 10 is 20 per 1,000, which is 2%.
+
+topic: 2.4
+question: A population grows at a steady 2% each year. About how long will it take to double?
+right: 35 years
+wrong: 2 years
+wrong: 70 years
+wrong: 100 years
+why: Divide 70 by the growth rate: 70 divided by 2 is 35 years.
+
+topic: 2.4
+question: What does the total fertility rate estimate?
+right: The average number of children a woman will have
+wrong: The number of births in a country in one day
+wrong: The share of babies who live past age one
+wrong: The number of women in a population
+why: About 2.1 children per woman keeps a population steady over time in most countries.
+
+topic: 2.4
+question: Which three factors cause a country’s population to change?
+right: Fertility, mortality and migration
+wrong: Climate, landforms and nearby rivers
+wrong: Income, taxes and trade
+wrong: Language, religion and food
+why: Births and arrivals add people. Deaths and departures subtract them.
+
+topic: 2.4
+question: What does the rate of natural increase leave out?
+right: Migration
+wrong: Births
+wrong: Deaths
+wrong: Both births and deaths
+why: It counts only births and deaths, so a country can still grow or shrink because of migration.
+
+topic: 2.4
+question: Country A grows 1% a year, and Country B grows 3.5% a year. Which statement is true?
+right: Country B will double in about 20 years
+wrong: Country A will double in about 35 years
+wrong: Both will double in about 70 years
+wrong: Country B will double in about 50 years
+why: Divide 70 by the growth rate: 70 divided by 3.5 is 20. Country A needs about 70 years.
+
+topic: 2.4
+question: A country has more deaths than births, but its population still grows. What must be true?
+right: More people move in than move out
+wrong: The death rate is falling very fast
+wrong: Its total fertility rate is above 5
+wrong: Its people live longer than before
+why: Migration can add more people than natural decrease takes away.
+
+topic: 2.4
+question: Why did world population grow so fast after 1950?
+right: Death rates fell in developing countries
+wrong: Birth rates rose sharply around the world
+wrong: People moved from rural areas to the city
+wrong: Farmland became smaller in most countries
+why: Vaccines, clean water and more food let many more children survive.
+
+topic: 2.4
+question: Replacement-level fertility is about 2.1 children per woman. Why is it not exactly 2.0?
+right: Some children die before adulthood
+wrong: Some families have twins
+wrong: Some women have no children
+wrong: Some people move abroad
+why: The extra 0.1 makes up for children who don’t live to have children of their own.
+
+topic: 2.4
+question: A country’s fertility rate falls to replacement level, but its population keeps growing for decades. Why?
+right: Many young people are reaching the age to have children
+wrong: Many older people are choosing to have more children
+wrong: The country’s death rate has suddenly started to rise
+wrong: The country’s farmland can support only a few people
+why: This is called population momentum.
+
+# 2.5 The Demographic Transition Model
+
+topic: 2.5
+question: In stage 2 of the demographic transition model, population grows quickly. Why?
+right: Death rates fall while birth rates stay high
+wrong: Birth rates rise while death rates stay high
+wrong: Birth rates and death rates are both low
+wrong: Many people leave the country
+why: Better food, clean water and medicine lower the death rate before families begin having fewer children.
+
+topic: 2.5
+question: A country has low birth rates and low death rates, and its population hardly changes. Which stage of the demographic transition model fits it?
+right: Stage 4
+wrong: Stage 1
+wrong: Stage 2
+wrong: Stage 3
+why: In stage 4 births and deaths are both low, so growth is slow or close to zero.
+
+topic: 2.5
+question: Which country best fits stage 5 of the demographic transition model, where deaths outnumber births?
+right: Japan
+wrong: Niger
+wrong: Kenya
+wrong: Guatemala
+why: Japan has had very low birth rates and an aging, shrinking population.
+
+topic: 2.5
+question: What happens in stage 3 of the demographic transition model?
+right: Birth rates start to fall
+wrong: Death rates rise quickly
+wrong: Birth rates reach their highest point
+wrong: Both rates stay high
+why: As people move to cities and more girls go to school, families tend to have fewer children.
+
+topic: 2.5
+question: What does the epidemiological transition model explain?
+right: How the main causes of death change over time
+wrong: How people move from farms to cities
+wrong: How languages spread from one region to another
+wrong: How governments try to raise the birth rate
+why: Early on, infectious diseases cause most deaths. Later, long-term illnesses such as heart disease do.
+
+topic: 2.5
+question: A country has a birth rate of 42 and a death rate of 13 per 1,000. Which stage is it most likely in?
+right: Stage 2
+wrong: Stage 1
+wrong: Stage 4
+wrong: Stage 5
+why: Births are still very high, but deaths have dropped. The wide gap means fast growth.
+
+topic: 2.5
+question: In stage 1 of the demographic transition model, why does population stay about the same?
+right: Births and deaths are both high
+wrong: Births and deaths are both low
+wrong: Most people move to other countries
+wrong: Families choose to have one child
+why: Disease and famine take about as many lives as births add.
+
+topic: 2.5
+question: Critics say the demographic transition model may not fit every country. Which reason do they give?
+right: It is based mainly on the history of Europe
+wrong: It covers only countries that are in Africa
+wrong: It leaves out births when it measures growth
+wrong: It was made before any country had a census
+why: Countries today can get medicine and technology quickly, so they may move through the stages in a different way.
+
+topic: 2.5
+question: In which stage of the epidemiological transition are heart disease and cancer the main causes of death?
+right: The stage when people live long lives
+wrong: The stage when plagues are common
+wrong: The stage when famine is common
+wrong: The stage when few babies survive
+why: People who don’t die young from infections live long enough to develop these diseases.
+
+topic: 2.5
+question: Which invention helped many countries move from stage 1 to stage 2?
+right: Vaccines
+wrong: The birth control pill
+wrong: The personal computer
+wrong: The credit card
+why: Vaccines, sewers and clean water lower the death rate. The pill lowers the birth rate, which happens in stage 3.
+
+# 2.6 Malthusian Theory
+
+topic: 2.6
+question: What did Thomas Malthus predict in 1798?
+right: Population would grow faster than the food supply
+wrong: Food supply would grow faster than population
+wrong: Birth rates would fall as cities grew
+wrong: Migration would end poverty in Europe
+why: Malthus warned that this gap would lead to famine and other crises.
+
+topic: 2.6
+question: Which development is a common argument against Malthus?
+right: New technology has greatly raised food production
+wrong: World population has stopped growing completely
+wrong: Farmland has disappeared in most countries
+wrong: People now need less food to live
+why: Critics point out that machines, better seeds and fertilizer let farmers grow far more food than Malthus expected.
+
+topic: 2.6
+question: What do neo-Malthusians worry about today?
+right: Growth may use up resources such as water and energy
+wrong: Population will soon drop to zero in every country
+wrong: Farms are producing far more food than can be stored
+wrong: Too few people are moving to large cities
+why: Neo-Malthusians apply his warning to many resources, not only food.
+
+topic: 2.6
+question: Ester Boserup disagreed with Malthus. What did she argue?
+right: A growing population pushes people to find new ways to grow food
+wrong: A growing population always leads to famine and, in time, to war
+wrong: Food production can never increase once land is in use
+wrong: Governments should stop all migration to protect farmland
+why: Boserup argued that need leads to new ideas, so food supply can grow along with population.
+
+topic: 2.6
+question: Which event would best support Malthus’s theory?
+right: A famine after rapid population growth
+wrong: A record harvest from better seeds
+wrong: A fall in the birth rate as incomes rise
+wrong: A surplus of wheat in a crowded country
+why: Malthus thought famine was one result when population outgrew food.
+
+topic: 2.6
+question: According to Malthus, how does population grow when nothing stops it?
+right: By multiplying, such as 2, 4, 8, 16
+wrong: By adding, such as 2, 4, 6, 8
+wrong: By shrinking a little each year
+wrong: By staying the same for centuries
+why: He thought food would grow only by adding the same amount each time.
+
+topic: 2.6
+question: Which of these would Malthus call a “check” on population?
+right: War
+wrong: Trade
+wrong: Better seeds
+wrong: New farmland
+why: He named war, famine and disease as events that raise the death rate.
+
+topic: 2.6
+question: What did Malthus fail to expect about families in rich countries?
+right: They would choose to have fewer children
+wrong: They would stop eating bread and grain
+wrong: They would move back to small farms
+wrong: They would have more children than before
+why: Birth rates fell as countries became richer, which is stage 3 of the demographic transition.
+
+topic: 2.6
+question: A writer warns that growing cities will use up fresh water by 2050. Whose ideas does this follow?
+right: Neo-Malthusians
+wrong: Boserup
+wrong: Ravenstein
+wrong: Von Thünen
+why: Neo-Malthusians worry about limits on water, energy and other resources.
+
+topic: 2.6
+question: Famines have happened in countries where enough food was grown. What does this suggest?
+right: Poverty, war and politics also cause hunger
+wrong: Malthus was right about how fast food grows
+wrong: Food supplies never change from year to year
+wrong: Hunger happens only where population is falling
+why: Critics of Malthus say that who can get food matters as much as how much food there is.
+
+# 2.7 Population Policies
+
+topic: 2.7
+question: A government pays families a bonus for each new baby. Which type of policy is this?
+right: Pronatalist
+wrong: Antinatalist
+wrong: Isolationist
+wrong: Guest worker
+why: Pronatalist policies encourage births, often in countries with aging populations.
+
+topic: 2.7
+question: China’s one-child policy, which ended in 2016, was an example of which type of policy?
+right: Antinatalist
+wrong: Pronatalist
+wrong: Open border
+wrong: Refugee
+why: Antinatalist policies try to lower the number of births.
+
+topic: 2.7
+question: A country offers long paid parental leave and free child care. What is its most likely goal?
+right: To raise the birth rate
+wrong: To lower the birth rate
+wrong: To reduce life expectancy
+wrong: To push workers to leave
+why: These benefits make it easier to have children, so they are often part of pronatalist policy.
+
+topic: 2.7
+question: What was one unintended effect of China’s one-child policy?
+right: A shortage of younger workers
+wrong: A sudden rise in family size
+wrong: A drop in the number of cities
+wrong: An end to all migration
+why: Fewer births over many years led to an aging population and a gender imbalance.
+
+topic: 2.7
+question: A country with too few workers makes it easier for foreign workers to get visas. Which type of policy is this?
+right: Immigration policy
+wrong: Antinatalist policy
+wrong: Pronatalist policy
+wrong: Agricultural policy
+why: Immigration policies affect the size and makeup of a population.
+
+topic: 2.7
+question: Why might a country choose an antinatalist policy?
+right: To slow growth that strains schools and jobs
+wrong: To replace workers who will soon be retiring
+wrong: To increase the number of soldiers it can train
+wrong: To fill empty homes in its shrinking villages
+why: These policies aim to lower birth rates where growth is very fast.
+
+topic: 2.7
+question: Hungary cancels income tax for many mothers with several children. What problem is it trying to solve?
+right: A shrinking population
+wrong: A shortage of farmland
+wrong: A very young population
+wrong: A rise in immigration
+why: This is a pronatalist policy. Hungary’s deaths outnumber its births.
+
+topic: 2.7
+question: From 1924 to 1965, US law set a small quota for each country outside the Americas. What was the main effect?
+right: Fewer people came from southern and eastern Europe
+wrong: More people came from Asia than from anywhere else
+wrong: People from every country had the same chance to come
+wrong: The US population began to fall for the first time
+why: The quotas favored northern and western Europe and shut out nearly all people from Asia.
+
+topic: 2.7
+question: Many countries offer cash for babies, but their birth rates stay low. What is the most likely reason?
+right: The cost of raising a child is much higher than the payment
+wrong: Governments can’t legally give out money to their own people
+wrong: Most families in these countries have no access to a hospital
+wrong: People in these countries have stopped getting jobs in cities
+why: Housing, child care and careers shape family size more than a single payment does.
+
+topic: 2.7
+question: Which group might struggle to find a spouse because of many years of sex-selective births in a country?
+right: Young men
+wrong: Young women
+wrong: Retired men
+wrong: Retired women
+why: When families favor sons, there are later more men than women of the same age.
+
+# 2.8 Women and Demographic Change
+
+topic: 2.8
+question: As more women finish school and work outside the home, what usually happens to birth rates?
+right: They fall
+wrong: They rise sharply
+wrong: They double
+wrong: They stay exactly the same
+why: Women with more education and job choices often marry later and have fewer children.
+
+topic: 2.8
+question: Which change is most likely to lower a country’s fertility rate?
+right: More girls finish high school
+wrong: More families work on small farms
+wrong: Fewer women can see a doctor
+wrong: People marry at a younger age
+why: Education gives women more choices about work, marriage and family size.
+
+topic: 2.8
+question: Who was Ernst Ravenstein?
+right: A geographer who wrote laws of migration
+wrong: An economist who predicted world famine
+wrong: A sociologist who drew cities as rings
+wrong: An explorer who mapped the Amazon River
+why: In the 1880s Ravenstein described patterns in who moves, how far and why.
+
+topic: 2.8
+question: According to Ravenstein, how far do most migrants move?
+right: A short distance
+wrong: To the other side of the world
+wrong: To a different continent
+wrong: Exactly to the national capital
+why: Ravenstein found that most migrants travel short distances, and that long-distance migrants often head for big cities.
+
+topic: 2.8
+question: Better access to health care for women usually has which effect?
+right: Fewer mothers and babies die
+wrong: Families have many more children
+wrong: Life expectancy falls
+wrong: Fewer girls attend school
+why: When more children survive, families often choose to have fewer of them.
+
+topic: 2.8
+question: In many countries, women now marry several years later than their grandmothers did. How does this affect population?
+right: It lowers the number of births
+wrong: It raises the number of deaths
+wrong: It raises the sex ratio at birth
+wrong: It lowers the age of retirement
+why: Women who marry later usually have fewer children.
+
+topic: 2.8
+question: What did Ravenstein observe about women in his time?
+right: They moved within their country more often than men
+wrong: They moved overseas much more often than men did
+wrong: They almost never left the place where they were born
+wrong: They moved only after they had reached old age
+why: He found that women made more short moves, while men were more likely to go abroad.
+
+topic: 2.8
+question: More women from the Philippines now work abroad as nurses. What does this show?
+right: New job roles for women can change migration
+wrong: Women are always forced to leave their country
+wrong: Women’s education raises the fertility rate
+wrong: Ravenstein was right that few women ever move
+why: As women’s economic roles grow, more women migrate for work.
+
+topic: 2.8
+question: Which change has done the most to help couples plan the size of their families?
+right: Access to contraception
+wrong: Access to public transportation
+wrong: Lower prices for farmland
+wrong: Faster internet service
+why: Contraception lets families choose when and whether to have children.
+
+topic: 2.8
+question: According to Ravenstein, where do people who move long distances usually go?
+right: Large cities with jobs and trade
+wrong: Small villages near the coast
+wrong: Empty land with rich farm soil
+wrong: Places with the same language
+why: He found that long-distance migrants head for great centers of business and industry.
+
+# 2.9 Aging Populations
+
+topic: 2.9
+question: A country has many retired people and fewer workers. What challenge is it most likely to face?
+right: Paying for pensions and health care
+wrong: Building enough elementary schools
+wrong: Finding homes for a baby boom
+wrong: Lowering its birth rate
+why: Fewer workers must support more older people, which raises the dependency ratio.
+
+topic: 2.9
+question: Which two trends cause a population to age?
+right: Lower birth rates and longer lives
+wrong: Higher birth rates and shorter lives
+wrong: Higher death rates among older people
+wrong: More immigration of young families
+why: Fewer children and longer life expectancy raise the share of older people.
+
+topic: 2.9
+question: What does a high dependency ratio mean?
+right: Each worker supports more people who are not working
+wrong: Each family depends on just one kind of crop
+wrong: Most people in the country depend on imported oil
+wrong: Few people are too young or too old to work
+why: The ratio compares people under 15 and over 64 with people of working age.
+
+topic: 2.9
+question: How might a government respond to an aging population?
+right: Raise the retirement age
+wrong: Close most of its hospitals
+wrong: Limit the number of births
+wrong: Lower the voting age
+why: Keeping people in the workforce longer means more taxpayers and lower pension costs.
+
+topic: 2.9
+question: In a country where many voters are over 65, which issue will politicians probably talk about most?
+right: Pensions
+wrong: Elementary schools
+wrong: College dorms
+wrong: Playgrounds
+why: Older voters often care strongly about retirement income and health care.
+
+topic: 2.9
+question: Which change would lower a country’s elderly dependency ratio?
+right: More young workers move in
+wrong: More people live past age 90
+wrong: Fewer babies are born
+wrong: Workers retire at a younger age
+why: More people of working age means that each one supports fewer older people.
+
+topic: 2.9
+question: What is a social effect of an aging population?
+right: More families care for older relatives
+wrong: More schools open in rural towns
+wrong: More people marry in their teens
+wrong: More children share one bedroom
+why: Families and governments must find ways to care for more older people.
+
+topic: 2.9
+question: A town turns an old elementary school into a senior center. What does this suggest?
+right: The town has fewer children and more older people
+wrong: The town has more children than its schools can hold
+wrong: The town has the highest birth rate in the country
+wrong: The town has lost most of its retired people
+why: Services change as the age of the population changes.
+
+topic: 2.9
+question: Niger has a high dependency ratio, but few people there are over 65. Why is the ratio high?
+right: It has many children
+wrong: It has many retired workers
+wrong: It has many foreign workers
+wrong: It has a low birth rate
+why: Children under 15 also depend on people of working age.
+
+topic: 2.9
+question: Japanese companies are building robots to help lift patients. What are they responding to?
+right: A shortage of workers to care for older people
+wrong: A sudden rise in the number of babies born
+wrong: A law that ends health care for older people
+wrong: A wave of doctors arriving from other countries
+why: Aging countries often turn to technology to replace missing workers.
+
+# 2.10 Causes of Migration
+
+topic: 2.10
+question: A city has many job openings, so people move there. What are the jobs?
+right: A pull factor
+wrong: A push factor
+wrong: An intervening obstacle
+wrong: A forced migration
+why: Pull factors attract people to a place. Push factors drive them away from one.
+
+topic: 2.10
+question: A family moving to the coast finds good jobs in a town along the way and stays there. What was the town?
+right: An intervening opportunity
+wrong: An intervening obstacle
+wrong: A push factor
+wrong: A chain migration
+why: An intervening opportunity is something along the route that leads migrants to stop there.
+
+topic: 2.10
+question: A family wants to move abroad but cannot get a visa. What is the visa rule?
+right: An intervening obstacle
+wrong: An intervening opportunity
+wrong: A pull factor
+wrong: A remittance
+why: An intervening obstacle is something that blocks or slows migration.
+
+topic: 2.10
+question: Which is an environmental push factor?
+right: Repeated flooding
+wrong: High taxes
+wrong: Religious persecution
+wrong: A shortage of jobs
+why: Environmental push factors include floods, drought and other natural hazards.
+
+topic: 2.10
+question: People leave a country because its government jails its critics. Which kind of push factor is this?
+right: Political
+wrong: Environmental
+wrong: Economic
+wrong: Demographic
+why: Political push factors include persecution, war and lack of rights.
+
+topic: 2.10
+question: A student moves to another country for its universities. Which kind of factor is this?
+right: A pull factor
+wrong: A push factor
+wrong: An intervening obstacle
+wrong: A political push factor
+why: Good schools draw people to a place.
+
+topic: 2.10
+question: A volcano destroys homes, and people leave the island. Which kind of factor made them leave?
+right: An environmental push factor
+wrong: An economic pull factor
+wrong: A cultural pull factor
+wrong: A demographic push factor
+why: Natural disasters force or push people to move.
+
+topic: 2.10
+question: Which is an economic pull factor?
+right: Higher pay
+wrong: Warm winters
+wrong: Religious freedom
+wrong: Family nearby
+why: Pay and jobs are economic. The others are environmental, cultural or political, and social.
+
+topic: 2.10
+question: A country has so many young people that they can’t find jobs. Which kind of push factor is this?
+right: Demographic and economic
+wrong: Cultural and religious
+wrong: Environmental and physical
+wrong: Political and military
+why: A large young population can grow faster than the number of jobs.
+
+topic: 2.10
+question: Which of these is a physical intervening obstacle?
+right: A desert that must be crossed
+wrong: A law that limits visas
+wrong: A high price for plane tickets
+wrong: A language that is hard to learn
+why: Deserts, oceans and mountains can block a route. Laws are political, and ticket prices are economic.
+
+# 2.11 Forced and Voluntary Migration
+
+topic: 2.11
+question: People flee to another country because of war and fear for their lives. What are they called?
+right: Refugees
+wrong: Guest workers
+wrong: Internally displaced persons
+wrong: Transhumance herders
+why: Refugees cross an international border to escape danger. Internally displaced persons stay inside their own country.
+
+topic: 2.11
+question: One person moves to a new country, and later family and friends follow to the same neighborhood. What is this called?
+right: Chain migration
+wrong: Step migration
+wrong: Forced migration
+wrong: Transhumance
+why: In chain migration, people follow relatives or friends who have already moved.
+
+topic: 2.11
+question: A person moves from a farm to a small town, then to a city, then to a very large city. Which type of migration is this?
+right: Step migration
+wrong: Chain migration
+wrong: Forced migration
+wrong: Seasonal migration
+why: Step migration happens in stages, often toward larger and larger places.
+
+topic: 2.11
+question: People flee their homes because of fighting but stay inside their own country. What are they called?
+right: Internally displaced persons
+wrong: International migrants
+wrong: Refugees
+wrong: Guest workers
+why: Refugees and asylum seekers have crossed an international border.
+
+topic: 2.11
+question: Herders move their animals to mountain pastures in summer and to valleys in winter. What is this called?
+right: Transhumance
+wrong: Chain migration
+wrong: Step migration
+wrong: Forced migration
+why: Transhumance is seasonal movement of people with their livestock.
+
+topic: 2.11
+question: How is an asylum seeker different from a refugee?
+right: The asylum seeker’s claim has not been decided yet
+wrong: The asylum seeker has never left the home country
+wrong: The asylum seeker moved only to earn higher pay
+wrong: The asylum seeker plans to return home each winter
+why: An asylum seeker has asked another country for protection and is waiting for an answer.
+
+topic: 2.11
+question: A worker lives in the US but sends money home, votes in Mexico and visits every year. Which type of migrant is this?
+right: Transnational
+wrong: Internally displaced
+wrong: Transhumant
+wrong: Forced
+why: Transnational migrants keep strong ties to two countries at once.
+
+topic: 2.11
+question: The Atlantic slave trade moved about 12.5 million Africans. How do geographers classify it?
+right: Forced migration
+wrong: Guest worker migration
+wrong: Chain migration
+wrong: Step migration
+why: Enslaved people were captured and moved against their will.
+
+topic: 2.11
+question: A family moves from Ohio to Arizona. Which type of migration is this?
+right: Internal
+wrong: International
+wrong: Forced
+wrong: Transhumance
+why: Internal migration stays inside one country.
+
+topic: 2.11
+question: In much of Africa and Asia today, what is the most common direction of internal migration?
+right: From rural areas to cities
+wrong: From cities to rural areas
+wrong: From lowlands to mountains
+wrong: From coasts to deserts
+why: People move to cities for jobs, schools and services.
+
+# 2.12 Effects of Migration
+
+topic: 2.12
+question: Migrants often send part of their pay to family in their home country. What are these payments called?
+right: Remittances
+wrong: Tariffs
+wrong: Subsidies
+wrong: Pensions
+why: Remittances can be a major source of income for families and for some national economies.
+
+topic: 2.12
+question: A country loses many of its trained doctors because they move abroad. What is this called?
+right: Brain drain
+wrong: Population momentum
+wrong: Transhumance
+wrong: Gentrification
+why: Brain drain is the loss of skilled and educated workers to other places.
+
+topic: 2.12
+question: New immigrants open restaurants and hold festivals in their neighborhood. Which kind of effect is this?
+right: Cultural
+wrong: Environmental
+wrong: Military
+wrong: Epidemiological
+why: Migrants bring food, language, music and traditions that change the places where they settle.
+
+topic: 2.12
+question: How can immigration help a country with an aging population?
+right: It can add working-age people
+wrong: It can raise the average age
+wrong: It can end the need for taxes
+wrong: It can lower the number of jobs to zero
+why: Many migrants are young adults who work and pay taxes.
+
+topic: 2.12
+question: Many young adults leave a rural area for the city. What is a likely effect on the rural area?
+right: Its schools and shops may close
+wrong: Its birth rate may rise quickly
+wrong: Its average age may drop
+wrong: Its farmland may turn into a downtown
+why: When young people leave, there are fewer children, workers and customers.
+
+topic: 2.12
+question: Which is a political effect of migration?
+right: New citizens vote and change election results
+wrong: New restaurants open on the main street
+wrong: Workers send part of their pay back home
+wrong: Children learn to speak a second language
+why: Migration can change who votes, which laws are passed and what leaders debate.
+
+topic: 2.12
+question: How can large-scale emigration help the country that people leave?
+right: It brings in money from remittances
+wrong: It raises the number of young workers
+wrong: It keeps skilled people from leaving
+wrong: It lowers the average age of its people
+why: Money sent home can pay for food, houses and schools.
+
+topic: 2.12
+question: Many immigrants settle in neighborhoods where others from their country live. What is one benefit?
+right: They can get help from people who share their language
+wrong: They can avoid paying taxes to their new government
+wrong: They can keep the prices of houses from ever changing
+wrong: They can become citizens without following the law
+why: Ethnic neighborhoods offer support, jobs and familiar food and services.
+
+topic: 2.12
+question: A country depends on foreign workers to build its cities. What could happen if the workers go home?
+right: Projects could slow down for lack of labor
+wrong: The country’s average wage could fall to zero
+wrong: The country’s birth rate would double at once
+wrong: Projects could finish sooner than planned
+why: Receiving countries often rely on migrants to fill jobs.
+
+# 2.1 Population Distribution
+
+topic: 2.1
+picture: population-density-world.svg
+describe: World map of population density by country, in people per square kilometer. Under 25: Canada, Russia, Australia, Brazil, Argentina, and much of the Sahara. 25 to 100: the United States, Mexico and many countries in Africa. 100 to 300: China, Nigeria, Egypt, Indonesia and much of Europe. 300 or more: India, Bangladesh, Japan, South Korea and the Netherlands.
+credit: Map made for this site. Data and borders: Natural Earth, public domain.
+question: Egypt is shaded as fairly dense. What does this map hide about Egypt?
+right: Most of its people live along one river
+wrong: Most of its people live in the desert
+wrong: It has fewer people than Australia has
+wrong: It has more farmland than Canada has
+why: Country data gives one average for the whole area. In Egypt, nearly everyone lives near the Nile.
+
+topic: 2.1
+picture: density-two-ways.svg
+describe: Table of people per square kilometer in 2022. Egypt: 113 for all land and 3,630 for farmland. Japan: 343 and 3,080. Netherlands: 526 and 1,760. United States: 37 and 220.
+credit: Table made for this site. Data: World Bank.
+question: Which country puts the most pressure on its farmland?
+right: Egypt
+wrong: Netherlands
+wrong: Japan
+wrong: United States
+why: Egypt has the highest physiological density, the number in the last column.
+
+topic: 2.1
+picture: density-two-ways.svg
+describe: Table of people per square kilometer in 2022. Egypt: 113 for all land and 3,630 for farmland. Japan: 343 and 3,080. Netherlands: 526 and 1,760. United States: 37 and 220.
+credit: Table made for this site. Data: World Bank.
+question: Which type of density does the last column show?
+right: Physiological density
+wrong: Arithmetic density
+wrong: Agricultural density
+wrong: Urban density
+why: It divides all of the people by the farmland. Agricultural density would count only farmers.
+
+# 2.2 Consequences of Population Distribution
+
+topic: 2.2
+picture: two-counties.svg
+describe: Table that compares two counties. County A: 4 people per square mile, 71 miles to a hospital, no bus lines and 3,900 people per doctor. County B: 900 people per square mile, 3 miles to a hospital, 14 bus lines and 410 people per doctor.
+credit: Table made for this site. The counties are made up.
+question: Which statement best explains the difference in services?
+right: Services need enough people nearby to support them
+wrong: Doctors by law may work only in crowded counties
+wrong: People in rural counties rarely need medical care
+wrong: Buses are cheaper to run where people live far apart
+why: Low density makes hospitals, doctors and buses costly to provide for each person.
+
+topic: 2.2
+picture: valley-water.svg
+describe: Line graph of one valley. People living in the valley rise from 20 thousand in 1980 to 28 in 1990, 40 in 2000, 56 in 2010 and 75 in 2020. A dashed line shows that the water supply can support 50 thousand people in every year.
+credit: Chart made for this site. The valley is made up.
+question: What happened in this valley between 2000 and 2010?
+right: It passed its carrying capacity
+wrong: It reached zero population growth
+wrong: Its water supply began to grow
+wrong: Its people began to move away
+why: The population line crossed the number of people the water can support.
+
+topic: 2.2
+picture: valley-water.svg
+describe: Line graph of one valley. People living in the valley rise from 20 thousand in 1980 to 28 in 1990, 40 in 2000, 56 in 2010 and 75 in 2020. A dashed line shows that the water supply can support 50 thousand people in every year.
+credit: Chart made for this site. The valley is made up.
+question: Which plan would raise the dashed line?
+right: Reusing water and fixing leaky pipes
+wrong: Building more homes on the valley floor
+wrong: Paying families to have more children
+wrong: Asking more companies to move there
+why: The dashed line is carrying capacity. Saving water lets the same supply support more people.
+
+# 2.3 Population Composition
+
+topic: 2.3
+picture: pyramids-niger-japan.svg
+describe: Two population pyramids for 2023. Niger: the widest bars are at the bottom. Children under 5 are 18 percent of the people, and the bars shrink steadily to almost nothing above age 75. Japan: the bars at the bottom are short. The widest bars are at ages 45 to 54 and at age 80 and older.
+credit: Chart made for this site. Data: United Nations, World Population Prospects 2024.
+question: What can you conclude from the shape of Niger’s pyramid?
+right: It has a high birth rate
+wrong: It has very few children
+wrong: It has lost most of its women
+wrong: It has many retired people
+why: Each younger group is larger than the one before it.
+
+topic: 2.3
+picture: pyramid-emirates.svg
+describe: Population pyramid of the United Arab Emirates, 2023. Bars for males aged 25 to 44 are very long. The bar for males aged 30 to 34 is 10.6 percent of all people, compared with 4.4 percent for females of the same age. Bars for children are short, and bars above age 65 are tiny.
+credit: Chart made for this site. Data: United Nations, World Population Prospects 2024.
+question: What is the best estimate of the sex ratio among adults aged 30 to 34?
+right: More than two men for each woman
+wrong: About one man for each woman
+wrong: More than two women for each man
+wrong: About three women for each man
+why: The bar for men is 10.6%, and the bar for women is 4.4%.
+
+# 2.4 Population Dynamics
+
+topic: 2.4
+picture: natural-increase-2023.svg
+describe: World map of the rate of natural increase in 2023. Below 0 percent: Russia, China, Japan and much of southern and eastern Europe. 0 to 1 percent: the United States, Canada, Brazil, India and Australia. 1 to 2 percent: North Africa, Saudi Arabia and Peru. 2 percent or more: most of Africa south of the Sahara, Afghanistan and Pakistan.
+credit: Map made for this site. Data: United Nations, World Population Prospects 2024. Borders: Natural Earth, public domain.
+question: Which region has the highest rates of natural increase?
+right: Africa south of the Sahara
+wrong: Eastern Europe and Russia
+wrong: East Asia and Australia
+wrong: North and South America
+why: Birth rates there are still much higher than death rates.
+
+topic: 2.4
+picture: natural-increase-2023.svg
+describe: World map of the rate of natural increase in 2023. Below 0 percent: Russia, China, Japan and much of southern and eastern Europe. 0 to 1 percent: the United States, Canada, Brazil, India and Australia. 1 to 2 percent: North Africa, Saudi Arabia and Peru. 2 percent or more: most of Africa south of the Sahara, Afghanistan and Pakistan.
+credit: Map made for this site. Data: United Nations, World Population Prospects 2024. Borders: Natural Earth, public domain.
+question: What does this map NOT show?
+right: The effect of migration on each country’s population
+wrong: The effect of births on each country’s population
+wrong: The effect of deaths on each country’s population
+wrong: Which countries have more deaths than births
+why: Natural increase counts only births and deaths. Some countries shaded below 0% still grow because people move in.
+
+topic: 2.4
+picture: mexico-births-deaths.svg
+describe: Line graph of births and deaths in Mexico for every 1,000 people. Births: 49 in 1950, 47 in 1960, 45 in 1970, 35 in 1980, 29 in 1990, 24 in 2000, 20 in 2010 and 16 in 2023. Deaths: 22 in 1950, 14 in 1960, 10 in 1970, 7 in 1980, and about 6 since 1990.
+credit: Chart made for this site. Data: United Nations, World Population Prospects 2024.
+question: About when was Mexico’s rate of natural increase highest?
+right: 1970
+wrong: 1950
+wrong: 2000
+wrong: 2023
+why: Natural increase is the gap between the lines. In 1970 it was about 45 minus 10, or 3.5%.
+
+# 2.5 The Demographic Transition Model
+
+topic: 2.5
+picture: pyramids-niger-japan.svg
+describe: Two population pyramids for 2023. Niger: the widest bars are at the bottom. Children under 5 are 18 percent of the people, and the bars shrink steadily to almost nothing above age 75. Japan: the bars at the bottom are short. The widest bars are at ages 45 to 54 and at age 80 and older.
+credit: Chart made for this site. Data: United Nations, World Population Prospects 2024.
+question: Which stages of the demographic transition model fit these countries best?
+right: Niger is in stage 2, and Japan is in stage 5
+wrong: Niger is in stage 4, and Japan is in stage 1
+wrong: Niger is in stage 5, and Japan is in stage 2
+wrong: Niger and Japan are both in stage 3
+why: Niger has high births and falling deaths. Japan has fewer births than deaths.
+
+topic: 2.5
+picture: mexico-births-deaths.svg
+describe: Line graph of births and deaths in Mexico for every 1,000 people. Births: 49 in 1950, 47 in 1960, 45 in 1970, 35 in 1980, 29 in 1990, 24 in 2000, 20 in 2010 and 16 in 2023. Deaths: 22 in 1950, 14 in 1960, 10 in 1970, 7 in 1980, and about 6 since 1990.
+credit: Chart made for this site. Data: United Nations, World Population Prospects 2024.
+question: Which change marked Mexico’s move from stage 2 to stage 3?
+right: Birth rates began to fall quickly after 1970
+wrong: Death rates began to fall quickly after 1950
+wrong: Birth rates and death rates became equal
+wrong: Death rates began to rise after 2010
+why: Stage 2 starts when death rates fall. Stage 3 starts when birth rates follow.
+
+topic: 2.5
+picture: demographic-transition.svg
+describe: Diagram of the demographic transition model with five stages. The birth rate stays high in stages 1 and 2, drops steeply in stage 3 and is low in stages 4 and 5. The death rate is high in stage 1, drops steeply in stage 2 and stays low, rising a little in stage 5. Total population is low in stage 1, climbs through stages 2 and 3, levels off in stage 4 and dips in stage 5.
+credit: Diagram made for this site.
+question: Why does total population rise fastest near the end of stage 2?
+right: The gap between births and deaths is widest there
+wrong: The death rate reaches its highest point there
+wrong: The birth rate starts to climb for the first time
+wrong: The birth rate and the death rate meet there
+why: Births are still high, while deaths have already dropped.
+
+topic: 2.5
+picture: causes-of-death.svg
+describe: Table of the leading causes of death in the US. 1900: pneumonia and flu, tuberculosis, and diarrhea. 2023: heart disease, cancer, and accidents.
+credit: Table made for this site. Data: US National Center for Health Statistics, public domain.
+question: What did better health care most likely do between 1900 and 2023?
+right: It cut deaths from diseases that spread
+wrong: It cut deaths from diseases of old age
+wrong: It raised deaths from diseases that spread
+wrong: It ended deaths from every kind of disease
+why: This is the epidemiological transition. People now live long enough to face heart disease and cancer.
+
+# 2.6 Malthusian Theory
+
+topic: 2.6
+quote: Population, when unchecked, increases in a geometrical ratio. Subsistence increases only in an arithmetical ratio. A slight acquaintance with numbers will shew the immensity of the first power in comparison of the second.
+credit: Thomas Malthus, An Essay on the Principle of Population, 1798
+question: What did the writer fear would happen?
+right: The number of people would outgrow the food supply
+wrong: The food supply would outgrow the number of people
+wrong: People and food would both stop growing at once
+wrong: People would soon forget how to use numbers
+why: Subsistence means the food people need to live. A geometrical ratio grows by multiplying.
+
+topic: 2.6
+picture: grain-per-person.svg
+describe: Column chart of grain grown for each person in the world, in kilograms each year. 1961: 242. 1980: 304. 2000: 333. 2022: 381.
+credit: Chart made for this site. Data: World Bank and United Nations. World population more than doubled in these years.
+question: World population more than doubled in these years. Whose ideas does the chart support?
+right: Boserup, because farming improved as population grew
+wrong: Malthus, because food could not keep up with population
+wrong: Ravenstein, because farmers moved only short distances
+wrong: Malthus, because each person had less grain every year
+why: Grain per person rose. Better seeds, fertilizer and irrigation let farmers grow more on the same land.
+
+topic: 2.6
+picture: malthus-model.svg
+describe: Line graph titled What Malthus expected. People and food both start at 1 and reach 2 at year 25. Then people rise to 4, 8 and 16 by year 100. Food rises to 3, 4 and 5.
+credit: Diagram made for this site.
+question: In this model, what happens after year 25?
+right: There is less food for each person
+wrong: There is more food for each person
+wrong: Food and people stop growing
+wrong: Food grows faster than people do
+why: By year 100 there are 16 times as many people but only 5 times as much food.
+
+# 2.7 Population Policies
+
+topic: 2.7
+picture: fertility-china-korea.svg
+describe: Line graph of children per woman. China: 6.1 in 1970, 3.6 in 1975, 2.7 in 1980, 2.5 in 1990, 1.6 in 1995, 1.7 in 2015 and 1.0 in 2023. South Korea: 4.5 in 1970, 3.3 in 1975, 2.7 in 1980, 1.6 in 1990, 1.5 in 2000, 1.2 in 2015 and 0.7 in 2023. A note says that China limited most families to one child from about 1980 to 2015.
+credit: Chart made for this site. Data: United Nations, World Population Prospects 2024.
+question: South Korea never had a one-child limit. What does the graph suggest?
+right: Birth rates can fall without a strict limit
+wrong: China’s limit made its birth rate rise at first
+wrong: South Korea’s birth rate has risen since 1990
+wrong: A strict limit is the only way to lower births
+why: Cities, schooling, jobs for women and contraception also lower fertility. China’s rate had dropped by more than half before 1980.
+
+topic: 2.7
+quote: … until the expiration of ten years next after the passage of this act, the coming of Chinese laborers to the United States be, and the same is hereby, suspended …
+credit: Chinese Exclusion Act, 1882. US National Archives, public domain.
+question: Which type of policy does this law show?
+right: A limit on immigration
+wrong: A pronatalist policy
+wrong: A guest worker program
+wrong: A family planning program
+why: It was the first major US law to bar immigrants because of their nationality. It was extended and not repealed until 1943.
+
+# 2.8 Women and Demographic Change
+
+topic: 2.8
+picture: girls-school-births.svg
+describe: Table for 2023. Chad: 19 percent of girls enrolled in secondary school and 6.1 children per woman. Mali: 37 percent and 5.6. Bangladesh: 72 percent and 2.2. South Korea: 96 percent and 0.7.
+credit: Table made for this site. Data: World Bank and United Nations.
+question: What pattern does the table show?
+right: Where more girls go to school, women have fewer children
+wrong: Where more girls go to school, women have more children
+wrong: Where fewer girls go to school, families are smaller
+wrong: Schooling and family size have no link in these countries
+why: Women with more schooling often marry later, earn more and choose smaller families.
+
+topic: 2.8
+quote: The great body of our migrants only proceed a short distance. … Each main current of migration produces a compensating counter-current.
+credit: E. G. Ravenstein, The Laws of Migration, 1885
+question: Which example fits what this writer observed?
+right: Many move to a nearby city, and some move back
+wrong: Many cross an ocean, and none ever return home
+wrong: Most people move only when they are forced out
+wrong: Most people stay in the same house all their lives
+why: Ravenstein found that short moves are most common and that each flow of people has a smaller flow going the other way.
+
+# 2.9 Aging Populations
+
+topic: 2.9
+picture: pyramids-niger-japan.svg
+describe: Two population pyramids for 2023. Niger: the widest bars are at the bottom. Children under 5 are 18 percent of the people, and the bars shrink steadily to almost nothing above age 75. Japan: the bars at the bottom are short. The widest bars are at ages 45 to 54 and at age 80 and older.
+credit: Chart made for this site. Data: United Nations, World Population Prospects 2024.
+question: Which challenge is Japan more likely to face than Niger?
+right: Paying for the care of older people
+wrong: Building new elementary schools
+wrong: Finding jobs for millions of teenagers
+wrong: Giving vaccines to a growing number of babies
+why: Japan’s widest bars are among older people. Niger’s are among children.
+
+topic: 2.9
+picture: japan-workers.svg
+describe: Column chart of people aged 15 to 64 for each person 65 or older in Japan. 1950: 12.2. 1970: 9.8. 1990: 5.6. 2010: 2.7. 2023: 2.0.
+credit: Chart made for this site. Data: United Nations, World Population Prospects 2024.
+question: What is the most likely economic effect of this trend?
+right: Higher costs for each worker to support retired people
+wrong: Lower costs for each worker to support retired people
+wrong: More workers than there are jobs in factories
+wrong: Less demand for nurses and home health care
+why: In 1950, about 12 people of working age shared the cost for each older person. Now 2 do.
+
+# 2.10 Causes of Migration
+
+topic: 2.10
+picture: family-move.svg
+describe: Drawn map of one family’s move from a farm toward a city. 1, at the farm: three years of drought. 2, at a river: bridge washed out for six months. 3, at a town: new factory is hiring. 4, at the city: good schools and an aunt. A solid line shows that the family went from the farm to the town. A dashed line from the town to the city shows the rest of their plan.
+credit: Diagram made for this site.
+question: Which number marks an intervening opportunity?
+right: 3
+wrong: 1
+wrong: 2
+wrong: 4
+why: Jobs in the town led the family to stop before it reached the city.
+
+topic: 2.10
+picture: family-move.svg
+describe: Drawn map of one family’s move from a farm toward a city. 1, at the farm: three years of drought. 2, at a river: bridge washed out for six months. 3, at a town: new factory is hiring. 4, at the city: good schools and an aunt. A solid line shows that the family went from the farm to the town. A dashed line from the town to the city shows the rest of their plan.
+credit: Diagram made for this site.
+question: Which statement about the family’s move is correct?
+right: 1 is a push factor, and 4 is a pull factor
+wrong: 1 is a pull factor, and 4 is a push factor
+wrong: 2 is a pull factor, and 3 is a push factor
+wrong: 3 and 4 are both intervening obstacles
+why: The drought drove the family away from the farm. Schools and a relative drew it toward the city.
+
+topic: 2.10
+picture: dust-bowl.jpg
+describe: Black and white photo from South Dakota in 1936. Beside a barn, farm machines and wheels are partly buried in drifts of dry soil.
+credit: US Department of Agriculture, Dallas, South Dakota, May 13, 1936. Public domain.
+question: What kind of push factor does this photo show?
+right: Environmental
+wrong: Political
+wrong: Cultural
+wrong: Demographic
+why: Drought and blowing soil ruined farms in the 1930s. Many families left the Great Plains.
+
+# 2.11 Forced and Voluntary Migration
+
+topic: 2.11
+picture: pyramid-emirates.svg
+describe: Population pyramid of the United Arab Emirates, 2023. Bars for males aged 25 to 44 are very long. The bar for males aged 30 to 34 is 10.6 percent of all people, compared with 4.4 percent for females of the same age. Bars for children are short, and bars above age 65 are tiny.
+credit: Chart made for this site. Data: United Nations, World Population Prospects 2024.
+question: Which type of migration best explains the shape of this pyramid?
+right: Guest worker
+wrong: Transhumance
+wrong: Internally displaced
+wrong: Rural-to-urban
+why: Millions of men came from countries such as India and Pakistan to work, often in construction.
+
+topic: 2.11
+picture: displaced-2025.svg
+describe: Bar chart of people forced from their homes at the end of 2025, in millions. Sudan: 9.1 still in their country and 2.8 in another country. Syria: 5.5 and 4.9. Ukraine: 3.7 and 5.2.
+credit: Chart made for this site. Data: UNHCR, Global Trends 2025.
+question: What are most of the people forced from their homes in Sudan called?
+right: Internally displaced persons
+wrong: Asylum seekers
+wrong: Guest workers
+wrong: Transnational migrants
+why: They fled the fighting but have not crossed an international border.
+
+topic: 2.11
+quote: … a well-founded fear of persecution on account of race, religion, nationality, membership in a particular social group, or political opinion …
+credit: US Refugee Act of 1980. Public domain.
+question: Which person would this law protect?
+right: A writer who may be jailed for criticizing a dictator
+wrong: An engineer who wants a better-paying job abroad
+wrong: A farmer who moves herds to the mountains in summer
+wrong: A student who hopes to study at a famous university
+why: A refugee has to fear persecution. Moving for work or school does not count under this law.
+
+# 2.12 Effects of Migration
+
+topic: 2.12
+picture: remittances-2023.svg
+describe: Bar chart of money sent home by migrants in 2023, as a share of the whole economy. Tajikistan: 37.8 percent. Nepal: 26.2. Honduras: 26.1. Philippines: 8.9. Mexico: 3.7. United States: 0.03.
+credit: Chart made for this site. Data: World Bank.
+question: Russia, where many Tajik migrants work, sends them home. What would most likely happen in Tajikistan?
+right: Families would have less money to spend
+wrong: Families would receive larger remittances
+wrong: The number of people without jobs would fall
+wrong: The economy would no longer need any trade
+why: Money from migrants equals more than a third of Tajikistan’s economy.
+
+topic: 2.12
+picture: us-foreign-born-regions.svg
+describe: Column chart titled Where US immigrants were born. Percent of all people living in the US who were born in another country. Europe: 1960, 75; 1980, 39; 2000, 16; 2010, 12. Latin America and Asia: 1960, 15; 1980, 52; 2000, 78; 2010, 81.
+credit: Chart made for this site. Data: US Census Bureau.
+question: How might this change have affected US culture?
+right: More people speak Spanish and Asian languages at home
+wrong: More people speak Italian and German at home
+wrong: Fewer cities have neighborhoods with many immigrants
+wrong: Fewer religions are practiced in the largest cities
+why: Migrants bring languages, food and beliefs with them, so a change in origins changes the culture.
+
+=== TERMS ===
+
+# 2.1 Population Distribution
+
+topic: 2.1
+term: Arable land
+meaning: Land that is good for growing crops
+
+topic: 2.1
+term: Arithmetic density
+meaning: Total people divided by total land area
+
+topic: 2.1
+term: Physiological density
+meaning: The number of people per unit of farmable land
+
+topic: 2.1
+term: Agricultural density
+meaning: The number of farmers per unit of farmable land
+
+topic: 2.1
+term: Population distribution
+meaning: The pattern of where people live
+
+topic: 2.1
+term: Ecumene
+meaning: The parts of the Earth where people live permanently
+
+topic: 2.1
+term: Population cluster
+meaning: An area where many people live close together
+
+topic: 2.1
+term: Physical factor
+meaning: A natural feature, such as climate or water, that affects where people live
+
+# 2.2 Consequences of Population Distribution
+
+topic: 2.2
+term: Carrying capacity
+meaning: The number of people an environment can support without being damaged
+
+topic: 2.2
+term: Overpopulation
+meaning: Having more people than an area’s resources can support
+
+topic: 2.2
+term: Desertification
+meaning: The spread of dry, lifeless land, often from overuse
+
+topic: 2.2
+term: Infrastructure
+meaning: Roads, pipes, power lines and other systems people rely on
+
+topic: 2.2
+term: Overgrazing
+meaning: When animals eat plants faster than they can grow back
+
+# 2.3 Population Composition
+
+topic: 2.3
+term: Population pyramid
+meaning: A graph that shows a population by age and sex
+
+topic: 2.3
+term: Sex ratio
+meaning: The number of males compared with the number of females
+
+topic: 2.3
+term: Cohort
+meaning: A group of people of the same age range
+
+topic: 2.3
+term: Age structure
+meaning: The share of a population in each group by years lived
+
+topic: 2.3
+term: Baby boom
+meaning: A period when birth rates rise sharply
+
+topic: 2.3
+term: Baby bust
+meaning: A period when birth rates fall sharply
+
+topic: 2.3
+term: Demography
+meaning: The study of human populations
+
+# 2.4 Population Dynamics
+
+topic: 2.4
+term: Doubling time
+meaning: How long it takes a population to become twice as large
+
+topic: 2.4
+term: Total fertility rate
+meaning: The average number of children a woman is expected to have
+
+topic: 2.4
+term: Natural increase
+meaning: Growth found by subtracting deaths from births
+
+topic: 2.4
+term: Infant mortality rate
+meaning: Deaths of babies under age one for every 1,000 births
+
+topic: 2.4
+term: Crude birth rate
+meaning: Babies born each year for every 1,000 people
+
+topic: 2.4
+term: Crude death rate
+meaning: People who die each year for every 1,000 people
+
+topic: 2.4
+term: Replacement level
+meaning: About 2.1 children per woman, which keeps a population steady
+
+topic: 2.4
+term: Population momentum
+meaning: Growth that goes on after fertility falls, because so many people are young
+
+topic: 2.4
+term: Fertility
+meaning: How many children are born to women in a population
+
+topic: 2.4
+term: Mortality
+meaning: How many deaths occur in a population
+
+topic: 2.4
+term: Zero population growth
+meaning: When births and arrivals equal deaths and departures
+
+# 2.5 The Demographic Transition Model
+
+topic: 2.5
+term: Demographic transition
+meaning: The shift from high birth and death rates to low ones as a country develops
+
+topic: 2.5
+term: Epidemiology
+meaning: The study of how diseases spread and affect populations
+
+topic: 2.5
+term: Pandemic
+meaning: A disease outbreak that spreads across many countries
+
+topic: 2.5
+term: Infectious disease
+meaning: An illness that spreads from one person or animal to another
+
+topic: 2.5
+term: Chronic disease
+meaning: A long-lasting illness, such as diabetes or heart trouble
+
+# 2.6 Malthusian Theory
+
+topic: 2.6
+term: Neo-Malthusian
+meaning: Someone who warns today that growth will use up key resources
+
+topic: 2.6
+term: Thomas Malthus
+meaning: Warned in 1798 that population would outgrow the food supply
+
+topic: 2.6
+term: Ester Boserup
+meaning: Argued that population growth leads people to farm in better ways
+
+topic: 2.6
+term: Geometric growth
+meaning: Increase by multiplying, such as 2, 4, 8, 16
+
+topic: 2.6
+term: Arithmetic growth
+meaning: Increase by adding the same amount each time, such as 1, 2, 3, 4
+
+topic: 2.6
+term: Subsistence
+meaning: Just enough food to stay alive
+
+# 2.7 Population Policies
+
+topic: 2.7
+term: Pronatalist policy
+meaning: A government plan that encourages people to have more children
+
+topic: 2.7
+term: Antinatalist policy
+meaning: A government plan that encourages people to have fewer children
+
+topic: 2.7
+term: One-child policy
+meaning: China’s former limit on family size
+
+topic: 2.7
+term: Immigration quota
+meaning: A limit on how many people may move to a country
+
+topic: 2.7
+term: Family planning
+meaning: Deciding when to have children and how many to have
+
+topic: 2.7
+term: Travel visa
+meaning: A document that allows a person to enter another country
+
+# 2.8 Women and Demographic Change
+
+topic: 2.8
+term: Contraception
+meaning: Methods used to prevent pregnancy
+
+topic: 2.8
+term: Ernst Ravenstein
+meaning: Geographer who described patterns in who moves and how far
+
+topic: 2.8
+term: Counterstream
+meaning: Movement in the opposite direction of a main flow of migrants
+
+topic: 2.8
+term: Maternal mortality
+meaning: Deaths of women from pregnancy or childbirth
+
+# 2.9 Aging Populations
+
+topic: 2.9
+term: Dependency ratio
+meaning: A comparison of people too young or old to work with people of working age
+
+topic: 2.9
+term: Life expectancy
+meaning: The average number of years a person can expect to live
+
+topic: 2.9
+term: Pension
+meaning: Regular payments to a person who has retired
+
+topic: 2.9
+term: Aging population
+meaning: One in which the share of older people is growing
+
+topic: 2.9
+term: Retirement age
+meaning: When people usually stop working and may receive benefits
+
+# 2.10 Causes of Migration
+
+topic: 2.10
+term: Push factor
+meaning: A reason to leave a place
+
+topic: 2.10
+term: Pull factor
+meaning: A reason to move to a place
+
+topic: 2.10
+term: Intervening obstacle
+meaning: Something along the way that blocks or slows a move
+
+topic: 2.10
+term: Intervening opportunity
+meaning: Something good along the way that leads a migrant to stop
+
+topic: 2.10
+term: Emigration
+meaning: Leaving a country to live in another
+
+topic: 2.10
+term: Immigration
+meaning: Entering a country to live there
+
+topic: 2.10
+term: Net migration
+meaning: People who move in minus people who move out
+
+topic: 2.10
+term: Persecution
+meaning: Cruel treatment because of religion, race or beliefs
+
+# 2.11 Forced and Voluntary Migration
+
+topic: 2.11
+term: Refugee
+meaning: A person who crosses a border to escape war or persecution
+
+topic: 2.11
+term: Chain migration
+meaning: Moving to a place where family or friends have already gone
+
+topic: 2.11
+term: Asylum seeker
+meaning: A person asking another country for protection from danger at home
+
+topic: 2.11
+term: Guest worker
+meaning: A person allowed into a country for a time to do a job
+
+topic: 2.11
+term: Step migration
+meaning: Moving in stages, often to larger and larger places
+
+topic: 2.11
+term: Displaced person
+meaning: Someone forced from home, often to another part of the same country
+
+topic: 2.11
+term: Transhumance
+meaning: Moving livestock between mountain and valley pastures by season
+
+topic: 2.11
+term: Forced migration
+meaning: Movement of people who have no real choice, such as enslaved people
+
+topic: 2.11
+term: Transnational migration
+meaning: Moving abroad while keeping close ties to home
+
+topic: 2.11
+term: Internal migration
+meaning: A permanent move within one country
+
+# 2.12 Effects of Migration
+
+topic: 2.12
+term: Remittances
+meaning: Money that migrants send back to their families
+
+topic: 2.12
+term: Brain drain
+meaning: The loss of skilled workers who move to another place
+
+topic: 2.12
+term: Ethnic enclave
+meaning: A neighborhood where many people share the same background
+
+topic: 2.12
+term: Xenophobia
+meaning: Fear or hatred of foreigners
+
+topic: 2.12
+term: Host country
+meaning: The place where a migrant settles
+
+=== SORTS (for Sorting Office) ===
+
+topic: 2.1
+sort: Does each example describe a physical or a human factor in where people live?
+group: Physical factor
+item: A river that supplies fresh water
+why: Water is part of the natural environment.
+item: A mild climate
+why: Climate is part of the natural environment.
+item: Steep mountains
+why: Landforms are part of the natural environment.
+item: Rich soil
+why: Soil is part of the natural environment.
+group: Human factor
+item: A large number of jobs
+why: Jobs come from the economy.
+item: A holy city
+why: Religion is part of culture.
+item: A law that limits where people may move
+why: Laws come from governments.
+item: A long history of trade
+why: History is a human factor.
+
+topic: 2.2
+sort: Is each one more likely in a crowded area or a thinly settled one?
+group: High density
+item: A subway line
+why: It needs many riders close together.
+item: Apartment towers
+why: Land is scarce, so people build up.
+item: Air pollution from traffic
+why: Many vehicles share a small area.
+item: Several hospitals within a few miles
+why: Enough patients live nearby.
+group: Low density
+item: A long drive to see a doctor
+why: There are too few patients to support a nearby office.
+item: One school for a whole county
+why: There are few children.
+item: No bus service
+why: There are too few riders.
+item: Large ranches
+why: Land is plentiful.
+
+topic: 2.3
+sort: What would you expect to see on each place’s population pyramid?
+group: Wide at the bottom
+item: A country where women have six children on average
+why: Births are high.
+item: A town full of young families with toddlers
+why: There are many children.
+group: Wide in the middle
+item: An oil city with many foreign workers
+why: Most workers are adults of working age.
+item: A boomtown full of new tech workers
+why: People moved there for jobs.
+group: Wide at the top
+item: A beach town known for retirement homes
+why: Many older people live there.
+item: A village that young people have left
+why: Mostly older people remain.
+
+topic: 2.4
+sort: Would each one raise a country’s population or lower it?
+group: Raises it
+item: Clean water reaches every village
+why: Fewer people die.
+item: A baby boom
+why: Births rise.
+item: Many immigrants arrive
+why: People move in.
+item: Fewer babies die before age one
+why: The infant mortality rate falls.
+group: Lowers it
+item: A deadly pandemic
+why: Deaths rise.
+item: Young workers leave for other countries
+why: People move out.
+item: Couples choose to have one child
+why: Births fall below replacement.
+
+topic: 2.5
+sort: Which stage of the demographic transition model fits each description?
+group: Stage 2
+item: Death rates drop fast while birth rates stay high
+why: Better health care and food arrive before family size changes.
+item: A country’s population explodes
+why: The gap between births and deaths is widest around this time.
+group: Stage 3
+item: Birth rates begin to fall
+why: Families start having fewer children.
+item: Growth continues but is slowing down
+why: Births are falling closer to deaths.
+group: Stage 4
+item: Birth and death rates are both low
+why: The two rates are nearly equal.
+item: Population hardly changes from year to year
+why: Low births and low deaths balance out.
+
+topic: 2.6
+sort: Who would be most likely to say each thing?
+group: Malthus
+item: Food supply can’t keep up with population
+why: He thought population grows much faster.
+item: Famine will bring the population back down
+why: He called famine a check on growth.
+item: Poor families should have fewer children
+why: He wanted people to delay marriage.
+group: Boserup
+item: More people will find ways to grow more food
+why: She thought need leads to new methods.
+item: Farmers work the land harder when they have to
+why: She studied how farming becomes more intensive.
+item: Population growth can lead to new inventions
+why: She saw growth as a cause of change.
+
+topic: 2.7
+sort: Would each policy encourage births or discourage them?
+group: Pronatalist (encourage)
+item: A cash bonus for each new baby
+why: Money makes it easier to have children.
+item: Free child care
+why: Lower costs can lead to larger families.
+item: A year of paid parental leave
+why: Parents can care for a baby without losing income.
+item: Lower taxes for families with three children
+why: The policy rewards larger families.
+group: Antinatalist (discourage)
+item: A fine for having a second child
+why: The policy punishes larger families.
+item: A campaign with the message “Small families are happy families”
+why: It tries to persuade people to have fewer children.
+item: A legal limit on family size
+why: The law directly reduces births.
+
+topic: 2.8
+sort: What would each change probably do to the fertility rate?
+group: Lower it
+item: More girls finish school
+why: Educated women often marry later.
+item: More women hold paid jobs
+why: Raising many children is harder with a job.
+item: Clinics offer free contraception
+why: Couples can plan their families.
+item: Families move from farms to cities
+why: Children cost more in cities and do less farm work.
+group: Raise it
+item: Girls leave school to marry at 15
+why: Early marriage means more years to have children.
+item: Farm families need more hands to work
+why: Children help on the farm.
+item: A law bans birth control
+why: Couples have less control over family size.
+
+topic: 2.9
+sort: Is each one a cause or an effect of an aging population?
+group: Cause
+item: People have fewer children
+why: The share of young people drops.
+item: Life expectancy rises
+why: More people reach old age.
+item: Young adults move away
+why: Older people are left behind.
+group: Effect
+item: Pensions cost the government more
+why: There are more retired people.
+item: Schools close for lack of students
+why: There are fewer children.
+item: Employers can’t find enough workers
+why: Fewer people are of working age.
+item: Demand for nursing homes grows
+why: More people need care.
+
+topic: 2.10
+sort: Is each one a push factor or a pull factor?
+group: Push (leave a place)
+item: War
+why: Danger drives people away.
+item: Crop failure
+why: Without food or income, people leave.
+item: Few jobs at home
+why: People leave to look for work.
+item: Persecution for religious beliefs
+why: People leave to find safety and freedom.
+group: Pull (come to a place)
+item: Higher wages
+why: Better pay attracts workers.
+item: Good schools and universities
+why: Education attracts students and families.
+item: Family members already living there
+why: Relatives can help newcomers settle.
+item: Religious freedom
+why: People move to where they can worship freely.
+
+topic: 2.11
+sort: Is each migration forced or voluntary?
+group: Forced
+item: Refugees fleeing a civil war
+why: They leave because their lives are in danger.
+item: Africans taken across the Atlantic in the slave trade
+why: They were captured and moved against their will.
+item: The Cherokee on the Trail of Tears
+why: The US government forced them from their land.
+item: Families driven out by ethnic cleansing
+why: Violence or threats force them to leave.
+group: Voluntary
+item: An engineer who takes a job abroad
+why: The engineer chose to move for work.
+item: A student who moves for college
+why: The student chose the school.
+item: A retired couple moving somewhere warmer
+why: They chose to move for the climate.
+item: A guest worker who signs a contract abroad
+why: The worker chose to go for higher pay.
+
+topic: 2.12
+sort: What kind of effect of migration is each one?
+group: Economic
+item: Farms find enough workers for the harvest
+why: Workers support the economy.
+item: Remittances pay for a new house
+why: Money flows between countries.
+item: A town loses its trained nurses
+why: This is brain drain.
+group: Cultural
+item: Radio stations play music in new languages
+why: Music and language are culture.
+item: A new mosque opens in the city
+why: Religion is part of culture.
+group: Political
+item: Candidates argue about border laws
+why: Laws and elections are politics.
+item: New citizens elect a mayor
+why: Voting is political.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 2.11
+year: 1619
+event: A ship brings captive Africans to the English colony of Virginia
+why: The Atlantic slave trade was the largest forced migration across an ocean.
+
+topic: 2.6
+year: 1798
+event: Thomas Malthus warns that population will outgrow the food supply
+why: His essay still shapes debates about population.
+
+topic: 2.4
+year: 1804
+event: World population reaches about one billion
+why: It took all of human history to reach the first billion.
+
+topic: 2.11
+year: 1838
+event: US soldiers force the Cherokee west on the Trail of Tears
+why: This forced migration killed about 4,000 people.
+
+topic: 2.10
+year: 1845
+event: A disease ruins Ireland’s potato crop, and mass emigration follows
+why: Famine was a push factor for more than a million people.
+
+topic: 2.7
+year: 1882
+event: The US bars Chinese laborers with the Chinese Exclusion Act
+why: It was an early immigration policy based on nationality.
+
+topic: 2.8
+year: 1885
+event: Ernst Ravenstein publishes his laws of migration
+why: He used British census data to find patterns in who moves and how far.
+
+topic: 2.7
+year: 1924
+event: A new US law sets strict quotas on immigration by country
+why: It cut immigration from southern and eastern Europe and barred most people from Asia.
+
+topic: 2.4
+year: 1927
+event: World population reaches about two billion
+why: The second billion took a little more than 120 years.
+
+topic: 2.11
+year: 1942
+event: The Bracero Program begins to bring Mexican guest workers to US farms
+why: It lasted 22 years and led to lasting chains of migration.
+
+topic: 2.11
+year: 1947
+event: The partition of India uproots about 15 million people
+why: Hindus, Sikhs and Muslims fled across the new borders.
+
+topic: 2.11
+year: 1951
+event: The United Nations agrees on a legal definition of a refugee
+why: It protects people who face persecution at home.
+
+topic: 2.7
+year: 1952
+event: India starts the first national family planning program
+why: Its goal was to slow population growth.
+
+topic: 2.8
+year: 1960
+event: The US approves the first birth control pill
+why: Contraception gave women more control over family size.
+
+topic: 2.6
+year: 1965
+event: Ester Boserup argues that population growth leads to better farming
+why: Her book challenged the ideas of Malthus.
+
+topic: 2.6
+year: 1968
+event: Paul Ehrlich’s book The Population Bomb warns of mass famine
+why: He was a leading neo-Malthusian. The famines he predicted did not happen on that scale.
+
+topic: 2.7
+year: 1980
+event: China extends its one-child policy across the country
+why: This antinatalist policy lasted about 35 years.
+
+topic: 2.8
+year: 1994
+event: A UN meeting in Cairo links population goals to women’s rights
+why: Countries agreed to focus on education and health care for women.
+
+topic: 2.11
+year: 2011
+event: Civil war begins in Syria and drives millions from their homes
+why: Many became refugees in Turkey, Lebanon and Jordan.
+
+topic: 2.7
+year: 2016
+event: China lets all couples have two children
+why: Leaders were worried about an aging population and a shortage of workers.
+
+topic: 2.4
+year: 2022
+event: World population reaches eight billion
+why: Growth has slowed, but population is still rising.
+
+topic: 2.4
+year: 2023
+event: India passes China as the country with the most people
+why: China’s population has begun to shrink.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 2.3, 2.7, 2.10, 2.11
+group: Push factors
+words: War, Drought, Famine, Persecution
+why: Each one drives people away from a place.
+group: Policies that encourage births
+words: Baby bonus, Paid parental leave, Free child care, Tax cuts for parents
+why: Pronatalist policies make it easier to have children.
+group: Types of voluntary migration
+words: Chain, Step, Guest worker, Transhumance
+why: People choose to make each of these moves.
+group: Words about population pyramids
+words: Age, Sex, Cohort, Bulge
+why: A pyramid shows age groups by sex, and a bulge is an unusually large group.
+
+topic: 2.1, 2.2
+group: Physical factors in settlement
+words: Climate, Soil, Rivers, Elevation
+why: Nature shapes where people can live.
+group: Human factors in settlement
+words: Jobs, Religion, Laws, History
+why: People’s choices shape where others live.
+group: Densely populated countries
+words: Bangladesh, South Korea, Netherlands, India
+why: Each has more than 400 people per square kilometer.
+group: Thinly populated countries
+words: Australia, Canada, Mongolia, Namibia
+why: Each has fewer than 5 people per square kilometer.
+
+topic: 2.4, 2.5
+group: Lowers the death rate
+words: Vaccines, Sewers, Clean water, Antibiotics
+why: These helped countries enter stage 2.
+group: Diseases that spread
+words: Cholera, Tuberculosis, Measles, Flu
+why: Infections were the main causes of death long ago.
+group: Illnesses of long life
+words: Heart disease, Cancer, Stroke, Alzheimer’s
+why: These are common in later stages.
+group: Measures of population
+words: Birth rate, Fertility rate, Doubling time, Life expectancy
+why: Demographers use these numbers.
+
+topic: 2.6, 2.8
+group: Checks on population to Malthus
+words: Famine, War, Plague, Late marriage
+why: He thought each one slowed growth.
+group: Population thinkers
+words: Malthus, Boserup, Ehrlich, Ravenstein
+why: Each wrote about how populations change or move.
+group: Lowers fertility rates
+words: Schooling, Contraception, Career, City life
+why: These often lead to smaller families.
+group: Helped farmers grow more food
+words: Fertilizer, Irrigation, Tractors, New seeds
+why: Malthus did not expect these gains.
+
+topic: 2.7, 2.9
+group: Needs of an aging country
+words: Nursing homes, Pensions, Home nurses, Hearing aids
+why: Older people use these most.
+group: Needs of a very young country
+words: Day care, Grade schools, Diapers, Playgrounds
+why: Children use these most.
+group: Countries with very low birth rates
+words: Japan, Italy, South Korea, Spain
+why: Women there have far fewer than two children on average.
+group: Countries with high birth rates
+words: Niger, Chad, Somalia, Mali
+why: Women there have more than five children on average.
+
+topic: 2.10, 2.12
+group: Intervening obstacles
+words: Ocean, Border wall, Visa rules, Travel cost
+why: Each can block or slow a move.
+group: Economic pull factors
+words: Jobs, High wages, Low taxes, Cheap land
+why: Each promises a better living.
+group: Cultural effects of migration
+words: New foods, New languages, New music, New holidays
+why: Migrants bring their culture with them.
+group: Environmental push factors
+words: Flood, Drought, Earthquake, Wildfire
+why: Each can drive people from home.
+
+topic: 2.3, 2.4, 2.11
+group: What a pyramid can reveal
+words: Baby boom, Aging, War losses, Guest workers
+why: Each one changes the shape.
+group: Forced migrants
+words: Refugee, Enslaved person, Exile, Deportee
+why: They did not choose to leave.
+group: Voluntary migrants
+words: Retiree, Student, Job seeker, Entrepreneur
+why: They chose to move.
+group: Ends in “rate”
+words: Birth, Death, Fertility, Growth
+why: Each is a rate that demographers use.
+
+topic: 2.10, 2.11, 2.12
+group: Many refugees have fled from
+words: Syria, Ukraine, Afghanistan, Sudan
+why: War drove millions of people out of each country.
+group: Host many foreign workers
+words: Qatar, Kuwait, Singapore, Bahrain
+why: Workers from abroad fill many jobs there.
+group: Receive large remittances
+words: Nepal, Honduras, Tajikistan, Philippines
+why: Money from migrants is a big part of each economy.
+group: Migrants may send or bring
+words: Money, Skills, Recipes, Traditions
+why: Migration moves more than people.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 2.3
+picture: ap-two-pyramids.svg
+describe: Two population pyramids. Country A: 42 percent of people are aged 0 to 14, 28 percent 15 to 29, 16 percent 30 to 44, 9 percent 45 to 59, 4 percent 60 to 74 and 1 percent 75 or older. Country B: 12 percent are 0 to 14, 15 percent 15 to 29, 19 percent 30 to 44, 22 percent 45 to 59, 19 percent 60 to 74 and 13 percent 75 or older.
+credit: Diagram made for this site. The countries are made up.
+question: What does the shape of Country A’s pyramid suggest?
+right: High birth rates and fast growth
+wrong: Low birth rates and slow growth
+wrong: A large number of older workers
+wrong: A recent war that killed many men
+why: A wide base means that many children are being born, so the population will keep growing.
+question: In the demographic transition model, where does Country B most likely fit?
+right: Stage 4 or 5
+wrong: Stage 1
+wrong: Stage 2
+wrong: Between Stages 1 and 2
+why: Country B has few children and many older people, which happens when birth rates have been low for a long time.
+question: Which would Country A’s government most likely need to spend more on over the next ten years?
+right: Schools
+wrong: Pensions
+wrong: Nursing homes
+wrong: Programs to raise the birth rate
+why: With 42 percent of its people under 15, Country A has a large group of children to educate.
+write: Explain ONE policy a government could use if its population looked like Country B’s.
+earns: Names a specific policy, such as paid parental leave, more immigration or a later retirement age
+earns: Explains how it would help with an aging population
+example: The government could allow more immigration by young workers. They would fill jobs that retired people have left, and their taxes would help pay for pensions and health care.
+
+topic: 2.9
+picture: ap-japan-65.svg
+describe: Column chart of the percent of Japan’s population aged 65 or older. 1970: 7.1. 1994: 14.1. 2014: 25.9. 2022: 29.1.
+credit: Chart made for this site. Data: Government of Japan.
+question: Which two causes best explain the trend?
+right: Fewer births and longer lives
+wrong: More births and shorter lives
+wrong: High immigration and more marriages
+wrong: A famine and a rise in the death rate
+why: When families have few children and people live longer, older people become a larger share of the population.
+question: What happens to a country’s dependency ratio when this trend continues?
+right: It rises, because fewer workers support more retired people
+wrong: It falls, because older people don’t count as dependents
+wrong: It stays the same, because the total population is steady
+wrong: It falls, because there are more children than older people
+why: The dependency ratio compares people who are too young or too old to work with people of working age.
+question: Which policy would directly address the cause of this trend?
+right: Paying families to have children
+wrong: Limiting each family to one child
+wrong: Moving the capital to a rural area
+wrong: Raising the price of child care
+why: Pronatalist policies, such as payments and paid leave, try to raise the birth rate.
+write: Explain ONE economic problem that an aging population can cause.
+earns: Describes a specific problem, such as too few workers or higher pension costs
+earns: Explains how having more older people causes it
+example: As more people retire, fewer workers pay taxes while more people collect pensions and need health care. The government has to raise taxes, cut benefits or borrow money to cover the cost.
+
+topic: 2.10
+text: Three people leave the same rural area. Ana’s farm has failed after three years without rain, so she moves to the capital to look for work. Luis gets a job offer in another country at five times his old pay, and he sends money home each month. Marta crosses the border at night because an armed group has threatened her family.
+credit: Example written for this site. The people are made up.
+question: Which is a pull factor in this example?
+right: Luis’s higher pay
+wrong: Ana’s failed crops
+wrong: The three years without rain
+wrong: The threats against Marta’s family
+why: A pull factor attracts people to a new place. The other choices push people to leave.
+question: Which person would most likely qualify as a refugee, and why?
+right: Marta, because she crossed a border to escape danger
+wrong: Ana, because she lost her farm in a natural disaster
+wrong: Luis, because he now lives in another country
+wrong: All three, because they left the same place
+why: A refugee flees across an international border because of violence or persecution. Ana stayed in her country, and Luis chose to move.
+question: What is the money that Luis sends home called?
+right: Remittances
+wrong: Tariffs
+wrong: Foreign aid
+wrong: Subsidies
+why: Remittances are money that migrants send to family in their home country. They are a large source of income in some places.
+write: Explain ONE negative effect that emigration can have on the place people leave.
+earns: Describes a specific effect, such as losing skilled workers or young adults
+earns: Explains how that loss hurts the community or its economy
+example: When doctors and engineers leave for higher pay in other countries, their home country loses people it paid to train. This brain drain can leave hospitals without enough staff and slow the economy.

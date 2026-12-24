@@ -1,0 +1,1353 @@
+# Personal Finance, Unit 2: Banking
+# How to edit this file: content/README.md
+#
+# Update when the FDIC publishes a new household survey, every two years: the reasons for being unbanked are from its 2025 survey. The chart is drawn by tools/draw-documents.py.
+
+=== QUESTIONS ===
+
+# 2.1 Checking Accounts
+
+topic: 2.1
+question: What is a checking account mainly for?
+right: Everyday spending and paying bills
+wrong: Saving and growing money for retirement
+wrong: Borrowing money for a house
+wrong: Storing stocks and bonds
+why: Checking accounts make it easy to move money in and out often.
+
+topic: 2.1
+question: What is direct deposit?
+right: Your employer sends your pay straight to your bank account
+wrong: You hand your paycheck to a teller at your bank each payday
+wrong: The bank lends you part of your pay a few days before payday
+wrong: Your employer mails your paycheck to your home address
+why: Direct deposit is usually faster and safer than a paper check.
+
+topic: 2.1
+question: Your balance is $200. A $60 debit purchase is still pending. How much can you safely spend?
+right: $140
+wrong: $200
+wrong: $260
+wrong: $60
+why: Pending purchases haven’t cleared yet, but that money is already spoken for.
+
+topic: 2.1
+question: What does a routing number identify?
+right: Your bank or credit union
+wrong: Your personal PIN
+wrong: Your last transaction
+wrong: Your credit score
+why: A routing number points to the bank. Your account number points to your own account.
+
+topic: 2.1
+question: Why should you compare your own records with your bank account often?
+right: To catch mistakes, fraud and forgotten charges
+wrong: To raise the interest rate your bank pays you
+wrong: To keep your bank from closing on weekends
+wrong: To lower the income tax that you owe
+why: The sooner you spot a problem, the easier it is to fix.
+
+topic: 2.1
+question: How is a credit union different from most banks?
+right: It’s a nonprofit owned by its members
+wrong: It’s run by the federal government
+wrong: It lends money but doesn’t take deposits
+wrong: It works only with people who have debt
+why: Credit unions often have lower fees and better rates, but you have to qualify to join.
+
+topic: 2.1
+question: What do you usually need to open a checking account?
+right: An ID, a Social Security or tax ID number, and a small deposit
+wrong: A job that pays at least $30,000 a year, and a credit card
+wrong: A high school diploma, and a letter from your last landlord
+wrong: A credit score that is over 700, and a car in your own name
+why: If you’re under 18, most banks also need an adult on the account.
+
+topic: 2.1
+question: What happens to your money when you use a debit card?
+right: It comes out of your checking account
+wrong: It’s added to a bill that you pay later
+wrong: It’s lent to you by the card company
+wrong: It comes out of your next paycheck
+why: A credit card is a loan. A debit card spends what you already have.
+
+topic: 2.1
+question: You have $310. You write a check for $90 and pay $45 with your debit card. After both clear, what is your balance?
+right: $175
+wrong: $220
+wrong: $265
+wrong: $445
+why: $310 - $90 - $45 = $175.
+
+topic: 2.1
+question: What is a PIN for?
+right: Proving that you’re allowed to use your card
+wrong: Telling a store the name of your bank
+wrong: Finding the nearest branch of your bank
+wrong: Showing how much is in your account
+why: Cover the keypad when you type it, and never share it.
+
+topic: 2.1
+question: You and your mom open a joint account. What is true?
+right: Either of you can take money out
+wrong: Only the older person can take money out
+wrong: Each of you can spend exactly half
+wrong: Neither one can see what the other does
+why: Share an account only with someone you trust completely.
+
+topic: 2.1
+question: Which two numbers on a check are needed to set up direct deposit?
+right: Routing number and account number
+wrong: Check number and today’s date
+wrong: Account number and card PIN
+wrong: Check number and Social Security number
+why: Your bank’s app shows both numbers, so you don’t need a paper check.
+
+topic: 2.1
+question: You put a $500 check in your account on Friday, but only $275 can be spent right away. Why?
+right: The bank is holding the rest until the check clears
+wrong: The bank keeps part of every check as its payment
+wrong: The person who wrote it took back part of the money
+wrong: The bank reports checks over $275 to the police
+why: Hold times vary. Wait until the money is available before you spend it.
+
+topic: 2.1
+question: Which place gives you the most ways to get help in person?
+right: A bank with branches near you
+wrong: An online-only bank
+wrong: A payment app
+wrong: A prepaid card company
+why: If you often deposit cash or want to talk face to face, branches matter.
+
+topic: 2.1
+picture: bank-activity.svg
+describe: Omar’s checking account in May. Start: $120.00. May 2, paycheck, plus $310.00, balance $430.00. May 5, phone bill, minus $65.00, balance $365.00. May 9, groceries, minus $82.40, balance $282.60. May 10, cash from another bank’s ATM, minus $40.00, balance $242.60. May 10, ATM fee, minus $3.50, balance $239.10. May 12, rent, minus $250.00, balance negative $10.90. May 12, overdraft fee, minus $35.00, balance negative $45.90. May 16, paycheck, plus $310.00, balance $264.10.
+credit: Sample account made for this site. The person is made up.
+question: How much more did Omar need in his account for the rent payment on May 12 to go through without an overdraft?
+right: $10.90
+wrong: $45.90
+wrong: $35.00
+wrong: $239.10
+why: He had $239.10 and the rent was $250.00: $250.00 - $239.10 = $10.90.
+
+# 2.2 Savings Accounts
+
+topic: 2.2
+question: What is the main reason to keep an emergency fund in a savings account instead of in stocks?
+right: It is safe and easy to reach when you need it
+wrong: It earns a higher return than any other choice
+wrong: It can’t be withdrawn until you retire at 65
+wrong: It lowers your income tax bill to nothing
+why: Emergency money should not drop in value just when you need it.
+
+topic: 2.2
+question: You put $1,000 in an account that pays 4% a year, compounded yearly. How much is there after two years with no other deposits?
+right: $1,081.60
+wrong: $1,080.00
+wrong: $1,040.00
+wrong: $1,008.00
+why: Year 1: $1,040. Year 2: 4% of $1,040 is $41.60, which makes $1,081.60.
+
+topic: 2.2
+question: What does FDIC insurance protect?
+right: Deposits at an insured bank, up to $250,000 per depositor and ownership type
+wrong: Stocks and funds you buy through a bank’s app, up to $250,000 per company
+wrong: Cash you keep at home, up to $250,000 for each person in the household
+wrong: Money you lose in a scam, up to $250,000 for each report you file
+why: If an insured bank fails, the FDIC covers deposits up to the limit. Credit unions have similar coverage through the NCUA.
+
+topic: 2.2
+question: What do you give up with a certificate of deposit (CD)?
+right: Easy access to your money until a set date
+wrong: All of the interest you would have earned
+wrong: The insurance that protects your deposit
+wrong: The right to have a checking account
+why: In return for leaving the money alone, a CD often pays a set rate.
+
+topic: 2.2
+question: What does APY tell you about a savings account?
+right: How much you’d earn in a year, with compounding
+wrong: How much the bank charges you in monthly fees
+wrong: How many times you can withdraw in a year
+wrong: How much you must deposit to open the account
+why: APY stands for annual percentage yield. Use it to compare savings accounts.
+
+topic: 2.2
+question: You put $2,000 in an account that pays 3% APY. About how much interest will you earn in a year?
+right: $60
+wrong: $6
+wrong: $600
+wrong: $30
+why: 3% of $2,000 is $60.
+
+topic: 2.2
+question: Bank A pays 0.01% APY, and Bank B pays 4% APY. How much more would $5,000 earn at Bank B in one year?
+right: About $200
+wrong: About $20
+wrong: About $2
+wrong: About $4
+why: 4% of $5,000 is $200. At 0.01%, Bank A would pay 50 cents.
+
+topic: 2.2
+question: What does it mean when interest “compounds”?
+right: You earn interest on your interest
+wrong: You pay a fee to receive interest
+wrong: You earn interest only once a year
+wrong: You earn the same amount each year
+why: The longer the money stays, the faster it grows.
+
+topic: 2.2
+question: What is a high-yield savings account?
+right: One that pays much more interest than most
+wrong: One that can lose value when stocks fall
+wrong: One that you can open only at age 65
+wrong: One that charges more in return for safety
+why: Many are at online banks. Check that it’s FDIC insured.
+
+topic: 2.2
+question: You need money for a car in exactly one year and won’t touch it before then. Which account may pay a set rate for that time?
+right: A one-year certificate of deposit
+wrong: A checking account with a debit card
+wrong: A prepaid card that you can reload
+wrong: A stock fund that follows an index
+why: With a CD, you agree to leave the money alone until the end date.
+
+topic: 2.2
+question: What happens if you take money out of a CD early?
+right: You usually lose some of the interest
+wrong: You usually earn a higher rate
+wrong: You pay it back as if it were a loan
+wrong: You lose your right to have a bank
+why: This is called an early withdrawal penalty.
+
+topic: 2.2
+question: Your money is at a credit union. Who insures it?
+right: The NCUA, up to $250,000
+wrong: The IRS, up to $250,000
+wrong: The state police, up to $10,000
+wrong: No one, because it’s a nonprofit
+why: The NCUA does for credit unions what the FDIC does for banks.
+
+topic: 2.2
+question: Which is a reason to keep savings and checking separate?
+right: You’re less likely to spend your savings by accident
+wrong: You’re allowed to have only one of them at a time
+wrong: Your savings would be taxed at a higher rate
+wrong: Your checking account would lose its insurance
+why: You can still move money between them when you really need it.
+
+topic: 2.2
+question: Why might a savings account’s interest rate change next month?
+right: Banks can raise or lower the rate at any time
+wrong: The rate is set by how old the customer is
+wrong: The rate must fall each time you withdraw
+wrong: The law changes the rate on every holiday
+why: Most savings rates are variable. A CD’s rate is usually fixed until its end date.
+
+topic: 2.2
+picture: savings-offers.svg
+describe: Three savings accounts. Main Street Bank: APY 0.05%, $5 monthly fee if the balance is under $300, has branches. Harbor Online Bank: APY 3.50%, no monthly fee, online only. Valley Credit Union: APY 1.00%, no monthly fee, has branches.
+credit: Sample accounts made for this site. The banks are made up.
+question: You put $1,000 in Harbor Online Bank for a year. How much interest will you earn?
+right: $35.00
+wrong: $3.50
+wrong: $350.00
+wrong: $0.50
+why: 3.50% of $1,000 is $35. The same money would earn 50 cents at Main Street Bank.
+
+topic: 2.2
+picture: savings-offers.svg
+describe: Three savings accounts. Main Street Bank: APY 0.05%, $5 monthly fee if the balance is under $300, has branches. Harbor Online Bank: APY 3.50%, no monthly fee, online only. Valley Credit Union: APY 1.00%, no monthly fee, has branches.
+credit: Sample accounts made for this site. The banks are made up.
+question: Mia often deposits cash from tips and wants help in person, with no fees. Which account fits her best?
+right: Valley Credit Union
+wrong: Harbor Online Bank
+wrong: Main Street Bank
+wrong: None of the three
+why: It has branches and no monthly fee. She gives up some interest to get that.
+
+# 2.3 Beware of Banking Fees
+
+topic: 2.3
+question: You have $30 in checking and make a $45 purchase that the bank allows. What might the bank charge?
+right: An overdraft fee
+wrong: A late payment fee
+wrong: An annual card fee
+wrong: A foreign transaction fee
+why: An overdraft happens when you spend more than your balance and the bank covers it.
+
+topic: 2.3
+question: Which is the best way to avoid ATM fees?
+right: Use an ATM in your bank’s network
+wrong: Take out less money each time
+wrong: Use a different ATM every time
+wrong: Check your balance at another bank’s ATM
+why: Out-of-network ATMs can charge you, and your own bank may charge too.
+
+topic: 2.3
+question: A bank charges $12 a month unless you keep $500 in the account. You never do. What does the account cost in a year?
+right: $144
+wrong: $12
+wrong: $120
+wrong: $500
+why: $12 x 12 months = $144.
+
+topic: 2.3
+question: What is a monthly maintenance fee?
+right: A charge just for having the account
+wrong: A charge for writing too many checks
+wrong: A charge for getting paid late
+wrong: A charge for replacing a lost card
+why: Many banks waive it if you meet a rule, such as setting up direct deposit.
+
+topic: 2.3
+question: You make three purchases while overdrawn, and the bank charges $35 for each. How much do you owe in fees?
+right: $105
+wrong: $35
+wrong: $70
+wrong: $38
+why: 3 x $35 = $105. Fees like this can cost more than the purchases.
+
+topic: 2.3
+question: How can you avoid overdraft fees on everyday debit card purchases?
+right: Don’t opt in, so the card is declined instead
+wrong: Keep your balance as close to zero as you can
+wrong: Spend quickly before the bank can see it
+wrong: Use the card only at gas stations and stores
+why: Banks need your permission before they can charge overdraft fees on one-time debit purchases and ATM withdrawals.
+
+topic: 2.3
+question: What is an NSF fee?
+right: A charge when the bank refuses a payment you can’t cover
+wrong: A charge when you open a second account at the same bank
+wrong: A charge when you ask for a new card with your photo on it
+wrong: A charge when you deposit coins instead of paper money
+why: NSF stands for non-sufficient funds. The person you were paying may charge you too.
+
+topic: 2.3
+question: You buy a $4 coffee while overdrawn, and the bank charges $35. How much did the coffee really cost?
+right: $39
+wrong: $35
+wrong: $4
+wrong: $31
+why: $4 + $35 = $39. A small purchase can become very expensive.
+
+topic: 2.3
+question: You use another bank’s ATM twice a week. The ATM charges $3, and your bank adds $2. What do you pay in fees in four weeks?
+right: $40
+wrong: $20
+wrong: $24
+wrong: $10
+why: $5 each time x 8 visits = $40.
+
+topic: 2.3
+question: Which way of getting cash can help you avoid ATM fees when your own bank’s ATM isn’t nearby?
+right: Asking for cash back at a grocery store
+wrong: Using the first ATM that you can find
+wrong: Taking a cash advance on a credit card
+wrong: Writing a check to yourself at a gas station
+why: Many stores give cash back for free when you pay with a debit card.
+
+topic: 2.3
+question: What does overdraft protection that links to your savings do?
+right: Moves money from savings to cover the shortage
+wrong: Stops your savings account from earning interest
+wrong: Pays you a small fee each time you overspend
+wrong: Locks your debit card until your next payday
+why: Some banks do this for free, and others charge a small amount.
+
+topic: 2.3
+question: Where can you find a full list of a bank’s fees?
+right: In its fee schedule, on its website or on paper
+wrong: In its TV ads and on its signs near the road
+wrong: On the back of the debit card that it sends you
+wrong: In the reviews that other customers have posted
+why: Banks have to give you the fees before you open an account.
+
+topic: 2.3
+question: You’re charged your first $30 overdraft fee. What should you try?
+right: Call politely and ask them to remove it
+wrong: Refuse to pay, and stop using the account
+wrong: Open three more accounts at the same bank
+wrong: Wait to see if it goes away by next year
+why: Banks often forgive one fee, especially if you’ve been a good customer.
+
+topic: 2.3
+question: Two accounts: A has a $10 monthly fee. B has no fee but charges $2 for each paper statement, once a month. You choose online statements. What does each cost per year?
+right: A costs $120, and B costs $0
+wrong: A costs $10, and B costs $24
+wrong: A costs $120, and B costs $24
+wrong: A costs $0, and B costs $2
+why: $10 x 12 = $120. With online statements, B’s charge never applies.
+
+topic: 2.3
+picture: bank-activity.svg
+describe: Omar’s checking account in May. Start: $120.00. May 2, paycheck, plus $310.00, balance $430.00. May 5, phone bill, minus $65.00, balance $365.00. May 9, groceries, minus $82.40, balance $282.60. May 10, cash from another bank’s ATM, minus $40.00, balance $242.60. May 10, ATM fee, minus $3.50, balance $239.10. May 12, rent, minus $250.00, balance negative $10.90. May 12, overdraft fee, minus $35.00, balance negative $45.90. May 16, paycheck, plus $310.00, balance $264.10.
+credit: Sample account made for this site. The person is made up.
+question: How much did Omar pay in bank and ATM fees in all?
+right: $38.50
+wrong: $35.00
+wrong: $3.50
+wrong: $45.90
+why: $3.50 for the ATM and $35.00 for the overdraft. Without them, he’d have $302.60 on May 16.
+
+topic: 2.3
+picture: bank-activity.svg
+describe: Omar’s checking account in May. Start: $120.00. May 2, paycheck, plus $310.00, balance $430.00. May 5, phone bill, minus $65.00, balance $365.00. May 9, groceries, minus $82.40, balance $282.60. May 10, cash from another bank’s ATM, minus $40.00, balance $242.60. May 10, ATM fee, minus $3.50, balance $239.10. May 12, rent, minus $250.00, balance negative $10.90. May 12, overdraft fee, minus $35.00, balance negative $45.90. May 16, paycheck, plus $310.00, balance $264.10.
+credit: Sample account made for this site. The person is made up.
+question: Which change would best keep this from happening to Omar again?
+right: Set a low-balance alert and use his bank’s own ATM
+wrong: Pay his rent before he pays his phone bill each month
+wrong: Take out more cash at a time from other banks’ ATMs
+wrong: Get rid of the account and cash his checks at a store
+why: An alert would have warned him that he was short. He’d also have saved the ATM fee.
+
+topic: 2.3
+picture: savings-offers.svg
+describe: Three savings accounts. Main Street Bank: APY 0.05%, $5 monthly fee if the balance is under $300, has branches. Harbor Online Bank: APY 3.50%, no monthly fee, online only. Valley Credit Union: APY 1.00%, no monthly fee, has branches.
+credit: Sample accounts made for this site. The banks are made up.
+question: You keep $200 at Main Street Bank for a year. What will the monthly fees add up to?
+right: $60
+wrong: $5
+wrong: $0
+wrong: $36
+why: Your balance is under $300, so you pay $5 x 12 = $60. That’s far more than the interest you’d earn.
+
+# 2.4 Being Unbanked
+
+topic: 2.4
+question: What does it mean to be unbanked?
+right: Having no checking or savings account
+wrong: Having accounts at two or more banks
+wrong: Using only an app to do your banking
+wrong: Owing money to a bank or credit union
+why: People without accounts often pay more for basic money services.
+
+topic: 2.4
+question: A check-cashing store charges 3%. How much does it cost to cash a $600 paycheck?
+right: $18
+wrong: $3
+wrong: $30
+wrong: $180
+why: 3% of $600 is $18, and it adds up over a year of paychecks.
+
+topic: 2.4
+question: Why do some people choose not to have a bank account?
+right: They worry about fees or don’t trust banks
+wrong: They aren’t allowed to have one after age 30
+wrong: They would have to pay the FDIC to join
+wrong: They must own a home to open an account
+why: High fees, low balances, lack of trust and distance are common reasons.
+
+topic: 2.4
+question: What is a risk of keeping all your savings in cash at home?
+right: It can be stolen or lost, and it earns no interest
+wrong: It is taxed at a higher rate than bank savings
+wrong: It is worth more each year, so it’s hard to spend
+wrong: It has to be reported to your state every month
+why: An insured account protects the money and can pay interest.
+
+topic: 2.4
+question: Which account may suit someone who was turned down for checking because of past problems?
+right: A second-chance account
+wrong: A retirement account
+wrong: A brokerage account
+wrong: A college savings account
+why: Some banks and credit unions offer second-chance accounts so people can start again.
+
+topic: 2.4
+question: What does “underbanked” mean?
+right: Having a bank account but still using costly services
+wrong: Having too little money to need any kind of account
+wrong: Having a bank that is too small to offer a debit card
+wrong: Having an account that pays too little interest
+why: An example is someone with a checking account who also uses payday loans.
+
+topic: 2.4
+question: Dee pays $8 each time to cash two paychecks a month and $2 for each of three money orders. What does she pay in a year?
+right: $264
+wrong: $22
+wrong: $96
+wrong: $192
+why: $16 + $6 = $22 a month, and $22 x 12 = $264. A free checking account could save her all of it.
+
+topic: 2.4
+question: How does having no bank account make it harder to pay rent or bills?
+right: You may need to buy money orders and deliver them
+wrong: You may have to pay each of your bills twice
+wrong: You aren’t allowed to rent a place without one
+wrong: You must pay all of your bills one year early
+why: It can take more time as well as money.
+
+topic: 2.4
+question: How might an unbanked worker get paid without a check?
+right: On a payroll card that the employer loads
+wrong: By direct deposit to the employer’s bank
+wrong: With a credit card in the employer’s name
+wrong: With store gift cards, by federal law
+why: Read the card’s fee list, since some charge for withdrawals or balance checks.
+
+topic: 2.4
+question: Which money order fact is correct?
+right: You pay for it up front, so it can’t bounce
+wrong: You pay it off in small amounts each month
+wrong: It earns interest until someone cashes it
+wrong: It works only if both people have a bank
+why: You can buy them at the post office and many stores. Keep the receipt.
+
+topic: 2.4
+question: A program called Bank On certifies accounts that are safe and low-cost. What would you expect from one?
+right: No overdraft fees and a low or no monthly fee
+wrong: A free car after your first year as a customer
+wrong: A guaranteed loan with no questions asked
+wrong: A high balance that you must keep at all times
+why: These accounts were designed for people who have been left out of banking.
+
+topic: 2.4
+question: A bank turns someone down because of an old unpaid overdraft. What should they do?
+right: Pay what they owe and ask about second-chance accounts
+wrong: Use a friend’s name to open an account at another bank
+wrong: Give up, because a bank can only say no one time
+wrong: Keep all of their money in one place at home from now on
+why: Banks use reports from companies such as ChexSystems. You can ask for your own report for free.
+
+topic: 2.4
+question: Why might a neighborhood with no bank branches cost its residents more?
+right: People may depend on check cashers and payday lenders
+wrong: People there have to pay a higher federal income tax
+wrong: People there aren’t allowed to use online banks
+wrong: People may earn too much interest on their savings
+why: Areas like this are sometimes called banking deserts.
+
+topic: 2.4
+question: Which is a benefit of being banked when you want to borrow later?
+right: You have records that show steady income and saving
+wrong: You are promised a loan with no interest
+wrong: You never have to show proof of your income
+wrong: You can skip the credit check on any loan
+why: A bank or credit union that knows you may also offer a small loan at a fair rate.
+
+topic: 2.4
+picture: unbanked-reasons.svg
+describe: Bar chart of reasons US households gave for having no bank account in 2025. Not enough money to keep in an account: 40.2%. Don’t trust banks: 39.1%. Want to keep finances private: 37.5%. Past problems with banking or credit: 20.5%. Households could give more than one reason. About 4.1% of all US households had no account.
+credit: Drawn for this site from the 2025 household survey by the Federal Deposit Insurance Corporation (FDIC).
+question: What was the most common reason for not having an account?
+right: Not enough money to keep in one
+wrong: Not trusting banks with money
+wrong: Wanting to keep finances private
+wrong: Past problems with banking or credit
+why: Accounts with no fee and no minimum balance could help with this reason.
+
+topic: 2.4
+picture: unbanked-reasons.svg
+describe: Bar chart of reasons US households gave for having no bank account in 2025. Not enough money to keep in an account: 40.2%. Don’t trust banks: 39.1%. Want to keep finances private: 37.5%. Past problems with banking or credit: 20.5%. Households could give more than one reason. About 4.1% of all US households had no account.
+credit: Drawn for this site from the 2025 household survey by the Federal Deposit Insurance Corporation (FDIC).
+question: The four percentages add up to more than 100%. Why?
+right: Households could give more than one reason
+wrong: The survey counted some households twice
+wrong: Most households have more than one account
+wrong: The percentages were rounded up to the next ten
+why: Someone may distrust banks and also want privacy.
+
+topic: 2.4
+picture: unbanked-reasons.svg
+describe: Bar chart of reasons US households gave for having no bank account in 2025. Not enough money to keep in an account: 40.2%. Don’t trust banks: 39.1%. Want to keep finances private: 37.5%. Past problems with banking or credit: 20.5%. Households could give more than one reason. About 4.1% of all US households had no account.
+credit: Drawn for this site from the 2025 household survey by the Federal Deposit Insurance Corporation (FDIC).
+question: About how many US households had no bank account?
+right: 1 in 25
+wrong: 1 in 4
+wrong: 2 in 5
+wrong: 1 in 100
+why: 4.1% is about 4 in 100, or 1 in 25.
+
+# 2.5 Strategies to Save
+
+topic: 2.5
+question: What does “pay yourself first” mean?
+right: Move money to savings before you spend
+wrong: Buy yourself a treat on every payday
+wrong: Pay all your bills before you save
+wrong: Take your pay in cash, not by deposit
+why: Saving first means you don’t have to rely on what is left over.
+
+topic: 2.5
+question: Which plan is most likely to help someone save regularly?
+right: Automatic transfers every payday
+wrong: Saving whatever is left at the end of the month
+wrong: Waiting for a bigger paycheck
+wrong: Keeping savings and spending money together
+why: Automatic transfers remove the need to decide each time.
+
+topic: 2.5
+question: What is a common target for an emergency fund?
+right: Three to six months of expenses
+wrong: One or two days of expenses
+wrong: Ten to twelve years of income
+wrong: Exactly $100, whatever you spend
+why: That amount can cover a job loss or another big surprise.
+
+topic: 2.5
+question: You save $25 every week. About how much will you have after one year, before interest?
+right: $1,300
+wrong: $300
+wrong: $250
+wrong: $2,500
+why: $25 x 52 weeks = $1,300.
+
+topic: 2.5
+question: You get a $200 birthday gift and want to save more. Which choice does the most?
+right: Move most of it to savings the day you get it
+wrong: Keep it in your wallet until you decide
+wrong: Spend it now and save from your next gift
+wrong: Lend it to a friend with no set date
+why: Saving extra money right away keeps it from slowly disappearing.
+
+topic: 2.5
+question: Which savings plan reaches $1,000 the fastest?
+right: $50 a week
+wrong: $100 a month
+wrong: $20 a week
+wrong: $180 a month
+why: $50 a week takes 20 weeks. $180 a month takes about 6 months, and the others take longer.
+
+topic: 2.5
+question: What is a round-up savings program?
+right: The bank rounds up purchases and saves the difference
+wrong: The bank rounds down your bills and pays the difference
+wrong: You and your friends put your savings in one account
+wrong: You save only when your balance is an even number
+why: A $3.60 coffee becomes $4.00, and 40 cents goes to savings.
+
+topic: 2.5
+question: Your purchases this week were $4.25, $9.70 and $2.50. How much would a round-up program save?
+right: $1.55
+wrong: $1.45
+wrong: $16.45
+wrong: $3.00
+why: $0.75 + $0.30 + $0.50 = $1.55.
+
+topic: 2.5
+question: Why does it help to split your direct deposit between checking and savings?
+right: The savings part is never in your spending money
+wrong: Your employer adds extra money to the savings part
+wrong: You pay less tax on the part that goes to savings
+wrong: You get paid a day later, so you spend more slowly
+why: You get used to living on what lands in checking.
+
+topic: 2.5
+question: What is a savings “bucket” or “pot” in a bank app?
+right: A section for one goal, such as a trip or a car
+wrong: A bonus for people who keep $10,000 or more
+wrong: A list of the places where you spend the most
+wrong: A loan that is paid back from your savings
+why: Naming each goal makes you less likely to spend that money on something else.
+
+topic: 2.5
+question: Your goal is a $360 bike by the time school starts in 9 weeks. You have $90 saved. How much do you need to save each week?
+right: $30
+wrong: $40
+wrong: $10
+wrong: $50
+why: $360 - $90 = $270, and $270 / 9 = $30.
+
+topic: 2.5
+question: You just paid off a $75 monthly phone payment. What is the easiest way to boost your savings now?
+right: Send the same $75 to savings each month
+wrong: Buy a newer phone with a $75 payment
+wrong: Spend the $75 on something new each month
+wrong: Ask the phone company to keep the $75
+why: You’re already used to living without that money.
+
+topic: 2.5
+question: Which emergency fund goal makes a good first step for someone who has nothing saved?
+right: $500
+wrong: $50,000
+wrong: A full year of pay
+wrong: Enough to retire
+why: A small cushion covers many common surprises. You can build from there.
+
+topic: 2.5
+question: Three friends each save $20 a week. Which one is most likely to still be saving in a year?
+right: Ana, whose bank moves it automatically
+wrong: Ben, who saves it when he remembers to
+wrong: Cam, who saves it if nothing else comes up
+wrong: Dee, who plans to start again next month
+why: Automatic saving works even when you’re busy or tired.
+
+# 2.6 Challenges to Saving
+
+topic: 2.6
+question: What is lifestyle creep?
+right: Spending more as your income goes up
+wrong: Saving more as your income goes up
+wrong: Moving to a cheaper home each year
+wrong: Slowly paying down what you owe
+why: If spending rises with every raise, savings never grow.
+
+topic: 2.6
+question: Which is the best way to handle a surprise $400 car repair?
+right: Use an emergency fund you’ve built up
+wrong: Take out a payday loan for the full cost
+wrong: Skip your rent payment for the month
+wrong: Drive the car without fixing the brakes
+why: An emergency fund keeps a surprise from turning into debt.
+
+topic: 2.6
+question: You keep dipping into savings for small treats. Which change would help most?
+right: Keep savings in a separate account
+wrong: Check your savings balance every hour
+wrong: Move all of your savings into checking
+wrong: Carry your savings with you in cash
+why: Making savings a little harder to reach cuts down on impulse spending.
+
+topic: 2.6
+question: Sam says, “I’ll start saving when I earn more.” What is the best advice?
+right: Start small now to build the habit
+wrong: Wait until your income has doubled
+wrong: Borrow money so you can start big
+wrong: Save only when you get a refund
+why: Even $5 a week builds a habit that can grow with your income.
+
+topic: 2.6
+question: Your hours are cut and you can’t save your usual $50. What is the best choice?
+right: Save a smaller amount until your hours return
+wrong: Stop saving for good, because the plan failed
+wrong: Borrow $50 each week to keep up the plan
+wrong: Stop paying your bills so you can save $50
+why: A plan can bend. Saving a little keeps the habit going.
+
+topic: 2.6
+question: Rent takes 60% of a family’s income. Why is it hard for them to save?
+right: Little is left after they pay for the basics
+wrong: Banks don’t let renters open savings accounts
+wrong: People who rent have to pay more income tax
+wrong: Families with low incomes don’t want to save
+why: Saving isn’t only about willpower. Income and the cost of living matter too.
+
+topic: 2.6
+question: What is “present bias” doing when you spend money meant for savings?
+right: Making today’s fun feel bigger than next year’s goal
+wrong: Making next year’s goal feel bigger than today’s fun
+wrong: Making all of your choices feel exactly the same
+wrong: Making you remember each thing you’ve ever bought
+why: Putting a photo of your goal on your lock screen can make it feel closer.
+
+topic: 2.6
+question: You skip a $5 snack 4 days a week and save the money. How much will you have after 10 weeks?
+right: $200
+wrong: $50
+wrong: $20
+wrong: $500
+why: $5 x 4 = $20 a week, and $20 x 10 = $200.
+
+topic: 2.6
+question: Saving for a car feels impossible, so you put it off. Which step would help most?
+right: Break it into a small weekly amount
+wrong: Wait until cars become less expensive
+wrong: Pick a car that costs twice as much
+wrong: Tell everyone that you’ve already saved
+why: $2,600 sounds like a lot. $50 a week for a year sounds possible.
+
+topic: 2.6
+question: You get unexpected money, such as a $300 refund. What often happens if you don’t have a plan for it?
+right: It gets spent on little things you don’t remember
+wrong: It turns into savings without any work from you
+wrong: It has to be sent back when the year is over
+wrong: It earns more interest than money from a job
+why: Decide on a split first, such as half to savings and half to spend.
+
+topic: 2.6
+question: Prices rise 5% this year, and your pay stays the same. What happens to your ability to save?
+right: It gets harder, because the same bills cost more
+wrong: It gets easier, because your money buys more
+wrong: It stays the same, because your pay didn’t drop
+wrong: It gets easier, because banks have to add 5%
+why: You may need to cut a want or find extra income to save as much as before.
+
+topic: 2.6
+question: Your friends go out to eat every weekend, and it’s draining your savings. What could you say?
+right: “I’m saving for something. Want to cook at my place?”
+wrong: “I can’t be friends with you until I have more money”
+wrong: “I’ll go, but only if one of you pays for me each time”
+wrong: “Saving is a waste of time, so let’s go twice a week”
+why: Telling friends about a goal often gets you support instead of pressure.
+
+topic: 2.6
+question: Your emergency fund paid for a $350 dentist bill, and now it’s nearly empty. What should you do?
+right: Start refilling it a little at a time
+wrong: Close it, since the emergency is over
+wrong: Feel bad, because you broke the rule
+wrong: Borrow $350 to fill it up right away
+why: That’s what the fund is for. Using it isn’t a failure.
+
+topic: 2.6
+question: Which helps the most when saving feels boring?
+right: Tracking your progress toward a goal you care about
+wrong: Checking what your friends have bought this week
+wrong: Raising your goal each time that you get close to it
+wrong: Keeping your savings total a secret from yourself
+why: Seeing the total grow gives you a small reward along the way.
+
+# 2.7 Digital Banking
+
+topic: 2.7
+question: You send $80 to the wrong person on a payment app. What is most likely?
+right: It may be hard to get the money back
+wrong: The app will refund you right away
+wrong: The bank will reverse it overnight
+wrong: The other person will be charged a fee
+why: Payments you approve can be hard to reverse, so check the name first.
+
+topic: 2.7
+question: Which is the safest habit for mobile banking?
+right: Use a strong password and two-factor authentication
+wrong: Share your login only with a friend you really trust
+wrong: Make your transfers on free public Wi-Fi networks
+wrong: Use one easy password that you’ll never forget
+why: Two-factor authentication protects you even if someone learns your password.
+
+topic: 2.7
+question: What does peer-to-peer (P2P) payment mean?
+right: Sending money directly to another person with an app
+wrong: Paying for something in a store by writing a paper check
+wrong: Splitting your paycheck between two bank accounts
+wrong: Borrowing money from a group of close friends
+why: P2P apps are handy for splitting costs with people you know.
+
+topic: 2.7
+question: What is mobile check deposit?
+right: Taking a photo of a check to put it in your account
+wrong: Mailing a check to a bank in another state
+wrong: Cashing a check at a store without paying any fee
+wrong: Printing your own checks from a phone
+why: Your bank’s app reads the photo. Keep the check until the deposit clears.
+
+topic: 2.7
+question: Which is a drawback of an online-only bank?
+right: There are no branches where you can get help in person
+wrong: It is never covered by any deposit insurance
+wrong: It always pays less interest than other banks
+wrong: It can’t be used to pay bills or move money
+why: Online banks often pay more interest, but you handle problems by phone or chat.
+
+topic: 2.7
+question: Before you send money with a payment app, what is the most important check?
+right: That the name and phone number are right
+wrong: That your phone has the newest software
+wrong: That the amount is an even number
+wrong: That the other person is also a student
+why: Send $1 first if you aren’t sure. A payment to the wrong person is hard to reverse.
+
+topic: 2.7
+question: A stranger “accidentally” sends you $200 and asks you to send it back. What should you do?
+right: Leave it, and tell the app’s support team
+wrong: Send it right back to be polite
+wrong: Keep it and spend it before they ask again
+wrong: Send back half and keep the rest
+why: The first payment may be from a stolen card. When it’s reversed, you’d lose the money you sent.
+
+topic: 2.7
+question: Why shouldn’t you leave a large balance in a payment app?
+right: It may not be insured the way a bank account is
+wrong: It will be sent to the last person you paid
+wrong: It makes the app run slower on your phone
+wrong: It counts as income each day that it’s there
+why: Move it to your insured bank account.
+
+topic: 2.7
+question: What does a digital wallet do to protect your card when you tap to pay?
+right: Sends a one-time code instead of your card number
+wrong: Shows your card number only to the store’s owner
+wrong: Sends a photo of your face to the store’s computer
+wrong: Pays from the store’s account instead of your own
+why: This is called tokenization. A thief who steals the code can’t use it again.
+
+topic: 2.7
+question: Your bank’s app has “card lock.” When would you use it?
+right: When you can’t find your debit card
+wrong: When you want a higher spending limit
+wrong: When you’re about to buy something big
+wrong: When you want to earn more interest
+why: You can unlock it if the card turns up in your jacket.
+
+topic: 2.7
+question: Which alert would help you spot a thief the soonest?
+right: A text for every purchase on your card
+wrong: A monthly email about your statement
+wrong: A letter once a year from your bank
+wrong: A reminder about the bank’s holidays
+why: The sooner you report it, the less you can lose.
+
+topic: 2.7
+question: How can you be sure you’re downloading your bank’s real app?
+right: Follow the link on the bank’s own website
+wrong: Pick the one with the brightest icon
+wrong: Tap a link in a text that you weren’t expecting
+wrong: Choose the one that asks for the most details
+why: Fake apps copy logos to steal passwords.
+
+topic: 2.7
+question: What should you do with a paper check after you deposit it with your phone?
+right: Keep it until the money clears, then destroy it
+wrong: Deposit it again at a branch to be safe
+wrong: Give it to a friend who needs the money
+wrong: Mail it back to the person who wrote it
+why: Depositing the same check twice can lead to fees or even fraud charges.
+
+topic: 2.7
+question: Your online bank fails. The website says “Member FDIC.” What happens to your $3,000?
+right: It’s insured, so you’ll get it back
+wrong: It’s lost, since online banks aren’t covered
+wrong: It’s split among all of the customers
+wrong: It’s frozen until you turn 25
+why: Online banks can be insured just like banks with branches. Look the name up on FDIC.gov.
+
+=== TERMS ===
+
+# 2.1 Checking Accounts
+
+topic: 2.1
+term: Checking account
+meaning: A place at a bank for everyday spending and bill paying
+
+topic: 2.1
+term: Direct deposit
+meaning: Your pay sent electronically to your bank
+
+topic: 2.1
+term: Credit union
+meaning: A nonprofit place to bank that is owned by its members
+
+topic: 2.1
+term: Available balance
+meaning: The money in your account that you can spend right now
+
+topic: 2.1
+term: Debit card
+meaning: Plastic that takes money straight out of your checking account
+
+topic: 2.1
+term: Routing number
+meaning: Nine digits that identify your bank
+
+topic: 2.1
+term: Joint account
+meaning: One that two people own and can both use
+
+topic: 2.1
+term: Bank statement
+meaning: A monthly list of everything that went in and out
+
+topic: 2.1
+term: Bank teller
+meaning: The worker at the counter who helps you deposit or withdraw
+
+# 2.2 Savings Accounts
+
+topic: 2.2
+term: Savings account
+meaning: A place at a bank to set money aside and earn interest
+
+topic: 2.2
+term: Compound interest
+meaning: Earnings on both your original money and the earnings already added
+
+topic: 2.2
+term: Certificate of deposit
+meaning: Money you leave with a bank until a set date, often at a fixed rate
+
+topic: 2.2
+term: High-yield savings
+meaning: A place that pays much more interest than most, often online
+
+topic: 2.2
+term: Annual percentage yield
+meaning: What you’d earn on savings in a year, with compounding
+
+topic: 2.2
+term: Deposit insurance
+meaning: A promise to give your money back if the bank fails
+
+topic: 2.2
+term: Maturity date
+meaning: The day when a CD ends and you can take the money out
+
+# 2.3 Beware of Banking Fees
+
+topic: 2.3
+term: Overdraft
+meaning: Spending more than you have in your account
+
+topic: 2.3
+term: Monthly fee
+meaning: A regular charge just for having an account
+
+topic: 2.3
+term: Out-of-network ATM
+meaning: A cash machine that doesn’t belong to your bank
+
+topic: 2.3
+term: Minimum balance
+meaning: The least you must keep in an account to avoid a charge
+
+topic: 2.3
+term: Fee schedule
+meaning: A bank’s full list of charges
+
+topic: 2.3
+term: Overdraft protection
+meaning: A link that moves money from savings when checking runs short
+
+topic: 2.3
+term: Low-balance alert
+meaning: A text that warns you when your account is almost empty
+
+topic: 2.3
+term: Bounced check
+meaning: A payment returned because there wasn’t enough money behind it
+
+# 2.4 Being Unbanked
+
+topic: 2.4
+term: Unbanked
+meaning: Having no account at a bank or credit union
+
+topic: 2.4
+term: Money order
+meaning: A prepaid paper payment that works like a check
+
+topic: 2.4
+term: Check-cashing store
+meaning: A business that turns your pay into cash for a price
+
+topic: 2.4
+term: Prepaid card
+meaning: Plastic you load with money first and then spend
+
+topic: 2.4
+term: Underbanked
+meaning: Having an account but still relying on costly services
+
+topic: 2.4
+term: Second-chance account
+meaning: A fresh start for people with past banking problems
+
+topic: 2.4
+term: Payroll card
+meaning: Plastic that an employer loads with your wages
+
+topic: 2.4
+term: Banking desert
+meaning: An area with few or no branches nearby
+
+# 2.5 Strategies to Save
+
+topic: 2.5
+term: Emergency fund
+meaning: Money set aside for surprises such as a job loss
+
+topic: 2.5
+term: Automatic transfer
+meaning: Money your bank moves to savings on a schedule
+
+topic: 2.5
+term: Savings goal
+meaning: An amount you plan to put aside by a certain date
+
+topic: 2.5
+term: Pay yourself first
+meaning: Setting money aside before you spend any of it
+
+topic: 2.5
+term: Round-up program
+meaning: Saving the spare change from each purchase
+
+topic: 2.5
+term: Split deposit
+meaning: Sending part of your paycheck straight to savings
+
+topic: 2.5
+term: Rainy day fund
+meaning: A small amount set aside for minor surprises
+
+topic: 2.5
+term: Savings rate
+meaning: The share of your income that you put away
+
+# 2.6 Challenges to Saving
+
+topic: 2.6
+term: Lifestyle creep
+meaning: When spending rises along with income
+
+topic: 2.6
+term: Impulse spending
+meaning: Buying without a plan because you want it right now
+
+topic: 2.6
+term: Windfall
+meaning: Unexpected money, such as a gift or prize
+
+topic: 2.6
+term: Unexpected expense
+meaning: A surprise cost, such as a car repair
+
+topic: 2.6
+term: Cost of living
+meaning: What it takes to pay for basics where you live
+
+topic: 2.6
+term: Setback
+meaning: A problem that slows down your progress
+
+topic: 2.6
+term: Temptation
+meaning: The pull to spend money you meant to keep
+
+topic: 2.6
+term: Milestone
+meaning: A smaller target on the way to a big goal
+
+# 2.7 Digital Banking
+
+topic: 2.7
+term: Digital wallet
+meaning: An app that stores your cards so you can pay with a phone
+
+topic: 2.7
+term: Mobile deposit
+meaning: Adding a check to your account by taking its photo
+
+topic: 2.7
+term: Two-factor login
+meaning: Signing in with a password plus a code
+
+topic: 2.7
+term: Peer-to-peer payment
+meaning: Money sent straight to another person through an app
+
+topic: 2.7
+term: Card lock
+meaning: A button in an app that stops purchases when your card is missing
+
+topic: 2.7
+term: Online-only bank
+meaning: One with no branches that you use by phone or computer
+
+topic: 2.7
+term: Bill pay
+meaning: A tool that sends payments to companies from your account
+
+=== SORTS (for Sorting Office) ===
+
+topic: 2.1
+sort: Does this add money to a checking account or take it out?
+group: Adds money
+item: Direct deposit from your job
+why: Your pay goes in.
+item: Depositing a birthday check
+why: The check adds to your balance.
+item: A refund for a returned shirt
+why: The store sends the money back.
+group: Takes money out
+item: Debit card purchase
+why: The money leaves your account.
+item: Automatic bill payment
+why: The bill is paid from your balance.
+item: ATM withdrawal
+why: You take out cash.
+
+topic: 2.2
+sort: Which account fits this best?
+group: Checking
+item: Paying the electric bill
+why: Bills are everyday spending.
+item: Buying lunch with a debit card
+why: Debit cards draw from checking.
+item: Receiving money for this week’s gas
+why: You will spend it soon.
+group: Savings
+item: Building an emergency fund
+why: Keep it separate and earning interest.
+item: Setting aside money for a trip next year
+why: You don’t need it yet.
+item: Saving for a down payment on a car
+why: It can earn interest while you save.
+
+topic: 2.3
+sort: Does this help you avoid bank fees or lead to them?
+group: Avoids fees
+item: Using an ATM in your bank’s network
+why: Your own network is usually free.
+item: Setting low-balance alerts
+why: Alerts warn you before an overdraft.
+item: Choosing an account with no monthly charge
+why: There is no fee to forget about.
+group: Leads to fees
+item: Spending more than your balance
+why: This can bring an overdraft fee.
+item: Dropping below a required minimum balance
+why: Many accounts charge for this.
+item: Using another bank’s ATM
+why: You may be charged by both banks.
+
+topic: 2.3
+sort: You have $50 in checking. Will this payment go through, or could it cause an overdraft?
+group: Goes through
+item: A $12 lunch
+why: $50 covers it.
+item: A $49 pair of shoes, tax included
+why: It leaves just $1.
+item: A $35 phone bill
+why: It leaves $15.
+group: Could overdraw
+item: A $65 automatic insurance payment
+why: You’re $15 short.
+item: A $30 bill and a $25 bill on the same day
+why: Together they come to $55.
+item: A $48 withdrawal from an ATM with a $3 fee
+why: The total is $51.
+
+topic: 2.4
+sort: Is this service usually low-cost or high-cost?
+group: Low-cost
+item: A free checking account
+why: It has no monthly charge.
+item: Direct deposit
+why: Employers and banks usually offer it for free.
+item: Bill pay in a bank’s app
+why: It’s usually free.
+group: High-cost
+item: Check-cashing store
+why: It keeps part of your pay.
+item: Payday loan
+why: The fees add up to a very high APR.
+item: Prepaid card with a fee for each use
+why: Small fees add up quickly.
+
+topic: 2.5
+sort: Does this habit help you save or make it harder?
+group: Helps
+item: Setting up a transfer every payday
+why: You save without having to think about it.
+item: Naming your savings goal
+why: A clear goal keeps you going.
+item: Saving part of every raise
+why: You save before you get used to spending it.
+group: Makes it harder
+item: Saving only what’s left over
+why: There’s often nothing left.
+item: Having no goal in mind
+why: It’s easier to spend when you have no plan.
+item: Keeping savings mixed with spending money
+why: It’s too easy to spend.
+
+topic: 2.6
+sort: What kind of challenge to saving is this?
+group: Something outside your control
+item: Your work hours are cut
+why: Your employer made that choice.
+item: Rent goes up across your city
+why: The market sets the price.
+item: You have a medical emergency
+why: You couldn’t plan the timing.
+group: A habit you can change
+item: Buying snacks every day
+why: You can choose to do it less often.
+item: Shopping online when you’re bored
+why: You can find a different way to pass the time.
+item: Never checking your balance
+why: You can set a weekly reminder.
+
+topic: 2.7
+sort: Is this a safe or risky way to use digital banking?
+group: Safe
+item: Locking your phone with a passcode
+why: It protects your apps if you lose your phone.
+item: Checking the name before you send money
+why: Payments are hard to reverse.
+item: Turning on alerts for purchases
+why: You’ll spot fraud quickly.
+group: Risky
+item: Logging in on a shared computer
+why: Your information could be saved there.
+item: Paying a stranger for tickets with a P2P app
+why: You may have no protection if it’s a scam.
+item: Sending someone your login code
+why: No real bank will ask you for it.
+
+topic: 2.7
+sort: Which tool would you use for this?
+group: Payment app
+item: Paying a friend back for pizza
+why: It’s quick for people you know.
+item: Splitting a gift with your cousins
+why: Each person can send a share.
+group: Bank’s app
+item: Depositing a check with your phone’s camera
+why: This is mobile deposit.
+item: Locking a lost debit card
+why: The bank controls your card.
+group: Paper check or money order
+item: Paying a landlord who doesn’t take electronic payments
+why: It leaves a paper record.
+item: Mailing a payment safely instead of cash
+why: Lost cash can’t be replaced.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 2.1, 2.2
+group: Ways money leaves checking
+words: Debit card, Paper check, ATM withdrawal, Bill payment
+why: Keep track of all of these to know your real balance.
+group: Places to keep savings
+words: Savings account, CD, Money market account, Savings bond
+why: All of these are low risk.
+group: Needed to open an account
+words: Photo ID, Tax ID number, Home address, First deposit
+why: If you’re under 18, bring an adult too.
+group: Kinds of banks
+words: Credit union, Online bank, Community bank, National bank
+why: Compare fees, rates and branches.
+
+topic: 2.3, 2.4
+group: Fees a bank might charge
+words: Overdraft, Monthly service, Out-of-network ATM, Wire transfer
+why: Check the fee schedule before you sign up.
+group: Ways to dodge those fees
+words: Direct deposit, Low-balance alert, Cash back at a store, Fee-free account
+why: A little planning can save you hundreds of dollars a year.
+group: Costly services outside banks
+words: Check casher, Payday lender, Pawnshop, Title lender
+why: Each one takes a cut of money that you’ve already earned or need.
+group: Reasons people have no account
+words: Too little money, Lack of trust, Privacy, Past problems
+why: These are the top answers in a national survey.
+
+topic: 2.5, 2.6
+group: Ways to save without thinking
+words: Automatic transfer, Round-up program, Split direct deposit, Retirement plan at work
+why: They work even when you forget about them.
+group: Things that make saving hard
+words: High rent, Job loss, Rising prices, Medical bills
+why: These aren’t about willpower.
+group: Goals to save for
+words: First car, College, Vacation, New laptop
+why: Give each goal an amount and a date.
+group: Extra money you could save
+words: Tax refund, Birthday cash, Bonus, Overtime pay
+why: Save part of it before you get used to having it.
+
+topic: 2.7
+group: Things a bank app can do
+words: Deposit a check, Pay a bill, Find an ATM, Lock a card
+why: You may never need to visit a branch.
+group: Ways to protect your account
+words: Strong password, Two-factor code, Purchase alerts, Phone passcode
+why: Use all four.
+group: Risky moves
+words: Sharing a login, Paying a stranger, Clicking a surprise link, Using public Wi-Fi
+why: Each one gives a thief an opening.
+group: Ways to pay without cash
+words: Digital wallet, Debit card, Payment app, Gift card
+why: Each has different protection if something goes wrong.

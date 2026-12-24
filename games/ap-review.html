@@ -51,7 +51,7 @@
           let units = course.units.filter(u => asked.includes(u.id));
           if (!units.length) units = course.units.filter(u => u.id <= (pack.unit || 99));
           const all = await Promise.all(units.map(u => content(course.id + "-" + u.id)));
-          if (all.some(c => c.failed || c.setsFailed))
+          if (all.some(c => c.failed))
             return screen(
               "The game didn’t load",
               "Check your internet and try again. If it still won’t open, let me know.",
@@ -118,7 +118,6 @@
         function play(pack) {
           let list, n, log, t0;
           $("#unit").textContent = pack.courseName;
-          box.dataset.c = pack.course;
           function begin() {
             list = pack.deal();
             n = 0;

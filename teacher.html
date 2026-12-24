@@ -193,6 +193,7 @@
       summary + p {
         margin-top: 6px;
       }
+      #files,
       #numbers {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -201,6 +202,13 @@
       #numbers ul {
         margin: 4px 0 0;
         padding-left: 20px;
+      }
+      #files {
+        margin-top: 18px;
+      }
+      #files a {
+        display: block;
+        padding-block: 8px;
       }
       .none {
         color: var(--soft);
@@ -240,7 +248,7 @@
         <div class="days" id="days" tabindex="0" role="region" aria-label="Daily games"></div>
         <p class="none" style="margin-top: 12px">
           Open a game to try it before class, or to give an absent student that day’s ticket. Weekends keep Friday’s
-          ticket.<span id="fridays" hidden> From January 8, every other Friday is a skills game.</span>
+          ticket.<span id="fridays"></span>
         </p>
       </section>
       <section class="box" style="margin-top: 20px">
@@ -257,9 +265,7 @@
         <ol>
           <li>
             Open
-            <a href="https://github.com/adamhamlin20-netizen/Entry-Tickets/edit/main/content/current-units.txt"
-              >your unit list on GitHub</a
-            >
+            <a data-edit="content/current-units.txt">your unit list on GitHub</a>
             and sign in if it asks.
           </li>
           <li>Change the number beside the class.</li>
@@ -271,6 +277,20 @@
         </p>
         <h3>Unit numbers</h3>
         <div id="numbers"></div>
+      </details>
+      <details class="box" id="edit">
+        <summary>Edit the questions</summary>
+        <p>
+          Every unit has one text file with all of its questions, terms and everything else the games use. The
+          <a id="guide">editing guide</a> shows what each part looks like.
+        </p>
+        <ol>
+          <li>Pick a unit below. Its file opens on GitHub, ready to edit. Sign in if it asks.</li>
+          <li>Make your change, then choose “Commit changes”, and “Commit changes” again.</li>
+          <li>A few minutes later, open the <a href="check.html">check page</a> to see that it worked.</li>
+        </ol>
+        <p>A mistake can’t break a game. The part with the mistake is left out until it’s fixed.</p>
+        <div id="files"></div>
       </details>
       <details class="box" id="make">
         <summary>Make a link for one unit or topic</summary>
@@ -341,16 +361,16 @@
     <script src="shared/exam.js"></script>
     <script>
       (async () => {
-        const { query, content, unitGames, skillGames, LISTS, currentUnits } = EntryTicket.site,
+        const { query, content, unitGames, skillGames, currentUnits } = EntryTicket.site,
           { today, ticket } = EntryTicket.daily,
           now = await currentUnits().catch(() => ({})),
           $ = i => document.getElementById(i);
-        const esc = t => String(t).replace(/[&<>"']/g, c => "&#" + c.charCodeAt() + ";");
+        const esc = EntryTicket.esc;
         const course = () => COURSES.find(c => c.id === $("course").value),
           unit = () => course().units.find(u => u.id === +$("unit").value);
         const plural = (n, w) => n + " " + (n === 1 ? w : w + "s");
         const count = (c, t) =>
-          LISTS.map(k => [
+          Bank.LISTS.map(k => [
             c[k].filter(x => !t || x.topic === t || x.topics?.includes(t)).length,
             { sets: "AP set", figures: "Skyline chart", people: "portrait" }[k] || k.slice(0, -1),
           ])
@@ -471,7 +491,12 @@
           $("slink").innerHTML = linkBox(new URL(sgame().page + "?class=" + sclass().id + chosen, location.href).href);
         }
         const able = COURSES.filter(c => skillGames(c).length);
-        $("skills").hidden = $("fridays").hidden = !able.length;
+        $("skills").hidden = !able.length;
+        if (able.length)
+          $("fridays").textContent =
+            today() < SITE.skillsFrom
+              ? ` From ${new Date(SITE.skillsFrom).toLocaleDateString("en-US", { timeZone: "UTC", month: "long", day: "numeric" })}, every other Friday is a skills game.`
+              : " Every other Friday is a skills game.";
         if (able.length) {
           $("scourse").innerHTML = able.map(c => `<option value="${c.id}">${esc(c.name)}</option>`).join("");
           $("scourse").onchange = skillMenu;
@@ -501,9 +526,17 @@
           "AP review ticket",
         );
         $("aplinks").onclick = copier("aptold");
+        const editor = file => SITE.repository + "/edit/main/" + file,
+          shortName = u => u.name.replace(/^(Unit|Period) \d+: /, "");
+        for (const a of document.querySelectorAll("a[data-edit]")) a.href = editor(a.dataset.edit);
+        $("guide").href = SITE.repository + "/tree/main/content#readme";
+        $("files").innerHTML = COURSES.map(
+          c =>
+            `<div><b>${esc(c.name)}</b>${c.units.map(u => `<a href="${editor(`content/${c.id}/unit-${u.id}.txt`)}">${u.id}: ${esc(shortName(u))}${u === now[c.id] ? " (now)" : ""}</a>`).join("")}</div>`,
+        ).join("");
         $("numbers").innerHTML = COURSES.map(
           c =>
-            `<div><b>${esc(c.name)}</b><ul>${c.units.map(u => `<li>${u.id}: ${esc(u.name.replace(/^(Unit|Period) \d+: /, ""))}</li>`).join("")}</ul></div>`,
+            `<div><b>${esc(c.name)}</b><ul>${c.units.map(u => `<li>${u.id}: ${esc(shortName(u))}</li>`).join("")}</ul></div>`,
         ).join("");
         // The last two school days, today and the next six
         async function days() {

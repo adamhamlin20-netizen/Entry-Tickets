@@ -18,14 +18,7 @@
     e.append(...kids);
     return e;
   };
-  const mix = a => {
-    a = [...a];
-    for (let i = a.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [a[i], a[j]] = [a[j], a[i]];
-    }
-    return a;
-  };
+  const mix = EntryTicket.mix;
 
   const CSS = `.again-card{background:var(--paper);color:var(--ink);border-radius:14px;padding:clamp(18px,3.5vw,32px);max-width:760px;margin:0 auto}
 .again-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;font-weight:700;margin-bottom:12px}.again-top time{font-variant-numeric:tabular-nums}

@@ -40,8 +40,7 @@
 
         function play(pack) {
           const art = Art.unit(pack.course, pack.unit);
-          box.dataset.c = pack.course;
-          let list, n, log, t0; // list comes from the question bank: see content/README.md
+          let list, n, log, t0; // list comes from the question bank: see games/README.md
           $("#unit").textContent = pack.courseName;
           function begin() {
             list = pack.pick("questions", HOW_MANY);

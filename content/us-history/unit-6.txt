@@ -1,0 +1,2769 @@
+# US History, Period 6: 1865–1898
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 6.1 Contextualizing Period 6
+
+topic: 6.1
+question: Which change best describes the US economy between 1865 and 1898?
+right: It shifted toward large-scale industry
+wrong: It returned to small household workshops
+wrong: It moved from wage work to sharecropping
+wrong: It came to depend mainly on foreign loans
+why: Factories, railroads and big corporations grew rapidly after the Civil War.
+
+topic: 6.1
+question: Which name is often given to the late 1800s, suggesting a shiny surface that hid serious problems?
+right: The Gilded Age
+wrong: The Era of Good Feelings
+wrong: The Jazz Age
+wrong: The Great Awakening
+why: The name comes from an 1873 novel by Mark Twain and Charles Dudley Warner. Gilded means covered with a thin layer of gold.
+
+topic: 6.1
+question: Which group of changes all encouraged industrial growth after the Civil War?
+right: New technology, new markets and a larger workforce
+wrong: Fewer immigrants, fewer railroads and less land
+wrong: Lower farm output, smaller cities and less trade
+wrong: Strict price controls, high wages and strong unions
+why: Government support, such as railroad land grants, also helped.
+
+topic: 6.1
+question: How did where Americans lived change between 1865 and 1898?
+right: Cities grew quickly as people came for jobs
+wrong: Cities shrank as factories moved to farms
+wrong: The West lost settlers as railroads closed
+wrong: Most immigrants settled on southern farms
+why: People came to cities from American farms and from other countries.
+
+topic: 6.1
+question: What did the rapid growth of industry do to the gap between rich and poor?
+right: It widened the gap
+wrong: It closed the gap
+wrong: It had no effect on the gap
+wrong: It reversed who was rich and who was poor
+why: Owners of large industries gained huge fortunes, even as many workers’ living standards rose slowly.
+
+topic: 6.1
+question: What replaced farm goods as the largest part of the US economy by the 1890s?
+right: Factory goods
+wrong: Furs and lumber
+wrong: Gold and silver
+wrong: Cotton cloth made at home
+why: By 1900 the United States made more factory goods than any other country.
+
+topic: 6.1
+question: Which group provided many of the new workers in northern factories after 1865?
+right: Immigrants and people who left farms
+wrong: Enslaved people brought from Africa
+wrong: Planters who had lost their land
+wrong: Miners sent home from Alaska
+why: Workers came from Europe, Asia and the American countryside.
+
+topic: 6.1
+question: Who made up the phrase “the Gilded Age”?
+right: Mark Twain and Charles Dudley Warner
+wrong: Andrew Carnegie and John D. Rockefeller
+wrong: Jane Addams and Ida B. Wells
+wrong: Thomas Edison and Henry Ford
+why: It was the title of a novel they wrote in 1873 that made fun of greed and corruption.
+
+# 6.2 Westward Expansion: Economic Development
+
+topic: 6.2
+question: What did the Homestead Act of 1862 offer settlers?
+right: 160 acres of public land to live on and improve
+wrong: Free railroad travel to any city in the West
+wrong: A cash payment for each acre they fenced and plowed
+wrong: Free tools and seed to start a farm near a railroad
+why: Settlers paid a small filing fee and had to live on and improve the land for five years.
+
+topic: 6.2
+question: How did the federal government help build the transcontinental railroads?
+right: It gave railroad companies land grants and loans
+wrong: It bought the companies and ran the railroads itself
+wrong: It banned states from building canals and roads
+wrong: It ordered each state to pay for its own tracks
+why: Land grants and government loans encouraged private companies to build across the West.
+
+topic: 6.2
+question: Which two companies’ tracks met at Promontory Summit, Utah Territory, in 1869?
+right: The Union Pacific and the Central Pacific
+wrong: The Northern Pacific and the Great Northern
+wrong: The Santa Fe and the Southern Pacific
+wrong: The Pennsylvania and the New York Central
+why: The meeting completed the first transcontinental railroad.
+
+topic: 6.2
+question: How did new farm machines affect farmers in the late 1800s?
+right: Harvests grew, and crop prices tended to fall
+wrong: Harvests shrank, and crop prices rose sharply
+wrong: Farms got smaller because machines needed less land
+wrong: Farmers no longer needed railroads or banks
+why: Machines raised output. The larger supply helped push prices down, which left many farmers in debt.
+
+topic: 6.2
+question: Why did many farmers join the Grange in the 1870s?
+right: To cooperate and to push for limits on railroad rates
+wrong: To demand higher tariffs on manufactured goods
+wrong: To organize strikes in northern steel mills
+wrong: To stop settlers from claiming homesteads
+why: The Grange began as a social and educational group, then backed cooperatives and state laws regulating railroads.
+
+topic: 6.2
+question: Who did most of the hard work of building the Central Pacific Railroad through the mountains?
+right: Chinese immigrants
+wrong: Union Army generals
+wrong: Texas cowboys
+wrong: Members of the Grange
+why: They blasted tunnels through the Sierra Nevada for low pay and in great danger.
+
+topic: 6.2
+question: Why did many people rush to places such as the Black Hills and Colorado?
+right: Gold or silver had been found there
+wrong: The government had built free homes there
+wrong: Large steel mills had opened there
+wrong: Bison herds had moved there
+why: Towns grew quickly and were often left empty when the mines ran out.
+
+topic: 6.2
+question: What ended the long cattle drives by the late 1880s?
+right: Barbed wire, new rail lines and harsh winters
+wrong: A law that banned the sale of beef
+wrong: A shortage of cowboys after the Civil War
+wrong: A strike by meat workers in Chicago
+why: Fences closed the open range, and railroads reached closer to the ranches.
+
+topic: 6.2
+question: Why was farming on the Great Plains so difficult?
+right: There was little rain and few trees
+wrong: The land was covered with thick forests
+wrong: Winters were too warm for wheat
+wrong: Farmers were not allowed to own land
+why: Some families built homes out of blocks of earth called sod.
+
+# 6.3 Westward Expansion: Social and Cultural Development
+
+topic: 6.3
+question: What happened to the bison herds of the Great Plains in the late 1800s?
+right: Mass hunting nearly wiped them out
+wrong: Ranchers tamed them to replace cattle
+wrong: They grew as farms spread across the Plains
+wrong: They were fenced onto reservations by the army
+why: The loss of the bison destroyed a main source of food, shelter and trade for Plains nations.
+
+topic: 6.3
+question: What was a main goal of the Dawes Act of 1887?
+right: To divide reservation land into individual plots
+wrong: To return the Black Hills and other land to the Lakota
+wrong: To give tribes full control of their own schools
+wrong: To protect bison herds from hunters
+why: The law tried to push American Indians to give up shared landholding. Much of the remaining land was sold to outsiders.
+
+topic: 6.3
+question: What was the purpose of boarding schools such as the Carlisle Indian Industrial School?
+right: To make Native children give up their cultures
+wrong: To train Native leaders to govern independent nations
+wrong: To teach settlers how to speak Native languages
+wrong: To record and preserve tribal traditions
+why: Students were often taken far from home and punished for speaking their own languages.
+
+topic: 6.3
+question: What happened at Wounded Knee, South Dakota, in 1890?
+right: US troops killed hundreds of Lakota people
+wrong: Lakota warriors defeated George Custer
+wrong: The Lakota signed a treaty regaining their land
+wrong: Gold miners founded the first western boomtown
+why: The massacre came as the government tried to stop the Ghost Dance movement.
+
+topic: 6.3
+question: At which 1876 battle did Lakota and Cheyenne fighters defeat George Custer’s troops?
+right: Little Bighorn
+wrong: Wounded Knee
+wrong: Sand Creek
+wrong: Fallen Timbers
+why: The victory was followed by a larger US military campaign that forced many onto reservations.
+
+topic: 6.3
+question: Who were the Exodusters?
+right: African Americans who left the South for Kansas
+wrong: Chinese miners who returned home from California
+wrong: Farmers who fled the Dust Bowl
+wrong: Mormons who settled the Utah Territory
+why: Around 1879, thousands left the South to escape violence and find land.
+
+topic: 6.3
+question: Why did a group called Las Gorras Blancas cut fences in New Mexico around 1890?
+right: To protest the loss of shared Mexican American land
+wrong: To stop railroads from hiring Chinese workers
+wrong: To help large cattle companies expand their grazing lands
+wrong: To free bison kept on private ranches
+why: Large ranchers and railroads had fenced off land that local communities had long shared.
+
+topic: 6.3
+question: What did Frederick Jackson Turner claim in 1893?
+right: The frontier had shaped American democracy
+wrong: The frontier had made slavery stronger
+wrong: The frontier would stay open for centuries
+wrong: The frontier had never really mattered
+why: The census of 1890 had said that there was no longer a clear frontier line.
+
+topic: 6.3
+question: What was the Ghost Dance?
+right: A religious movement that gave hope to Plains peoples
+wrong: A celebration held by railroad workers in Utah
+wrong: A play about the end of the Civil War
+wrong: A harvest party held by Kansas farmers
+why: Followers hoped the bison and their old way of life would return. The army saw it as a threat.
+
+topic: 6.3
+question: What happened to Chief Joseph and the Nez Perce in 1877?
+right: They were stopped as they tried to reach Canada
+wrong: They won back their land in Oregon
+wrong: They were given citizenship by Congress
+wrong: They joined the army to fight the Lakota
+why: They had traveled more than 1,000 miles while soldiers followed them.
+
+topic: 6.3
+question: What did the reservation system mean for many American Indians?
+right: They had to live on limited land set aside for them
+wrong: They could choose any land in the West to farm
+wrong: They were given control of the railroads on their land
+wrong: They were paid to move to eastern cities
+why: Life there often depended on government food that was late or poor.
+
+# 6.4 The “New South”
+
+topic: 6.4
+question: What did supporters of a “New South” want?
+right: More industry and a less farm-centered economy
+wrong: A return to large plantations worked by enslaved people
+wrong: A new federal army to protect freed people
+wrong: A ban on railroads built by northerners
+why: Boosters such as Henry Grady called for factories, railroads and investment in the South.
+
+topic: 6.4
+question: Despite talk of a New South, how did most Southerners still make a living in the late 1800s?
+right: Farming, often as sharecroppers or tenants
+wrong: Factory work in new textile and steel mills
+wrong: Laying track for the transcontinental railroad
+wrong: Cattle ranching on open public land
+why: Some mills and ironworks grew, but agriculture stayed the main economic activity.
+
+topic: 6.4
+question: Why did sharecropping often keep families in poverty?
+right: They borrowed for supplies and owed part of each crop
+wrong: They were paid in land that they could not legally sell
+wrong: They had to pay for the land within one year
+wrong: They were allowed to grow food but not cotton
+why: Debt at high interest, repaid from the harvest, could carry over from year to year.
+
+topic: 6.4
+question: What did the Supreme Court decide in Plessy v. Ferguson (1896)?
+right: States could require “separate but equal” facilities
+wrong: Segregation in public schools broke the 14th Amendment
+wrong: Black citizens could not sue in federal court
+wrong: States could not use literacy tests to limit voting
+why: The ruling gave legal cover to Jim Crow laws until it was rejected for public schools in 1954.
+
+topic: 6.4
+question: What did Ida B. Wells campaign against?
+right: Lynching
+wrong: Alcohol
+wrong: Immigration
+wrong: Child labor
+why: As a journalist, Wells gathered evidence that exposed the false excuses given for lynchings.
+
+topic: 6.4
+question: What did Booker T. Washington urge Black Southerners to focus on first?
+right: Job skills and economic progress
+wrong: Moving to West Africa
+wrong: Forming a separate political party
+wrong: Immediate lawsuits against segregation
+why: Washington led the Tuskegee Institute and laid out this approach in an 1895 speech in Atlanta.
+
+topic: 6.4
+question: How did southern states keep most Black men from voting by the 1890s?
+right: Poll taxes, literacy tests and violence
+wrong: A change to the 13th Amendment
+wrong: A rule that only veterans could vote
+wrong: A law passed by the US Congress
+why: Many states also added “grandfather clauses” that protected white voters.
+
+topic: 6.4
+question: What new industry grew in the southern Piedmont in the late 1800s?
+right: Cotton mills
+wrong: Oil refining
+wrong: Shipbuilding
+wrong: Gold mining
+why: Many mills hired whole white families, including children, for very low pay.
+
+topic: 6.4
+question: How did W. E. B. Du Bois come to disagree with Booker T. Washington?
+right: He wanted equal rights right away
+wrong: He wanted Black Southerners to give up on school
+wrong: He wanted to keep segregation in place
+wrong: He wanted all Black workers to become farmers
+why: Du Bois wrote his most famous criticism in 1903.
+
+# 6.5 Technological Innovation
+
+topic: 6.5
+question: Why did the Bessemer process matter to American industry?
+right: It made steel cheaper and faster to produce
+wrong: It turned crude oil into cheap lamp kerosene
+wrong: It let factories run on electric power
+wrong: It kept meat cold during shipping
+why: Cheap steel made possible more rails, bridges and tall buildings.
+
+topic: 6.5
+question: Which invention did Alexander Graham Bell patent in 1876?
+right: The telephone
+wrong: The telegraph
+wrong: The phonograph
+wrong: The typewriter
+why: The telephone sped up business and personal communication.
+
+topic: 6.5
+question: How did refrigerated railroad cars change the food business?
+right: Meat could be shipped long distances without spoiling
+wrong: Cattle had to walk to eastern cities to be slaughtered
+wrong: Meat became a luxury that only the rich could buy
+wrong: Cities had to raise their own cattle
+why: Companies such as Swift could process meat in Chicago and sell it across the country.
+
+topic: 6.5
+question: What did Thomas Edison’s Menlo Park laboratory become known for?
+right: Teams working together to develop new inventions
+wrong: Training engineers to run the nation’s railroads
+wrong: Making steel with less coal and iron ore
+wrong: Designing battleships for the navy
+why: It was an early research laboratory, tied to the phonograph and a practical light bulb.
+
+topic: 6.5
+question: Which industry supplied fuel for lamps in the years before electric lighting spread?
+right: Oil refining
+wrong: Steelmaking
+wrong: Meatpacking
+wrong: Cotton milling
+why: Refineries turned crude oil into kerosene, which lit homes across the country.
+
+topic: 6.5
+question: How did the telegraph help large companies grow?
+right: Managers could send orders quickly over long distances
+wrong: Workers could operate machines from their homes
+wrong: Customers could speak with store clerks from their homes
+wrong: Railroads could run without coal or steam
+why: Fast communication let companies manage offices, suppliers and trains in many places.
+
+topic: 6.5
+question: What did Edison’s light bulb and electric power allow factories to do?
+right: Stay open at night
+wrong: Close during the winter
+wrong: Move back to the countryside
+wrong: Run without any workers
+why: Electric light also changed homes, streets and stores.
+
+topic: 6.5
+question: What did cheap steel make possible in cities?
+right: Tall buildings and long bridges
+wrong: Wooden homes for farm families
+wrong: Free schools for all children
+wrong: Canals through city centers
+why: The Brooklyn Bridge opened in 1883, and Chicago built early skyscrapers.
+
+# 6.6 The Rise of Industrial Capitalism
+
+topic: 6.6
+question: Andrew Carnegie controlled iron mines, railroads and steel mills. What is this strategy called?
+right: Vertical integration
+wrong: Horizontal integration
+wrong: Collective bargaining
+wrong: Free coinage
+why: Vertical integration means owning the steps of production from raw materials to finished product.
+
+topic: 6.6
+question: John D. Rockefeller bought out or combined with rival oil refiners. What is this strategy called?
+right: Horizontal integration
+wrong: Vertical integration
+wrong: Laissez-faire
+wrong: Scientific management
+why: Horizontal integration means combining companies that do the same kind of work.
+
+topic: 6.6
+question: Why did business leaders form trusts in the late 1800s?
+right: To reduce competition and control prices
+wrong: To protect workers from unsafe machines
+wrong: To raise money for public schools
+wrong: To help small companies enter the market
+why: A trust placed several companies under one group of managers.
+
+topic: 6.6
+question: What was a holding company in the late 1800s?
+right: A company that owned enough stock to control other companies
+wrong: A company that stored grain for farmers until prices rose
+wrong: A company that kept workers’ savings in a safe place
+wrong: A company owned and run by its own factory workers
+why: It let one group of owners control a whole industry.
+
+topic: 6.6
+question: How did railroads change the way big businesses were run?
+right: They used layers of salaried managers to run distant offices
+wrong: They let each station set its own rules and prices
+wrong: They replaced managers with elected workers
+wrong: They relied on one owner to hire and oversee every single worker
+why: This style of management spread to other large companies.
+
+topic: 6.6
+question: Why did US businesses look to Latin America, Asia and the Pacific in the late 1800s?
+right: They wanted new customers and natural resources
+wrong: They wanted to sell off factories they no longer needed
+wrong: They were banned from selling goods at home
+wrong: They hoped to attract settlers to the Great Plains
+why: Overseas trade grew alongside factory output at home.
+
+topic: 6.6
+question: What did critics mean when they called a business leader a “robber baron”?
+right: He got rich by treating others unfairly
+wrong: He stole money from banks at night
+wrong: He had come from a noble family
+wrong: He had lost his fortune in a panic
+why: Supporters called the same men “captains of industry.”
+
+topic: 6.6
+question: What role did J. P. Morgan play in big business?
+right: He was a banker who joined companies together
+wrong: He was an inventor who made cheap steel
+wrong: He was a union leader who led strikes
+wrong: He was a judge who broke up trusts
+why: In 1901 he helped create US Steel, the first company worth a billion dollars.
+
+# 6.7 Labor in the Gilded Age
+
+topic: 6.7
+question: What happened to many workers’ standard of living as prices fell in the late 1800s?
+right: It improved, even as the gap between rich and poor grew
+wrong: It fell to the same level as before the Civil War
+wrong: It improved, and the gap between rich and poor nearly closed
+wrong: It stayed the same because wages were frozen by law
+why: Lower prices meant wages bought more, but wealth became more concentrated at the top.
+
+topic: 6.7
+question: How did the American Federation of Labor under Samuel Gompers try to help workers?
+right: It organized skilled workers to seek better pay and hours
+wrong: It called for workers to take over the government
+wrong: It asked its members to give up strikes for good
+wrong: It bought factories and ran them as cooperatives
+why: The AFL focused on practical goals often called “bread and butter” issues.
+
+topic: 6.7
+question: How did the 1886 Haymarket bombing in Chicago affect the Knights of Labor?
+right: Membership fell as the public linked unions with violence
+wrong: Membership rose as Congress passed a national eight-hour law
+wrong: The group merged with the Republican Party
+wrong: The group won control of Chicago’s railroads
+why: The Knights were not shown to be responsible, but their reputation suffered badly.
+
+topic: 6.7
+question: How did the federal government respond to the Pullman Strike of 1894?
+right: It got a court order and sent troops to end the strike
+wrong: It forced the company to raise wages
+wrong: It took over the company’s factories
+wrong: It stayed out and let the company and union reach a deal
+why: President Cleveland acted on the grounds that the strike interfered with the mail and rail traffic.
+
+topic: 6.7
+question: What was the 1892 Homestead Strike about?
+right: Pay cuts and union power at a Carnegie steel mill
+wrong: Land claims made by homesteaders on the Great Plains
+wrong: Rail fares charged to farmers
+wrong: Child labor in Southern cotton mills
+why: Fighting broke out between strikers and Pinkerton agents, and the union was defeated.
+
+topic: 6.7
+question: Why did many working-class children hold jobs in the late 1800s?
+right: Their families needed the extra income
+wrong: Federal law required children to work
+wrong: Schools charged high tuition in every state
+wrong: Factories were not allowed to hire adult men
+why: Low adult wages pushed many families to send children to factories, mines and mills.
+
+topic: 6.7
+question: How were the Knights of Labor different from the American Federation of Labor?
+right: The Knights let in unskilled workers, women and Black workers
+wrong: The Knights let in only the owners of large factories
+wrong: The Knights wanted only higher pay for the most skilled workers
+wrong: The Knights worked only in the southern states
+why: The Knights hoped for one big union for almost everyone.
+
+topic: 6.7
+question: What did Mother Jones do?
+right: She organized miners and spoke against child labor
+wrong: She ran a settlement house in New York City
+wrong: She wrote a novel about life in the year 2000
+wrong: She led a movement to ban alcohol
+why: Mary Harris Jones spent decades helping workers and their families.
+
+topic: 6.7
+question: Why did owners often defeat strikes in the late 1800s?
+right: Courts, police and soldiers often took their side
+wrong: Workers were not allowed to talk to one another
+wrong: Most strikers were already very wealthy
+wrong: Unions had been banned by the Constitution
+why: Owners also hired replacement workers and private guards.
+
+# 6.8 Immigration and Migration in the Gilded Age
+
+topic: 6.8
+question: Where did a growing share of immigrants come from in the 1880s and 1890s?
+right: Southern and eastern Europe
+wrong: Northern and western Europe
+wrong: Mexico and the Caribbean islands
+wrong: China and Japan
+why: Arrivals from places such as Italy, Poland and Russia became known as “new immigrants”.
+
+topic: 6.8
+question: Why did many Jewish immigrants leave the Russian Empire in the late 1800s?
+right: To escape persecution and poverty
+wrong: To find work in the California Gold Rush
+wrong: To avoid paying American tariffs
+wrong: To claim land they owned in America
+why: Violent attacks called pogroms and harsh laws pushed many to leave.
+
+topic: 6.8
+question: Why did immigrants often settle in ethnic neighborhoods in cities?
+right: They could find familiar language, food and support
+wrong: Federal law assigned newcomers to certain blocks
+wrong: Homes there were larger than elsewhere
+wrong: They were not allowed to work in factories
+why: These communities had their own churches, synagogues, newspapers and aid societies.
+
+topic: 6.8
+question: What were tenements?
+right: Crowded apartment buildings for poor city families
+wrong: Small farmhouses built from blocks of thick prairie sod
+wrong: Company stores in mining towns
+wrong: Schools that taught English to immigrants
+why: Many lacked light, fresh air and plumbing, as Jacob Riis showed in his photographs.
+
+topic: 6.8
+question: What drew many African Americans to leave the rural South in the late 1800s?
+right: The hope of jobs, land and safety elsewhere
+wrong: A federal program that gave away homes in northern cities
+wrong: A federal order to leave plantations
+wrong: New laws that made sharecropping illegal
+why: Many faced poverty, segregation and violence. The much larger Great Migration came after 1910.
+
+topic: 6.8
+question: What did the immigration station at Ellis Island do after it opened in 1892?
+right: It inspected new arrivals in New York
+wrong: It trained soldiers for overseas wars
+wrong: It sold western land to new settlers
+wrong: It held trials for labor leaders
+why: Millions of people, most from Europe, passed through it.
+
+topic: 6.8
+question: Which people came to California in large numbers from the 1850s to 1882?
+right: Chinese immigrants
+wrong: Italian immigrants
+wrong: Irish miners from Boston
+wrong: Russian fur traders
+why: They worked in mines, on railroads and on farms until a law shut most of them out.
+
+topic: 6.8
+question: What did cities often lack as they grew so quickly?
+right: Clean water and good housing
+wrong: Jobs in factories and shops
+wrong: People from other countries
+wrong: Railroad stations
+why: Disease spread easily in crowded neighborhoods.
+
+# 6.9 Responses to Immigration in the Gilded Age
+
+topic: 6.9
+question: Which idea claimed that wealthy people succeeded because they were the “fittest”?
+right: Social Darwinism
+wrong: The Social Gospel
+wrong: Populism
+wrong: Transcendentalism
+why: It misapplied ideas about natural selection to human society to defend inequality.
+
+topic: 6.9
+question: What did the Chinese Exclusion Act of 1882 do?
+right: It banned most Chinese laborers from entering the country
+wrong: It gave citizenship to Chinese immigrants who built railroads
+wrong: It required Chinese students to attend public school
+wrong: It raised taxes on goods made in China
+why: It was the first major federal law to bar a group by nationality.
+
+topic: 6.9
+question: What did nativists of the late 1800s want?
+right: Limits on immigration
+wrong: Return of land to American Indians
+wrong: An end to child labor
+wrong: Free public college
+why: Nativists claimed that immigrants threatened jobs, wages and American culture.
+
+topic: 6.9
+question: What was a main purpose of settlement houses such as Hull House?
+right: To help immigrants and the poor with classes and services
+wrong: To house soldiers guarding the western frontier
+wrong: To sell western land to newly arrived immigrants at low prices
+wrong: To hold immigrants before they were sent home
+why: Jane Addams and Ellen Gates Starr opened Hull House in Chicago in 1889.
+
+topic: 6.9
+question: What did supporters of “Americanization” expect immigrants to do?
+right: Learn English and adopt American customs
+wrong: Return home once they had earned enough money
+wrong: Settle only in rural western areas
+wrong: Keep their home country’s citizenship
+why: Many immigrants adopted some new customs while keeping much of their own culture.
+
+topic: 6.9
+question: Why did some labor unions support limits on immigration?
+right: They feared that employers would use immigrants to lower wages
+wrong: They wanted immigrants to start their own businesses
+wrong: They believed immigrants would vote to make all unions illegal
+wrong: They hoped to replace immigrants with machines
+why: Some employers did hire immigrants as strikebreakers, which increased tension among workers.
+
+topic: 6.9
+question: What was the American Protective Association of the 1890s against?
+right: Catholics and immigrants
+wrong: Railroads and banks
+wrong: Alcohol and gambling
+wrong: Factories and unions
+why: It was one of the largest nativist groups of the time.
+
+topic: 6.9
+question: How did political bosses often help new immigrants?
+right: They found them jobs and homes in return for votes
+wrong: They paid for their trips back to Europe
+wrong: They passed laws that raised everyone’s wages
+wrong: They gave them free farms in the West
+why: Immigrants gained real help, but the bosses gained power and money.
+
+# 6.10 Development of the Middle Class
+
+topic: 6.10
+question: What did Andrew Carnegie argue in his essay known as “The Gospel of Wealth”?
+right: The rich should use their fortunes for the public good
+wrong: The rich should pass their entire fortunes to their children
+wrong: Government should own all large industries
+wrong: Workers should share ownership of factories
+why: Carnegie funded many public libraries in line with this idea.
+
+topic: 6.10
+question: What helped the middle class grow in the late 1800s?
+right: Corporations needed managers and office workers
+wrong: Congress set a high minimum wage for factory workers
+wrong: Most factory workers became factory owners
+wrong: Farm prices reached record highs
+why: Large companies created many salaried jobs, including clerical jobs held by women.
+
+topic: 6.10
+question: What change gave many middle-class city residents more options for fun in the late 1800s?
+right: More leisure time and spending money
+wrong: A law closing factories every summer
+wrong: Free tickets given out by unions
+wrong: The arrival of radio and movies with sound
+why: Amusement parks, spectator sports, department stores and theaters drew growing crowds.
+
+topic: 6.10
+question: How did electric streetcars change cities in the late 1800s?
+right: People could live farther from where they worked
+wrong: Factories had to move far away from workers and railroads
+wrong: Cities became smaller and more crowded
+wrong: Farm families stopped visiting towns
+why: Middle-class families moved to new neighborhoods along the streetcar lines.
+
+topic: 6.10
+question: What made department stores such as Macy’s and Marshall Field’s different from older shops?
+right: They sold many kinds of goods in one large building
+wrong: They sold only goods made in the same town
+wrong: They traded goods for farm crops instead of money
+wrong: They were open only to factory owners
+why: Fixed prices, large displays and advertising encouraged people to shop more.
+
+topic: 6.10
+question: How did mail-order catalogs change life for rural families?
+right: They could buy factory-made goods from far away
+wrong: They could sell their land without a lawyer
+wrong: They could vote without going to town
+wrong: They could get free seed from the government
+why: Montgomery Ward and Sears used the railroads and the mail to reach farm families.
+
+topic: 6.10
+question: How did schooling help the middle class grow in the late 1800s?
+right: It trained more people for office and professional jobs
+wrong: It paid students to spend half of each day working in factories
+wrong: It guaranteed every graduate a government job
+wrong: It made college free and required for all citizens
+why: High schools, colleges and women’s colleges grew in number.
+
+topic: 6.10
+question: How did work for some women change in the late 1800s?
+right: More of them worked as typists and store clerks
+wrong: More of them became owners of railroads
+wrong: More of them were elected to Congress
+wrong: More of them served as army officers
+why: The typewriter and the telephone created new office jobs.
+
+topic: 6.10
+question: Which activity became popular with city crowds in the late 1800s?
+right: Watching professional baseball
+wrong: Watching public horse and wagon auctions
+wrong: Listening to radio plays
+wrong: Watching the first talking films
+why: Amusement parks, theaters and circuses also drew large crowds.
+
+# 6.11 Reform in the Gilded Age
+
+topic: 6.11
+question: What did followers of the Social Gospel believe?
+right: Christians should work to fix problems like poverty
+wrong: Churches should stay out of politics and public life
+wrong: Poverty was proof of laziness
+wrong: Wealth should never be given away
+why: Ministers such as Washington Gladden tied faith to social reform.
+
+topic: 6.11
+question: What was the main goal of the National American Woman Suffrage Association, formed in 1890?
+right: Winning women the right to vote
+wrong: Banning the sale of alcohol
+wrong: Ending the use of paper money
+wrong: Opening settlement houses in the West
+why: It joined two rival groups. The 19th Amendment followed in 1920.
+
+topic: 6.11
+question: What did the Woman’s Christian Temperance Union mainly fight against?
+right: Alcohol
+wrong: Railroad monopolies
+wrong: Immigration
+wrong: High tariffs
+why: Its members argued that drinking harmed families. Under Frances Willard it also backed other reforms.
+
+topic: 6.11
+question: In “Looking Backward” (1888), Edward Bellamy imagined a future without poverty. What was he criticizing?
+right: The inequality of industrial capitalism
+wrong: The rapid growth of free public schools
+wrong: The spread of voting rights
+wrong: The end of Reconstruction
+why: His popular utopian novel inspired clubs that discussed new ways to organize the economy.
+
+topic: 6.11
+question: How did many women take part in public life in the late 1800s, before they could vote nationally?
+right: They joined clubs and reform groups
+wrong: They served as senators and federal judges
+wrong: They commanded units in the army
+wrong: They ran most large corporations
+why: Women’s groups worked on temperance, education, suffrage and conditions in cities.
+
+topic: 6.11
+question: What did Henry George propose in “Progress and Poverty” (1879)?
+right: A single tax on land
+wrong: A ban on private charity
+wrong: An end to public schools
+wrong: Free land for corporations
+why: He argued that landowners grew rich from rising land values that they did not create.
+
+topic: 6.11
+question: What did Eugene V. Debs come to believe after the Pullman Strike?
+right: Workers needed socialism
+wrong: Workers should never strike
+wrong: Railroads should pay no taxes
+wrong: Immigration should be ended
+why: He later ran for president five times as a Socialist.
+
+topic: 6.11
+question: Which western state or territory was the first to give women the vote, in 1869?
+right: Wyoming
+wrong: Texas
+wrong: California
+wrong: Nevada
+why: Utah, Colorado and Idaho followed before 1900.
+
+# 6.12 Controversies over the Role of Government in the Gilded Age
+
+topic: 6.12
+question: What does “laissez-faire” mean in economics?
+right: Government should interfere little with business
+wrong: Government should own and run the major industries
+wrong: Government should set all wages and prices
+wrong: Government should tax only imported goods
+why: The French phrase means roughly “let them do as they wish”.
+
+topic: 6.12
+question: What was the Interstate Commerce Act of 1887 meant to regulate?
+right: Railroads
+wrong: Banks
+wrong: Meatpacking
+wrong: Child labor
+why: It created the Interstate Commerce Commission, though its powers were weak at first.
+
+topic: 6.12
+question: What did the Sherman Antitrust Act of 1890 outlaw?
+right: Business combinations that restrained trade
+wrong: Labor unions with more than 100 members
+wrong: Tariffs on foreign steel
+wrong: The sale of public land to railroads
+why: The language was vague, and early on courts often used the law against unions.
+
+topic: 6.12
+question: Which argument would a supporter of laissez-faire most likely have made during the Panic of 1893?
+right: The economy will recover best without government action
+wrong: Government should hire jobless people to build public roads
+wrong: Congress should take over failing railroads
+wrong: The government should set a minimum wage
+why: Supporters believed that competition led to growth over the long run.
+
+topic: 6.12
+question: What did the Supreme Court decide in Munn v. Illinois (1877)?
+right: States could regulate businesses that served the public
+wrong: States could ban all workers from joining labor unions
+wrong: Congress could not tax imported goods
+wrong: Railroads could set any rates they liked
+why: The case upheld an Illinois law, backed by the Grange, on rates for storing grain.
+
+topic: 6.12
+question: Which foreign policy goal did many US leaders share by the 1890s?
+right: More influence over overseas markets and resources
+wrong: A permanent military alliance with Britain and France
+wrong: An end to all trade with Asia
+wrong: The return of Alaska to Russia
+why: Leaders wanted customers and raw materials in the Pacific, Asia and Latin America for fast-growing US industries.
+
+topic: 6.12
+question: How was the Sherman Antitrust Act first used in the 1890s?
+right: Courts used it against unions
+wrong: Presidents used it to break up every trust
+wrong: Farmers used it to raise crop prices
+wrong: States used it to buy railroads
+why: In the Pullman Strike, the government used it to stop the union’s boycott.
+
+topic: 6.12
+question: Who marched to Washington, DC, with Jacob Coxey in 1894?
+right: Workers who had lost their jobs
+wrong: Farmers who wanted more land
+wrong: Soldiers who wanted a bonus
+wrong: Women who wanted the vote
+why: They wanted the government to hire people to build roads during the depression.
+
+# 6.13 Politics in the Gilded Age
+
+topic: 6.13
+question: What did the Populist Party call for in the 1890s?
+right: Free silver and government control of railroads
+wrong: Higher tariffs and a strict gold standard
+wrong: An end to all government regulation
+wrong: Limits on voting by farmers
+why: Farmers facing debt and low prices wanted a more active federal government.
+
+topic: 6.13
+question: Why did many indebted farmers support the free coinage of silver?
+right: More money in circulation could raise crop prices
+wrong: Fewer coins would lower the price of goods they bought
+wrong: It would remove paper money from the economy
+wrong: Silver mines were owned by farm cooperatives
+why: Inflation would raise prices and make old debts easier to repay.
+
+topic: 6.13
+question: Who gave the “Cross of Gold” speech and lost the 1896 presidential election?
+right: William Jennings Bryan
+wrong: William McKinley
+wrong: Grover Cleveland
+wrong: Eugene V. Debs
+why: Bryan, backed by Democrats and Populists, attacked the gold standard. McKinley won.
+
+topic: 6.13
+question: How did political machines such as Tammany Hall keep power?
+right: They traded jobs and favors for votes
+wrong: They relied on support from the army
+wrong: They refused to help immigrants
+wrong: They let federal judges choose city leaders
+why: Machines gave real help to many poor residents, but they were often corrupt.
+
+topic: 6.13
+question: What did the Pendleton Act of 1883 change?
+right: Some federal jobs were filled by merit, not favors
+wrong: Senators were elected directly by each state’s voters
+wrong: Women could vote in federal elections
+wrong: Presidents were limited to two terms
+why: It passed after a frustrated office seeker assassinated President James Garfield.
+
+topic: 6.13
+question: What did Republicans mean by “waving the bloody shirt” in elections after the Civil War?
+right: Reminding voters which side each party had taken in the war
+wrong: Promising better medical care for factory workers
+wrong: Asking immigrants to serve in the army
+wrong: Calling for a new war against Spain
+why: Both parties used loyalties from the war to win votes.
+
+topic: 6.13
+question: Which issue did Republicans and Democrats argue about most in the Gilded Age?
+right: Tariffs and the money supply
+wrong: Whether to give women the right to vote
+wrong: Whether to create a national health plan
+wrong: Whether to end the president’s veto power
+why: Republicans usually favored high tariffs, and Democrats usually wanted lower ones.
+
+topic: 6.13
+question: Why did President Garfield’s death in 1881 lead to civil service reform?
+right: The man who shot him was angry about not getting a job
+wrong: He had been killed by a member of a trust
+wrong: He had asked for reform in his last speech
+wrong: The new president had worked for Tammany Hall
+why: The Pendleton Act passed about two years later.
+
+topic: 6.13
+question: Who was Boss Tweed?
+right: The head of a corrupt political machine in New York
+wrong: The owner of the largest steel company in Pittsburgh
+wrong: The leader of the Populist Party in Kansas
+wrong: The first president of a labor union in Chicago
+why: Thomas Nast’s cartoons helped bring him down in the 1870s.
+
+# 6.14 Continuity and Change in Period 6
+
+topic: 6.14
+question: Which statement describes a continuity in the South from 1865 to 1898?
+right: Agriculture remained central to the economy
+wrong: Most farmland was owned by freed people
+wrong: Most workers held factory jobs
+wrong: Black voting rights grew steadily each decade
+why: Slavery ended, but farming, especially cotton, still dominated.
+
+topic: 6.14
+question: Which is the best example of a change in the federal government’s role between 1865 and 1898?
+right: It began to regulate railroads and trusts
+wrong: It ended all tariffs on imports
+wrong: It set up Social Security for older people
+wrong: It gave up control of western lands
+why: The Interstate Commerce Act and the Sherman Antitrust Act were early, limited steps.
+
+topic: 6.14
+question: Which movement carried farmers’ complaints of the 1870s into national politics in the 1890s?
+right: The Populist movement
+wrong: The abolition movement
+wrong: The temperance movement
+wrong: The conservation movement
+why: Groups such as the Grange and the Farmers’ Alliances led to the People’s Party.
+
+topic: 6.14
+question: How did immigration change over the period from 1865 to 1898?
+right: More people came from southern and eastern Europe
+wrong: Arrivals from Europe fell to almost none by the 1890s
+wrong: Most people came from Canada by the 1890s
+wrong: Fewer immigrants settled in cities each year
+why: Earlier arrivals had come mostly from northern and western Europe.
+
+topic: 6.14
+question: What was one thing that stayed the same for American Indians from 1865 to 1898?
+right: They kept losing land
+wrong: They had full citizenship
+wrong: They lived mostly in cities
+wrong: They controlled the Great Plains
+why: The Dawes Act took even more land after 1887.
+
+topic: 6.14
+question: How did the size of businesses change from 1865 to 1898?
+right: A few huge companies came to control whole industries
+wrong: Small family shops came to control most of the steel
+wrong: The government came to own the largest companies
+wrong: Most large companies split into smaller ones
+why: Standard Oil controlled about 90 percent of oil refining.
+
+# 6.1 Contextualizing Period 6
+
+topic: 6.1
+picture: us-railroad-miles.svg
+describe: Column chart titled Miles of railroad in the United States, in thousands of miles. 1860: 31. 1870: 53. 1880: 93. 1890: 167.
+credit: Chart made for this site. Data: US Census Bureau, Historical Statistics of the United States.
+question: Which development does the chart best help explain?
+right: The rise of a national market for goods
+wrong: The end of commercial farming in the Midwest
+wrong: The decline of large corporations
+wrong: The drop in immigration after 1865
+why: A larger rail network let companies ship goods and raw materials across the whole country.
+
+# 6.2 Westward Expansion: Economic Development
+
+topic: 6.2
+picture: us-railroad-miles.svg
+describe: Column chart titled Miles of railroad in the United States, in thousands of miles. 1860: 31. 1870: 53. 1880: 93. 1890: 167.
+credit: Chart made for this site. Data: US Census Bureau, Historical Statistics of the United States.
+question: In which ten years did the United States add the most miles of railroad?
+right: 1880 to 1890
+wrong: 1870 to 1880
+wrong: 1860 to 1870
+wrong: Each ten years added the same amount
+why: The network grew by about 74,000 miles in the 1880s, compared with about 40,000 in the 1870s.
+
+# 6.3 Westward Expansion: Social and Cultural Development
+
+topic: 6.3
+quote: The existence of an area of free land, its continuous recession, and the advance of American settlement westward, explain American development.
+credit: Frederick Jackson Turner, historian, speech in Chicago, 1893
+question: Which fact best challenges Turner’s phrase “free land”?
+right: Native peoples already lived on that land
+wrong: Few settlers wanted to move to the West
+wrong: The land was too dry for any farming
+wrong: European empires still ruled the West in 1893
+why: Turner’s idea left out the Native nations who were pushed off their homelands as settlers moved west.
+
+# 6.4 The “New South”
+
+topic: 6.4
+quote: The old South rested everything on slavery and agriculture, unconscious that these could neither give nor maintain healthy growth.
+credit: Henry Grady, Georgia newspaper editor, speech in New York, 1886
+question: What change did Grady most likely want for the South?
+right: More factories and a wider mix of businesses
+wrong: A return to large plantations growing only cotton
+wrong: Less trade with Northern cities
+wrong: Stronger federal control of Southern states
+why: Grady promoted a “New South” with industry as well as farming. In practice, most Southerners kept working in agriculture.
+
+topic: 6.4
+quote: Our constitution is color-blind, and neither knows nor tolerates classes among citizens.
+credit: Justice John Marshall Harlan, dissenting opinion, US Supreme Court, 1896
+question: Which practice was Harlan arguing against?
+right: Laws that separated people by race
+wrong: Limits on immigration from Europe
+wrong: Poor pay for factory workers
+wrong: Government land grants to railroads
+why: Harlan was the only justice to dissent in Plessy v. Ferguson, which upheld “separate but equal” segregation.
+
+topic: 6.4
+quote: In all things that are purely social we can be as separate as the fingers, yet one as the hand in all things essential to mutual progress.
+credit: Booker T. Washington, speech in Atlanta, 1895
+question: What was Washington offering white Southerners in this speech?
+right: Economic cooperation without demanding social equality now
+wrong: A plan to move Black Southerners to jobs in Northern cities
+wrong: Support for a new political party of Black voters
+wrong: An immediate end to all segregation laws
+why: Washington stressed jobs and training first. Critics such as W. E. B. Du Bois later argued that this gave up too much.
+
+# 6.6 The Rise of Industrial Capitalism
+
+topic: 6.6
+picture: bosses-of-the-senate.jpg
+describe: Political cartoon titled The Bosses of the Senate. Giant men in top hats with bodies like money bags stand behind small senators at their desks. The bags are labeled with trusts, such as Steel Beam, Copper, Standard Oil, Sugar and Coal. They come in through a wide door marked Entrance for Monopolists. A small door marked Peoples’ Entrance is closed. A sign says: This is a Senate of the monopolists, by the monopolists and for the monopolists!
+credit: Joseph Keppler, Puck, January 23, 1889. Public domain.
+question: Which development in business is the cartoonist reacting to?
+right: The growth of trusts that controlled whole industries
+wrong: The spread of small family shops
+wrong: The failure of American steel and oil companies overseas
+wrong: The rise of worker-owned factories
+why: Trusts joined competing companies under one control. The labels name trusts in oil, steel, sugar and other goods.
+
+# 6.7 Labor in the Gilded Age
+
+topic: 6.7
+picture: protectors-of-our-industries.jpg
+describe: Political cartoon titled The Protectors of Our Industries. Four well-dressed men sit on bags labeled with their millions, including Gould, Vanderbilt and Field. They ride on a raft stacked with goods. Bent over beneath it, workers standing in rough water marked Hard Times carry the raft. Signs list pay, such as iron workers, 7 dollars a week, and paper workers, 6 dollars a week.
+credit: Bernhard Gillam, Puck, February 7, 1883. Public domain.
+question: What point is the cartoonist making?
+right: Low-paid workers held up the wealth of rich owners
+wrong: Owners protected their workers from hard times
+wrong: Workers and owners shared profits equally
+wrong: Factories paid more than farms did
+why: The title is sarcastic. The men called protectors are the ones being carried by the workers.
+
+# 6.8 Immigration and Migration in the Gilded Age
+
+topic: 6.8
+picture: us-immigration-by-origin.svg
+describe: Column chart of immigrants to the United States, in millions. From Germany, Ireland and the United Kingdom: 1.7 in 1871 to 1880, 2.9 in 1881 to 1890, and 1.2 in 1891 to 1900. From Italy, Russia and Austria-Hungary: 0.2, then 0.9, then 1.8.
+credit: Chart made for this site. Data: US immigration records, published in the Yearbook of Immigration Statistics.
+question: Which change does the chart show?
+right: More immigrants came from southern and eastern Europe over time
+wrong: Immigration from every country fell after 1871
+wrong: Most immigrants in the 1870s came from Italy and Russia
+wrong: Immigration from Germany and Ireland rose in every decade shown
+why: By the 1890s, arrivals from Italy, Russia and Austria-Hungary outnumbered those from Germany, Ireland and the United Kingdom.
+
+topic: 6.8
+quote: Give me your tired, your poor,
+Your huddled masses yearning to breathe free
+credit: Emma Lazarus, “The New Colossus,” 1883
+question: Which view of immigration does this poem express?
+right: The United States should welcome people seeking a better life
+wrong: Only skilled workers should be allowed to enter
+wrong: Immigrants should return home after a few years
+wrong: Immigration should be limited to a few countries
+why: The poem was later placed at the Statue of Liberty. Its welcome contrasts with the limits on immigration passed in the same period.
+
+topic: 6.8
+quote: Be a little careful, please! The hall is dark and you might stumble over the children pitching pennies back there. … Here where the hall turns and dives into utter darkness is a step, and another, another.
+credit: Jacob Riis, How the Other Half Lives, 1890
+question: Which condition was Riis describing?
+right: Dark, crowded housing in poor city neighborhoods
+wrong: Dangerous machines and long hours inside steel mills
+wrong: Life in the mining camps of the West
+wrong: Homes of the growing middle class
+why: Riis wrote about New York’s tenements, where many immigrant and working-class families lived.
+
+topic: 6.8
+picture: riis-bayard-street.jpg
+describe: Black and white photograph of a small, crowded room at night. At least six people lie or sit close together on a wooden platform and on the floor, under blankets. A stove, a trunk, pots, bundles and boots fill the rest of the room.
+credit: Jacob Riis, photograph of a New York City tenement, 1889. Public domain.
+question: What does this photograph help explain about cities in the late 1800s?
+right: Housing did not keep up with fast-growing populations
+wrong: Most city workers could afford to buy homes of their own
+wrong: Cities were losing people to the countryside
+wrong: New laws had ended crowding in tenements
+why: Immigrants and other workers crowded into cheap housing. The people here paid a few cents a night to sleep in this room.
+
+# 6.9 Responses to Immigration in the Gilded Age
+
+topic: 6.9
+quote: … the coming of Chinese laborers to this country endangers the good order of certain localities …
+credit: Law passed by the US Congress, 1882
+question: Which attitude of the time does this law reflect?
+right: Nativism
+wrong: The Social Gospel
+wrong: Laissez-faire
+wrong: Populism
+why: Nativists opposed immigration by certain groups. This law, the Chinese Exclusion Act, banned Chinese laborers from entering the country.
+
+topic: 6.9
+picture: us-immigration-by-origin.svg
+describe: Column chart of immigrants to the United States, in millions. From Germany, Ireland and the United Kingdom: 1.7 in 1871 to 1880, 2.9 in 1881 to 1890, and 1.2 in 1891 to 1900. From Italy, Russia and Austria-Hungary: 0.2, then 0.9, then 1.8.
+credit: Chart made for this site. Data: US immigration records, published in the Yearbook of Immigration Statistics.
+question: How did many nativists respond to the change shown between the 1880s and 1890s?
+right: They called for new limits on immigration
+wrong: They urged immigrants to keep their old customs
+wrong: They asked for free passage from Russia and Italy
+wrong: They gave up trying to influence Congress
+why: Groups such as the American Protective Association and the Immigration Restriction League pushed for limits, such as a literacy test.
+
+topic: 6.9
+picture: looking-backward.jpg
+describe: Political cartoon titled Looking Backward. A poorly dressed newcomer carrying bundles steps off a ship. Five rich men in top hats stand on the dock and hold up their hands to stop him. Behind each rich man is a large shadow of a poor traveler. The caption says: They would close to the new-comer the bridge that carried them and their fathers over.
+credit: Joseph Keppler, Puck, January 11, 1893. Public domain.
+question: What does the cartoon criticize?
+right: People of immigrant background who oppose new immigrants
+wrong: Newcomers who refused to look for work
+wrong: Ship owners who charged new arrivals too much for tickets
+wrong: Cities that welcomed too many newcomers
+why: The shadows show the rich men’s own past, or their fathers’, as poor immigrants.
+
+# 6.10 Development of the Middle Class
+
+topic: 6.10
+quote: The man who dies thus rich dies disgraced.
+credit: Andrew Carnegie, “Wealth,” North American Review, 1889
+question: What did Carnegie believe rich people should do?
+right: Use their fortunes for the public good while alive
+wrong: Pass all of their money on to their children
+wrong: Give their companies to the government
+wrong: Pay every worker the same wage
+why: This idea is known as the Gospel of Wealth. Carnegie funded libraries, schools and other public projects.
+
+# 6.11 Reform in the Gilded Age
+
+topic: 6.11
+quote: Be a little careful, please! The hall is dark and you might stumble over the children pitching pennies back there. … Here where the hall turns and dives into utter darkness is a step, and another, another.
+credit: Jacob Riis, How the Other Half Lives, 1890
+question: What was Riis most likely trying to do by describing this place?
+right: Push the public to improve housing for the poor
+wrong: Encourage tourists to visit New York
+wrong: Show that city life was better than farm life
+wrong: Convince Congress to end all immigration
+why: His book and photographs made many readers aware of tenement conditions and helped build support for housing reform.
+
+topic: 6.11
+picture: riis-bayard-street.jpg
+describe: Black and white photograph of a small, crowded room at night. At least six people lie or sit close together on a wooden platform and on the floor, under blankets. A stove, a trunk, pots, bundles and boots fill the rest of the room.
+credit: Jacob Riis, photograph of a New York City tenement, 1889. Public domain.
+question: How would a reformer most likely have used this photograph?
+right: To win support for better housing laws
+wrong: To advertise rooms to new arrivals
+wrong: To argue that charity was not needed
+wrong: To show that wages were high enough
+why: Riis used his pictures in talks and in his book, How the Other Half Lives, to push for reform.
+
+# 6.12 Controversies over the Role of Government in the Gilded Age
+
+topic: 6.12
+quote: Every contract, combination in the form of trust or otherwise, or conspiracy, in restraint of trade or commerce among the several States … is hereby declared to be illegal.
+credit: Law passed by the US Congress, 1890
+question: Which problem was this law written to address?
+right: Large companies limiting competition
+wrong: Workers being hurt by unsafe machines
+wrong: States printing their own paper money
+wrong: Railroads refusing to carry the mail
+why: This is the Sherman Antitrust Act. At first, courts often used it against unions rather than big businesses.
+
+topic: 6.12
+picture: bosses-of-the-senate.jpg
+describe: Political cartoon titled The Bosses of the Senate. Giant men in top hats with bodies like money bags stand behind small senators at their desks. The bags are labeled with trusts, such as Steel Beam, Copper, Standard Oil, Sugar and Coal. They come in through a wide door marked Entrance for Monopolists. A small door marked Peoples’ Entrance is closed. A sign says: This is a Senate of the monopolists, by the monopolists and for the monopolists!
+credit: Joseph Keppler, Puck, January 23, 1889. Public domain.
+question: What is the cartoon’s main argument?
+right: Big business had too much power over the government
+wrong: Senators were too harsh on large companies
+wrong: The Senate needed more members from the West
+wrong: Ordinary voters had too much say in how the Senate worked
+why: The people’s door is closed while the trusts stand over the senators. Congress passed the Sherman Antitrust Act the next year.
+
+# 6.13 Politics in the Gilded Age
+
+topic: 6.13
+quote: The fruits of the toil of millions are boldly stolen to build up colossal fortunes for a few …
+credit: People’s Party platform, Omaha, Nebraska, 1892
+question: Which group’s complaints does this platform mainly express?
+right: Farmers and workers who felt cheated by big business
+wrong: Bankers who wanted a strong gold standard
+wrong: Factory owners who wanted higher tariffs
+wrong: City bosses who ran political machines
+why: The People’s Party, or Populists, called for steps such as government ownership of railroads and more silver money.
+
+topic: 6.13
+quote: Burn down your cities and leave our farms, and your cities will spring up again as if by magic; but destroy our farms and the grass will grow in the streets of every city in the country.
+credit: William Jennings Bryan, speech in Chicago, 1896
+question: What point was Bryan making?
+right: The whole economy depends on farmers
+wrong: Cities should be torn down and rebuilt
+wrong: Farmers should move to the cities
+wrong: Farming no longer matters to the country
+why: Bryan spoke for indebted farmers who wanted free silver. He won the Democratic nomination but lost the 1896 election.
+
+# 6.14 Continuity and Change in Period 6
+
+topic: 6.14
+picture: us-railroad-miles.svg
+describe: Column chart titled Miles of railroad in the United States, in thousands of miles. 1860: 31. 1870: 53. 1880: 93. 1890: 167.
+credit: Chart made for this site. Data: US Census Bureau, Historical Statistics of the United States.
+question: Which process that continued from before the Civil War does the chart show?
+right: The growth of a national transportation network
+wrong: The spread of plantation slavery
+wrong: The decline of trade between regions
+wrong: The shrinking of the federal government
+why: Railroads were already growing before 1860. After the war they spread much faster and reached across the West.
+
+=== TERMS ===
+
+# 6.1 Contextualizing Period 6
+
+topic: 6.1
+term: Gilded Age
+meaning: Name for the late 1800s, when great wealth covered over serious social problems
+
+topic: 6.1
+term: Industrialization
+meaning: The shift from making goods by hand to making them with machines in factories
+
+topic: 6.1
+term: Urbanization
+meaning: The growth of cities as more people move to them
+
+# 6.2 Westward Expansion: Economic Development
+
+topic: 6.2
+term: Homestead Act
+meaning: Law that gave settlers 160 acres of public land if they lived on it for five years
+
+topic: 6.2
+term: Transcontinental
+meaning: Crossing from one side of a landmass to the other, like the railroad finished in Utah in 1869
+
+topic: 6.2
+term: Boomtown
+meaning: A community that grows very fast, often after gold or silver is found nearby
+
+topic: 6.2
+term: The Grange
+meaning: Farmers’ organization that backed cooperatives and limits on railroad rates
+
+topic: 6.2
+term: Cooperative
+meaning: A business owned by its members, which farmers used to buy supplies at lower prices
+
+topic: 6.2
+term: Barbed wire
+meaning: Sharp fencing that helped close the open range
+
+# 6.3 Westward Expansion: Social and Cultural Development
+
+topic: 6.3
+term: Reservation
+meaning: Land set aside by the US government where American Indians were made to live
+
+topic: 6.3
+term: Dawes Act
+meaning: Law that split tribal land into plots for individual families
+
+topic: 6.3
+term: Ghost Dance
+meaning: Religious movement that promised Plains peoples the return of their lands and way of life
+
+topic: 6.3
+term: Exodusters
+meaning: African Americans who moved from the South to Kansas around 1879
+
+topic: 6.3
+term: Assimilation
+meaning: Giving up one’s own culture to take on the culture of a larger group
+
+topic: 6.3
+term: Sitting Bull
+meaning: Lakota leader who resisted US control of the Plains
+
+# 6.4 The “New South”
+
+topic: 6.4
+term: New South
+meaning: A vision of a Southern economy built on industry instead of mostly on farming
+
+topic: 6.4
+term: Sharecropping
+meaning: Farming someone else’s land and paying with part of the harvest
+
+topic: 6.4
+term: Jim Crow laws
+meaning: State and local rules in the South that forced racial segregation
+
+topic: 6.4
+term: Crop lien
+meaning: A loan for supplies that a farmer promised to repay from the coming harvest
+
+topic: 6.4
+term: Lynching
+meaning: The murder of a person by a mob without a legal trial
+
+topic: 6.4
+term: Ida B Wells
+meaning: Journalist who exposed the truth about lynching
+
+# 6.5 Technological Innovation
+
+topic: 6.5
+term: Bessemer process
+meaning: Method that blew air through melted iron to make steel cheaply
+
+topic: 6.5
+term: Telegraph
+meaning: Device that sent coded messages quickly over wires
+
+topic: 6.5
+term: Patent
+meaning: A legal right that stops others from copying an invention for a set time
+
+topic: 6.5
+term: Kerosene
+meaning: Lamp fuel made from crude oil
+
+topic: 6.5
+term: Thomas Edison
+meaning: Inventor known for the light bulb and the Menlo Park laboratory
+
+topic: 6.5
+term: Alexander Graham Bell
+meaning: Inventor who patented the telephone in 1876
+
+# 6.6 The Rise of Industrial Capitalism
+
+topic: 6.6
+term: Monopoly
+meaning: Nearly complete control of an industry by one company
+
+topic: 6.6
+term: Trust
+meaning: A group of companies run by one board to limit competition
+
+topic: 6.6
+term: Vertical integration
+meaning: Owning every step of making a product, from raw materials to sale
+
+topic: 6.6
+term: Horizontal integration
+meaning: Combining companies that do the same kind of business
+
+topic: 6.6
+term: Holding company
+meaning: A business that owns enough stock in other firms to control them
+
+topic: 6.6
+term: Corporation
+meaning: A business owned by people who buy shares of its stock
+
+# 6.7 Labor in the Gilded Age
+
+topic: 6.7
+term: Real wages
+meaning: Pay measured by how much it can actually buy
+
+topic: 6.7
+term: Collective bargaining
+meaning: Talks between a union and an employer over pay and conditions
+
+topic: 6.7
+term: Strike
+meaning: When workers stop working to pressure their employer
+
+topic: 6.7
+term: Lockout
+meaning: When an employer keeps workers out during a labor dispute
+
+topic: 6.7
+term: Strikebreaker
+meaning: A person hired to work in place of someone who has walked off the job
+
+topic: 6.7
+term: Knights of Labor
+meaning: Large union of the 1880s that welcomed both skilled and unskilled workers
+
+topic: 6.7
+term: Pullman Strike
+meaning: 1894 railroad walkout that was ended by federal troops
+
+# 6.8 Immigration and Migration in the Gilded Age
+
+topic: 6.8
+term: Tenement
+meaning: A crowded city apartment building with poor living conditions
+
+topic: 6.8
+term: Push factor
+meaning: A reason to leave a place, such as poverty or persecution
+
+topic: 6.8
+term: Pull factor
+meaning: A reason to move to a place, such as jobs or freedom
+
+topic: 6.8
+term: Ethnic enclave
+meaning: A neighborhood where people who share a culture live close together
+
+topic: 6.8
+term: Ellis Island
+meaning: Immigration station in New York Harbor that opened in 1892
+
+# 6.9 Responses to Immigration in the Gilded Age
+
+topic: 6.9
+term: Social Darwinism
+meaning: The belief that the rich succeed because they are the fittest
+
+topic: 6.9
+term: Nativism
+meaning: Favoring people born in a country over immigrants
+
+topic: 6.9
+term: Settlement house
+meaning: A community center that offered classes and services to the urban poor
+
+topic: 6.9
+term: Hull House
+meaning: The Chicago center opened by Jane Addams and Ellen Gates Starr
+
+topic: 6.9
+term: Americanization
+meaning: Efforts to get immigrants to learn English and take on US customs
+
+# 6.10 Development of the Middle Class
+
+topic: 6.10
+term: Gospel of Wealth
+meaning: Andrew Carnegie’s idea that the rich have a duty to use their money for the public good
+
+topic: 6.10
+term: Middle class
+meaning: Group between the rich and the poor, including managers, clerks and professionals
+
+topic: 6.10
+term: Leisure time
+meaning: Hours free from work, often spent on sports, shows and amusement parks
+
+topic: 6.10
+term: Department store
+meaning: A large shop selling many kinds of goods in separate sections
+
+topic: 6.10
+term: Philanthropy
+meaning: Giving money to help others, such as funding libraries and colleges
+
+topic: 6.10
+term: Suburb
+meaning: A community at the edge of a city, often reached by streetcar or train
+
+topic: 6.10
+term: Consumer culture
+meaning: A way of life centered on buying goods and entertainment
+
+topic: 6.10
+term: Clerical work
+meaning: Office jobs such as typing, filing and keeping records
+
+# 6.11 Reform in the Gilded Age
+
+topic: 6.11
+term: Social Gospel
+meaning: Movement urging Christians to fight poverty and improve city life
+
+topic: 6.11
+term: Suffrage
+meaning: The right to vote
+
+topic: 6.11
+term: Temperance
+meaning: Movement against drinking alcohol
+
+topic: 6.11
+term: Utopian
+meaning: Imagining a perfect society
+
+topic: 6.11
+term: Socialism
+meaning: System in which the public or the government owns major industries
+
+# 6.12 Controversies over the Role of Government in the Gilded Age
+
+topic: 6.12
+term: Laissez-faire
+meaning: The view that government should leave business alone
+
+topic: 6.12
+term: Subsidy
+meaning: Government money or land given to support a business
+
+topic: 6.12
+term: Tariff
+meaning: A tax on imported goods
+
+topic: 6.12
+term: Regulation
+meaning: Government rules that control how businesses act
+
+topic: 6.12
+term: Antitrust
+meaning: Describes laws meant to stop companies from crushing competition
+
+# 6.13 Politics in the Gilded Age
+
+topic: 6.13
+term: Political machine
+meaning: A party organization that traded jobs and favors for votes
+
+topic: 6.13
+term: Populist Party
+meaning: Political party of the 1890s that spoke for farmers and wanted free silver
+
+topic: 6.13
+term: Free silver
+meaning: Plan to make more money by coining an unlimited amount of a metal other than gold
+
+topic: 6.13
+term: Gold standard
+meaning: System in which paper money can be exchanged for a fixed amount of a precious metal
+
+topic: 6.13
+term: Patronage
+meaning: Giving government jobs to political supporters
+
+topic: 6.13
+term: Pendleton Act
+meaning: Law that made some federal jobs depend on test scores instead of political favors
+
+topic: 6.13
+term: Boss Tweed
+meaning: Head of a corrupt New York political machine
+
+# 6.14 Continuity and Change in Period 6
+
+topic: 6.14
+term: Continuity
+meaning: Something that stays the same over a period of time
+
+topic: 6.14
+term: Turning point
+meaning: A moment when events lead to major, lasting change
+
+topic: 6.14
+term: Consolidation
+meaning: Joining many smaller companies into fewer, larger ones
+
+topic: 6.14
+term: Agrarian
+meaning: Having to do with farms and farming
+
+=== SORTS (for Sorting Office) ===
+
+topic: 6.1
+sort: Sort each detail: did it grow or shrink from 1865 to 1898?
+group: Grew
+item: Number of people living in cities
+why: Factories drew workers from farms and from abroad.
+item: Miles of railroad track
+why: Lines crossed the continent several times over by the 1890s.
+item: Steel production
+why: Cheaper methods made steel common in rails and buildings.
+item: Size of the largest corporations
+why: Mergers and trusts created giant companies.
+group: Shrank
+item: Bison herds on the Plains
+why: Mass hunting left only a small number alive.
+item: Land held by American Indian nations
+why: War, broken treaties and the Dawes Act took much of it.
+item: Prices farmers got for wheat and cotton
+why: Rising harvests pushed prices down.
+
+topic: 6.2
+sort: What helped farmers on the Great Plains, and what hurt them?
+group: Helped
+item: Steel plows
+why: They could cut through thick prairie soil.
+item: The Homestead Act
+why: It offered public land for a small fee.
+item: Mechanical reapers
+why: They harvested grain much faster than hand tools.
+item: Buying supplies through cooperatives
+why: Members got better prices by buying together.
+group: Hurt
+item: High railroad shipping rates
+why: Many farmers had only one railroad to choose from.
+item: Falling crop prices
+why: Farmers earned less for each bushel.
+item: Droughts and grasshoppers
+why: Whole harvests could be lost.
+item: High-interest loans
+why: Debt was hard to repay when prices dropped.
+
+topic: 6.3
+sort: Sort each action: government policy or American Indian resistance?
+group: Government policy
+item: Dividing tribal land into plots
+why: This was the goal of the Dawes Act of 1887.
+item: Sending children to boarding schools far from home
+why: Schools tried to erase Native languages and customs.
+item: Moving nations onto reservations
+why: This opened more land to settlers.
+item: Breaking the Fort Laramie Treaty after gold was found
+why: Miners entered the Black Hills, which the treaty had protected.
+group: Resistance
+item: Fighting at the Little Bighorn
+why: Lakota and Cheyenne fighters defeated Custer.
+item: Taking part in the Ghost Dance
+why: It was a peaceful religious movement that alarmed officials.
+item: Chief Joseph leading the Nez Perce toward Canada
+why: They tried to escape being forced onto a reservation.
+item: Secretly keeping languages and ceremonies alive
+why: Many people kept their identity despite pressure.
+
+topic: 6.4
+sort: Did each detail show change or continuity in the South after the Civil War?
+group: Change
+item: Textile mills opened in small towns
+why: Boosters promoted industry as part of a New South.
+item: Birmingham became a center for iron and steel
+why: The city was founded in 1871 near coal and iron ore.
+item: Black colleges such as Tuskegee opened
+why: Enslaved people had been barred from schooling in most of the South.
+group: Continuity
+item: Cotton stayed the main crop in many areas
+why: Farming still led the economy.
+item: Large landowners held much of the power
+why: Many families still farmed land owned by others.
+item: Black Southerners faced violence and unequal laws
+why: Slavery ended, but oppression continued in new forms.
+
+topic: 6.5
+sort: Match each innovation to what it mainly improved
+group: Communication
+item: Telephone
+why: Bell patented it in 1876.
+item: Telegraph
+why: Messages traveled over wires in minutes.
+group: Transportation
+item: Electric streetcar
+why: It let people live farther from work.
+item: Railroad air brake
+why: Trains could stop more safely, so they could run longer and faster.
+item: Refrigerated rail car
+why: Fresh meat could travel across the country.
+group: Production
+item: Bessemer converter
+why: It made steel cheaply.
+item: Electric motors in factories
+why: Machines no longer depended on water or steam power nearby.
+
+topic: 6.6
+sort: Vertical or horizontal integration?
+group: Vertical
+item: A steel company buys iron mines
+why: It now controls its raw material.
+item: A meatpacker buys its own rail cars
+why: It now controls how its product is shipped.
+item: A sugar refiner buys plantations that grow cane
+why: It now controls an earlier step.
+item: A shoe factory opens its own stores
+why: It now controls the final sale.
+group: Horizontal
+item: An oil refiner buys a rival refinery
+why: Both companies do the same step.
+item: Two steel mills merge
+why: Both companies make the same product.
+item: A tobacco company buys four other tobacco companies
+why: It removes its competition.
+item: One bank takes over other banks
+why: They are in the same business.
+
+topic: 6.7
+sort: Who used each tactic in labor disputes?
+group: Workers
+item: Going on strike
+why: Stopping work cost the company money.
+item: Asking the public to boycott a company
+why: A drop in sales could pressure owners.
+item: Forming a union
+why: Acting together gave workers more power.
+item: Marching for an eight-hour day
+why: Workers wanted time for rest and family.
+group: Owners
+item: Making workers sign yellow-dog contracts
+why: Workers had to promise not to join a union.
+item: Hiring Pinkerton agents
+why: Private guards protected strikebreakers and watched unions.
+item: Sharing a blacklist of union members
+why: Those named had trouble finding work.
+item: Locking workers out of the plant
+why: Workers lost pay until they gave in.
+
+topic: 6.8
+sort: Push factor or pull factor for immigrants?
+group: Push
+item: Religious persecution
+why: Many Jews fled attacks in the Russian Empire.
+item: Too little farmland at home
+why: Growing families could not support themselves.
+item: Being forced to serve in an army
+why: Some young men left to avoid it.
+item: Crop failure and hunger
+why: People left to survive.
+group: Pull
+item: Factory jobs in American cities
+why: Industry needed workers.
+item: Letters from relatives describing better pay
+why: News from family encouraged others to come.
+item: Greater religious freedom
+why: People hoped to worship openly.
+item: Cheap farmland in the West
+why: Railroads advertised land in Europe.
+
+topic: 6.9
+sort: Did each response welcome or oppose immigrants?
+group: Helped immigrants
+item: Hull House English classes
+why: Settlement houses helped newcomers adjust.
+item: Aid societies formed by ethnic communities
+why: They offered loans, insurance and support.
+item: Political machines finding people jobs
+why: Machines helped, but expected votes in return.
+group: Opposed immigrants
+item: The Chinese Exclusion Act
+why: It banned most Chinese laborers from entering.
+item: The American Protective Association
+why: This group campaigned against Catholics.
+item: Literacy tests proposed in Congress
+why: They were meant to keep many southern and eastern Europeans out.
+
+topic: 6.10
+sort: Who most likely lived this way in a city of the 1890s?
+group: Middle class
+item: A manager riding a streetcar home to a suburb
+why: Streetcar suburbs grew with the middle class.
+item: A family spending Saturday at a department store
+why: Salaries left money for shopping.
+item: A woman working as a typist before marriage
+why: Offices hired many women from middle-class families.
+item: A daughter leaving for a women’s college
+why: College was open mainly to families with money.
+group: Working class
+item: Six people sharing two tenement rooms
+why: Low pay forced families into crowded housing.
+item: A twelve-year-old working in a textile mill
+why: Families needed the wages.
+item: A steelworker on a twelve-hour shift
+why: Long hours were common in heavy industry.
+
+topic: 6.11
+sort: Match each reformer or group to its main cause
+group: Women’s suffrage
+item: Susan B. Anthony
+why: She spent decades working for the vote.
+item: Elizabeth Cady Stanton
+why: She helped lead the fight from the Seneca Falls Convention onward.
+group: Temperance
+item: Woman’s Christian Temperance Union
+why: It campaigned against alcohol.
+item: Frances Willard
+why: She led the WCTU for almost two decades.
+group: Helping the poor
+item: Jane Addams
+why: She cofounded Hull House.
+item: Jacob Riis
+why: His photographs exposed life in the tenements.
+item: Social Gospel ministers
+why: They linked faith to fighting poverty.
+
+topic: 6.12
+sort: Would each person want more or less government action in the economy?
+group: More
+item: A farmer who wants limits on railroad rates
+why: Regulation would mean new federal or state rules.
+item: A small oil company being crushed by a trust
+why: Antitrust laws could protect competition.
+item: A reformer who wants a ban on child labor
+why: This would require a new law.
+item: Someone jobless in 1893 asking for public works
+why: Coxey’s Army marched to Washington for this in 1894.
+group: Less
+item: A supporter of laissez-faire
+why: The idea is that government should leave business alone.
+item: A Social Darwinist
+why: They argued that helping the weak interfered with natural competition.
+item: A factory owner fighting safety rules
+why: Rules would add to costs.
+
+topic: 6.13
+sort: Sort each position by the 1896 candidate who held it
+group: Bryan
+item: Free coinage of silver
+why: Bryan said it would help farmers in debt.
+item: Attacked bankers in the “Cross of Gold” speech
+why: The speech won him the Democratic nomination.
+item: Had the support of the Populists
+why: They nominated him too.
+group: McKinley
+item: Keeping the gold standard
+why: Business leaders wanted a stable dollar.
+item: A high protective tariff
+why: Republicans said it protected factory jobs.
+item: Campaigned from his front porch in Ohio
+why: Supporters traveled to hear him speak.
+
+topic: 6.14
+sort: Change or continuity from 1865 to 1898?
+group: Change
+item: The federal government began regulating railroads
+why: The Interstate Commerce Act passed in 1887.
+item: Large corporations came to dominate industry
+why: Small firms had been the norm earlier.
+item: Bison nearly vanished from the Plains
+why: Herds had once numbered in the millions.
+group: Continuity
+item: Women could not vote in national elections
+why: The 19th Amendment came in 1920.
+item: Black Americans faced racial discrimination
+why: It took new legal forms after slavery ended.
+item: Cotton was a major Southern crop
+why: It had been before the war, too.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 6.2
+year: 1862
+event: The Homestead Act offers public land to settlers
+why: It passed during the Civil War but shaped the West for decades.
+
+topic: 6.2
+year: 1869
+event: The first transcontinental railroad is completed
+why: Federal land grants and loans helped pay for it. It opened the West to settlers and tied together a national market.
+
+topic: 6.6
+year: 1870
+event: John D. Rockefeller forms the Standard Oil Company
+why: Standard Oil bought out rival refineries, a strategy called horizontal integration, and came to control most US oil refining.
+
+topic: 6.3
+year: 1876
+event: Lakota and Cheyenne warriors defeat Custer at the Battle of the Little Bighorn
+why: The US Army responded with a larger campaign that forced most Plains peoples onto reservations.
+
+topic: 6.7
+year: 1877
+event: The Great Railroad Strike spreads across the country after wage cuts
+why: President Hayes sent federal troops against the strikers. It showed how often government sided with business over labor.
+
+topic: 6.5
+year: 1879
+event: Thomas Edison’s team makes a light bulb that burns for hours
+why: Electric lighting soon spread in cities.
+
+topic: 6.9
+year: 1882
+event: The Chinese Exclusion Act bans most immigration from China
+why: Nativists blamed Chinese workers for low wages. It was the first major US law to bar immigrants by nationality.
+
+topic: 6.13
+year: 1883
+event: The Pendleton Act creates merit exams for some federal jobs
+why: A disappointed office seeker had assassinated President Garfield. The law began to replace the patronage, or spoils, system.
+
+topic: 6.7
+year: 1886
+event: A bomb explodes at a labor rally in Chicago’s Haymarket Square
+why: Many Americans linked unions with radicals afterward, and the Knights of Labor lost members quickly.
+
+topic: 6.3
+year: 1887
+event: The Dawes Act breaks up tribal lands into individual plots
+why: The law aimed to force assimilation. Tribes lost about two thirds of their land over the next decades.
+
+topic: 6.12
+year: 1887
+event: The Interstate Commerce Act sets federal rules for railroads
+why: Farmers had protested unfair shipping rates. The law was an early step away from laissez-faire, though enforcement was weak.
+
+topic: 6.9
+year: 1889
+event: Jane Addams opens Hull House in Chicago
+why: Settlement houses offered classes, child care and other help to immigrants living in crowded cities.
+
+topic: 6.10
+year: 1889
+event: Andrew Carnegie publishes the essay known as “The Gospel of Wealth”
+why: He argued that the rich had a duty to use their money for the public good. He later paid for libraries and schools.
+
+topic: 6.12
+year: 1890
+event: The Sherman Antitrust Act outlaws business combinations that restrain trade
+why: It targeted trusts, but the courts read it narrowly and at first often used it against unions.
+
+topic: 6.3
+year: 1890
+event: US soldiers kill hundreds of Lakota people at Wounded Knee
+why: The Army was trying to suppress the Ghost Dance movement. The massacre marked the end of most armed Native resistance on the Plains.
+
+topic: 6.7
+year: 1892
+event: Steelworkers battle Pinkerton guards in the Homestead Strike
+why: Carnegie’s company broke the strike with help from the state militia, a major setback for steelworkers’ unions.
+
+topic: 6.13
+year: 1892
+event: The People’s (Populist) Party adopts its Omaha Platform
+why: Farmers hurt by debt and railroad rates called for a stronger government role in the economy, including public ownership of railroads.
+
+topic: 6.8
+year: 1892
+event: The Ellis Island immigration station opens in New York Harbor
+why: About 12 million people passed through it by 1954.
+
+topic: 6.12
+year: 1893
+event: A financial panic begins the worst depression of the century
+why: Hundreds of banks failed and millions of people lost their jobs.
+
+topic: 6.7
+year: 1894
+event: The Pullman Strike halts rail traffic across much of the country
+why: President Cleveland sent in federal troops, and union leader Eugene V. Debs went to jail.
+
+topic: 6.4
+year: 1896
+event: Plessy v. Ferguson upholds “separate but equal”
+why: The Supreme Court allowed segregation by law, which strengthened Jim Crow across the South.
+
+topic: 6.13
+year: 1896
+event: William Jennings Bryan gives his “Cross of Gold” speech
+why: Bryan won Democratic and Populist support by calling for silver money to help farmers in debt. He lost the election to William McKinley.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 6.3, 6.6, 6.7, 6.9, 6.11
+group: Tools workers used in labor disputes
+words: Strike, Union, Boycott, Picket line
+why: Workers acted together to pressure owners for better pay and hours.
+group: Leaders of big business
+words: Carnegie, Rockefeller, Vanderbilt, Morgan
+why: They built fortunes in steel, oil, railroads and banking.
+group: Native leaders who resisted removal
+words: Sitting Bull, Crazy Horse, Chief Joseph, Geronimo
+why: Each resisted being forced onto a reservation.
+group: Reformers
+words: Addams, Riis, Willard, Anthony
+why: They worked on settlement houses, housing, temperance and women’s suffrage.
+
+topic: 6.2, 6.5, 6.10, 6.13
+group: Inventions of the late 1800s
+words: Telephone, Phonograph, Light bulb, Typewriter
+why: New technology changed homes and offices.
+group: People making a living in the West
+words: Miner, Rancher, Homesteader, Cowboy
+why: Land, minerals and cattle drew many people west.
+group: Ways city people had fun
+words: Vaudeville shows, Baseball games, Amusement parks, Dance halls
+why: More leisure time created a growing entertainment business.
+group: Goals of the Populists
+words: Free silver, Income tax, Railroad control, Secret ballot
+why: Populists wanted more help for farmers and more power for voters.
+
+topic: 6.3, 6.4, 6.8, 6.9, 6.10, 6.12, 6.13
+group: Homelands of many new immigrants
+words: Italy, Poland, Russia, Greece
+why: A growing share of immigrants came from southern and eastern Europe.
+group: Features of crowded cities
+words: Tenements, Streetcars, Settlement houses, Political machines
+why: Fast growth created problems and new ways of dealing with them.
+group: Life in the New South
+words: Sharecropping, Cotton mills, Jim Crow, Crop liens
+why: Some industry grew, but farming, debt and segregation shaped daily life.
+group: Federal laws, by short name
+words: Dawes, Sherman, Pendleton, Interstate Commerce
+why: They dealt with Native land, trusts, government jobs and railroads.
+
+topic: 6.3
+group: Ways to make a living in the West
+words: Mining, Ranching, Farming, Railroad building
+why: Migrants moved west hoping for independence, and these jobs drew them to rural areas and boomtowns.
+group: American Indian nations of the West
+words: Lakota Sioux, Nez Perce, Cheyenne, Apache
+why: Each of these nations fought to keep its land and way of life as settlers moved west.
+group: Conflicts with the US Army
+words: Little Bighorn, Wounded Knee, Red Cloud’s War, Red River War
+why: Competition for land led to violence. The government used the army against Native resistance.
+group: Federal actions against American Indians
+words: Reservations, Dawes Act, Boarding schools, Broken treaties
+why: These policies took land, denied tribal sovereignty and pushed American Indians to assimilate.
+
+topic: 6.2, 6.4
+group: Problems for farmers on the Plains
+words: Drought, Locusts, Falling crop prices, High railroad rates
+why: Farmers grew more than ever, but nature, low prices and shipping costs kept many in debt.
+group: Ways farmers fought back
+words: The Grange, Cooperatives, Farmers’ Alliances, Granger laws
+why: Farmers organized to buy and sell together and to push states to limit railroad rates.
+group: Farming in the New South
+words: Sharecropping, Tenant farming, Crop liens, Cotton
+why: Leaders promised an industrial New South, but most people still farmed, often on land they did not own.
+group: Laws and grants that gave away public land
+words: Homestead Act, Pacific Railway Act, Morrill Act, Railroad land grants
+why: Free or cheap federal land went to settlers, railroads and states that built colleges.
+
+topic: 6.5, 6.6, 6.7
+group: New inventions
+words: Telephone, Light bulb, Typewriter, Phonograph
+why: New technology changed how people worked, communicated and spent their evenings.
+group: Leaders of big business
+words: Carnegie, Rockefeller, Vanderbilt, J. P. Morgan
+why: They led steel, oil, railroads and banking. Supporters called them captains of industry, and critics called them robber barons.
+group: Ways to grow a giant company
+words: Trust, Holding company, Vertical integration, Horizontal integration
+why: Each one helped a business control more of its industry and limit competition.
+group: Places and events in labor conflicts
+words: Haymarket, Homestead, Pullman, Great Railroad Strike
+why: Homestead was a steel strike and Pullman a railroad car strike. Haymarket was a labor rally in Chicago that turned deadly.
+
+topic: 6.7
+group: What workers wanted
+words: Eight-hour day, Higher pay, Safer factories, Less child labor
+why: Industrial jobs often meant long hours, low pay and danger, and many children worked too.
+group: National labor unions
+words: Knights of Labor, AFL, National Labor Union, American Railway Union
+why: Workers joined national unions because one worker alone had little power against a large company.
+group: Ways workers put pressure on owners
+words: Strike, Boycott, Picket line, Collective bargaining
+why: Acting together gave workers more power to win better pay and conditions.
+group: Ways owners fought unions
+words: Lockout, Blacklist, Pinkertons, Yellow-dog contract
+why: Owners shut workers out, refused to hire union members, hired guards and made workers promise not to join a union.
+
+topic: 6.8, 6.9
+group: Reasons to leave home
+words: Poverty, Religious persecution, Crop failure, Military draft
+why: These are push factors. They drove people out of their home countries.
+group: Homelands of many new immigrants
+words: Italy, Poland, Russia, China
+why: In this period many immigrants came from southern and eastern Europe and from Asia.
+group: Sources of help for newcomers
+words: Settlement houses, Mutual aid societies, Political machines, Ethnic newspapers
+why: They offered classes, money, jobs or news. Political machines expected votes in return.
+group: Signs of hostility to immigrants
+words: Chinese Exclusion Act, Nativism, Literacy test plans, Anti-Chinese riots
+why: Nativists wanted to limit immigration, and some used laws or violence to do it.
+
+topic: 6.9, 6.10, 6.11, 6.13
+group: Free-time fun in the cities
+words: Baseball, Amusement parks, Vaudeville, Bicycling
+why: A growing middle class had more leisure time, which helped consumer culture expand.
+group: Reform causes
+words: Women’s suffrage, Temperance, Social Gospel, Settlement houses
+why: Reformers wanted to fix social problems. Women led much of this work.
+group: Fights in national politics
+words: Tariffs, Gold standard, Free silver, Patronage
+why: The parties argued over trade taxes, what should back the dollar, and who should get government jobs.
+group: Ideas used to defend great wealth
+words: Social Darwinism, Gospel of Wealth, Laissez-faire, Survival of the fittest
+why: They said success was natural, that the rich should give wisely, and that government should stay out of business.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 6.3
+quote: … every Indian born within the territorial limits of the United States who has voluntarily taken up, within said limits, his residence separate and apart from any tribe of Indians therein, and has adopted the habits of civilized life, is hereby declared to be a citizen of the United States …
+credit: Law passed by the US Congress, 1887
+question: What did a Native American have to do to become a citizen under this law?
+right: Live apart from the tribe and adopt white American ways
+wrong: Serve in the US Army and swear an oath of loyalty
+wrong: Move onto a reservation that the tribe’s own leaders ran
+wrong: Prove that both parents had been born in the United States
+why: The law offered citizenship to people who lived “separate and apart from any tribe” and took up “the habits of civilized life.”
+question: Which goal of federal policy does the passage best show?
+right: Assimilating Native Americans
+wrong: Protecting tribal governments
+wrong: Moving tribes west of the Mississippi
+wrong: Making treaties with independent nations
+why: Making citizenship depend on leaving the tribe was meant to replace tribal life with white American culture.
+question: Which was an effect of this law, the Dawes Act, by the early 1900s?
+right: Tribes lost most of the land they had held
+wrong: Buffalo herds returned to the Great Plains
+wrong: Most tribes gained seats in state governments
+wrong: Railroads had to return their land grants
+why: The government split reservations into family plots and sold the “surplus,” so most tribal land passed to white owners.
+write: Briefly explain how ONE specific group or event from 1865 to 1898 challenged the kind of policy shown in this law.
+earns: Names a specific group or event, such as the Ghost Dance or the Battle of the Little Bighorn
+earns: Explains how it resisted giving up tribal land or culture
+example: The Ghost Dance movement spread among Plains nations around 1890. By joining in a shared religious ceremony that promised a return of their old way of life, the Lakota and others rejected the government’s demand that they give up their culture.
+
+topic: 6.12
+picture: bosses-of-the-senate.jpg
+describe: Political cartoon titled The Bosses of the Senate. Giant men in top hats with bodies like money bags stand behind small senators at their desks. The bags are labeled with trusts, such as Steel Beam, Copper, Standard Oil, Sugar and Coal. They come in through a wide door marked Entrance for Monopolists. A small door marked Peoples’ Entrance is closed. A sign says: This is a Senate of the monopolists, by the monopolists and for the monopolists!
+credit: Joseph Keppler, Puck, January 23, 1889. Public domain.
+question: Why did the artist draw the trusts so much larger than the senators?
+right: To show that business had power over lawmakers
+wrong: To show that senators were too young to do their jobs
+wrong: To praise trusts for making the country rich
+wrong: To show that the Senate needed more members
+why: The size difference, and the closed “Peoples’ Entrance,” say that big business controlled the Senate and voters did not.
+question: Which Gilded Age development does the cartoon respond to most directly?
+right: Large companies combining to limit competition
+wrong: Farmers moving onto dry land on the Great Plains
+wrong: Immigrants settling in crowded city neighborhoods
+wrong: Southern states passing segregation laws
+why: The money bags are trusts such as Standard Oil, which joined companies together to control prices.
+question: Which later reform came closest to fixing the problem in the cartoon?
+right: Direct election of senators
+wrong: The gold standard
+wrong: Limits on immigration
+wrong: A high protective tariff
+why: In 1889 state legislatures chose senators. The Seventeenth Amendment, ratified in 1913, gave that choice to voters.
+write: Briefly explain ONE way the federal government responded to the concern shown in the cartoon before 1900.
+earns: Names a specific response, such as the Sherman Antitrust Act or the Interstate Commerce Act
+earns: Explains how it tried to limit the power of big business
+example: Congress passed the Sherman Antitrust Act in 1890. It outlawed combinations that restrained trade, so the government could take a trust to court, although courts rarely used it against big companies at first.
+
+topic: 6.4
+quote: But it is difficult to reconcile that boast with a state of the law which, practically, puts the brand of servitude and degradation upon a large class of our fellow citizens,—our equals before the law. The thin disguise of ‘equal’ accommodations for passengers in railroad coaches will not mislead any one, nor atone for the wrong this day done.
+credit: Justice John Marshall Harlan, dissent, Plessy v. Ferguson, 1896. The “boast” is about American freedom.
+question: What is Harlan’s main argument?
+right: Separate train cars treat Black citizens as inferior
+wrong: Railroads should be owned by the federal government
+wrong: Louisiana should build better train cars
+wrong: Train travel should be free for all citizens
+why: He calls “equal” cars a “thin disguise,” because the real purpose was to put a “brand of servitude” on Black citizens.
+question: Which amendment most directly supports Harlan’s phrase “our equals before the law”?
+right: The Fourteenth
+wrong: The First
+wrong: The Tenth
+wrong: The Sixteenth
+why: The Fourteenth Amendment promises every person the equal protection of the laws.
+question: What did the Court’s majority decision in this case lead to?
+right: More segregation laws across the South
+wrong: The end of sharecropping in the South
+wrong: New federal protection for Black voters
+wrong: The return of federal troops to the South
+why: The Court accepted “separate but equal,” so states were free to segregate schools, trains and other public places.
+write: Briefly explain ONE way African Americans responded to segregation or violence in the South between 1877 and 1900.
+earns: Names a specific person, group or action, such as Ida B. Wells or Booker T. Washington
+earns: Explains how it answered segregation, violence or the loss of rights
+example: Ida B. Wells wrote articles and pamphlets that investigated lynchings. She used facts to show that the usual excuses for the killings were false, and she pushed readers in the North and in Britain to speak out.
+
+topic: 6.8
+picture: us-immigration-by-origin.svg
+describe: Column chart of immigrants to the United States, in millions. From Germany, Ireland and the United Kingdom: 1.7 in 1871 to 1880, 2.9 in 1881 to 1890, and 1.2 in 1891 to 1900. From Italy, Russia and Austria-Hungary: 0.2, then 0.9, then 1.8.
+credit: Chart made for this site. Data: US immigration records, published in the Yearbook of Immigration Statistics.
+question: Which change does the chart show?
+right: Most came from different countries by the 1890s
+wrong: Immigration from Italy and Russia fell in every decade
+wrong: Immigration from Germany and Ireland stopped by 1900
+wrong: Fewer immigrants came in the 1880s than in the 1870s
+why: By 1891 to 1900, Italy, Russia and Austria-Hungary sent 1.8 million people, more than the 1.2 million from the older group of countries.
+question: Which best explains the growth of the orange columns?
+right: Poverty and religious persecution in southern and eastern Europe
+wrong: Free western land offered only to southern Europeans
+wrong: A US law that ended immigration from Germany
+wrong: The need for workers on southern cotton plantations
+why: Many Italians left to escape poverty. Many Jewish immigrants from Russia fled violent attacks and unfair laws.
+question: How did many native-born Americans react to the change in the chart?
+right: They called for limits on immigration
+wrong: They asked for more tenement housing
+wrong: They gave up jobs in northern factories
+wrong: They ended public schooling in cities
+why: Nativist groups, such as the American Protective Association and the Immigration Restriction League, wanted fewer newcomers.
+write: Briefly explain ONE way immigrants adapted to life in American cities between 1865 and 1898.
+earns: Names something specific, such as ethnic neighborhoods, newspapers, settlement houses or political machines
+earns: Explains how it helped immigrants live, work or keep their culture
+example: Many immigrants moved into ethnic neighborhoods, such as Little Italy in New York. Living beside people who shared their language and religion helped them find jobs and housing while keeping their traditions.
+
+=== CHARTS (for Skyline) ===
+
+topic: 6.8
+chart: City population
+unit: million people
+when: 1900
+credit: US Census Bureau, Historical Statistics Table HS-7
+think: Factories, ports and railroads pulled people into cities. The biggest ones were in the Northeast and around the Great Lakes, where the jobs were.
+bar: New York
+amount: 3.44
+why: It was the main port for immigrants, and it joined with Brooklyn in 1898.
+bar: Chicago
+amount: 1.7
+why: Railroads made it the place where western grain and cattle met eastern buyers.
+bar: Philadelphia
+short: Phila­delphia
+amount: 1.29
+why: It was a center for textiles, locomotives and other factory work.
+bar: St. Louis
+amount: 0.58
+why: It grew as a river and railroad city on the Mississippi.
+bar: Cleveland
+amount: 0.38
+why: Oil refining and steel brought workers there. Standard Oil started in this city.
+bar: New Orleans
+amount: 0.29
+why: It was the largest city in the South, but far smaller than the northern giants.
+bar: Minneapolis
+short: Minne­apolis
+amount: 0.2
+why: It was a flour milling city close to the wheat farms.
+question: Why were most of the largest cities in 1900 in the Northeast and Midwest?
+right: Most factories and rail lines were there
+wrong: The Homestead Act gave away city lots there
+wrong: Southern states did not allow immigrants
+wrong: Farm work paid the most in those regions
+why: Industry was concentrated there, so immigrants and people leaving farms went there for work.
+
+topic: 6.6
+chart: How many times larger the city got
+number: #×
+unit: its 1870 size
+when: 1870 to 1900
+credit: Worked out from US Census Bureau city populations, 1870 and 1900
+think: This is growth, not size. A city that was already big in 1870 may not have grown the fastest. Look for new industries and railroad hubs.
+bar: Chicago
+amount: 5.7
+why: Meatpacking, steel and railroads brought people in, even after the fire of 1871.
+bar: Cleveland
+amount: 4.1
+why: Oil refining and steel took off there.
+bar: Pittsburgh
+amount: 3.7
+why: Carnegie’s steel mills were in and around the city.
+bar: Buffalo
+amount: 3
+why: Grain and iron ore moved from Great Lakes ships to trains there.
+bar: San Francisco
+amount: 2.3
+why: The gold rush came first, so much of its early growth was before 1870.
+bar: Philadelphia
+short: Phila­delphia
+amount: 1.9
+why: It was already the second largest city, so doubling took a lot of people.
+bar: New Orleans
+amount: 1.5
+why: Railroads took trade away from the Mississippi River, and the South had fewer factories.
+question: What did the fastest growing cities of this period have in common?
+right: Heavy industry and good rail or lake transportation
+wrong: Large plantations close to the city
+wrong: Laws that limited new factories
+wrong: A location in the former Confederacy
+why: Coal, iron ore, oil and livestock had to be moved and processed. Cities that did both grew fastest.
+
+topic: 6.4
+chart: Share of people living in cities and towns
+number: #%
+unit: of the state
+when: 1900
+credit: US Census Bureau urban shares, as listed on Wikipedia, Urbanization in the United States
+think: Henry Grady promised a “New South” full of factories. Did it happen? Compare the South in 1900 with the industrial Northeast.
+bar: Rhode Island
+amount: 88.3
+why: It was packed with textile mills.
+bar: New York
+amount: 72.9
+why: New York City alone held almost half of the state’s people.
+bar: Illinois
+amount: 54.3
+why: More than a third of the state lived in Chicago.
+bar: Colorado
+amount: 48.3
+why: Mining towns and Denver held many of its people.
+bar: Iowa
+amount: 25.6
+why: Most families there farmed.
+bar: Texas
+amount: 17.1
+why: Cotton and cattle kept most people on the land.
+bar: Alabama
+amount: 11.9
+why: Birmingham made iron and steel, but most people still farmed cotton.
+bar: Mississippi
+short: Missis­sippi
+amount: 7.7
+why: Most people farmed cotton, many of them as sharecroppers.
+question: What do the numbers from southern states suggest about the “New South”?
+right: The South was still mostly farm country in 1900
+wrong: The South had passed the North in factory work
+wrong: Most southerners had moved to large cities
+wrong: Sharecropping had ended by 1900
+why: Some mills and steel plants were built, but most southerners still lived by farming, often as sharecroppers or tenants.
+
+topic: 6.8
+chart: Immigrants living in the US, by birthplace
+unit: million people
+when: 1900
+credit: US Census Bureau, Working Paper 81, foreign-born population by country of birth
+think: This counts everyone born in that country who lived here in 1900, including people who came decades earlier. Groups that started coming before the Civil War had a head start.
+bar: Germany
+amount: 2.66
+why: Germans had been coming in large numbers since the 1840s.
+bar: Ireland
+amount: 1.62
+why: Large numbers came during and after the famine of the 1840s.
+bar: Canada
+amount: 1.18
+why: Many crossed the border for factory jobs in New England and Michigan.
+bar: England
+amount: 0.84
+why: Many skilled miners and mill workers came from England.
+bar: Sweden
+amount: 0.58
+why: Many Swedes farmed in Minnesota and nearby states.
+bar: Italy
+amount: 0.48
+why: Most Italians came after 1880, so the total was still growing.
+bar: Austria
+amount: 0.28
+why: This was part of the newer wave from eastern and central Europe.
+bar: China
+amount: 0.08
+why: The Chinese Exclusion Act of 1882 shut out most Chinese workers.
+question: Where did most of the “new immigrants” of the late 1800s come from?
+right: Southern and eastern Europe
+wrong: Northern and western Europe
+wrong: Mexico and Central America
+wrong: West Africa and the Caribbean
+why: Italians, Poles, Russian Jews and others came in growing numbers after 1880. In 1900 the older groups were still larger.
+
+topic: 6.9
+chart: How the number of immigrants from each country changed
+number: #×
+unit: the 1880 number
+when: 1880 to 1900
+credit: Worked out from US Census Bureau, Working Paper 81, foreign-born population by country of birth
+think: A 2 means twice as many people from that country lived here in 1900 as in 1880. A number under 1 means there were fewer. Remember which groups were new, and which one Congress shut out.
+bar: Hungary
+amount: 12.6
+why: Many Hungarians came to work in mines and steel mills.
+bar: Italy
+amount: 10.9
+why: Poverty in southern Italy pushed people to leave.
+bar: Poland
+amount: 7.9
+why: Poles left lands ruled by Russia, Germany and Austria to find work.
+bar: Sweden
+amount: 3
+why: Farm troubles at home kept Swedes coming in the 1880s.
+bar: Norway
+amount: 1.9
+why: Norwegians were still coming, but they were not a new group.
+bar: Germany
+amount: 1.4
+why: The number was already large in 1880, so it grew more slowly.
+bar: China
+amount: 0.8
+why: It went down. The Chinese Exclusion Act of 1882 kept most Chinese workers out.
+question: How did many native-born Americans respond to this change in who was arriving?
+right: Nativist groups pushed for limits on immigration
+wrong: Congress paid for travel from southern Europe
+wrong: States gave immigrants the first pick of land
+wrong: Labor unions all welcomed low-paid newcomers
+why: Nativists wanted fewer immigrants, especially Catholics, Jews and Asians. The Chinese Exclusion Act was the first law to bar workers from one nation.
+
+topic: 6.6
+chart: Steel made by each country
+unit: million tons
+when: 1900
+credit: Paul Kennedy, The Rise and Fall of the Great Powers, as listed on theworldwars.net
+think: Steel went into rails, bridges and machines, so it shows who was industrializing. Think about coal, iron ore, railroads and new ways of making steel, such as the Bessemer process.
+bar: United States
+amount: 10.3
+why: It had huge supplies of coal and iron ore, and Carnegie’s mills cut costs again and again.
+bar: Germany
+amount: 6.3
+why: It grew quickly after it was united in 1871.
+bar: Britain
+amount: 5
+why: It industrialized first, but the United States and Germany had passed it.
+bar: Russia
+amount: 2.2
+why: It started late and was still mostly farm country.
+bar: France
+amount: 1.5
+why: It had less coal than its rivals.
+bar: Austria-Hungary
+amount: 1.1
+why: Most of the empire was still farmland.
+bar: Italy
+amount: 0.1
+why: It had very little coal or iron ore.
+question: What helped Andrew Carnegie sell steel for less than his rivals?
+right: He owned each step, from the ore to the finished steel
+wrong: He bought most of his steel from Britain
+wrong: He paid the highest wages in the industry
+wrong: The government set the price of steel for him
+why: Owning the mines, ships, railroads and mills is vertical integration. It cut costs at every step.
+
+topic: 6.13
+chart: Vote for the Populist, James Weaver
+number: #%
+unit: of the state’s vote
+when: 1892
+credit: Wikipedia, 1892 United States presidential election, results by state
+think: The Populists spoke for farmers in debt and wanted more silver in the money supply. Where would that win votes, and where would it scare people off?
+bar: Nevada
+amount: 66.8
+why: Silver mining was its main business, so free silver was popular.
+bar: Colorado
+amount: 57.1
+why: Silver miners there wanted the government to buy more silver.
+bar: Kansas
+amount: 50.2
+why: Farmers with heavy debts and low wheat prices made it a Populist center.
+bar: Nebraska
+amount: 41.5
+why: Farmers there were angry about railroad rates and debt.
+bar: Alabama
+amount: 36.6
+why: Poor cotton farmers backed the Populists against the state’s Democrats.
+bar: Texas
+amount: 23.6
+why: The Farmers’ Alliance started there, but most voters stayed with the Democrats.
+bar: Iowa
+amount: 4.7
+why: Farmers there raised corn and hogs and were doing better than wheat farmers farther west.
+bar: New York
+amount: 1.2
+why: Bankers and factory workers had little to gain from higher farm prices.
+question: Why did many farmers want more silver in the money supply?
+right: Prices would rise, and debts would be easier to pay
+wrong: Banks would be able to raise interest rates
+wrong: Factory goods from Europe would cost less
+wrong: Railroads would have to pay them in gold
+why: More money in circulation causes inflation. Farmers would get more for their crops while their debts stayed the same.
+
+=== PEOPLE (for Mystery Portrait) ===
+
+# 6.6 The Rise of Industrial Capitalism
+
+topic: 6.6
+person: Andrew Carnegie
+lived: 1835–1919
+picture: andrew-carnegie.webp
+clue: Moved from Scotland as a child and got a first job in a cotton mill
+clue: Learned to use the telegraph, then moved up at the Pennsylvania Railroad
+clue: Cut costs by owning the mines, ships and railroads as well as the mills
+clue: Wrote that the rich should give their money away, and paid for more than 2,500 libraries
+clue: Sold a steel company to J. P. Morgan’s group in 1901
+why: Carnegie used vertical integration to lead the steel industry, and argued for giving money away in “The Gospel of Wealth.”
+
+topic: 6.6
+person: John D. Rockefeller
+lived: 1839–1937
+picture: john-d-rockefeller.webp
+clue: Started work at 16 as a bookkeeper in Cleveland
+clue: Got secret discounts from railroads that rivals didn’t get
+clue: Grew by buying up competing companies, which is horizontal integration
+clue: Put many companies under one group of trustees in 1882, and other industries copied it
+clue: Controlled about 90 percent of US oil refining by around 1880
+why: Rockefeller’s Standard Oil was the first big trust. Critics said it used its size to crush smaller companies.
+
+topic: 6.6
+person: J. P. Morgan
+lived: 1837–1913
+picture: j-p-morgan.webp
+clue: Was born into a wealthy family in Connecticut and went to school in Europe
+clue: Took over struggling railroads and reorganized them
+clue: Helped the US Treasury build up its gold supply in 1895
+clue: Arranged the merger that created General Electric in 1892
+clue: Put together US Steel, the first billion-dollar corporation, in 1901
+why: Morgan was a banker who combined competing companies into giant corporations.
+
+# 6.5 Technological Innovation
+
+topic: 6.5
+person: Thomas Edison
+lived: 1847–1931
+picture: thomas-edison.webp
+clue: Had little formal schooling and sold newspapers and candy on trains
+clue: Lost most of the ability to hear at a young age
+clue: Invented the phonograph, a machine that recorded and played back sound
+clue: Opened a power station in New York City in 1882
+clue: Ran a lab in Menlo Park, New Jersey, that made a practical electric light bulb
+why: Edison’s lab turned inventing into a business, and electric power changed homes and factories.
+
+# 6.7 Labor in the Gilded Age
+
+topic: 6.7
+person: George Pullman
+lived: 1831–1897
+picture: george-pullman.webp
+clue: Got an early start in business by raising buildings in Chicago to a higher level
+clue: Hired many Black men, including formerly enslaved men, as porters
+clue: Built a company town near Chicago and owned the homes in it
+clue: Cut workers’ pay after the Panic of 1893 but did not lower their rent
+clue: Made railroad sleeping cars, and a strike by the workers in 1894 stopped trains across much of the country
+why: The strike at Pullman’s company ended when President Cleveland sent in federal troops.
+
+# 6.11 Reform in the Gilded Age
+
+topic: 6.11
+person: Jane Addams
+lived: 1860–1935
+picture: jane-addams.webp
+clue: Grew up in a small town in Illinois and later visited Toynbee Hall in London
+clue: Moved into an old house in a crowded Chicago neighborhood in 1889
+clue: Offered immigrants classes, child care and a place to meet
+clue: Won the Nobel Peace Prize in 1931
+clue: Ran Hull House, a famous settlement house
+why: Addams and other settlement house workers lived among the people they helped and pushed for new laws.
+
+# 6.4 The “New South”
+
+topic: 6.4
+person: Ida B. Wells
+lived: 1862–1931
+picture: ida-b-wells.webp
+clue: Was born into slavery in Mississippi and became a teacher while still a teenager
+clue: Sued a railroad after being forced out of a first-class train car
+clue: Was part owner of a Memphis newspaper until a mob destroyed its office in 1892
+clue: Gave speeches in Britain to win support for the cause
+clue: Wrote Southern Horrors to expose the truth about lynching
+why: Wells gathered facts to show that lynching was used to control Black Southerners.
+
+topic: 6.4
+person: Booker T. Washington
+lived: 1856–1915
+picture: booker-t-washington.webp
+clue: Was born into slavery in Virginia and worked in salt furnaces as a child
+clue: Traveled mostly on foot to attend the Hampton Institute
+clue: Had dinner at the White House with Theodore Roosevelt in 1901
+clue: Gave a speech in Atlanta in 1895 that put job skills ahead of a fight for equal rights
+clue: Led the Tuskegee Institute in Alabama
+why: Washington argued that economic progress should come first. Critics such as W. E. B. Du Bois disagreed.
+
+# 6.8 Immigration and Migration in the Gilded Age
+
+topic: 6.8
+person: Jacob Riis
+lived: 1849–1914
+picture: jacob-riis.webp
+clue: Came from Denmark in 1870 and was sometimes homeless
+clue: Worked as a police reporter in New York City
+clue: Became a friend of Theodore Roosevelt
+clue: Used flash powder to take pictures in dark rooms and alleys
+clue: Showed life in the tenements in How the Other Half Lives
+why: Riis’s photographs shocked middle-class readers and built support for cleaning up the tenements.
+
+# 6.13 Politics in the Gilded Age
+
+topic: 6.13
+person: Thomas Nast
+lived: 1840–1902
+picture: thomas-nast.webp
+clue: Came to New York from Germany as a child
+clue: Made drawings of the Civil War for Harper’s Weekly
+clue: Helped create the way we picture Santa Claus today
+clue: Made the elephant a symbol of the Republican Party
+clue: Drew cartoons that helped bring down Boss Tweed
+why: Nast’s cartoons turned voters against Tweed, whose political machine stole millions from New York City.
+
+# 6.4 The “New South”
+
+topic: 6.4
+person: John Marshall Harlan
+lived: 1833–1911
+picture: john-marshall-harlan.webp
+clue: Came from a Kentucky family that enslaved people
+clue: Fought for the Union but was against the Emancipation Proclamation at the time
+clue: Was a judge for almost 34 years on the same court
+clue: Was known as the Great Dissenter for often disagreeing with the other justices
+clue: Was the only justice to vote against segregation in Plessy v. Ferguson
+why: Harlan wrote that the Constitution is “color-blind.” The Court’s majority allowed “separate but equal” instead.
+
+# 6.13 Politics in the Gilded Age
+
+topic: 6.13
+person: William Jennings Bryan
+lived: 1860–1925
+picture: william-jennings-bryan.webp
+clue: Represented Nebraska in the House of Representatives
+clue: Later served as secretary of state under Woodrow Wilson
+clue: Ran for president three times and lost each time
+clue: Was supported by both the Democrats and the Populists in 1896
+clue: Called for free silver in the “Cross of Gold” speech
+why: Bryan wanted more money in circulation to raise crop prices and help farmers. He lost to William McKinley in 1896.
+
+# 6.7 Labor in the Gilded Age
+
+topic: 6.7
+person: Samuel Gompers
+lived: 1850–1924
+picture: samuel-gompers.webp
+clue: Was born in London and moved to New York as a teenager
+clue: Made cigars for a living
+clue: Organized skilled workers by their craft
+clue: Focused on practical goals: higher pay, shorter hours and better conditions
+clue: Led the American Federation of Labor for about 37 years
+why: Gompers wanted gains for workers right away, not a new economic system. This is often called “bread and butter” unionism.
+
+topic: 6.7
+person: Eugene V. Debs
+lived: 1855–1926
+picture: eugene-v-debs.webp
+clue: Left school at 14 to work for a railroad in Terre Haute, Indiana
+clue: Served in the Indiana legislature
+clue: Helped start a union in 1893 for all kinds of railroad workers, not one craft
+clue: Went to jail after the Pullman Strike
+clue: Ran for president five times as a Socialist
+why: Debs led the American Railway Union, and turned to socialism after the government broke the Pullman Strike.
+
+# 6.2 Westward Expansion: Economic Development
+
+topic: 6.2
+person: Sitting Bull
+lived: 1830s–1890
+picture: sitting-bull.webp
+clue: Was a holy man as well as a leader
+clue: Lived for about four years in Canada before surrendering in 1881
+clue: Toured with Buffalo Bill’s Wild West show in 1885
+clue: Had a vision of soldiers falling into camp before the Battle of the Little Bighorn
+clue: Led the Hunkpapa Lakota and was killed during an arrest in 1890
+why: Sitting Bull refused to give up Lakota land. Two weeks after his death came the Wounded Knee Massacre.
+
+topic: 6.2
+person: Chief Joseph
+lived: 1840–1904
+picture: chief-joseph.webp
+clue: Came from the Wallowa Valley in Oregon
+clue: Was told in 1877 to move to a small reservation in Idaho
+clue: Traveled more than 1,100 miles with more than 700 people while the US Army followed
+clue: Was stopped about 40 miles from the Canadian border
+clue: Led a group of the Nez Perce and is known for the words “I will fight no more forever”
+why: The Nez Perce were sent to Indian Territory instead of home, and Chief Joseph spent years asking for their return.
+
+# 6.5 Technological Innovation
+
+topic: 6.5
+person: Alexander Graham Bell
+lived: 1847–1922
+picture: alexander-graham-bell.webp
+clue: Was born in Edinburgh, Scotland, and later became a US citizen
+clue: Had a mother and a wife who were both deaf or hard of hearing
+clue: Taught deaf students in Boston
+clue: Helped found the company now called AT&T
+clue: Patented the first practical telephone in 1876
+why: The telephone let businesses and families talk over long distances, which helped companies grow across the country.
+
+# 6.13 Politics in the Gilded Age
+
+topic: 6.13
+person: Mark Twain
+lived: 1835–1910
+picture: mark-twain.webp
+clue: Worked on steamboats on the Mississippi River as a young man
+clue: Went west to Nevada and tried mining for silver
+clue: Later spoke out against taking over the Philippines
+clue: Helped give the Gilded Age its name with an 1873 novel
+clue: Wrote Adventures of Huckleberry Finn
+why: “Gilded” means covered in a thin layer of gold. Twain used the word for a time that shone on top and hid corruption underneath.
+
+# 6.2 Westward Expansion: Economic Development
+
+topic: 6.2
+person: Geronimo
+lived: 1829–1909
+picture: geronimo.webp
+clue: Was a medicine man and war leader, though not a chief
+clue: Lost a mother, a wife and three children in an attack by Mexican soldiers
+clue: Rode in Theodore Roosevelt’s 1905 inaugural parade while still a prisoner of war
+clue: Fled the reservation three times between 1878 and 1885
+clue: Led a small band of Apache and surrendered in 1886
+why: Geronimo’s surrender ended the main Apache fight against being forced onto reservations in the Southwest.
+
+# 6.4 The “New South”
+
+topic: 6.4
+person: Henry Grady
+lived: 1850–1889
+picture: henry-grady.webp
+clue: Grew up in Athens, Georgia, and lost a father in the Civil War
+clue: Worked as a newspaper reporter and then as an editor
+clue: Gave a famous speech to northern business leaders in New York in 1886
+clue: Asked northerners to invest in southern factories, but also defended white supremacy
+clue: Used the Atlanta Constitution to promote a “New South”
+why: Grady said the South was ready for industry, but in 1900 most Southerners still farmed, many as sharecroppers.
+
+# 6.11 Reform in the Gilded Age
+
+topic: 6.11
+person: Frances Willard
+lived: 1839–1898
+picture: frances-willard.webp
+clue: Grew up near Janesville, Wisconsin
+clue: Was the first dean of women at Northwestern University
+clue: Used the motto “Do Everything” to support many reforms at once
+clue: Said women needed the vote to protect their homes
+clue: Led the Woman’s Christian Temperance Union in its fight against alcohol
+why: Willard turned the temperance movement into a way for women to take part in politics.
+
+# 6.7 Labor in the Gilded Age
+
+topic: 6.7
+person: Terence Powderly
+lived: 1849–1924
+picture: terence-powderly.webp
+clue: Worked as a machinist and lost a job after the Panic of 1873
+clue: Was elected mayor of Scranton, Pennsylvania
+clue: Warned workers against strikes and preferred to settle disputes by talking
+clue: Led a union that took in skilled and unskilled workers, including women and Black workers
+clue: Headed the Knights of Labor when it was the largest union in the country
+why: The Knights shrank quickly after the Haymarket bombing in 1886.
+
+topic: 6.7
+person: Mother Jones
+lived: about 1837–1930
+picture: mother-jones.webp
+clue: Came from Ireland and worked as a teacher and a dressmaker
+clue: Lost a husband and four children to yellow fever in 1867
+clue: Lost a shop in the Great Chicago Fire of 1871
+clue: Traveled to coal towns to help miners organize
+clue: Led child mill workers on a march from Philadelphia toward the president’s summer home in 1903
+why: Mary Harris Jones spent decades helping workers organize. The 1903 march drew attention to child labor.
+
+# 6.3 Westward Expansion: Social and Cultural Development
+
+topic: 6.3
+person: Helen Hunt Jackson
+lived: 1830–1885
+picture: helen-hunt-jackson.webp
+clue: Was born in Amherst, Massachusetts, and knew the poet Emily Dickinson
+clue: Heard the Ponca leader Standing Bear speak in Boston in 1879
+clue: Sent a book to every member of Congress
+clue: Wrote Ramona, a novel about Native people in California
+clue: Described the government’s broken treaties in A Century of Dishonor
+why: Jackson’s books helped build support for changing federal Indian policy.
