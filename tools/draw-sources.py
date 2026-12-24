@@ -513,6 +513,56 @@ def town():
     save("town-map.svg",370,p)
 town()
 
+# ---- Population and migration (Human Geography Unit 2)
+def lines2(name,title,sub,series,xs,ys,xl,yl,fy=str,note=None,h=350):  # series: (color, label, points, dash); xs, ys: the range; xl, yl: grid labels
+    t=74+24*len(series);b=h-(58 if note else 34);X=lambda v:58+(v-xs[0])*(W-88)/(xs[1]-xs[0]);Y=lambda v:b-(v-ys[0])*(b-t-8)/(ys[1]-ys[0]);p=[T(20,30,title,19,weight=700),T(20,54,sub,15,fill=SOFT)]
+    for v in yl:p+=[f'<path d="M58 {Y(v):.1f}H{W-20}" stroke="{SOFT if v==ys[0] else GRID}"/>',T(50,Y(v)+5,fy(v),13,"end",SOFT)]
+    for v in xl:p.append(T(X(v),b+20,v,14,"middle",SOFT))
+    for i,(c,l,q,d) in enumerate(series):p+=[f'<path d="M20 {77+24*i}h22" stroke="{c}" stroke-width="4"{d and chr(32)+"stroke-dasharray="+chr(34)+"6 4"+chr(34)}/>',T(50,82+24*i,l,15),f'<polyline points="{" ".join(f"{X(a):.1f},{Y(v):.1f}" for a,v in q)}" fill="none" stroke="{c}" stroke-width="3.5" stroke-linejoin="round"{d and chr(32)+"stroke-dasharray="+chr(34)+"6 4"+chr(34)}/>']+[f'<circle cx="{X(a):.1f}" cy="{Y(v):.1f}" r="4" fill="{c}"/>' for a,v in q if not d]
+    if note:p.append(T(20,h-12,note,13,fill=SOFT))
+    save(name,h,p)
+lines2("mexico-births-deaths.svg","Births and deaths in Mexico","For every 1,000 people, each year",((BLUE,"Births",((1950,49.2),(1960,46.9),(1970,44.5),(1980,35),(1990,29.4),(2000,24.2),(2010,20.3),(2023,15.7)),""),(ORANGE,"Deaths",((1950,21.6),(1960,14),(1970,10),(1980,6.9),(1990,6.2),(2000,5.5),(2010,5.7),(2023,6.2)),"")),(1950,2023),(0,50),(1950,1970,1990,2010),(0,10,20,30,40,50))
+lines2("fertility-china-korea.svg","Children per woman","Average number a woman is expected to have",((BLUE,"China",((1970,6.08),(1975,3.57),(1980,2.74),(1985,2.63),(1990,2.51),(1995,1.59),(2000,1.63),(2010,1.69),(2015,1.67),(2023,1)),""),(ORANGE,"South Korea",((1970,4.46),(1975,3.31),(1980,2.73),(1985,1.71),(1990,1.6),(1995,1.65),(2000,1.47),(2010,1.23),(2015,1.2),(2023,.72)),"")),(1970,2023),(0,6),(1970,1980,1990,2000,2010,2020),(0,1,2,3,4,5,6),note="China limited most families to one child from about 1980 to 2015.")
+lines2("malthus-model.svg","What Malthus expected","Amount compared with the start",((ORANGE,"People",((0,1),(25,2),(50,4),(75,8),(100,16)),""),(BLUE,"Food",((0,1),(25,2),(50,3),(75,4),(100,5)),"")),(0,100),(0,16),(0,25,50,75,100),(0,4,8,12,16),note="Years from the start")
+lines2("valley-water.svg","People and water in one valley","Thousands of people",((BLUE,"People living in the valley",((1980,20),(1990,28),(2000,40),(2010,56),(2020,75)),""),(ORANGE,"People the water supply can support",((1980,50),(2020,50)),"dash")),(1980,2020),(0,80),(1980,1990,2000,2010,2020),(0,20,40,60,80),note="The valley is made up.")
+table("density-two-ways.svg","People per square kilometer, 2022",("Country","Of all|land","Of|farmland"),(("Egypt","113","3,630"),("Japan","343","3,080"),("Netherlands","526","1,760"),("United States","37","220")),(32,255,390),"Farmland here means land used for crops. Numbers are rounded.")
+table("two-counties.svg","Two counties in one state",("","County A","County B"),(("People per square mile","4","900"),("Miles to a hospital","71","3"),("Bus lines","0","14"),("People per doctor","3,900","410")),(32,285,395),"The counties are made up.")
+table("causes-of-death.svg","Leading causes of death in the US",("Rank","1900","2023"),(("1","Pneumonia and flu","Heart disease"),("2","Tuberculosis","Cancer"),("3","Diarrhea","Accidents")),(32,195,370))
+table("girls-school-births.svg","Girls in school and family size, 2023",("Country","Girls enrolled in|secondary school","Children|per woman"),(("Chad","19%","6.1"),("Mali","37%","5.6"),("Bangladesh","72%","2.2"),("South Korea","96%","0.7")),(32,240,395))
+columns("japan-workers.svg","Fewer workers for each older person in Japan","People aged 15 to 64 for each person 65 or older",[("1950",12.2),("1970",9.8),("1990",5.6),("2010",2.7),("2023",2.0)],lambda v:f"{v:.1f}")
+columns("grain-per-person.svg","Grain grown for each person in the world","Kilograms each year",[("1961",242),("1980",304),("2000",333),("2022",381)])
+rows("remittances-2023.svg","Money sent home by migrants, 2023","As a share of the whole economy (GDP)",[("Tajikistan",37.8),("Nepal",26.2),("Honduras",26.1),("Philippines",8.9),("Mexico",3.7),("United States",.03)],40)
+grouped("displaced-2025.svg","People forced from their homes, end of 2025","Millions of people, by where they came from",[("Sudan",9.1,2.8),("Syria",5.5,4.9),("Ukraine",3.7,5.2)],((BLUE,"Still in their country"),(ORANGE,"In another country")),None,9.1,"{:.1f}")
+def pyramids():
+    A={"NER":((9,8.7),(7.9,7.6),(6.9,6.6),(5.8,5.6),(4.7,4.5),(3.7,3.5),(2.9,2.7),(2.3,2.2),(1.9,1.8),(1.6,1.5),(1.2,1.2),(1,1),(.8,.8),(.6,.6),(.4,.4),(.2,.2),(.1,.1)),"JPN":((1.7,1.6),(2,1.9),(2.2,2.1),(2.3,2.2),(2.5,2.4),(2.5,2.4),(2.5,2.4),(2.8,2.7),(3.1,3),(3.7,3.6),(4,3.9),(3.4,3.3),(3.1,3),(2.9,3),(3.3,3.6),(2.9,3.5),(3.9,6.6)),
+      "ARE":((2.7,2.6),(2.9,2.8),(2.7,2.6),(2.5,2.2),(5,3.3),(9,4.1),(10.6,4.4),(9.2,4.4),(6.8,3.2),(4.8,2),(3.4,1.5),(2.3,1.3),(1.2,.7),(.5,.3),(.3,.2),(.1,.1),(.1,.1))}
+    ages=[f"{a}–{a+4}" for a in range(0,80,5)]+["80+"]
+    def draw(k,x0,w,m,y0,rh):  # one pyramid between x0 and x0+w; m: the widest bar in percent
+        c=x0+w/2;g=24;s=(w/2-g)/m;p=[]
+        for i,(a,b) in enumerate(A[k]):
+            y=y0+(16-i)*rh;p+=[f'<rect x="{c-g-a*s:.1f}" y="{y}" width="{a*s:.1f}" height="{rh-2}" fill="{BLUE}"/>',f'<rect x="{c+g}" y="{y}" width="{b*s:.1f}" height="{rh-2}" fill="{ORANGE}"/>',T(c,y+rh-5,ages[i],12,"middle",SOFT)]
+        return p
+    key=lambda y:[f'<rect x="20" y="{y}" width="14" height="14" rx="3" fill="{BLUE}"/>',T(42,y+12,"Males",15),f'<rect x="110" y="{y}" width="14" height="14" rx="3" fill="{ORANGE}"/>',T(132,y+12,"Females",15)]
+    save("pyramids-niger-japan.svg",416,[T(20,30,"Age and sex in two countries, 2023",19,weight=700),T(20,54,"Longer bars mean a larger share of the people",15,fill=SOFT)]+key(68)+[T(126,112,"Niger",17,"middle",weight=700),T(354,112,"Japan",17,"middle",weight=700)]+draw("NER",20,212,9,122,17)+draw("JPN",248,212,9,122,17))
+    save("pyramid-emirates.svg",400,[T(20,30,"The United Arab Emirates, 2023",19,weight=700),T(20,54,"Share of the people, by age and sex",15,fill=SOFT)]+key(68)+draw("ARE",20,440,10.6,94,17.5))
+pyramids()
+def dtm():
+    X=lambda v:20+v*88;Y=lambda v:320-v*4.6;c=lambda q:"M"+" ".join(("C" if i%3==1 else "")+f"{X(a):.0f} {Y(b):.0f}" for i,(a,b) in enumerate(q));p=[T(20,30,"The demographic transition model",19,weight=700)]
+    for i in range(5):p+=[f'<rect x="{X(i):.0f}" y="96" width="88" height="224" fill="{("#f1f5fa","#e2ebf6")[i%2]}"/>',T(X(i+.5),116,f"Stage {i+1}",15,"middle",weight=600)]
+    p.append(f'<path d="{c(((0,6),(1,6),(1.4,8),(2,19),(2.5,28),(3.1,37),(4,38),(4.4,38.5),(4.8,37),(5,35)))}" fill="none" stroke="#2c8a57" stroke-width="3.5" stroke-dasharray="7 5"/>')
+    p.append(f'<path d="{c(((0,40),(1,40),(1.6,41),(2,39),(2.5,34),(2.6,14),(3.2,12),(4,11),(4.4,9),(5,8)))}" fill="none" stroke="{BLUE}" stroke-width="3.5"/>')
+    p.append(f'<path d="{c(((0,38.5),(.9,38.5),(1.1,37),(1.4,24),(1.7,14),(2.2,12),(3,10.5),(3.6,9.5),(4.4,10),(5,13)))}" fill="none" stroke="{ORANGE}" stroke-width="3.5"/>')
+    x=20
+    for col,t,d in((BLUE,"Birth rate",""),(ORANGE,"Death rate",""),("#2c8a57","Total population",' stroke-dasharray="7 5"')):p+=[f'<path d="M{x} 66h24" stroke="{col}" stroke-width="4"{d}/>',T(x+31,71,t,15)];x+=136
+    save("demographic-transition.svg",334,p+[f'<path d="M20 96V320H460" fill="none" stroke="{SOFT}"/>'])
+dtm()
+def route():
+    p=[T(20,30,"One family’s move",19,weight=700),T(20,54,"They leave the farm and hope to reach the city",15,fill=SOFT),'<rect x="20" y="70" width="440" height="236" fill="#e8eeda"/>',f'<path d="M196 70C178 130 216 180 190 306" fill="none" stroke="#9cc3e6" stroke-width="22"/>',f'<path d="M70 232C130 232 150 190 196 176S280 190 316 214" fill="none" stroke="{INK}" stroke-width="4"/>',f'<path d="M316 214C360 226 372 150 408 124" fill="none" stroke="{INK}" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>']
+    p+=[house(70,214,1.4)]+[house(x,y,1.1) for x,y in((300,196),(318,192),(336,198))]+[f'<rect x="{x}" y="{118-h}" width="13" height="{h}" fill="#5b6675"/>' for x,h in((388,26),(403,40),(418,32),(433,20))]
+    for n,x,y,l in((1,70,250,("Three years","of drought")),(2,196,176,("Bridge washed out","for six months")),(3,316,236,("New factory","is hiring")),(4,410,140,("Good schools","and an aunt"))):p+=[f'<circle cx="{x}" cy="{y}" r="13" fill="{ORANGE}" stroke="#fff" stroke-width="2"/>',T(x,y+5.5,n,16,"middle",weight=700)]+[T(x if n!=2 else x-6,y+(30 if n!=2 else -40)+18*i,t,14,"middle",weight=600,extra=HALO) for i,t in enumerate(l)]
+    save("family-move.svg",344,p+[f'<path d="M20 326h26" stroke="{INK}" stroke-width="4"/>',T(54,331,"Where they went",14),f'<path d="M190 326h26" stroke="{INK}" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>',T(224,331,"The rest of their plan",14)])
+route()
+
 # ---- Maps
 feats=[(f["properties"],shape(f["geometry"]).buffer(0)) for f in json.load(open(sys.argv[1]))["features"]]
 # Natural Earth draws Crimea with Russia. Most countries, the US included, count it as Ukraine's.
@@ -617,6 +667,34 @@ def states(name,title,sub,kinds,note=None):  # kinds: (color, label, "states")
     save(name,round(h+16+24*len(kinds)),p)
 states("house-seats-2020.svg","Seats in the US House after the 2020 census","A state’s share depends on its population",((BLUE,"Gained seats","TX CO FL MT NC OR"),(ORANGE,"Lost a seat","CA IL MI NY OH PA WV")))
 states("census-midwest.svg","One map of the Midwest","As the US Census Bureau draws it",((BLUE,"Midwest","OH MI IN WI IL MN IA MO ND SD NE KS"),))
+
+# Human Geography Unit 2
+def classes(name,title,sub,kinds,rest):  # world map in several colors; kinds: (color, label, "countries"); rest: the label for the others
+    s=W/355;top=68;P=lambda x,y:((x+172)*s,top+(80-y)*s*1.12);H=138*s*1.12;out=[T(20,30,title,19,weight=700),T(20,54,sub,15,fill=SOFT),f'<rect y="{top}" width="{W}" height="{H:.0f}" fill="{SEA}"/>'];cl=box(-172,-58,180,80)
+    for col,_,on in((LAND,"",""),*kinds):
+        d=""
+        for p,G in feats:
+            if (p["ADM0_A3"] not in on.split()) if on else any(p["ADM0_A3"] in k[2].split() for k in kinds):continue
+            G=G.intersection(cl)
+            if G.is_empty:continue
+            for q in getattr(transform(lambda x,y,z=None:tuple(zip(*[P(a,b) for a,b in zip(x,y)])),G).simplify(.5).buffer(0),"geoms",None) or [transform(lambda x,y,z=None:tuple(zip(*[P(a,b) for a,b in zip(x,y)])),G).simplify(.5).buffer(0)]:
+                if q.geom_type=="Polygon" and q.area>.8:d+="M"+"L".join(f"{a:.1f} {b:.1f}" for a,b in list(q.exterior.coords)[:-1])+"z"
+        out.append(f'<path d="{d}" fill="{col}" stroke="#fff" stroke-width=".5" stroke-linejoin="round"/>')
+    h=top+H
+    for i,(c,t) in enumerate([(k[0],k[1]) for k in kinds]+([(LAND,rest)] if rest else [])):x,y=20+230*(i%2),h+12+24*(i//2);out+=[f'<rect x="{x}" y="{y:.0f}" width="14" height="14" rx="3" fill="{c}" stroke="{EDGE}" stroke-width=".6"/>',T(x+22,y+12,t,15)]
+    save(name,round(h+16+24*((len(kinds)+bool(rest)+1)//2)),out)
+SHADES=("#cfe1f7","#8dbcf0","#257de0","#0d3f7d")
+classes("natural-increase-2023.svg","Rate of natural increase, 2023","Births minus deaths, as a percent of the people",(("#e8a04a","Below 0%","ABW AUT BEL BGR BIH BLM BLR BMU CHN CUB CUW CZE DEU DMA ESP EST FIN GEO GRC HKG HRV HUN ITA JPN KOR LTU LVA MCO MDA MKD MNE PLW POL PRI PRT ROU RUS SMR SRB SVK SVN THA TWN UKR VIR"),
+    (SHADES[0],"0% to 1%","ALB AND ARE ARG ARM ATG AUS AZE BHS BRA BRB BRN BTN CAN CHE CHL COL CPV CRI CYP CYN DNK ECU FJI FLK FRA FRO GBR GRD GRL IDN IND IRL IRN ISL JAM KNA KWT LCA LIE LKA LUX MAC MDV MEX MLT MMR MUS MYS NCL NLD NOR NZL PHL PRK PYF QAT SAH SGP SLV SWE SYC TTO TUN TUR URY USA VCT VEN VNM ZAF"),
+    (SHADES[2],"1% to 2%","BGD BHR BLZ BOL BWA DJI DOM DZA EGY FSM GHA GTM GUM GUY HND HTI ISR JOR KAZ KEN KGZ KHM KIR LAO LBN LBY LSO MAR MHL MNG NAM NIC NPL OMN PAN PER PNG PRY PSX SAU SDS SUR SWZ SYR TKM TLS TON TUV WSM"),
+    (SHADES[3],"2% or more","AFG AGO BDI BEN BFA CAF CIV CMR COD COG COM ERI ETH GAB GIN GMB GNB GNQ IRQ LBR MDG MLI MOZ MRT MWI NER NGA PAK RWA SDN SEN SLB SLE SOM SOL STP TCD TGO TJK TZA UGA UZB VUT YEM ZMB ZWE")),None)
+def density():
+    km=lambda G:transform(lambda x,y,z=None:([math.radians(a)*6371 for a in x],[math.sin(math.radians(b))*6371 for b in y]),G.segmentize(1)).area;K=[[],[],[],[]]
+    for p,G in feats:
+        if p["ADM0_A3"]=="ATA" or not p["POP_EST"]:continue
+        v=p["POP_EST"]/km(G);K[0 if v<25 else 1 if v<100 else 2 if v<300 else 3].append(p["ADM0_A3"])
+    classes("population-density-world.svg","Population density by country","People per square kilometer of land",tuple((c,t," ".join(k)) for c,t,k in zip(SHADES,("Under 25","25 to 100","100 to 300","300 or more"),K)),None)
+density()
 
 # ---- US states where women had full voting rights before the 19th Amendment. Drawn from the states file.
 def suffrage():
