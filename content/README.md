@@ -72,6 +72,25 @@ addSets("us-history", 6, [{
 
 Aim for at least three sets in a unit, or the daily ticket leaves the game out. The questions stop 3:00 after the start and the writing at 5:15.
 
+## Figures
+Skyline (`games/skyline.html`) asks if the next number is higher or lower. Its charts are in `content/figures/`, one file per unit with the same name as the unit file. A unit's charts are used only when `courses.js` lists its number in that course's `figures`.
+
+```js
+addFigures("human-geography", 4, [{
+  topic: "4.6", name: "Seats in the US House, by state", unit: "seats", when: "after the 2020 census",   // when: "" for figures that belong to no year
+  value: "$#",                                        // optional: how a number is written, with # for the number
+  credit: "Who published the figures, and when",
+  think: "The idea from the unit that helps a student work out the answers.",
+  items: [{ name: "Texas", short: "TX", value: 38, why: "A reason, not only a fact." }],   // short is optional, for under the building
+  ask: { prompt: "What the chart shows, tied to the unit", options: ["Right", "Wrong", "Wrong", "Wrong"], why: "..." }
+}]);
+```
+
+- A game uses three charts and five items from each. It never puts two items together that are less than 3% of the largest value apart, so give 7 or more items, spread out.
+- Use figures from a source you can name, checked against it. Pick charts a student can reason about from the unit, not trivia.
+- Keep the charts linear: buildings are drawn to scale. Aim for six charts in a unit, or the daily ticket leaves the game out.
+- Figures with a year go out of date. `when` is on screen, so change both together.
+
 ## Game length
 No game may take a student longer than 5 to 6 minutes, results screen included. Choose the number of items with that in mind, and have the game end early for a slow player, scoring only what they answered.
 
