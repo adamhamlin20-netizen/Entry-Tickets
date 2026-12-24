@@ -29,3 +29,24 @@ window.ART_SETS = {
   "personal-finance-10": "shopping-cart house-with-garden fuel-pump coin calendar clipboard fork-and-knife-with-plate bar-chart",
   "personal-finance-11": "shopping-bags label magnifying-glass-tilted-left mobile-phone package receipt megaphone shopping-cart"
 };
+
+window.Art = {
+  unit: (course, unit) => ART_SETS[course + "-" + unit].split(" "),
+  // Eight pictures from all over a course, for games that cover more than one unit
+  course(course) {
+    const sets = Object.keys(ART_SETS).filter(k => k.startsWith(course + "-")).map(k => ART_SETS[k].split(" ")), out = [];
+    for (let i = 0; out.length < 8; i++) for (const s of sets) if (out.length < 8 && !out.includes(s[i])) out.push(s[i]);
+    return out;
+  },
+  img: name => `<img src="art/${name}.svg" alt="" width="64" height="64">`,
+  // For the opening screen
+  shelf(names) { return `<div class="shelves" aria-hidden="true">${names.map(this.img).join("")}</div>`; },
+  // Fills a case during play: a space for each of n questions, with a picture where log has a right answer.
+  // fresh: the last answer has just been given, so its picture pops in and the next space isn't marked yet
+  fill(box, names, n, log, fresh) {
+    box.innerHTML = Array.from({ length: n }, (_, i) => {
+      const a = log[i], last = i === log.length - 1;
+      return a ? a.correct ? `<i class="got${fresh && last ? " new" : ""}">${this.img(names[i])}</i>` : '<i class="missed"></i>' : `<i class="${!fresh && i === log.length ? "now" : ""}"></i>`;
+    }).join("");
+  }
+};
