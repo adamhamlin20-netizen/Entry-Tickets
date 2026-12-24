@@ -5,7 +5,7 @@ Each game is one page in this folder, listed in [`games.js`](../games.js). Quest
 ## Add a game
 1. Copy `quick-check.html`, the shortest one, and change it.
 2. Add a block for it in `games.js`. The home page, teacher page and daily ticket all read that list.
-3. Try it on a phone, sideways, and with the Aa font button on. Then run the tests in [`tests/`](../tests/README.md).
+3. Try it on a phone, sideways, and with the Aa font button on. Then have the robot play it: see [`tests/`](../tests/README.md).
 
 ## What a game gets
 
@@ -59,6 +59,8 @@ EntryTicket.loadUnit({ needs: { questions: 5 } }).then(unit => {
 - **Questions with a source** come only to a game that asks with `loadUnit({ sources: true })`. Then `unit.pick("questions", n)` mixes in up to 2, because they take longer to read. A game that picks for itself uses `unit.pickSources(n)`. To show one, load `../shared/source.js` and put `EntryTicket.sourceCard(question)` above the prompt. It is `null` when there is no source. Pass `source: q.source` in the `questions` list for `showResults`, which names the source beside the question.
 - **AP Practice** stops its questions 3:00 after the start and the writing at 5:15.
 
+- **Topics:** give each line of the results the question's `topic`, which `Kit.answer` does. Class results groups scores by it.
+
 ## Game length
 No game may take a student longer than 5 to 6 minutes, results screen included. Choose the number of items with that in mind, and have the game end early for a slow player, scoring only what they answered.
 
@@ -76,7 +78,7 @@ If the page reloads during a game, the game carries on where it was and the cloc
 Every game gives one more try at what a student missed, and the results show the score on the first try and after the second.
 
 - After a miss, say only that it was wrong. Don't show the right answer or the reason yet, or the second try is worth nothing.
-- For multiple choice, load `../shared/second-try.js`, give each missed question a `retry` in the list for `showResults`, and pass the list through `EntryTicket.secondTry` first. The top of that file shows how. Games that use `games/kit.js` get this from `Kit.finish`.
+- For multiple choice, `Kit.answer(question, whatTheyPicked)` makes the line for the results, second try included. Without Kit, load `../shared/second-try.js`, give each missed question a `retry` in the list for `showResults`, and pass the list through `EntryTicket.secondTry` first. The top of that file shows how. Games that use `games/kit.js` get this from `Kit.finish`.
 - A game with its own second try sets `secondAnswer` and `secondCorrect` on the question instead.
 - The second try stops 5 minutes 15 seconds after the game began, so end the first round by about 4:30.
 

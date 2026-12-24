@@ -9,6 +9,7 @@ A plain website of short games. There is nothing to install or build. GitHub Pag
 - `check.html` looks for mistakes in the question bank. `node tools/check.js` does the same before a commit.
 - `content/` holds the question bank, one text file per unit, with a folder for each class. [content/README.md](content/README.md) shows how to edit it.
 - `games.js` is the list of games, and `games/` holds one page per game. [games/README.md](games/README.md) explains how a game works and how to add a game or a class.
+- `tests/` holds the tests, which also run on GitHub after every change. See [tests/README.md](tests/README.md).
 - `shared/` holds the site's style, the fonts, the results screen and the code that loads a unit.
 
 ## Move a class to its next unit

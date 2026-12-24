@@ -497,6 +497,7 @@ ${STARS.map(([x, y], i) => `<path class="star${i < lit ? " on" : ""}" fill="#fff
                       correctAnswer: right,
                       correct: ok,
                       note: `${b.name}: ${full(g, b)}. ${b.why}`,
+                      topic: g.topic,
                       ...(ok ? {} : { retry: again(g, a, b) }),
                     });
                     for (const x of opts.children) {
@@ -564,14 +565,7 @@ ${STARS.map(([x, y], i) => `<path class="star${i < lit ? " on" : ""}" fill="#fff
                     EntryTicket.sound?.(ok ? "right" : "wrong");
                     s.streak = ok ? s.streak + 1 : 0;
                     s.best = Math.max(s.best, s.streak);
-                    s.log.push({
-                      prompt: q.prompt,
-                      studentAnswer: o,
-                      correctAnswer: right,
-                      correct: ok,
-                      note: q.why,
-                      retry: { options: q.options, tried: o },
-                    });
+                    s.log.push(Kit.answer({ ...q, topic: g.topic }, o));
                     for (const x of opts.children) {
                       x.disabled = true;
                       if (ok && x === this) x.classList.add("right");
@@ -611,7 +605,7 @@ ${STARS.map(([x, y], i) => `<path class="star${i < lit ? " on" : ""}" fill="#fff
               t0,
               begin,
               ranOut && !s.over,
-              s.log.length ? { prompt: "Longest streak", answer: s.best + " right in a row" } : undefined,
+              s.log.length ? { auto: true, prompt: "Longest streak", answer: s.best + " right in a row" } : undefined,
             );
           }
           function resume(was, began) {

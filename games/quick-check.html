@@ -86,16 +86,7 @@
                   onclick() {
                     const ok = o === right;
                     EntryTicket.sound?.(ok ? "right" : "wrong");
-                    log.push({
-                      prompt: q.prompt,
-                      studentAnswer: o,
-                      correctAnswer: right,
-                      correct: ok,
-                      note: q.why,
-                      review: q.review,
-                      source: q.source,
-                      retry: { options: q.options, tried: o },
-                    });
+                    log.push(Kit.answer(q, o));
                     save();
                     for (const b of opts.children) b.disabled = true;
                     this.classList.add(ok ? "right" : "wrong");

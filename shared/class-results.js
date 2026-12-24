@@ -113,12 +113,13 @@
           answer: s(q.answer),
           right: s(q.right),
           ok: q.ok === true,
+          topic: s(q.topic),
           review: s(q.review),
           fixed: q.fixed === true,
         })),
       written:
         d.written && s(d.written.answer).trim()
-          ? { prompt: s(d.written.prompt), answer: s(d.written.answer).trim() }
+          ? { prompt: s(d.written.prompt), answer: s(d.written.answer).trim(), auto: d.written.auto === true }
           : null,
     };
   }
@@ -179,15 +180,18 @@
     return { items, problems };
   }
 
-  // Which topic a question is about. Results don't say, so the question is looked up in the question bank.
+  // Gives a function that says which topic a question in someone's results is about, such as "6.1 Contextualizing Period 6".
+  // Results from before December 25, 2026 don't say the topic, so those questions are looked up in the question bank by their words.
   async function topicFinder(rows) {
     const { find, content } = EntryTicket.site,
+      courseOf = d => find(d.unit)?.course || COURSES.find(c => c.id === d.unit), // AP Review and skills games name only the class
       keys = new Set(),
-      map = new Map();
+      map = new Map(),
+      namesIn = course => Object.assign({}, ...course.units.map(u => u.topics));
     for (const { data: d } of rows) {
       const at = find(d.unit),
-        course = at?.course || COURSES.find(c => c.id === d.unit);
-      if (!course) continue; // AP Review and skills games name only the class
+        course = courseOf(d);
+      if (!course || d.questions.every(q => q.topic)) continue;
       if (at) keys.add(course.id + "-" + at.unit.id);
       for (const q of d.questions) {
         const u = q.review && course.units.find(u => u.name === q.review);
@@ -198,7 +202,7 @@
       [...keys].map(async k => {
         const { course } = find(k),
           c = await content(k),
-          names = Object.assign({}, ...course.units.map(u => u.topics));
+          names = namesIn(course);
         const add = (prompt, t) => {
           if (t && names[t] && !map.has(prompt)) map.set(prompt, t + " " + names[t]);
         };
@@ -217,7 +221,8 @@
         for (const s of c.sorts) for (const i of s.items) add(s.prompt + " “" + i.text + "”", i.topic || s.topic);
       }),
     );
-    return prompt =>
+    return ({ prompt, topic }, d) =>
+      (topic && courseOf(d) && namesIn(courseOf(d))[topic] && topic + " " + namesIn(courseOf(d))[topic]) ||
       map.get(prompt) ||
       map.get(prompt.replace(/ \(Source: .*\)$/s, "")) ||
       map.get(prompt.replace(/: higher or lower than .*$/s, ""));

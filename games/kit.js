@@ -87,12 +87,24 @@ const Kit = {
       ),
     );
   },
+  /* One line of the results for a multiple choice question from the bank, with a second try if it was missed. */
+  answer: (q, said) => ({
+    prompt: q.prompt,
+    studentAnswer: said,
+    correctAnswer: q.options[0],
+    correct: said === q.options[0],
+    note: q.why,
+    topic: q.topic,
+    review: q.review,
+    source: q.source,
+    retry: { options: q.options, tried: said },
+  }),
   /* Closes an enlarged source picture that is still open when time runs out. */
   closePicture() {
     document.querySelectorAll("dialog.source-big[open]").forEach(d => d.close());
   },
   /* Offers a second try at missed questions that carry a retry (see ../shared/second-try.js), then shows the results.
-     written is optional: { prompt, answer }, shown under the questions. */
+     written is optional: { prompt, answer }, shown under the questions. Add auto: true if the game wrote it and not the student. */
   async finish(box, title, pack, questions, startedAt, again, ranOut, written) {
     Kit.clock.stop();
     Kit.closePicture();

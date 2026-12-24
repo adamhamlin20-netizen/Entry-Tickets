@@ -470,6 +470,7 @@ ${art("framed-picture", 150, 34, 84)}${art("potted-plant", 40, 82, 92)}${art("po
                 studentAnswer: ok ? t.term : had.replace(/_/g, "").trim() ? had + " (not finished)" : "Not finished",
                 correctAnswer: t.term,
                 correct: ok,
+                topic: t.topic,
                 review: t.review,
                 retry: {
                   options: [
