@@ -114,7 +114,7 @@ function play(pack){
     const opts=el("div",{className:"opts updown"},...["Higher","Lower"].map(o=>{
       const btn=el("button",{onclick(){
         const ok=o===right;EntryTicket.sound?.(ok?"right":"wrong");s.lit[s.n]=ok;s.streak=ok?s.streak+1:0;s.best=Math.max(s.best,s.streak);
-        s.log.push({prompt:`${title(g)}: is ${b.name} higher or lower than ${a.name} (${show(g,a)})?`,studentAnswer:o,correctAnswer:right,correct:ok,note:`${b.name}: ${full(g,b)}. ${b.why}`,...(ok?{}:{retry:again(g,a,b)})});
+        s.log.push({prompt:`${title(g)}. ${b.name}: higher or lower than ${a.name} (${show(g,a)})?`,studentAnswer:o,correctAnswer:right,correct:ok,note:`${b.name}: ${full(g,b)}. ${b.why}`,...(ok?{}:{retry:again(g,a,b)})});
         for(const x of opts.children){x.disabled=true;if(x.dataset.o===right)x.classList.add("right")}
         if(!ok)btn.classList.add("wrong");
         build(++s.n);if(last)s.step="ask";save();
