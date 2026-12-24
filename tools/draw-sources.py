@@ -22,11 +22,11 @@ def columns(name,title,sub,data,fmt=str,h=330):
         x=20+step*i+(step-bw)/2;H=(base-top)*v/m
         p+=[bar(x,base-H,bw,H,BLUE),T(x+bw/2,base-H-8,fmt(v),15,"middle",weight=600),T(x+bw/2,base+22,k,15,"middle",SOFT)]
     save(name,h,p+[f'<path d="M20 {base}H{W-20}" stroke="{SOFT}"/>'])
-def rows(name,title,sub,data,maxv,mark=None,note=None):
+def rows(name,title,sub,data,maxv,mark=None,note=None,unit="%"):
     y=84 if not mark else 104;p=[T(20,30,title,19,weight=700),T(20,54,sub,15,fill=SOFT)];x0,x1=160,W-70;f=lambda v:x0+(x1-x0)*v/maxv
     h=y+44*len(data)+(34 if note else 12)
     for i,(k,v) in enumerate(data):
-        yy=y+44*i;p+=[T(x0-10,yy+20,k,15,"end"),f'<path fill="{BLUE}" d="M{x0} {yy}H{f(v)-4:.1f}q4 0 4 4v20q0 4-4 4H{x0}z"/>',T(W-62 if mark else f(v)+8,yy+20,f"{v:.1f}%" if mark else f"{v:g}%",15,weight=600)]
+        yy=y+44*i;p+=[T(x0-10,yy+20,k,15,"end"),f'<path fill="{BLUE}" d="M{x0} {yy}H{f(v)-4:.1f}q4 0 4 4v20q0 4-4 4H{x0}z"/>',T(W-62 if mark else f(v)+8,yy+20,f"{v:.1f}%" if mark else f"{v:g}{unit}",15,weight=600)]
     if mark:p+=[f'<path d="M{f(mark[0]):.1f} {y-8}V{y+44*len(data)-10}" stroke="{INK}" stroke-width="2" stroke-dasharray="5 4"/>',T(f(mark[0]),y-14,mark[1],14,"middle",SOFT)]
     if note:p.append(T(20,h-12,note,13,fill=SOFT))
     save(name,h,p)
@@ -123,6 +123,9 @@ def stack(name,title,panels):  # two small column charts, one above the other
 stack("cotton-and-slavery.svg","Cotton and slavery in the United States",(("Cotton grown (thousands of bales)",[("1800",75),("1820",335),("1840",1348),("1860",3841)],lambda v:f"{v:,}",BLUE),("People held in slavery (millions)",[("1800",.894),("1820",1.538),("1840",2.487),("1860",3.954)],lambda v:f"{v:.1f}",ORANGE)))
 pairs("north-south-1860.svg","Life in the North and South, 1860","Percent of people",[("Farmed for a living",40,84),("Lived in cities or towns",26,10)],((BLUE,"North"),(ORANGE,"South")),fmt=str)
 rows("north-resources-1860.svg","The North’s share of resources, 1860","Percent of the nation’s total",[("Factory goods",90),("Banks",87),("Railroad tracks",71)],100)
+# US History Period 3
+rows("state-population-1790.svg","Some of the states in 1790","Thousands of people, free and enslaved",[("Virginia",748),("Pennsylvania",434),("Massachusetts",379),("Rhode Island",69),("Delaware",59)],800,unit="")
+pairs("free-enslaved-1790.svg","Free and enslaved people, 1790","Thousands of people",[("Virginia",455,293),("South Carolina",142,107),("Pennsylvania",431,4),("Massachusetts",379,0)],((BLUE,"Free"),(ORANGE,"Enslaved")),fmt=str)
 # US History Period 4
 stack("railroad-miles.svg","Railroads in the United States",(("Miles of track",[("1830",23),("1840",2818),("1850",9021)],lambda v:f"{v:,}",BLUE),))
 stack("immigration-1820-1850.svg","Immigration to the United States",(("Thousands of people",[("1820s",143),("1830s",599),("1840s",1713)],lambda v:f"{v:,}",ORANGE),))
