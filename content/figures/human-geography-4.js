@@ -26,7 +26,7 @@ addFigures("human-geography", 4, [
       { name: "Texas", value: 38, why: "It gained two seats after the 2020 census." },
       { name: "Florida", value: 28, why: "It has grown quickly and passed New York." },
       { name: "New York", value: 26, why: "It had 43 seats in 1950. Other states have grown faster since then." },
-      { name: "Pennsylvania", value: 17, why: "It is still a large state, but it had 36 seats after the 1910 census." },
+      { name: "Pennsylvania", short: "Pennsyl\u00advania", value: 17, why: "It is still a large state, but it had 36 seats after the 1910 census." },
       { name: "Georgia", value: 14, why: "The Atlanta area holds more than half of its people." },
       { name: "Colorado", value: 8, why: "It gained a seat after the 2020 census." },
       { name: "Utah", value: 4, why: "It is large in area but has far fewer people than the big states." },
@@ -64,7 +64,7 @@ addFigures("human-geography", 4, [
       { name: "South Korea", value: 1, why: "It is on a peninsula, and its only land border is the one with North Korea." },
       { name: "Australia", value: 0, why: "It is an island continent, so all of its borders are at sea." }
     ],
-    ask: { prompt: "The border between North and South Korea was set by outside powers and a cease-fire. What kind of boundary is it?", options: ["Superimposed", "Relic", "Antecedent", "Physical"], why: "A superimposed boundary is placed on people by an outside power. It split one Korean nation into two states." }
+    ask: { prompt: "The border between North and South Korea was set by outside powers and a cease-fire. What kind of boundary is it?", options: ["Superimposed", "Relict", "Antecedent", "Physical"], why: "A superimposed boundary is placed on people by an outside power. It split one Korean nation into two states." }
   },
   {
     topic: "4.9", name: "Number of member countries", unit: "members", when: "2026",
@@ -87,7 +87,7 @@ addFigures("human-geography", 4, [
     think: "Ships squeeze through a few narrow passages called choke points. Think about which one lies between the oil fields and the places that buy the most oil.",
     items: [
       { name: "Strait of Malacca", value: 22.5, why: "It is the short way from the Middle East to China, Japan and South Korea." },
-      { name: "Strait of Hormuz", value: 20.7, why: "It is the way out by sea for most Persian Gulf oil." },
+      { name: "Strait of Hormuz", value: 20.7, why: "It is the way out by sea for most Persian Gulf oil. A war sharply cut this traffic in 2026." },
       { name: "Around the Cape of Good Hope", short: "Cape of Good Hope", value: 9.3, why: "This is the long way around Africa. More tankers took it in 2024 to stay clear of attacks in the Red Sea." },
       { name: "Suez Canal and pipeline", short: "Suez Canal", value: 4.8, why: "It fell from 8.8 in 2023, when attacks in the Red Sea pushed ships away." },
       { name: "Danish Straits", value: 4.9, why: "They link the Baltic Sea to the North Sea, so Russian oil goes this way." },
