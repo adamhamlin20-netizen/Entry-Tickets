@@ -113,7 +113,7 @@ function topics(list,find){
   $("topics").hidden=!all.length;$("topics").innerHTML=`<h2>By topic</h2><p class="soft">Right on the first try, lowest first. A topic with only a few answers doesn’t tell you much.</p><div class="grid">`+all.map(([t,g])=>`<div><b>${esc(t)}</b>${meter(g.good/g.asked)}<p>${pct(g.good/g.asked)} of ${count(g.asked,"answer")}</p></div>`).join("")+"</div>";
 }
 function wrote(list){
-  const by=new Map();for(const r of list){const w=r.data.written;if(w&&!/^(Wrong guesses|Study these first)/.test(w.prompt))by.set(w.prompt,[...by.get(w.prompt)||[],[r.data.name,w.answer]])}
+  const by=new Map();for(const r of list){const w=r.data.written;if(w&&!/^(Wrong guesses|Study these first|Longest streak)/.test(w.prompt))by.set(w.prompt,[...by.get(w.prompt)||[],[r.data.name,w.answer]])}
   $("wrote").hidden=!by.size;$("wrote").innerHTML=`<h2>Written answers</h2>`+[...by].map(([p,a])=>`<h3 style="font:700 18px/1.35 Figtree,system-ui,sans-serif">${esc(p)}</h3>`+a.map(([n,t])=>`<div class="q"><p style="white-space:pre-wrap">${$("hide").checked?"":`<b>${esc(n)}:</b> `}${esc(t)}</p></div>`).join("")).join("");
 }
 const SORTS={name:["Last name",(a,b)=>last(a).localeCompare(last(b))],low:["Lowest score",(a,b)=>a.data.earned/(a.data.possible||1)-b.data.earned/(b.data.possible||1)],fast:["Shortest time",(a,b)=>(a.data.secs||1e9)-(b.data.secs||1e9)]};
