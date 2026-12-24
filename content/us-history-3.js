@@ -139,7 +139,7 @@ addUnit("us-history", 3, {
       options: ["They hoped Britain would hold back settlers", "They wanted to live under a king", "They had been paid by France to do so", "They thought the war was about the fur tax"],
       why: "Some, such as the Oneida, helped the Patriots instead." },
     { topic: "3.5", prompt: "What did the Treaty of Paris of 1783 give the United States?",
-      options: ["Land as far west as the Mississippi River", "All of Canada, Florida and the Caribbean islands", "The port of New Orleans", "The islands of the Caribbean"],
+      options: ["Land as far west as the Mississippi River", "All of Canada and Florida", "The port of New Orleans", "The islands of the Caribbean"],
       why: "Britain also recognized American independence." },
     { topic: "3.5", prompt: "How did Washington’s attack on Trenton help the Patriots?",
       options: ["It raised spirits at a low point in the war", "It brought France into the war", "It ended the British control of Boston", "It captured the main British general and his staff"],
