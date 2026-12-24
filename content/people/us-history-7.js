@@ -139,5 +139,40 @@ addPeople("us-history", 7, [
     "Promised “I shall return” after leaving the Philippines in 1942",
     "Commanded Allied forces in the Southwest Pacific",
     "Accepted Japan’s surrender in 1945 and led the occupation"],
-    why: "MacArthur’s forces fought from island to island toward Japan, then the general oversaw rebuilding Japan as a democracy." }
+    why: "MacArthur’s forces fought from island to island toward Japan, then the general oversaw rebuilding Japan as a democracy." },
+  { topic: "7.4", name: "Upton Sinclair", lived: "1878–1968", picture: "upton-sinclair.webp", clues: [
+    "Paid for college by writing jokes and dime novels",
+    "Spent about seven weeks among Chicago’s workers in 1904",
+    "Lost a race for governor of California in 1934",
+    "Hoped readers would care about workers, but they worried about their food",
+    "Described meatpacking plants in The Jungle"],
+    why: "The Jungle helped lead to the Meat Inspection Act and the Pure Food and Drug Act in 1906." },
+  { topic: "7.2", name: "Alfred Thayer Mahan", lived: "1840–1914", picture: "alfred-thayer-mahan.webp", clues: [
+    "Was born at West Point, where a parent taught",
+    "Served on Union ships during the Civil War",
+    "Was president of the Naval War College",
+    "Said the US needed a strong navy and a canal between the Atlantic and the Pacific",
+    "Wrote The Influence of Sea Power upon History"],
+    why: "Leaders such as Theodore Roosevelt read Mahan and used the same ideas to argue for a bigger navy and overseas expansion." },
+  { topic: "7.6", name: "A. Mitchell Palmer", lived: "1872–1936", picture: "a-mitchell-palmer.webp", clues: [
+    "Was a Quaker from Pennsylvania who served in the House of Representatives",
+    "Turned down the job of secretary of war",
+    "Took charge of property that Germans owned in the US during World War I",
+    "Had a bomb go off on the front porch in 1919",
+    "Was the attorney general who ordered mass arrests during the Red Scare"],
+    why: "The Palmer Raids rounded up thousands of immigrants and suspected radicals, often without warrants." },
+  { topic: "7.8", name: "Marcus Garvey", lived: "1887–1940", picture: "marcus-garvey.webp", clues: [
+    "Was born in Jamaica and learned the printing trade",
+    "Started a weekly newspaper in New York in 1918",
+    "Was convicted of mail fraud and sent out of the country in 1927",
+    "Started the Black Star Line, a shipping company owned by Black investors",
+    "Led the Universal Negro Improvement Association and called for Black pride and a return to Africa"],
+    why: "Garvey’s message is called Black nationalism. It appealed to many Black Americans who faced racism in northern cities too." },
+  { topic: "7.12", name: "A. Philip Randolph", lived: "1889–1979", picture: "a-philip-randolph.webp", clues: [
+    "Grew up in Jacksonville, Florida, and moved to New York City in 1911",
+    "Helped start a magazine called The Messenger",
+    "Organized the men who worked as porters on railroad sleeping cars",
+    "Later pressed President Truman to end segregation in the military",
+    "Planned a march on Washington in 1941 to demand equal hiring in defense jobs"],
+    why: "To stop the march, Franklin Roosevelt signed an order banning discrimination in defense industries." }
 ]);
