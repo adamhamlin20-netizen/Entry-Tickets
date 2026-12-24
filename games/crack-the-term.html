@@ -5,13 +5,23 @@
 <link rel="stylesheet" href="../shared/site.css">
 <link rel="stylesheet" href="kit.css">
 <style>
-#door{transition:transform .7s;transform-origin:206px 150px}.open #door{transform:scaleX(.16)}
-#dial{transition:transform .35s;transform-origin:320px 150px}
+.board>.scene{height:clamp(130px,24vh,200px);max-height:none}
+#door{transition:transform .7s;transform-origin:348px 107px}.open #door{transform:scaleX(.14)}
+#dial{transition:transform .35s;transform-origin:450px 107px}
+#prize{transform-origin:450px 150px;transition:transform .6s .35s cubic-bezier(.3,1.6,.6,1)}.open #prize{transform:scale(1.5)}
+#siren{transform-origin:290px 74px;opacity:.55}.alarm #siren{opacity:1;animation:ring .5s 3}@keyframes ring{25%{rotate:-9deg}75%{rotate:9deg}}
+.line{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}.line .count{margin:0}
+.loot{display:flex;gap:4px;flex:none}.loot i{width:30px;height:30px;border-radius:7px;border:2px dashed var(--line);display:grid;place-items:center}.loot .got{border-color:transparent;background:#ffe9b0}.loot .missed{border:0;background:var(--rule)}.loot .missed::before{content:"";width:11px;height:3px;border-radius:2px;background:var(--soft)}
+.loot img{width:23px;height:23px}
+.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 16px;margin-block:12px}.foot .say{flex:1 1 200px;margin-block:8px}.slots{margin-block:14px}
+@media(max-width:480px){.keys{gap:5px;padding:7px 7px 11px;margin-inline:-8px}.loot i{width:25px;height:25px}.loot img{width:19px;height:19px}}
 .lamp{fill:#5b2a2f}.lamp.on{fill:#ff4b3e;stroke:#ffd0a0;stroke-width:4}
-.slots{display:flex;flex-wrap:wrap;gap:8px 20px;margin-block:18px}.word{display:flex;gap:4px;max-width:100%}
+.slots{display:flex;flex-wrap:wrap;gap:8px 20px}.word{display:flex;gap:4px;max-width:100%}
 .word i{font:700 clamp(20px,5vw,34px)/1 "Passion One",Impact,sans-serif;width:1.25em;flex:0 1 1.25em;height:1.5em;display:grid;place-items:center;border-bottom:4px solid var(--line)}
 .word i.mark{border:0;flex-basis:.6em}.word i.miss{color:var(--bad)}
-.keys{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px}.keys button{padding:0;min-height:46px;font-size:19px}
+.keys{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px;background:#33464f;border-radius:12px;padding:10px 10px 13px}
+.keys button{padding:0;min-height:46px;font-size:19px;background:#f1f5f6;color:#1b272e;border:0;box-shadow:0 4px 0 #9db1bb}.keys :focus-visible{outline-color:#ffc72e;outline-offset:2px}
+.keys button:active{translate:0 3px;box-shadow:0 1px 0 #9db1bb}.keys button.right{background:#ffc72e;box-shadow:0 4px 0 #b98200}
 .keys button:disabled,#hint:disabled{opacity:.35;cursor:default}.keys button.right{opacity:1}
 @media(max-width:640px){.keys{grid-template-columns:repeat(7,minmax(0,1fr))}}
 </style></head><body>
@@ -24,19 +34,23 @@
 <script src="kit.js"></script>
 <script>{
 const {$,el,mix}=Kit, box=$("#game"), HOW_MANY=5, LIVES=5;
-const scene=`<svg class="scene" viewBox="0 0 640 290" preserveAspectRatio="xMidYMin slice" role="img" aria-label="A steel safe with a brass dial and five alarm lights"><path fill="#8f1f2f" d="M0 0h640v290H0z"/><path d="M0 0h640v18H0z" fill="#6f1322"/><path fill="#3b1820" d="M0 252h640v38H0z"/><path fill="#6f1322" d="M0 244h640v10H0z"/>
-<g><path fill="#c98a30" d="M34 52h124v92H34z"/><path fill="#f3d9a0" d="M44 62h104v72H44z"/><path fill="#5cc2e6" d="M44 62h104v40H44z"/><path fill="#d98f3a" d="M44 134v-30l30-22 26 22 20-12 28 16v26z"/></g>
-<path fill="#2a0d14" opacity=".4" d="M208 262h252l26-10V50z"/><path fill="#4d6472" d="M186 30h268v226H186z"/><path fill="#7f98a5" d="M186 30h268v10H186zM186 30h10v226h-10z"/><path fill="#2f424d" d="M200 256h34v12h-34zM406 256h34v12h-34z"/>
-<path fill="#1b272e" d="M206 62h228v178H206z"/><g fill="#ffc72e"><path d="M238 196h58v12h-58zM242 180h58v12h-58zM236 212h62v14h-62zM330 212h72v14h-72zM336 196h60v12h-60z"/></g><g fill="#e59d16"><path d="M238 204h58v4h-58zM242 188h58v4h-58zM236 222h62v4h-62zM330 222h72v4h-72zM336 204h60v4h-60z"/></g><path fill="#5cc2e6" d="M350 176l16-14 16 14-16 18z"/>
-<g id="door"><path fill="#6d8794" d="M206 62h228v178H206z"/><path fill="#93abb6" d="M206 62h228v8H206zM206 62h8v178h-8z"/><path fill="none" stroke="#4d6472" stroke-width="5" d="M224 80h192v142H224z"/><path d="M396 118v64" stroke="#d9a441" stroke-width="12" stroke-linecap="round"/><path d="M396 118v64" stroke="#ffe09a" stroke-width="4" stroke-linecap="round"/>
-<circle cx="324" cy="156" r="50" fill="#33464f" opacity=".5"/><g id="dial"><circle cx="320" cy="150" r="50" fill="#d9a441"/><circle cx="320" cy="150" r="40" fill="#26353d"/><g stroke="#ffe09a" stroke-width="3">${Array.from({length:12},(_,i)=>`<path d="M320 114v8" transform="rotate(${i*30} 320 150)"/>`).join("")}</g><circle cx="320" cy="150" r="19" fill="#d9a441"/><path d="M320 118v32" stroke="#ffe09a" stroke-width="7" stroke-linecap="round"/></g></g>
-<g>${Array.from({length:LIVES},(_,i)=>`<circle class="lamp" cx="${272+i*24}" cy="51" r="7"/>`).join("")}</g>
-<g><path fill="#c98a30" d="M520 170h12v82h-12zM490 246h72v8h-72z"/><path fill="#ffe09a" d="M498 108h56l20 64h-96z"/><path fill="#ffc72e" d="M534 108h20l20 64h-28z"/></g></svg>`;
+const PRIZES=["money-bag","gem-stone","crown","trophy","glowing-star"];
+const art=(name,x,y,size,more="")=>`<image href="art/${name}.svg" x="${x}" y="${y}" width="${size}" height="${size}" ${more}/>`;
+// The middle of the picture, 24 to 176 from the top, shows on every screen. Phones cut off the sides, short screens the top and bottom
+const scene=(n=0)=>`<svg class="scene" viewBox="0 0 900 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A steel safe with a brass dial and five alarm lights"><path fill="#8f1f2f" d="M0 0h900v200H0z"/><path fill="#9c2939" d="${Array.from({length:15},(_,i)=>`M${i*60+15} 0h30v160h-30z`).join("")}"/><path fill="#6f1322" d="M0 150h900v12H0z"/><path fill="#3b1820" d="M0 162h900v38H0z"/><path fill="#4c212b" d="M0 162h900v6H0z"/>
+${art("framed-picture",150,34,84)}${art("potted-plant",40,82,92)}${art("police-car-light",262,46,56,'id="siren"')}
+<path fill="#c98a30" d="M655 108h170v11H655zM668 119h10v55h-10zM802 119h10v55h-10z"/><path fill="#9a6420" d="M655 116h170v4H655z"/>${art("mantelpiece-clock",664,42,68)}${art("books",746,48,62)}
+<path fill="#2a0d14" opacity=".4" d="M344 186h238l16-9V40h-20z"/><path fill="#4d6472" d="M328 26h244v153H328z"/><path fill="#7f98a5" d="M328 26h244v6H328zM328 26h7v153h-7z"/><path fill="#2f424d" d="M340 179h30v9h-30zM530 179h30v9h-30z"/>
+<path fill="#1b272e" d="M348 50h204v117H348z"/><path fill="#26353d" d="M348 150h204v17H348z"/>
+<g fill="#ffc72e"><path d="M364 141h40v9h-40zM368 132h40v9h-40zM496 141h40v9h-40zM492 132h40v9h-40zM498 123h34v9h-34z"/></g><g fill="#e59d16"><path d="M364 147h40v3h-40zM368 138h40v3h-40zM496 147h40v3h-40zM492 138h40v3h-40zM498 129h34v3h-34z"/></g>${art(PRIZES[n],420,92,60,'id="prize"')}
+<g id="door"><path fill="#6d8794" d="M348 50h204v117H348z"/><path fill="#93abb6" d="M348 50h204v6H348zM348 50h6v117h-6z"/><path fill="none" stroke="#4d6472" stroke-width="4" d="M362 63h176v91H362z"/><g fill="#93abb6">${[[370,71],[530,71],[370,146],[530,146]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3"/>`).join("")}</g><path d="M517 84v47" stroke="#d9a441" stroke-width="11" stroke-linecap="round"/><path d="M516 84v47" stroke="#ffe09a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="453" cy="111" r="40" fill="#33464f" opacity=".5"/><g id="dial"><circle cx="450" cy="107" r="40" fill="#d9a441"/><circle cx="450" cy="107" r="32" fill="#26353d"/><g stroke="#ffe09a" stroke-width="2.5">${Array.from({length:12},(_,i)=>`<path d="M450 78v7" transform="rotate(${i*30} 450 107)"/>`).join("")}</g><circle cx="450" cy="107" r="15" fill="#d9a441"/><path d="M450 81v26" stroke="#ffe09a" stroke-width="6" stroke-linecap="round"/></g></g>
+<g>${Array.from({length:LIVES},(_,i)=>`<circle class="lamp" cx="${402+i*24}" cy="41" r="6"/>`).join("")}</g></svg>`;
 
 function play(pack){
   let list,n,log,t0,keyed=null;
   $("#unit").textContent=pack.courseName;
-  const intro=()=>Kit.intro(box,{title:"Crack the Term",scene,steps:["Read the meaning, then pick letters to spell the term and open the safe.",`Every letter that isn’t in the term sets off an alarm light. If you get to ${LIVES} lights, the safe locks.`,"If you’re stuck, use the hint. It fills in a letter, but it costs you a light, and you can’t use it on your last one."],onStart:begin});
+  const intro=()=>Kit.intro(box,{title:"Crack the Term",scene:scene(),steps:["Read the meaning, then pick letters to spell the term and open the safe.",`Every letter that isn’t in the term sets off an alarm light. If you get to ${LIVES} lights, the safe locks.`,"If you’re stuck, use the hint. It fills in a letter, but it costs you a light, and you can’t use it on your last one."],onStart:begin});
   function begin(){list=Kit.dealWithReview(pack.terms,Math.min(pack.terms.length,HOW_MANY),pack.review.terms,pack);n=0;log=[];t0=EntryTicket.keep.begin();run()}
   // now: what the student has pressed for this term, "?" for a hint
   function resume(s,began){({list,log}=s);t0=began;n=log.length;n<list.length?run(s.now):Kit.finish(box,"Crack the Term",pack,log,t0,begin)}
@@ -46,7 +60,7 @@ function play(pack){
     const now=[],save=()=>Kit.save({list,log,now},t0),press=c=>{now.push(c);save()};
     const t=list[n],plain=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(),got=new Set(),isL=c=>/[A-Z]/.test(plain(c));
     const need=new Set([...plain(t.term)].filter(c=>/[A-Z]/.test(c)));let lit=0,over=false,won=false,turn=0;
-    box.className="board";box.innerHTML=scene;
+    box.className="board";box.innerHTML=scene(n);
     const slots=el("div",{className:"slots"}),say=el("div",{className:"say"}),live=el("div",{className:"say"});live.setAttribute("role","status");
     const keys=el("div",{className:"keys"},...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map(c=>el("button",{textContent:c,onclick:()=>guess(c)})));
     const hint=el("button",{id:"hint",textContent:"Hint: fill in a letter",onclick(){press("?");const c=[...plain(t.term)].find(c=>need.has(c)&&!got.has(c));lamp();if(!over){got.add(c);key(c,true);check("Hint used. ")}}});
@@ -75,16 +89,19 @@ function play(pack){
       EntryTicket.sound?.(ok?"right":"wrong",ok?.5:1);
       log.push({prompt:"Which term means: "+t.meaning,studentAnswer:ok?t.term:had.replace(/_/g,"").trim()?had+" (not finished)":"Not finished",correctAnswer:t.term,correct:ok,review:t.review,
         retry:{options:[t.term,...[...t.review?mix(pack.review.terms):[],...mix(pack.terms)].filter(x=>x.term!==t.term).slice(0,3).map(x=>x.term)]}});now.length=0;save();
-      if(ok)box.classList.add("open");keys.hidden=hint.hidden=true;
+      box.classList.add(ok?"open":"alarm");show();keys.hidden=hint.hidden=true;
       Kit.say(live,ok?"The safe is open!":"The alarm went off.",ok?"The term is "+t.term+".":"You’ll get another shot at this one at the end.");
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
     }
+    // What came out of each safe so far
+    const loot=el("span",{className:"loot"});loot.setAttribute("aria-hidden","true");
+    const show=()=>{loot.innerHTML=list.map((_,i)=>{const a=log[i];return a?a.correct?`<i class="got"><img src="art/${PRIZES[i]}.svg" alt=""></i>`:'<i class="missed"></i>':"<i></i>"}).join("")};show();
     if(keyed)document.removeEventListener("keydown",keyed);
     keyed=e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const c=e.key.toUpperCase();if(/^[A-Z]$/.test(c)&&!over){e.preventDefault();guess(c)}};
     document.addEventListener("keydown",keyed);
     const h=el("h2",{tabIndex:-1,textContent:t.meaning});
     live.textContent=`${LIVES} alarm lights left.`;draw();
-    box.append(el("div",{className:"pad"},el("p",{className:"count",textContent:`Safe ${n+1} of ${list.length}.`+Kit.from(t)}),h,slots,keys,live,hint,next));
+    box.append(el("div",{className:"pad"},el("div",{className:"line"},el("p",{className:"count",textContent:`Safe ${n+1} of ${list.length}.`+Kit.from(t)}),loot),h,slots,keys,el("div",{className:"foot"},live,hint),next));
     again.forEach(c=>c==="?"?hint.click():guess(c));if(!again.length)save();
     Kit.toQuestion(h);
   }
