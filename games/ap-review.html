@@ -4,8 +4,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="../shared/site.css">
 <link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="art/shelf.css">
 <style>
-.dots{display:flex;gap:6px;margin-bottom:20px}.dots i{flex:1;height:8px;border-radius:4px;background:var(--rule)}.dots .on{background:var(--ink)}
 .pad h2{margin-block:8px 20px;font:700 clamp(21px,3vw,26px)/1.3 Figtree,system-ui,sans-serif}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
@@ -17,6 +17,7 @@
 <script src="../shared/source.js"></script>
 <script src="../shared/second-try.js"></script>
 <script src="kit.js"></script>
+<script src="art/sets.js"></script>
 <script>{
 const {$,el,mix}=Kit, box=$("#game"), TITLE="AP Review", HOW_MANY=8, SOURCES=2;
 // Each numbered ticket takes this many from the long list. It is a few more than a student gets, so neighbors' tickets differ.
@@ -52,7 +53,7 @@ async function load(pack){
 }
 function play(pack){
   let list,n,log,t0;
-  $("#unit").textContent=pack.courseName;
+  $("#unit").textContent=pack.courseName;box.dataset.c=pack.course;
   function begin(){list=pack.deal();n=0;log=[];t0=EntryTicket.keep.begin();list.forEach(q=>{if(q.source?.image)new Image().src="../content/sources/"+q.source.image});run()}
   function run(){save();ask();Kit.clock.start(()=>finish(log.length<list.length),t0)}
   const save=()=>Kit.save({list,log},t0);
@@ -72,16 +73,16 @@ function play(pack){
       EntryTicket.sound?.(ok?"right":"wrong");
       log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});save();
       for(const b of opts.children)b.disabled=true;
-      this.classList.add(ok?"right":"wrong");
+      this.classList.add(ok?"right":"wrong");fill(true);
       Kit.say(say,ok?"Correct!":"Not quite.",ok?q.why:"You’ll get another shot at this one at the end.");
       next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
     }})));
-    const dots=el("div",{className:"dots"},...list.map((_,i)=>el("i",{className:i<=n?"on":""})));dots.setAttribute("aria-hidden","true");
+    const shelf=el("div",{className:"case"}),fill=fresh=>Art.fill(shelf,Art.course(pack.course),list.length,log,fresh);shelf.setAttribute("aria-hidden","true");fill();
     box.className="board";
-    box.replaceChildren(el("div",{className:"pad"},dots,el("p",{className:"count",textContent:`Question ${n+1} of ${list.length}. ${q.review}`}),...(src?[src]:[]),h,opts,say,next));
-    h.focus({preventScroll:true});if(src)box.scrollIntoView();else Kit.toQuestion(h);
+    box.replaceChildren(shelf,el("div",{className:"pad"},el("p",{className:"count",textContent:`Question ${n+1} of ${list.length}. ${q.review}`}),...(src?[src]:[]),h,opts,say,next));
+    h.focus({preventScroll:true});if(src)shelf.nextSibling.scrollIntoView();else Kit.toQuestion(h);
   }
-  const intro=()=>Kit.intro(box,{title:TITLE,scene:"",steps:[`Answer ${HOW_MANY} questions from all over the course. You’ll see more from the units that count more on the AP exam.`,"If you miss one, you’ll get another shot at it at the end.","Your results will show you what to study first. Download them and turn them in on Canvas."],onStart:begin});
+  const intro=()=>Kit.intro(box,{title:TITLE,scene:Art.shelf(Art.course(pack.course)),steps:[`Answer ${HOW_MANY} questions from all over the course. You’ll see more from the units that count more on the AP exam.`,"If you miss one, you’ll get another shot at it at the end.","Your results will show you what to study first. Download them and turn them in on Canvas."],onStart:begin});
   Kit.open(box,{intro,begin,resume});
 }
 EntryTicket.loadUnit({courses:EntryTicket.exam.courses}).then(load);
