@@ -54,7 +54,7 @@ const {query,content,unitGames,skillGames,LISTS,currentUnits}=EntryTicket.site,{
 const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
 const course=()=>COURSES.find(c=>c.id===$("course").value),unit=()=>course().units.find(u=>u.id===+$("unit").value);
 const plural=(n,w)=>n+" "+(n===1?w:w+"s");
-const count=(c,t)=>LISTS.map(k=>[c[k].filter(x=>!t||x.topic===t||x.topics?.includes(t)).length,k==="sets"?"AP set":k.slice(0,-1)]).filter(x=>x[0]).map(x=>plural(...x)).join(", ")||"nothing yet";
+const count=(c,t)=>LISTS.map(k=>[c[k].filter(x=>!t||x.topic===t||x.topics?.includes(t)).length,{sets:"AP set",figures:"Skyline chart"}[k]||k.slice(0,-1)]).filter(x=>x[0]).map(x=>plural(...x)).join(", ")||"nothing yet";
 let turn=0,linkTurn=0;
 $("course").innerHTML=COURSES.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join("");
 $("now").innerHTML=COURSES.map(c=>`<li><b>${esc(c.name)}</b>: ${esc(now[c.id]?.name||"no unit found")}</li>`).join("");
@@ -100,7 +100,7 @@ const able=COURSES.filter(c=>skillGames(c).length);
 $("skills").hidden=$("fridays").hidden=!able.length;
 if(able.length){$("scourse").innerHTML=able.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join("");$("scourse").onchange=skillMenu;$("sgame").onchange=skills;$("sgames").onchange=skillLink;$("sgames").onclick=copier("ssay");skillMenu()}
 const permanent=c=>new URL("daily.html?class="+c.id,location.href).href;
-const linkRows=(list,link,kind)=>list.map(c=>`<div class="l"><a href="${esc(link(c))}">${esc(c.name)}</a><button data-show="1" data-u="${esc(link(c))}" aria-label="Copy the ${esc(c.name)} link">Copy link</button><button data-show="1" data-embed="1" data-u="${esc(embed(link(c),c.name+" "+kind))}" aria-label="Copy the ${esc(c.name)} embed code">Copy embed code</button></div>`).join("");
+const linkRows=(list,link,kind)=>list.map(c=>`<div class="l"><a href="${esc(link(c))}">${esc(c.name)}</a><button data-show="1" data-u="${esc(link(c))}" aria-label="Copy link for ${esc(c.name)}">Copy link</button><button data-show="1" data-embed="1" data-u="${esc(embed(link(c),c.name+" "+kind))}" aria-label="Copy embed code for ${esc(c.name)}">Copy embed code</button></div>`).join("");
 $("daily").innerHTML=linkRows(COURSES,permanent,"entry ticket");
 $("aplinks").innerHTML=linkRows(COURSES.filter(c=>EntryTicket.exam.courses.includes(c.id)),c=>permanent(c)+"&ticket=ap","AP review ticket");$("aplinks").onclick=copier("aptold");
 $("numbers").innerHTML=COURSES.map(c=>`<div><b>${esc(c.name)}</b><ul>${c.units.map(u=>`<li>${u.id}: ${esc(u.name.replace(/^(Unit|Period) \d+: /,""))}</li>`).join("")}</ul></div>`).join("");

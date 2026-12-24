@@ -123,3 +123,17 @@ p=[]
 for i,(k,v) in enumerate(WHY):
     y=94+i*52;w=round(v/40.2*340);p+=[T(20,y,k,16),f'<rect x="20" y="{y+7}" width="{w}" height="20" rx="2" fill="{BAND}"/>',T(28+w,y+23,f"{v}%",16,weight=700)]
 save("unbanked-reasons.svg",338,"Why some people have no bank account","US, 2025. About 4.1% of households had none.",p+[T(20,322,"Households could give more than one reason.",15,fill=SOFT)])
+
+# ---- Investing: an early start, fund fees and a stock page
+def grow(first,last,put=2000,r=.07):
+    v=0
+    for age in range(20,65):v=(v+(put if first<=age<=last else 0))*(1+r)
+    return round(v,-2)
+e,l=grow(20,29),grow(30,64);lo,hi=round(10000*1.0695**30,-2),round(10000*1.06**30,-2);print("early start:",e,l,"fund fees:",lo,hi)
+def bars(rows,y,top=340,size=16):
+    p=[];m=max(v for _,v in rows)
+    for i,(k,v) in enumerate(rows):yy=y+i*54;w=round(v/m*top);p+=[T(20,yy,k,size),f'<rect x="20" y="{yy+8}" width="{w}" height="20" rx="2" fill="{BAND}"/>',T(28+w,yy+24,f"${v:,.0f}",16,weight=700)]
+    return p
+save("early-start.svg",290,"Who has more at age 65?","Each invests $2,000 a year and earns 7% a year",table(["","Invests at ages","Puts in"],[("Erin","20 to 29","$20,000"),("Luis","30 to 64","$70,000")],(20,120,300),94,30)+bars([("Erin at 65",e),("Luis at 65",l)],190))
+save("fund-fees.svg",290,"What a small fee costs","$10,000 for 30 years, earning 7% before fees",table(["","Yearly fee"],[("Index fund","0.05%"),("Managed fund","1.00%")],(20,220),94,30)+bars([("Index fund after 30 years",lo),("Managed fund after 30 years",hi)],190))
+save("stock-quote.svg",272,"Cedar Foods","Stock price today",pairs([("Price","$48.00",1),("Change today","−$2.00 (−4%)"),("Lowest price in the past year","$36.00"),("Highest price in the past year","$60.00"),("Dividend per share, per year","$1.20")],98,35))

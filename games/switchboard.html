@@ -82,7 +82,7 @@ function play(pack){
     const panel=el("div",{className:"panel"},terms,means,svg),links=[];
     function draw(){
       if(!panel.isConnected)return;
-      const o=panel.getBoundingClientRect(),end=b=>{const p=b.getBoundingClientRect(),y=p.top+p.height/2-o.top;c=getComputedStyle(b,"::after");return b.kind==="term"?[p.right-o.left-parseFloat(c.right)-11,y]:[p.left-o.left+parseFloat(c.left)+11,y]};
+      const o=panel.getBoundingClientRect(),end=b=>{const p=b.getBoundingClientRect(),y=p.top+p.height/2-o.top,c=getComputedStyle(b,"::after");return b.kind==="term"?[p.right-o.left-parseFloat(c.right)-11,y]:[p.left-o.left+parseFloat(c.left)+11,y]};
       svg.innerHTML=links.map(([a,b,c])=>{const[x1,y1]=end(a),[x2,y2]=end(b),m=(x1+x2)/2,s=Math.min(34,Math.abs(y2-y1)*.2+14);
         return cable(`M${x1} ${y1}C${m} ${y1+s} ${m} ${y2+s} ${x2} ${y2}`,c)+plug(x1,y1)+plug(x2,y2)}).join("");
       if(held){   // the cable in the student's hand hangs in the gap
