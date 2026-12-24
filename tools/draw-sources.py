@@ -123,6 +123,12 @@ def stack(name,title,panels):  # two small column charts, one above the other
 stack("cotton-and-slavery.svg","Cotton and slavery in the United States",(("Cotton grown (thousands of bales)",[("1800",75),("1820",335),("1840",1348),("1860",3841)],lambda v:f"{v:,}",BLUE),("People held in slavery (millions)",[("1800",.894),("1820",1.538),("1840",2.487),("1860",3.954)],lambda v:f"{v:.1f}",ORANGE)))
 pairs("north-south-1860.svg","Life in the North and South, 1860","Percent of people",[("Farmed for a living",40,84),("Lived in cities or towns",26,10)],((BLUE,"North"),(ORANGE,"South")),fmt=str)
 rows("north-resources-1860.svg","The North’s share of resources, 1860","Percent of the nation’s total",[("Factory goods",90),("Banks",87),("Railroad tracks",71)],100)
+# US History Period 1
+stack("mexico-population.svg","Native population of central Mexico",(("One estimate, in millions",[("1518",25.2),("1532",16.8),("1548",6.3),("1568",2.7),("1605",1.1)],lambda v:f"{v:.1f}",BLUE),))
+# US History Period 2
+stack("colonial-population.svg","Growth of the British colonies",(("Thousands of people, without Native people",[("1650",50),("1700",251),("1750",1171)],lambda v:f"{v:,}",BLUE),))
+rows("slave-trade-destinations.svg","Where the slave trade took people","Percent of Africans who arrived alive, 1501 to 1866",[("Brazil",45),("Caribbean islands",37),("Spanish mainland",12),("North America",4)],50)
+rows("enslaved-share-1750.svg","Black population, 1750","Percent of each colony’s people. Most were enslaved.",[("South Carolina",61),("Virginia",44),("New York",14),("Pennsylvania",2),("Massachusetts",2)],70)
 # US History Period 3
 rows("state-population-1790.svg","Some of the states in 1790","Thousands of people, free and enslaved",[("Virginia",748),("Pennsylvania",434),("Massachusetts",379),("Rhode Island",69),("Delaware",59)],800,unit="")
 pairs("free-enslaved-1790.svg","Free and enslaved people, 1790","Thousands of people",[("Virginia",455,293),("South Carolina",142,107),("Pennsylvania",431,4),("Massachusetts",379,0)],((BLUE,"Free"),(ORANGE,"Enslaved")),fmt=str)
@@ -638,7 +644,7 @@ def lcc(lon0,lat0,a,b):
     r=math.radians;F=lambda t:math.tan(math.pi/4+r(t)/2);n=math.log(math.cos(r(a))/math.cos(r(b)))/math.log(F(b)/F(a));k=math.cos(r(a))*F(a)**n/n;q=k/F(lat0)**n
     return lambda x,y:(k/F(y)**n*math.sin(n*r((x-lon0+540)%360-180)),q-k/F(y)**n*math.cos(n*r((x-lon0+540)%360-180)))
 def flat(lat):c=math.cos(math.radians(lat));return lambda x,y:(x*c,y)
-def geomap(name,title,sub,clip,proj,view,on=(),labels=(),marks=(),fill=BLUE,legend=None,tol=.6):
+def geomap(name,title,sub,clip,proj,view,on=(),labels=(),marks=(),fill=BLUE,legend=None,tol=.6,room=0):
     # view: lon/lat corners used to set the scale
     g=lambda G:transform(lambda xs,ys,zs=None:tuple(zip(*[proj(x,y) for x,y in zip(xs,ys)])) if hasattr(xs,"__iter__") else proj(xs,ys),G)
     pts=[proj(*q) for q in view];x0,x1=min(p[0] for p in pts),max(p[0] for p in pts);y0,y1=min(p[1] for p in pts),max(p[1] for p in pts);s=W/(x1-x0);top=68 if sub else 44;H=(y1-y0)*s
@@ -660,7 +666,7 @@ def geomap(name,title,sub,clip,proj,view,on=(),labels=(),marks=(),fill=BLUE,lege
     for m in marks:out.append(m(lambda lon,lat:X(*proj(lon,lat))))
     h=top+H
     if legend:out+=[f'<rect x="20" y="{h+12:.0f}" width="14" height="14" rx="3" fill="{fill}"/>',T(42,h+24,legend,15)];h+=36
-    save(name,round(h),out)
+    save(name,round(h+room),out)
 geomap("africa-borders.svg","Countries of northern Africa today","",(-25,-2,55,40),flat(18),[(-19,2),(42,38)],labels=[(2.6,27.5,"Algeria"),(18,26.5,"Libya"),(29.6,26.5,"Egypt"),(-3.5,18.5,"Mali"),(9.5,17,"Niger"),(18.6,15.5,"Chad"),(30,15.5,"Sudan")])
 def crops(P):
     out=[]
@@ -685,6 +691,25 @@ geomap("europe-members.svg","Members of one organization, 2026","",(-30,25,60,75
 # Human Geography Unit 6
 MEGA=((139.7,35.7),(77.1,28.6),(121.5,31.2),(-46.6,-23.5),(-99.1,19.4),(31.2,30),(72.8,19),(116.4,39.9),(90.4,23.7),(135.5,34.7),(-74,40.7),(67,24.9),(-58.4,-34.6),(106.5,29.5),(29,41),(88.4,22.6),(121,14.6),(3.4,6.5),(-43.2,-22.9),(117.2,39.1),(15.3,-4.3),(113.3,23.1),(-118.2,34),(37.6,55.7),(114.1,22.5),(74.3,31.5),(77.6,13),(2.35,48.9),(-74.1,4.7),(106.8,-6.2),(80.3,13.1),(-77,-12),(100.5,13.8))
 geomap("megacities.svg","Megacities in 2018","Each dot is an urban area of more than 10 million people",(-130,-45,155,68),flat(10),[(-124,-40),(150,63)],marks=[lambda P:"".join(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="6" fill="{ORANGE}" stroke="#fff" stroke-width="1.5"/>' for x,y in(P(*q) for q in MEGA))])
+
+# US History Periods 1 and 2
+GREEN="#4c9a5a"
+def flows(*paths):  # each path: (color, [(lon, lat), ...]), a smooth line with an arrowhead at the end
+    def f(P):
+        o=""
+        for c,pts in paths:
+            q=[P(*p) for p in pts];(ax,ay),(bx,by)=q[-2],q[-1];g=math.atan2(by-ay,bx-ax);e=(bx-9*math.cos(g),by-9*math.sin(g))
+            d=f"M{q[0][0]:.1f} {q[0][1]:.1f}"+(f"Q{q[1][0]:.1f} {q[1][1]:.1f} {e[0]:.1f} {e[1]:.1f}" if len(q)==3 else "L"+"L".join(f"{x:.1f} {y:.1f}" for x,y in [*q[1:-1],e]))
+            o+=f'<path d="{d}" fill="none" stroke="{c}" stroke-width="4" stroke-linejoin="round"/><path d="M{bx:.1f} {by:.1f}'+"".join(f"L{bx-15*math.cos(g+s):.1f} {by-15*math.sin(g+s):.1f}" for s in(.45,-.45))+f'z" fill="{c}"/>'
+        return o
+    return f
+def keys(y,*items):return lambda P:"".join(f'<rect x="20" y="{y+24*i}" width="14" height="14" rx="3" fill="{c}"/>'+T(42,y+24*i+12,s,15) for i,(c,s) in enumerate(items))
+ATL=((-130,-45,60,75),flat(10),[(-100,-37),(32,60)])
+geomap("atlantic-trade.svg","Atlantic trade in the 1700s","Shown with today’s borders",*ATL,room=84,labels=[(-84,46,"Colonies",14),(-62,8,"Caribbean",13),(11,51,"Europe",14),(9,14,"Africa",15)],marks=[flows((BLUE,[(-70,40),(-38,56),(-9,50)]),(GREEN,[(-7,46),(-38,40),(-72,36)]),(GREEN,[(-9,40),(-26,24),(-16,13)]),(ORANGE,[(-8,3),(-34,4),(-58,15)])),keys(436,(BLUE,"Tobacco, sugar, rice, fish and wood"),(GREEN,"Cloth, tools, guns and other factory goods"),(ORANGE,"Enslaved people"))])
+geomap("columbian-exchange.svg","The Columbian Exchange","Shown with today’s borders",*ATL,room=60,labels=[(-88,44,"Americas",15),(13,51,"Europe",14),(9,14,"Africa",15)],marks=[flows((BLUE,[(-68,33),(-38,52),(-9,46)]),(ORANGE,[(-9,38),(-38,34),(-66,20)])),keys(436,(BLUE,"Maize, potatoes, tomatoes, cacao, tobacco"),(ORANGE,"Horses, cattle, wheat, sugar, smallpox"))])
+def cut(P):x,y0=P(-46.6,60);_,y1=P(-46.6,-37);return f'<path d="M{x:.1f} {y0:.1f}V{y1:.1f}" stroke="{ORANGE}" stroke-width="5" stroke-dasharray="12 7"/>'
+geomap("tordesillas.svg","The Treaty of Tordesillas, 1494","Shown with today’s borders. The line is approximate.",*ATL,on=("ESP","PRT"),labels=[(-75,24,"Claimed by Spain",14),(-14,-20,"Claimed by Portugal",14),(-4,45.5,"Spain",13),(-17,38,"Portugal",13),(17,4,"Africa",14),(-59,-9,"Brazil",14)],marks=[cut])
+geomap("native-regions.svg","How people lived before 1492","Shown with today’s borders",(-170,5,-50,75),lcc(-97,38,25,50),[(-119,17),(-75,17),(-127,50),(-66,49),(-97,54)],labels=[(-120.5,49.5,"Fish and",13),(-120.5,47.7,"cedar",13),(-109.5,36,"Irrigated",13),(-109.5,34.2,"maize",13),(-101,43.5,"Bison",13),(-101,41.7,"hunting",13),(-114.5,41.5,"Seeds, small",12),(-114.5,39.8,"game",12),(-79,43,"Farming",13),(-79,41.2,"and hunting",13),(-100,20.5,"Aztec cities",13),(-88.7,36.6,"Mound",13),(-88.7,34.8,"towns",13)])
 
 geomap("nato-growth.svg","Countries that joined NATO after 1991","Members added from 1999 to 2024",(-30,25,60,75),lcc(12,52,40,62),[(-11,35),(34,34.5),(-12,58),(20,71),(38,60)],on="POL CZE HUN SVK ROU BGR EST LVA LTU SVN HRV ALB MNE MKD FIN SWE".split(),legend="Joined after the Cold War",labels=[(2.4,46.6,"France",13),(9.6,50.6,"Germany",13),(19.3,52,"Poland",13),(-3.6,40,"Spain",13),(36,56.5,"Russia",13),(31,49,"Ukraine",13),(-1.5,52.6,"UK",13)])
 

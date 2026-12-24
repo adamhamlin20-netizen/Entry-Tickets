@@ -38,3 +38,6 @@ map("indian-removal.svg","Indian removal in the 1830s","","y1822",[],[[418,366,"
 const ORIGINAL="New Hampshire; Rhode Island; Connecticut; New York; New Jersey; Pennsylvania; Delaware; Maryland; North Carolina; South Carolina; Massachusetts; Virginia; Georgia; Vermont Republic";
 map("northwest-territory.svg","The United States around 1790","","y1790",[[ORANGE,"Northwest Territory","Northwest Territory"],[BLUE,"States",ORIGINAL]],[],{crop:[520,20,455,500]});
 map("proclamation-line.svg","The Proclamation of 1763","","y1790",[],[[660,250,"Reserved for"],[660,272,"Native nations"],[850,335,"Open to"],[850,357,"colonists"]],{crop:[520,20,455,500],size:16,draw:at=>`<path d="M${[[718,470],[724,402],[748,365],[775,320],[794,285],[798,245],[806,205],[850,178],[878,125],[905,98],[935,88]].map(p=>at(p).map(v=>v.toFixed(1)).join(" ")).join("L")}" fill="none" stroke="${ORANGE}" stroke-width="6" stroke-dasharray="14 7"/>`});
+
+// ---- US History Period 2
+map("colonial-regions.svg","Regions of the British colonies","Shown with the state borders of 1790","y1790",[[BLUE,"New England","Massachusetts; New Hampshire; Rhode Island; Connecticut; Vermont Republic"],[GREEN,"Middle colonies","New York; New Jersey; Pennsylvania; Delaware"],[ORANGE,"Chesapeake and southern colonies","Maryland; Virginia; North Carolina; South Carolina; Georgia"]],[],{crop:[620,20,355,470]});
