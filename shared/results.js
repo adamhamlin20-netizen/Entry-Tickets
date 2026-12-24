@@ -45,7 +45,7 @@
     '.done img{display:block;width:100%;border:1px solid ' + RULE + ';border-radius:4px}',
     'h3{font-size:18px;margin:26px 0 8px}ul{list-style:none;margin:0;padding:0}',
     'li.miss{padding:12px 0;border-top:1px solid ' + RULE + '}li.miss p{margin:2px 0;overflow-wrap:anywhere}.q{font-weight:600}',
-    '.again{margin-top:20px}[hidden]{display:none!important}'
+    '.again{margin-top:20px}.warn{margin:20px 0 -8px}[hidden]{display:none!important}'
   ].join('');
 
   function el(tag, attrs, text) {
@@ -258,7 +258,8 @@
     o = Object.assign({}, o, { attempt: o.attempt || (keep && keep.attempt) || 0, finishedAt: o.finishedAt || new Date() });
     var r = read(o), box = el('div'), root = box.attachShadow({ mode: 'open' });
     document.querySelectorAll('dialog.source-big[open]').forEach(function (d) { d.close(); });   /* an enlarged picture left open */
-    if (keep) keep.save({ t0: o.startedAt ? new Date(o.startedAt) : r.finishedAt, results: Object.assign({}, o, { ticket: r.ticket, container: undefined, onPlayAgain: undefined }) });   /* a reload brings these results back */
+    var store = function () { if (keep) keep.save({ t0: o.startedAt ? new Date(o.startedAt) : r.finishedAt, results: Object.assign({}, o, { ticket: r.ticket, container: undefined, onPlayAgain: undefined }) }); };   /* a reload brings these results back */
+    store();
     host.textContent = ''; host.appendChild(box);
     var css = getComputedStyle(box), look = {
       accent: css.getPropertyValue('--et-accent').trim() || '#1d4e89',
@@ -298,7 +299,7 @@
     var go = form.appendChild(el('button', { class: 'main', type: 'submit' }, 'Download my results'));
 
     var done = body.appendChild(el('div', { class: 'done', role: 'status', hidden: '' }));
-    var shown = null;
+    var shown = null, again = null, warn;
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -315,6 +316,7 @@
         .then(function (res) {
           if (shown) URL.revokeObjectURL(shown);
           shown = URL.createObjectURL(pic);
+          o.saved = true; store(); if (again) { again.textContent = 'Play again'; warn.textContent = ''; }
           done.textContent = ''; done.hidden = false;
           done.appendChild(el('strong', null, res === 'blocked' ? 'The file didn’t save, but you can still use the picture below.' : 'Now turn it in on Canvas'));
           var ol = done.appendChild(el('ol'));
@@ -343,7 +345,18 @@
       body.appendChild(el('p', { 'data-read': '', style: 'white-space:pre-wrap;overflow-wrap:anywhere;margin:0' }, r.written.answer));
     }
     if (typeof o.onPlayAgain === 'function') {
-      body.appendChild(el('button', { class: 'again', type: 'button' }, 'Play again')).addEventListener('click', o.onPlayAgain);
+      var warned = 0;
+      warn = body.appendChild(el('p', { class: 'err warn', role: 'status', 'data-read': '' }));
+      again = body.appendChild(el('button', { class: 'again', type: 'button' }, 'Play again'));
+      again.addEventListener('click', function () {
+        /* Playing again replaces these results, so ask once if they have not been downloaded. The wait ignores a double tap. */
+        if (r.count && !o.saved && (!warned || Date.now() - warned < 600)) {
+          warned = warned || Date.now(); again.textContent = 'Play again anyway';
+          warn.textContent = 'You haven’t downloaded these results yet. If you play again, you’ll lose them.';
+          again.scrollIntoView({ block: 'nearest' }); return;
+        }
+        o.onPlayAgain();
+      });
     }
     return { ticket: r.ticket };
   }
