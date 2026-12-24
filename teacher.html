@@ -1,125 +1,544 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>Links for your classes</title>
-<meta name="robots" content="noindex">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="shared/site.css">
-<style>
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 32px;margin-top:18px;align-items:start}
-@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
-.box{background:var(--paper);border-radius:14px;padding:22px}
-label.f{display:block;font-weight:700;margin-bottom:16px}
-select{display:block;width:100%;font:inherit;font-weight:500;min-height:48px;padding:8px 10px;margin-top:4px;border:2px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
-fieldset{min-width:0;border:0;padding:0;margin:0}legend{font-weight:700;padding:0}
-.t{display:flex;gap:10px;align-items:flex-start;min-height:44px;padding-block:9px;border-top:1px solid var(--rule)}
-.t input{width:22px;height:22px;flex:none;margin:2px 0 0;accent-color:var(--main)}.t small{display:block;font-size:14px;color:var(--soft)}
-.l{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;justify-content:space-between;padding-block:10px;border-top:1px solid var(--rule)}.l:first-child{border:0}.l>a{font-weight:700;padding-block:10px;flex:1 1 180px}.acts{display:flex;flex-wrap:wrap;gap:10px}
-code{display:block;width:100%;font:15px/1.4 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;margin-block:6px 10px}
-.l button,#link button,#sgames button{min-height:44px;padding:8px 16px}
-.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px 24px;margin-top:10px}
-.days{overflow-x:auto}#days .s{display:none}table{border-collapse:collapse;width:100%;min-width:560px}th,td{text-align:start;padding:11px 14px 11px 0;border-top:1px solid var(--rule)}thead th{border:0}td a{display:inline-block;padding-block:4px}
-tr.today{font-weight:700}
-/* Phones: all three classes fit without scrolling sideways */
-@media(max-width:640px){#days table{min-width:0;table-layout:fixed;font-size:14px}#days th,#days td{padding-right:6px;vertical-align:top}#days th:first-child{width:50px}#days td a{hyphens:auto;overflow-wrap:anywhere}#days thead .none,#days .w{display:none}#days .s{display:inline}}
-h3{font-size:24px;margin:26px 0 8px}details{margin-top:12px}details.box{padding-block:8px}details[open]{padding-bottom:22px}summary{cursor:pointer;min-height:44px;padding-block:9px;font-weight:700;font-size:19px}summary+p{margin-top:6px}#numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}#numbers ul{margin:4px 0 0;padding-left:20px}
-.none{color:var(--soft)}h2{font-size:28px;margin-bottom:14px}
-</style></head><body>
-<header class="wrap top"><a href="index.html">Student home page</a></header>
-<main class="wrap"><h1>Links for your classes</h1>
-<section class="box" style="margin-top:24px"><h2>Daily ticket</h2><p>Post a class’s link in Canvas once. It opens a new ticket each school day.</p>
-<div id="daily" style="margin-top:14px"></div><p id="told" role="status"></p>
-<details id="embed"><summary>Show the ticket inside a Canvas page</summary><p>An embed code puts the game right in the assignment, so students don’t leave Canvas. This hasn’t been tried in a real Canvas course yet, so check it as a student first: play a game there, and make sure the results download.</p>
-<div id="codes"></div><p id="ctold" role="status"></p><ol><li>Copy the code for a class.</li><li>In Canvas, edit the assignment and open the HTML editor, the &lt;/&gt; button under the text box.</li><li>Paste the code and save.</li></ol><p>If the game doesn’t show or the download doesn’t work, use the plain link.</p></details>
-<h3>Coming up</h3><div class="days" id="days" tabindex="0" role="region" aria-label="Daily games"></div>
-<p class="none" style="margin-top:12px">Open a game to try it before class, or to give an absent student that day’s ticket. Weekends keep Friday’s ticket.<span id="fridays" hidden> From January 8, every other Friday is a skills game.</span></p></section>
-<section class="box" style="margin-top:20px"><h2>Class results</h2><p>See a whole class’s scores, and the questions to go over, from the results pictures students turned in on Canvas.</p><p style="margin-top:14px"><a class="button" href="class-results.html">Open class results</a></p></section>
-<h2 style="margin-top:36px">More</h2>
-<details class="box" id="move"><summary>Move a class to another unit</summary><ol><li>Open <a href="https://github.com/adamhamlin20-netizen/Entry-Tickets/edit/main/content/current-units.txt">your unit list on GitHub</a> and sign in if it asks.</li><li>Change the number beside the class.</li><li>Choose “Commit changes”, then “Commit changes” again.</li></ol><p>The daily links and the student home page switch a few minutes later. Come back here to check that the table shows the new unit.</p>
-<h3>Unit numbers</h3><div id="numbers"></div></details>
-<details class="box" id="make"><summary>Make a link for one unit or topic</summary><p>Students who use the link get questions from that unit, with a little review mixed in if you want it.</p>
-<div class="two"><div><label class="f">Class<select id="course"></select></label><label class="f">Unit<select id="unit"></select></label>
-<fieldset><legend>Topics</legend><p class="none" style="margin-block:4px 10px">Leave them all unchecked to use the whole unit.</p><div id="topics"></div></fieldset><label class="t"><input type="checkbox" id="review" checked><span>Mix in review from finished units<small>About a quarter of the questions or terms come from units before this one.</small></span></label></div>
-<div><div id="links"><label class="f">Game<select id="which"></select></label><p id="held" class="none"></p><div id="link"></div></div><p id="say" role="status"></p></div></div></details>
-<details class="box" id="ap"><summary>Get ready for the AP exam</summary><p>Post one of these links when you start reviewing. It opens a new ticket each school day, with questions from every unit up to the one the class is on now. Units that count more on the exam come up more often. Every fourth day has a source and a short answer to write.</p><div id="aplinks" style="margin-top:14px"></div><p id="aptold" role="status"></p><p class="none">To review only some units, choose AP Review under “Make a link for a skills game”.</p></details>
-<details class="box" id="skills" hidden><summary>Make a link for a skills game</summary><p>These games don’t follow your units. Change what a game covers, or leave it alone for a mix.</p>
-<div class="two"><label class="f">Class<select id="scourse"></select></label><label class="f">Game<select id="sgame"></select></label></div><div id="sgames"></div><p id="ssay" role="status"></p></details>
-<details class="box" id="home"><summary>The student home page</summary><p>The <a href="index.html">student home page</a> has today’s ticket and every other game for the unit each class is on now, so one link in Canvas can last all year:</p><ul id="now"></ul></details>
-</main>
-<footer class="wrap"><p>Links hold only the class and the choices you make here.</p></footer>
-<script src="content/courses.js"></script>
-<script src="shared/unit.js"></script>
-<script src="shared/maps/choices.js"></script>
-<script src="games.js"></script>
-<script src="shared/daily.js"></script>
-<script src="shared/exam.js"></script>
-<script>(async()=>{
-const {query,content,unitGames,skillGames,LISTS,currentUnits}=EntryTicket.site,{today,ticket}=EntryTicket.daily,now=await currentUnits().catch(()=>({})),$=i=>document.getElementById(i);
-const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
-const course=()=>COURSES.find(c=>c.id===$("course").value),unit=()=>course().units.find(u=>u.id===+$("unit").value);
-const plural=(n,w)=>n+" "+(n===1?w:w+"s");
-const count=(c,t)=>LISTS.map(k=>[c[k].filter(x=>!t||x.topic===t||x.topics?.includes(t)).length,{sets:"AP set",figures:"Skyline chart",people:"portrait"}[k]||k.slice(0,-1)]).filter(x=>x[0]).map(x=>plural(...x)).join(", ")||"nothing yet";
-let turn=0,linkTurn=0;
-$("course").innerHTML=COURSES.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join("");
-$("now").innerHTML=COURSES.map(c=>`<li><b>${esc(c.name)}</b>: ${esc(now[c.id]?.name||"no unit found")}</li>`).join("");
-function units(){$("unit").innerHTML=course().units.map(u=>`<option value="${u.id}"${u===now[course().id]?" selected":""}>${esc(u.name)}${u===now[course().id]?" (now)":""}</option>`).join("");topics()}
-async function topics(){
-  $("topics").innerHTML="";   // so the last unit's topics can't go into a link while the new ones load
-  const mine=++turn,u=unit(),c=await content(course().id+"-"+u.id);if(mine!==turn)return;
-  $("topics").innerHTML=Object.entries(u.topics).map(([t,n])=>`<label class="t"><input type="checkbox" id="t-${t}" value="${t}"><span>${t} ${esc(n)}<small>${count(c,t)}</small></span></label>`).join("");
-  links();
-}
-async function links(){
-  const mine=++linkTurn,key=course().id+"-"+unit().id,on=[...$("topics").querySelectorAll(":checked")].map(x=>x.value),c=await content(key,on);if(mine!==linkTurn)return;
-  const ok=unitGames(c),list=ok.length?[{title:"All games for this choice",page:"index.html"},...ok]:[],was=$("which").value;
-  $("say").textContent="";$("which").parentElement.hidden=!ok.length;
-  $("which").innerHTML=list.map(g=>`<option value="${esc(g.page)}"${g.page===was?" selected":""}>${esc(g.title)}</option>`).join("");
-  $("held").textContent=(on.length?plural(on.length,"topic"):"Whole unit")+": "+count(c)+(ok.length?"":". There aren’t enough questions here for any game yet. Try more topics or another unit.");
-  $("link").innerHTML=ok.length?linkBox(new URL($("which").value+query(key,on,$("review").checked),location.href).href):"";
-}
-const embed=(u,name)=>`<iframe src="${esc(u)}" title="${esc(name)}" width="100%" height="800"></iframe>`;   // Canvas keeps these attributes
-const linkBox=u=>`<code>${esc(u)}</code><div class="acts"><button data-u="${esc(u)}">Copy link</button><button data-embed="1" data-u="${esc(embed(u,"Entry ticket"))}">Copy embed code</button></div>`;
-const copier=say=>async e=>{const u=e.target.dataset.u,code=e.target.dataset.embed;if(!u)return;
-  try{await navigator.clipboard.writeText(u);$(say).textContent=code?"Embed code copied. Paste it in the HTML editor in Canvas.":"Link copied."}catch{
-    if(e.target.dataset.show||code){const row=e.target.closest(".l,.acts"),old=row.querySelector("code");if(old)old.textContent=u;else row.insertAdjacentHTML("beforeend",`<code>${esc(u)}</code>`)}   // shown only when it has to be copied by hand
-    $(say).textContent="Copying is blocked here. Select the "+(code?"code":"link")+" and copy it."}};
-$("links").onclick=copier("say");$("daily").onclick=copier("told");
-// Skills games. A game's options in games.js become menus (pick one) or checkboxes (pick many) that add to its link.
-const choicesOf=(o,c)=>(Array.isArray(o.choices)?o.choices:o.choices[c.id]||[]).map(x=>Array.isArray(x)?{items:[x]}:x);
-const sclass=()=>COURSES.find(c=>c.id===$("scourse").value),sgame=()=>skillGames(sclass())[$("sgame").value];
-function skillMenu(){$("sgame").innerHTML=skillGames(sclass()).map((g,i)=>`<option value="${i}">${esc(g.title)}</option>`).join("");skills()}
-function skills(){
-  const c=sclass(),g=sgame();$("ssay").textContent="";
-  $("sgames").innerHTML=`<p>${esc(g.about)}</p>${(g.options||[]).map(o=>{const list=choicesOf(o,c);
-    if(!list.length)return"";
-    return o.many?`<fieldset data-o="${o.key}" style="margin-top:14px"><legend>${esc(o.label)}</legend>${o.hint?`<p class="none">${esc(o.hint)}</p>`:""}<div class="groups">${list.map(x=>`<div>${x.group?`<b>${esc(x.group)}</b>`:""}${x.items.map(([v,n])=>`<label class="t"><input type="checkbox" value="${esc(v)}"><span>${esc(n)}</span></label>`).join("")}</div>`).join("")}</div></fieldset>`
-      :`<label class="f" style="margin-block:14px 0;max-width:420px">${esc(o.label)}<select data-o="${o.key}">${list.map(x=>(x.group?`<optgroup label="${esc(x.group)}">`:"")+x.items.map(([v,n])=>`<option value="${esc(v)}">${esc(n)}</option>`).join("")+(x.group?"</optgroup>":"")).join("")}</select></label>`}).join("")}<div id="slink"></div>`;
-  skillLink();
-}
-function skillLink(){
-  const chosen=[...$("sgames").querySelectorAll("[data-o]")].map(o=>[o.dataset.o,o.value??[...o.querySelectorAll(":checked")].map(x=>x.value).join(",")]).filter(x=>x[1]).map(x=>"&"+x[0]+"="+x[1]).join("");
-  $("ssay").textContent="";$("slink").innerHTML=linkBox(new URL(sgame().page+"?class="+sclass().id+chosen,location.href).href);
-}
-const able=COURSES.filter(c=>skillGames(c).length);
-$("skills").hidden=$("fridays").hidden=!able.length;
-if(able.length){$("scourse").innerHTML=able.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join("");$("scourse").onchange=skillMenu;$("sgame").onchange=skills;$("sgames").onchange=skillLink;$("sgames").onclick=copier("ssay");skillMenu()}
-const permanent=c=>new URL("daily.html?class="+c.id,location.href).href;
-const codeRow=(u,name,kind)=>`<button data-show="1" data-embed="1" data-u="${esc(embed(u,name+" "+kind))}" aria-label="Copy embed code for ${esc(name)}">Copy embed code</button>`;
-const linkRows=(list,link,kind)=>list.map(c=>`<div class="l"><a href="${esc(link(c))}">${esc(c.name)}</a><button data-show="1" data-u="${esc(link(c))}" aria-label="Copy link for ${esc(c.name)}">Copy link</button>${kind?codeRow(link(c),c.name,kind):""}</div>`).join("");
-$("daily").innerHTML=linkRows(COURSES,permanent);
-$("codes").innerHTML=COURSES.map(c=>`<div class="l"><b>${esc(c.name)}</b>${codeRow(permanent(c),c.name,"entry ticket")}</div>`).join("");$("codes").onclick=copier("ctold");
-$("aplinks").innerHTML=linkRows(COURSES.filter(c=>EntryTicket.exam.courses.includes(c.id)),c=>permanent(c)+"&ticket=ap","AP review ticket");$("aplinks").onclick=copier("aptold");
-$("numbers").innerHTML=COURSES.map(c=>`<div><b>${esc(c.name)}</b><ul>${c.units.map(u=>`<li>${u.id}: ${esc(u.name.replace(/^(Unit|Period) \d+: /,""))}</li>`).join("")}</ul></div>`).join("");
-// The last two school days, today and the next six
-async function days(){
-  const t=today(),list=[];for(let i=-4;i<=12;i++){const d=new Date(Date.parse(t)+i*864e5);if(d.getUTCDay()%6)list.push(d.toISOString().slice(0,10))}
-  const from=Math.max(0,list.findIndex(d=>d>=t)-2),show=list.slice(from,from+9);
-  const when=(d,o)=>new Date(d).toLocaleDateString("en-US",{timeZone:"UTC",...o});
-  const cell=async(c,d)=>{const k=now[c.id]&&await ticket(c,now[c.id],d);return k?`<td><a href="daily.html?class=${c.id}&date=${d}">${esc(k.game.title)}</a></td>`:"<td>No game</td>"};
-  const rows=await Promise.all(show.map(async d=>`<tr${d===t?' class="today"':""}><th scope="row"><span class="w">${d===t?"Today, ":""}${when(d,{weekday:"short",month:"short",day:"numeric"})}</span><span class="s">${d===t?"Today":when(d,{weekday:"short"})+" "+when(d,{month:"numeric",day:"numeric"})}</span></th>${(await Promise.all(COURSES.map(c=>cell(c,d)))).join("")}</tr>`));
-  $("days").innerHTML=`<table><thead><tr><th scope="col">Day</th>${COURSES.map(c=>`<th scope="col">${esc(c.name)}<br><span class="none" style="font-weight:400">${now[c.id]?esc(now[c.id].name):"No unit found. Check the unit list."}</span></th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table>`;
-}
-days();
-$("course").onchange=units;$("unit").onchange=topics;$("topics").onchange=$("review").onchange=$("which").onchange=links;
-units();
-const part=location.hash&&document.querySelector("details"+location.hash.replace(/[^#\w-]/g,""));if(part)part.open=true;
-})()</script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Links for your classes</title>
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="shared/site.css" />
+    <style>
+      .two {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 0 32px;
+        margin-top: 18px;
+        align-items: start;
+      }
+      @media (max-width: 760px) {
+        .two {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+      .box {
+        background: var(--paper);
+        border-radius: 14px;
+        padding: 22px;
+      }
+      label.f {
+        display: block;
+        font-weight: 700;
+        margin-bottom: 16px;
+      }
+      select {
+        display: block;
+        width: 100%;
+        font: inherit;
+        font-weight: 500;
+        min-height: 48px;
+        padding: 8px 10px;
+        margin-top: 4px;
+        border: 2px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper);
+        color: var(--ink);
+      }
+      fieldset {
+        min-width: 0;
+        border: 0;
+        padding: 0;
+        margin: 0;
+      }
+      legend {
+        font-weight: 700;
+        padding: 0;
+      }
+      .t {
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+        min-height: 44px;
+        padding-block: 9px;
+        border-top: 1px solid var(--rule);
+      }
+      .t input {
+        width: 22px;
+        height: 22px;
+        flex: none;
+        margin: 2px 0 0;
+        accent-color: var(--main);
+      }
+      .t small {
+        display: block;
+        font-size: 14px;
+        color: var(--soft);
+      }
+      .l {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 16px;
+        align-items: center;
+        justify-content: space-between;
+        padding-block: 10px;
+        border-top: 1px solid var(--rule);
+      }
+      .l:first-child {
+        border: 0;
+      }
+      .l > a {
+        font-weight: 700;
+        padding-block: 10px;
+        flex: 1 1 180px;
+      }
+      .acts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      code {
+        display: block;
+        width: 100%;
+        font:
+          15px/1.4 ui-monospace,
+          Consolas,
+          monospace;
+        overflow-wrap: anywhere;
+        margin-block: 6px 10px;
+      }
+      .l button,
+      #link button,
+      #sgames button {
+        min-height: 44px;
+        padding: 8px 16px;
+      }
+      .groups {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+        gap: 12px 24px;
+        margin-top: 10px;
+      }
+      .days {
+        overflow-x: auto;
+      }
+      #days .s {
+        display: none;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        min-width: 560px;
+      }
+      th,
+      td {
+        text-align: start;
+        padding: 11px 14px 11px 0;
+        border-top: 1px solid var(--rule);
+      }
+      thead th {
+        border: 0;
+      }
+      td a {
+        display: inline-block;
+        padding-block: 4px;
+      }
+      tr.today {
+        font-weight: 700;
+      }
+      /* Phones: all three classes fit without scrolling sideways */
+      @media (max-width: 640px) {
+        #days table {
+          min-width: 0;
+          table-layout: fixed;
+          font-size: 14px;
+        }
+        #days th,
+        #days td {
+          padding-right: 6px;
+          vertical-align: top;
+        }
+        #days th:first-child {
+          width: 50px;
+        }
+        #days td a {
+          hyphens: auto;
+          overflow-wrap: anywhere;
+        }
+        #days thead .none,
+        #days .w {
+          display: none;
+        }
+        #days .s {
+          display: inline;
+        }
+      }
+      h3 {
+        font-size: 24px;
+        margin: 26px 0 8px;
+      }
+      details {
+        margin-top: 12px;
+      }
+      details.box {
+        padding-block: 8px;
+      }
+      details[open] {
+        padding-bottom: 22px;
+      }
+      summary {
+        cursor: pointer;
+        min-height: 44px;
+        padding-block: 9px;
+        font-weight: 700;
+        font-size: 19px;
+      }
+      summary + p {
+        margin-top: 6px;
+      }
+      #numbers {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 20px;
+      }
+      #numbers ul {
+        margin: 4px 0 0;
+        padding-left: 20px;
+      }
+      .none {
+        color: var(--soft);
+      }
+      h2 {
+        font-size: 28px;
+        margin-bottom: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="wrap top"><a href="index.html">Student home page</a></header>
+    <main class="wrap">
+      <h1>Links for your classes</h1>
+      <section class="box" style="margin-top: 24px">
+        <h2>Daily ticket</h2>
+        <p>Post a class’s link in Canvas once. It opens a new ticket each school day.</p>
+        <div id="daily" style="margin-top: 14px"></div>
+        <p id="told" role="status"></p>
+        <details id="embed">
+          <summary>Show the ticket inside a Canvas page</summary>
+          <p>
+            An embed code puts the game right in the assignment, so students don’t leave Canvas. This hasn’t been tried
+            in a real Canvas course yet, so check it as a student first: play a game there, and make sure the results
+            download.
+          </p>
+          <div id="codes"></div>
+          <p id="ctold" role="status"></p>
+          <ol>
+            <li>Copy the code for a class.</li>
+            <li>In Canvas, edit the assignment and open the HTML editor, the &lt;/&gt; button under the text box.</li>
+            <li>Paste the code and save.</li>
+          </ol>
+          <p>If the game doesn’t show or the download doesn’t work, use the plain link.</p>
+        </details>
+        <h3>Coming up</h3>
+        <div class="days" id="days" tabindex="0" role="region" aria-label="Daily games"></div>
+        <p class="none" style="margin-top: 12px">
+          Open a game to try it before class, or to give an absent student that day’s ticket. Weekends keep Friday’s
+          ticket.<span id="fridays" hidden> From January 8, every other Friday is a skills game.</span>
+        </p>
+      </section>
+      <section class="box" style="margin-top: 20px">
+        <h2>Class results</h2>
+        <p>
+          See a whole class’s scores, and the questions to go over, from the results pictures students turned in on
+          Canvas.
+        </p>
+        <p style="margin-top: 14px"><a class="button" href="class-results.html">Open class results</a></p>
+      </section>
+      <h2 style="margin-top: 36px">More</h2>
+      <details class="box" id="move">
+        <summary>Move a class to another unit</summary>
+        <ol>
+          <li>
+            Open
+            <a href="https://github.com/adamhamlin20-netizen/Entry-Tickets/edit/main/content/current-units.txt"
+              >your unit list on GitHub</a
+            >
+            and sign in if it asks.
+          </li>
+          <li>Change the number beside the class.</li>
+          <li>Choose “Commit changes”, then “Commit changes” again.</li>
+        </ol>
+        <p>
+          The daily links and the student home page switch a few minutes later. Come back here to check that the table
+          shows the new unit.
+        </p>
+        <h3>Unit numbers</h3>
+        <div id="numbers"></div>
+      </details>
+      <details class="box" id="make">
+        <summary>Make a link for one unit or topic</summary>
+        <p>Students who use the link get questions from that unit, with a little review mixed in if you want it.</p>
+        <div class="two">
+          <div>
+            <label class="f">Class<select id="course"></select></label
+            ><label class="f">Unit<select id="unit"></select></label>
+            <fieldset>
+              <legend>Topics</legend>
+              <p class="none" style="margin-block: 4px 10px">Leave them all unchecked to use the whole unit.</p>
+              <div id="topics"></div>
+            </fieldset>
+            <label class="t"
+              ><input type="checkbox" id="review" checked /><span
+                >Mix in review from finished units<small
+                  >About a quarter of the questions or terms come from units before this one.</small
+                ></span
+              ></label
+            >
+          </div>
+          <div>
+            <div id="links">
+              <label class="f">Game<select id="which"></select></label>
+              <p id="held" class="none"></p>
+              <div id="link"></div>
+            </div>
+            <p id="say" role="status"></p>
+          </div>
+        </div>
+      </details>
+      <details class="box" id="ap">
+        <summary>Get ready for the AP exam</summary>
+        <p>
+          Post one of these links when you start reviewing. It opens a new ticket each school day, with questions from
+          every unit up to the one the class is on now. Units that count more on the exam come up more often. Every
+          fourth day has a source and a short answer to write.
+        </p>
+        <div id="aplinks" style="margin-top: 14px"></div>
+        <p id="aptold" role="status"></p>
+        <p class="none">To review only some units, choose AP Review under “Make a link for a skills game”.</p>
+      </details>
+      <details class="box" id="skills" hidden>
+        <summary>Make a link for a skills game</summary>
+        <p>These games don’t follow your units. Change what a game covers, or leave it alone for a mix.</p>
+        <div class="two">
+          <label class="f">Class<select id="scourse"></select></label
+          ><label class="f">Game<select id="sgame"></select></label>
+        </div>
+        <div id="sgames"></div>
+        <p id="ssay" role="status"></p>
+      </details>
+      <details class="box" id="home">
+        <summary>The student home page</summary>
+        <p>
+          The <a href="index.html">student home page</a> has today’s ticket and every other game for the unit each class
+          is on now, so one link in Canvas can last all year:
+        </p>
+        <ul id="now"></ul>
+      </details>
+    </main>
+    <footer class="wrap"><p>Links hold only the class and the choices you make here.</p></footer>
+    <script src="content/courses.js"></script>
+    <script src="shared/unit.js"></script>
+    <script src="shared/maps/choices.js"></script>
+    <script src="games.js"></script>
+    <script src="shared/daily.js"></script>
+    <script src="shared/exam.js"></script>
+    <script>
+      (async () => {
+        const { query, content, unitGames, skillGames, LISTS, currentUnits } = EntryTicket.site,
+          { today, ticket } = EntryTicket.daily,
+          now = await currentUnits().catch(() => ({})),
+          $ = i => document.getElementById(i);
+        const esc = t => String(t).replace(/[&<>"']/g, c => "&#" + c.charCodeAt() + ";");
+        const course = () => COURSES.find(c => c.id === $("course").value),
+          unit = () => course().units.find(u => u.id === +$("unit").value);
+        const plural = (n, w) => n + " " + (n === 1 ? w : w + "s");
+        const count = (c, t) =>
+          LISTS.map(k => [
+            c[k].filter(x => !t || x.topic === t || x.topics?.includes(t)).length,
+            { sets: "AP set", figures: "Skyline chart", people: "portrait" }[k] || k.slice(0, -1),
+          ])
+            .filter(x => x[0])
+            .map(x => plural(...x))
+            .join(", ") || "nothing yet";
+        let turn = 0,
+          linkTurn = 0;
+        $("course").innerHTML = COURSES.map(c => `<option value="${c.id}">${esc(c.name)}</option>`).join("");
+        $("now").innerHTML = COURSES.map(
+          c => `<li><b>${esc(c.name)}</b>: ${esc(now[c.id]?.name || "no unit found")}</li>`,
+        ).join("");
+        function units() {
+          $("unit").innerHTML = course()
+            .units.map(
+              u =>
+                `<option value="${u.id}"${u === now[course().id] ? " selected" : ""}>${esc(u.name)}${u === now[course().id] ? " (now)" : ""}</option>`,
+            )
+            .join("");
+          topics();
+        }
+        async function topics() {
+          $("topics").innerHTML = ""; // so the last unit's topics can't go into a link while the new ones load
+          const mine = ++turn,
+            u = unit(),
+            c = await content(course().id + "-" + u.id);
+          if (mine !== turn) return;
+          $("topics").innerHTML = Object.entries(u.topics)
+            .map(
+              ([t, n]) =>
+                `<label class="t"><input type="checkbox" id="t-${t}" value="${t}"><span>${t} ${esc(n)}<small>${count(c, t)}</small></span></label>`,
+            )
+            .join("");
+          links();
+        }
+        async function links() {
+          const mine = ++linkTurn,
+            key = course().id + "-" + unit().id,
+            on = [...$("topics").querySelectorAll(":checked")].map(x => x.value),
+            c = await content(key, on);
+          if (mine !== linkTurn) return;
+          const ok = unitGames(c),
+            list = ok.length ? [{ title: "All games for this choice", page: "index.html" }, ...ok] : [],
+            was = $("which").value;
+          $("say").textContent = "";
+          $("which").parentElement.hidden = !ok.length;
+          $("which").innerHTML = list
+            .map(g => `<option value="${esc(g.page)}"${g.page === was ? " selected" : ""}>${esc(g.title)}</option>`)
+            .join("");
+          $("held").textContent =
+            (on.length ? plural(on.length, "topic") : "Whole unit") +
+            ": " +
+            count(c) +
+            (ok.length
+              ? ""
+              : ". There aren’t enough questions here for any game yet. Try more topics or another unit.");
+          $("link").innerHTML = ok.length
+            ? linkBox(new URL($("which").value + query(key, on, $("review").checked), location.href).href)
+            : "";
+        }
+        const embed = (u, name) => `<iframe src="${esc(u)}" title="${esc(name)}" width="100%" height="800"></iframe>`; // Canvas keeps these attributes
+        const linkBox = u =>
+          `<code>${esc(u)}</code><div class="acts"><button data-u="${esc(u)}">Copy link</button><button data-embed="1" data-u="${esc(embed(u, "Entry ticket"))}">Copy embed code</button></div>`;
+        const copier = say => async e => {
+          const u = e.target.dataset.u,
+            code = e.target.dataset.embed;
+          if (!u) return;
+          try {
+            await navigator.clipboard.writeText(u);
+            $(say).textContent = code ? "Embed code copied. Paste it in the HTML editor in Canvas." : "Link copied.";
+          } catch {
+            if (e.target.dataset.show || code) {
+              const row = e.target.closest(".l,.acts"),
+                old = row.querySelector("code");
+              if (old) old.textContent = u;
+              else row.insertAdjacentHTML("beforeend", `<code>${esc(u)}</code>`);
+            } // shown only when it has to be copied by hand
+            $(say).textContent = "Copying is blocked here. Select the " + (code ? "code" : "link") + " and copy it.";
+          }
+        };
+        $("links").onclick = copier("say");
+        $("daily").onclick = copier("told");
+        // Skills games. A game's options in games.js become menus (pick one) or checkboxes (pick many) that add to its link.
+        const choicesOf = (o, c) =>
+          (Array.isArray(o.choices) ? o.choices : o.choices[c.id] || []).map(x =>
+            Array.isArray(x) ? { items: [x] } : x,
+          );
+        const sclass = () => COURSES.find(c => c.id === $("scourse").value),
+          sgame = () => skillGames(sclass())[$("sgame").value];
+        function skillMenu() {
+          $("sgame").innerHTML = skillGames(sclass())
+            .map((g, i) => `<option value="${i}">${esc(g.title)}</option>`)
+            .join("");
+          skills();
+        }
+        function skills() {
+          const c = sclass(),
+            g = sgame();
+          $("ssay").textContent = "";
+          $("sgames").innerHTML = `<p>${esc(g.about)}</p>${(g.options || [])
+            .map(o => {
+              const list = choicesOf(o, c);
+              if (!list.length) return "";
+              return o.many
+                ? `<fieldset data-o="${o.key}" style="margin-top:14px"><legend>${esc(o.label)}</legend>${o.hint ? `<p class="none">${esc(o.hint)}</p>` : ""}<div class="groups">${list.map(x => `<div>${x.group ? `<b>${esc(x.group)}</b>` : ""}${x.items.map(([v, n]) => `<label class="t"><input type="checkbox" value="${esc(v)}"><span>${esc(n)}</span></label>`).join("")}</div>`).join("")}</div></fieldset>`
+                : `<label class="f" style="margin-block:14px 0;max-width:420px">${esc(o.label)}<select data-o="${o.key}">${list.map(x => (x.group ? `<optgroup label="${esc(x.group)}">` : "") + x.items.map(([v, n]) => `<option value="${esc(v)}">${esc(n)}</option>`).join("") + (x.group ? "</optgroup>" : "")).join("")}</select></label>`;
+            })
+            .join("")}<div id="slink"></div>`;
+          skillLink();
+        }
+        function skillLink() {
+          const chosen = [...$("sgames").querySelectorAll("[data-o]")]
+            .map(o => [o.dataset.o, o.value ?? [...o.querySelectorAll(":checked")].map(x => x.value).join(",")])
+            .filter(x => x[1])
+            .map(x => "&" + x[0] + "=" + x[1])
+            .join("");
+          $("ssay").textContent = "";
+          $("slink").innerHTML = linkBox(new URL(sgame().page + "?class=" + sclass().id + chosen, location.href).href);
+        }
+        const able = COURSES.filter(c => skillGames(c).length);
+        $("skills").hidden = $("fridays").hidden = !able.length;
+        if (able.length) {
+          $("scourse").innerHTML = able.map(c => `<option value="${c.id}">${esc(c.name)}</option>`).join("");
+          $("scourse").onchange = skillMenu;
+          $("sgame").onchange = skills;
+          $("sgames").onchange = skillLink;
+          $("sgames").onclick = copier("ssay");
+          skillMenu();
+        }
+        const permanent = c => new URL("daily.html?class=" + c.id, location.href).href;
+        const codeRow = (u, name, kind) =>
+          `<button data-show="1" data-embed="1" data-u="${esc(embed(u, name + " " + kind))}" aria-label="Copy embed code for ${esc(name)}">Copy embed code</button>`;
+        const linkRows = (list, link, kind) =>
+          list
+            .map(
+              c =>
+                `<div class="l"><a href="${esc(link(c))}">${esc(c.name)}</a><button data-show="1" data-u="${esc(link(c))}" aria-label="Copy link for ${esc(c.name)}">Copy link</button>${kind ? codeRow(link(c), c.name, kind) : ""}</div>`,
+            )
+            .join("");
+        $("daily").innerHTML = linkRows(COURSES, permanent);
+        $("codes").innerHTML = COURSES.map(
+          c => `<div class="l"><b>${esc(c.name)}</b>${codeRow(permanent(c), c.name, "entry ticket")}</div>`,
+        ).join("");
+        $("codes").onclick = copier("ctold");
+        $("aplinks").innerHTML = linkRows(
+          COURSES.filter(c => EntryTicket.exam.courses.includes(c.id)),
+          c => permanent(c) + "&ticket=ap",
+          "AP review ticket",
+        );
+        $("aplinks").onclick = copier("aptold");
+        $("numbers").innerHTML = COURSES.map(
+          c =>
+            `<div><b>${esc(c.name)}</b><ul>${c.units.map(u => `<li>${u.id}: ${esc(u.name.replace(/^(Unit|Period) \d+: /, ""))}</li>`).join("")}</ul></div>`,
+        ).join("");
+        // The last two school days, today and the next six
+        async function days() {
+          const t = today(),
+            list = [];
+          for (let i = -4; i <= 12; i++) {
+            const d = new Date(Date.parse(t) + i * 864e5);
+            if (d.getUTCDay() % 6) list.push(d.toISOString().slice(0, 10));
+          }
+          const from = Math.max(0, list.findIndex(d => d >= t) - 2),
+            show = list.slice(from, from + 9);
+          const when = (d, o) => new Date(d).toLocaleDateString("en-US", { timeZone: "UTC", ...o });
+          const cell = async (c, d) => {
+            const k = now[c.id] && (await ticket(c, now[c.id], d));
+            return k
+              ? `<td><a href="daily.html?class=${c.id}&date=${d}">${esc(k.game.title)}</a></td>`
+              : "<td>No game</td>";
+          };
+          const rows = await Promise.all(
+            show.map(
+              async d =>
+                `<tr${d === t ? ' class="today"' : ""}><th scope="row"><span class="w">${d === t ? "Today, " : ""}${when(d, { weekday: "short", month: "short", day: "numeric" })}</span><span class="s">${d === t ? "Today" : when(d, { weekday: "short" }) + " " + when(d, { month: "numeric", day: "numeric" })}</span></th>${(await Promise.all(COURSES.map(c => cell(c, d)))).join("")}</tr>`,
+            ),
+          );
+          $("days").innerHTML =
+            `<table><thead><tr><th scope="col">Day</th>${COURSES.map(c => `<th scope="col">${esc(c.name)}<br><span class="none" style="font-weight:400">${now[c.id] ? esc(now[c.id].name) : "No unit found. Check the unit list."}</span></th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table>`;
+        }
+        days();
+        $("course").onchange = units;
+        $("unit").onchange = topics;
+        $("topics").onchange = $("review").onchange = $("which").onchange = links;
+        units();
+        const part = location.hash && document.querySelector("details" + location.hash.replace(/[^#\w-]/g, ""));
+        if (part) part.open = true;
+      })();
+    </script>
+  </body>
+</html>

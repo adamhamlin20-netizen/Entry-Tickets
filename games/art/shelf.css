@@ -1,14 +1,125 @@
 /* Pictures for a unit, listed in sets.js, which also draws them. On the opening screen they stand on shelves; during play each right answer adds one to the case */
-.board{--case:var(--history)}.board[data-c=human-geography]{--case:var(--geography)}.board[data-c=personal-finance]{--case:var(--finance)}
-.shelves{background:var(--case);display:grid;grid-template-columns:repeat(8,1fr);padding:clamp(16px,4vh,34px) clamp(12px,3vw,32px) 0}
-.shelves img{width:min(84%,84px);aspect-ratio:1;justify-self:center;margin-bottom:-2px}
-.shelves img:nth-of-type(odd){translate:0 1px}
-.shelves::before{display:none}.shelves::before,.shelves::after{content:"";grid-column:1/-1;height:14px;margin:0 -8px clamp(16px,4vh,30px);background:#f0b35a;border-bottom:5px solid #b8742b;border-radius:3px}
-.case{display:grid;grid-template-columns:repeat(8,1fr);gap:clamp(4px,1vw,10px);background:var(--case);padding:10px clamp(10px,3.5vw,32px)}
-.case i{aspect-ratio:1;width:100%;max-width:58px;justify-self:center;border-radius:22%;display:grid;place-items:center;border:2px dashed #ffffff8c}
-.case .now{border:3px solid #fff}.case .got{border:0;background:#fff}.case .missed{border:0;background:#0000003d}
-.case img{width:78%;height:78%}.case .missed::before{content:"";width:34%;height:4px;border-radius:2px;background:#fffc}
-.case .new img{animation:pop .45s cubic-bezier(.3,1.6,.6,1)}@keyframes pop{from{scale:.2;rotate:-25deg}}
-@media(max-width:560px){.shelves{grid-template-columns:repeat(4,1fr)}.shelves img{width:min(70%,64px);order:1}.shelves img:nth-of-type(n+5){order:3}.shelves::before{display:block;order:2;margin-bottom:12px}.shelves::after{order:4}}
-@media(max-height:700px) and (min-width:561px){.case i{max-width:46px}.shelves img{width:min(74%,64px)}}
-@media(max-height:420px){.shelves{display:none}.case{padding-block:5px}.case i{max-width:28px}}
+.board {
+  --case: var(--history);
+}
+.board[data-c="human-geography"] {
+  --case: var(--geography);
+}
+.board[data-c="personal-finance"] {
+  --case: var(--finance);
+}
+.shelves {
+  background: var(--case);
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  padding: clamp(16px, 4vh, 34px) clamp(12px, 3vw, 32px) 0;
+}
+.shelves img {
+  width: min(84%, 84px);
+  aspect-ratio: 1;
+  justify-self: center;
+  margin-bottom: -2px;
+}
+.shelves img:nth-of-type(odd) {
+  translate: 0 1px;
+}
+.shelves::before {
+  display: none;
+}
+.shelves::before,
+.shelves::after {
+  content: "";
+  grid-column: 1/-1;
+  height: 14px;
+  margin: 0 -8px clamp(16px, 4vh, 30px);
+  background: #f0b35a;
+  border-bottom: 5px solid #b8742b;
+  border-radius: 3px;
+}
+.case {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: clamp(4px, 1vw, 10px);
+  background: var(--case);
+  padding: 10px clamp(10px, 3.5vw, 32px);
+}
+.case i {
+  aspect-ratio: 1;
+  width: 100%;
+  max-width: 58px;
+  justify-self: center;
+  border-radius: 22%;
+  display: grid;
+  place-items: center;
+  border: 2px dashed #ffffff8c;
+}
+.case .now {
+  border: 3px solid #fff;
+}
+.case .got {
+  border: 0;
+  background: #fff;
+}
+.case .missed {
+  border: 0;
+  background: #0000003d;
+}
+.case img {
+  width: 78%;
+  height: 78%;
+}
+.case .missed::before {
+  content: "";
+  width: 34%;
+  height: 4px;
+  border-radius: 2px;
+  background: #fffc;
+}
+.case .new img {
+  animation: pop 0.45s cubic-bezier(0.3, 1.6, 0.6, 1);
+}
+@keyframes pop {
+  from {
+    scale: 0.2;
+    rotate: -25deg;
+  }
+}
+@media (max-width: 560px) {
+  .shelves {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .shelves img {
+    width: min(70%, 64px);
+    order: 1;
+  }
+  .shelves img:nth-of-type(n + 5) {
+    order: 3;
+  }
+  .shelves::before {
+    display: block;
+    order: 2;
+    margin-bottom: 12px;
+  }
+  .shelves::after {
+    order: 4;
+  }
+}
+@media (max-height: 700px) and (min-width: 561px) {
+  .case i {
+    max-width: 46px;
+  }
+  .shelves img {
+    width: min(74%, 64px);
+  }
+}
+@media (max-height: 420px) {
+  .shelves {
+    display: none;
+  }
+  .case {
+    padding-block: 5px;
+  }
+  .case i {
+    max-width: 28px;
+  }
+}

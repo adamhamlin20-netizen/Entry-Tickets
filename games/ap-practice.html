@@ -1,122 +1,486 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>AP Practice</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../shared/site.css">
-<link rel="stylesheet" href="kit.css">
-<link rel="stylesheet" href="art/shelf.css">
-<style>
-.dots{display:flex;gap:6px;margin-bottom:16px}.dots i{flex:1;height:8px;border-radius:4px;background:var(--rule)}.dots .on{background:var(--ink)}
-.pad h2{margin-block:4px 16px;font:700 clamp(20px,2.6vw,24px)/1.3 Figtree,system-ui,sans-serif}
-.pad .source{margin-top:0}
-.pad .say{scroll-margin-bottom:14px}
-.opts .tried{text-decoration:line-through;color:var(--soft);border-style:dashed}
-textarea{display:block;width:100%;min-height:130px;padding:12px 14px;border:2px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:500 18px/1.5 Figtree,system-ui,sans-serif;resize:vertical;margin-bottom:14px}
-.hint{color:var(--soft);font-size:16px;margin-bottom:12px}
-.mine{margin:0 0 18px;padding:12px 16px;border-radius:8px;background:color-mix(in srgb,var(--rule) 55%,transparent);white-space:pre-wrap;overflow-wrap:anywhere}
-fieldset{border:0;margin:0 0 18px;padding:0}legend{font-weight:700;padding:0;margin-bottom:4px}
-.tick{display:flex;gap:12px;align-items:flex-start;min-height:48px;padding-block:11px;border-top:1px solid var(--rule);cursor:pointer}
-.tick input{width:24px;height:24px;flex:none;margin:1px 0 0;accent-color:var(--good)}
-.acts{display:flex;flex-wrap:wrap;gap:10px}
-h3.lab{font:700 17px/1.4 Figtree,system-ui,sans-serif;margin:0 0 4px}
-@media(min-width:900px){.board:has(.split){max-width:1120px}}
-</style></head><body>
-<header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
-<script src="../content/courses.js"></script>
-<script src="../shared/unit.js"></script>
-<script src="../shared/results.js"></script>
-<script src="../shared/source.js"></script>
-<script src="../shared/second-try.js"></script>
-<script src="kit.js"></script>
-<script src="art/sets.js"></script>
-<script>{
-const {$,el,mix}=Kit, box=$("#game"), TITLE="AP Practice";
-const QUESTIONS_END=180, WRITING_END=315;   // seconds from the start. Writing always gets at least the time between them.
-const words=t=>(t.trim().match(/\S+/g)||[]).length;
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>AP Practice</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="../shared/site.css" />
+    <link rel="stylesheet" href="kit.css" />
+    <link rel="stylesheet" href="art/shelf.css" />
+    <style>
+      .dots {
+        display: flex;
+        gap: 6px;
+        margin-bottom: 16px;
+      }
+      .dots i {
+        flex: 1;
+        height: 8px;
+        border-radius: 4px;
+        background: var(--rule);
+      }
+      .dots .on {
+        background: var(--ink);
+      }
+      .pad h2 {
+        margin-block: 4px 16px;
+        font:
+          700 clamp(20px, 2.6vw, 24px)/1.3 Figtree,
+          system-ui,
+          sans-serif;
+      }
+      .pad .source {
+        margin-top: 0;
+      }
+      .pad .say {
+        scroll-margin-bottom: 14px;
+      }
+      .opts .tried {
+        text-decoration: line-through;
+        color: var(--soft);
+        border-style: dashed;
+      }
+      textarea {
+        display: block;
+        width: 100%;
+        min-height: 130px;
+        padding: 12px 14px;
+        border: 2px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper);
+        color: var(--ink);
+        font:
+          500 18px/1.5 Figtree,
+          system-ui,
+          sans-serif;
+        resize: vertical;
+        margin-bottom: 14px;
+      }
+      .hint {
+        color: var(--soft);
+        font-size: 16px;
+        margin-bottom: 12px;
+      }
+      .mine {
+        margin: 0 0 18px;
+        padding: 12px 16px;
+        border-radius: 8px;
+        background: color-mix(in srgb, var(--rule) 55%, transparent);
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+      }
+      fieldset {
+        border: 0;
+        margin: 0 0 18px;
+        padding: 0;
+      }
+      legend {
+        font-weight: 700;
+        padding: 0;
+        margin-bottom: 4px;
+      }
+      .tick {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+        min-height: 48px;
+        padding-block: 11px;
+        border-top: 1px solid var(--rule);
+        cursor: pointer;
+      }
+      .tick input {
+        width: 24px;
+        height: 24px;
+        flex: none;
+        margin: 1px 0 0;
+        accent-color: var(--good);
+      }
+      .acts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      h3.lab {
+        font:
+          700 17px/1.4 Figtree,
+          system-ui,
+          sans-serif;
+        margin: 0 0 4px;
+      }
+      @media (min-width: 900px) {
+        .board:has(.split) {
+          max-width: 1120px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="wrap top">
+      <a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span>
+    </header>
+    <main class="wrap">
+      <div id="game"></div>
+      <noscript><p>You need to turn on JavaScript to play this game.</p></noscript>
+    </main>
+    <script src="../content/courses.js"></script>
+    <script src="../shared/unit.js"></script>
+    <script src="../shared/results.js"></script>
+    <script src="../shared/source.js"></script>
+    <script src="../shared/second-try.js"></script>
+    <script src="kit.js"></script>
+    <script src="art/sets.js"></script>
+    <script>
+      {
+        const { $, el, mix } = Kit,
+          box = $("#game"),
+          TITLE = "AP Practice";
+        const QUESTIONS_END = 180,
+          WRITING_END = 315; // seconds from the start. Writing always gets at least the time between them.
+        const words = t => (t.trim().match(/\S+/g) || []).length;
 
-function play(pack){
-  let s,t0,left=[];   // s: {set, log, tried, step, answer, first, ticks}. A set comes from content/ap: see content/README.md
-  $("#unit").textContent=pack.courseName;box.dataset.c=pack.course;
-  function begin(){
-    if(!left.length)left=mix(pack.sets);
-    const set=left.pop();
-    s={set:{...set,questions:set.questions.map(q=>({...q,options:[q.options[0],...mix(q.options.slice(1))],order:mix([0,1,2,3])}))},log:[],tried:null,step:"ask",answer:"",first:null,ticks:[]};
-    t0=EntryTicket.keep.begin();run();
-  }
-  const save=()=>Kit.save(s,t0);
-  function run(){
-    save();({ask,write,check,example})[s.step]();
-    if(s.step==="ask"){Kit.LIMIT=QUESTIONS_END;Kit.clock.start(()=>{Kit.closePicture();toWriting(true)},t0)}else writingClock();
-  }
-  const writingClock=()=>{Kit.LIMIT=WRITING_END;Kit.clock.start(()=>end(true),t0)};
-  function toWriting(late){
-    if(s.tried!==null){const q=s.set.questions[s.log.length];s.log.push({prompt:q.prompt,studentAnswer:s.tried,correctAnswer:q.options[0],correct:false,note:q.why,source:s.set.source})}   // missed once when time ran out
-    s.step="write";s.late=late;s.tried=null;save();writingClock();write()}
-  // Draws a step: the source beside or above, then whatever belongs to the step
-  function draw(count,on,...parts){
-    const dots=el("div",{className:"dots"},...[...s.set.questions,0].map((_,i)=>el("i",{className:i<=on?"on":""})));dots.setAttribute("aria-hidden","true");
-    const src=EntryTicket.sourceCard(s.set);
-    box.className="board";
-    box.replaceChildren(el("div",{className:"pad"},dots,el("div",{className:"split"},src,el("div",{},el("p",{className:"count",textContent:count}),...parts))));
-  }
-  const show=h=>{const wide=matchMedia("(min-width:900px)").matches;wide?Kit.toQuestion(h):(h.focus({preventScroll:true}),h.closest("div").scrollIntoView({block:"start"}))};
-  function ask(){
-    const n=s.log.length,list=s.set.questions,q=list[n],right=q.options[0],last=n+1===list.length;
-    const h=el("h2",{tabIndex:-1,textContent:q.prompt}),say=el("div",{className:"say"});say.setAttribute("role","status");
-    const next=el("button",{className:"main",id:"next",hidden:true,textContent:last?"Go to the writing part":"Next question",onclick(){last?toWriting(false):ask()}});
-    const cross=b=>{b.disabled=true;b.classList.add("tried");b.setAttribute("aria-label",b.textContent+". Your first answer, not right")};
-    const opts=el("div",{className:"opts"},...q.order.map(i=>q.options[i]).map(o=>el("button",{textContent:o,onclick(){
-      const ok=o===right,first=s.tried??o;
-      EntryTicket.sound?.(ok?"right":"wrong");
-      if(!ok&&s.tried===null){s.tried=o;save();cross(this);Kit.say(say,"Not quite.","Look back at the source and take a second try.");say.scrollIntoView({block:"nearest"});return}
-      s.log.push({prompt:q.prompt,studentAnswer:first,correctAnswer:right,correct:first===right,note:q.why,source:s.set.source,...(first===right?{}:{secondAnswer:o,secondCorrect:ok})});
-      s.tried=null;save();
-      for(const b of opts.children){b.disabled=true;if(b.textContent===right)b.classList.add("right")}
-      if(!ok)this.classList.add("wrong");
-      Kit.say(say,!ok?"Not this time. The right answer is marked.":first===right?"Correct!":"Correct on your second try!",q.why);
-      next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
-    }})));
-    if(s.tried!==null){for(const b of opts.children)if(b.textContent===s.tried)cross(b);Kit.say(say,"Not quite.","Look back at the source and take a second try.")}
-    draw(`Question ${n+1} of ${list.length}`,n,h,opts,say,next);
-    // The first question starts at the source, so it gets read
-    if(n)show(h);else{h.focus({preventScroll:true});box.scrollIntoView()}
-  }
-  function write(){
-    const fixing=s.first!==null,h=el("h2",{tabIndex:-1,textContent:s.set.write.prompt}),say=el("p",{className:"hint"});say.setAttribute("role","status");
-    const area=el("textarea",{id:"answer",value:s.answer,maxLength:900,oninput(){s.answer=this.value;save();say.textContent=""}});area.setAttribute("aria-label","Your answer");
-    const go=el("button",{className:"main",id:"check",textContent:fixing?"I fixed it":"Check my answer",onclick(){
-      if(words(s.answer)<5){say.textContent="I need at least one full sentence from you first.";area.focus();return}
-      s.step="check";save();check();
-    }});
-    draw("Short answer"+(s.late?". Time was up on the questions.":""),3,h,el("p",{className:"hint",textContent:fixing?"Go back and add what was missing.":"Two or three full sentences is plenty. Name something specific, then explain it to me."}),
-      ...(fixing?[el("ul",{className:"need"},...s.set.write.earns.filter((_,i)=>!s.ticks[i]).map(t=>el("li",{textContent:t})))]:[]),area,say,go);
-    show(h);
-  }
-  function check(){
-    const h=el("h2",{tabIndex:-1,textContent:"Would your answer earn the point?"}),w=s.set.write;
-    const fix=el("button",{id:"fix",textContent:"Fix my answer",onclick(){s.first=s.answer;s.step="write";save();write()}});
-    const ready=()=>{fix.hidden=s.first!==null||w.earns.every((_,i)=>s.ticks[i])};
-    const ticks=w.earns.map((t,i)=>el("label",{className:"tick"},el("input",{type:"checkbox",checked:!!s.ticks[i],onchange(){s.ticks[i]=this.checked;save();ready()}}),el("span",{textContent:t})));
-    const go=el("button",{className:"main",id:"next",textContent:"See a sample answer",onclick(){s.step="example";save();example()}});ready();
-    draw("Check your own work",3,h,el("p",{className:"hint",textContent:w.prompt}),el("p",{className:"mine",textContent:s.answer}),
-      el("fieldset",{},el("legend",{textContent:"Check off each one your answer really does. Be honest with yourself."}),...ticks),el("div",{className:"acts"},go,fix));
-    show(h);
-  }
-  function example(){
-    const h=el("h2",{tabIndex:-1,textContent:"One answer that earns the point"}),w=s.set.write;
-    draw("Sample answer",3,h,el("p",{className:"mine",textContent:w.example}),el("h3",{className:"lab",textContent:"Your answer"}),el("p",{className:"mine",textContent:s.answer}),
-      el("button",{className:"main",id:"next",textContent:"See my results",onclick:()=>end(false)}));
-    show(h);
-  }
-  function end(ranOut){
-    const w=s.set.write,n=w.earns.filter((_,i)=>s.ticks[i]).length,done=s.step==="check"||s.step==="example",text=s.answer.trim();
-    const answer=!text?"No answer written.":(s.first!==null&&s.first.trim()!==text?`First answer: ${s.first.trim()}\nFixed answer: ${text}`:text)+`\n\nSelf check: ${done||n?`${n} of ${w.earns.length} parts checked off`:"not finished"}`;
-    Kit.finish(box,TITLE,pack,s.log,t0,begin,ranOut,{prompt:"Short answer: "+w.prompt,answer});
-  }
-  function resume(was,began){s=was;t0=began;if(s.step==="ask"&&s.log.length===s.set.questions.length)s.step="write";run()}
-  const intro=()=>Kit.intro(box,{title:TITLE,scene:Art.shelf(Art.course(pack.course)),steps:["Read the source, then answer three questions about it. If you miss one, you get a second try right away.","Write a short answer, two or three sentences, just like you will on the AP exam.","Check your answer against what earns the point, then download your results and turn them in on Canvas."],onStart:begin});
-  Kit.open(box,{intro,begin,resume});
-}
-EntryTicket.loadUnit({needs:{sets:1}}).then(play);
-}</script></body></html>
+        function play(pack) {
+          let s,
+            t0,
+            left = []; // s: {set, log, tried, step, answer, first, ticks}. A set comes from content/ap: see content/README.md
+          $("#unit").textContent = pack.courseName;
+          box.dataset.c = pack.course;
+          function begin() {
+            if (!left.length) left = mix(pack.sets);
+            const set = left.pop();
+            s = {
+              set: {
+                ...set,
+                questions: set.questions.map(q => ({
+                  ...q,
+                  options: [q.options[0], ...mix(q.options.slice(1))],
+                  order: mix([0, 1, 2, 3]),
+                })),
+              },
+              log: [],
+              tried: null,
+              step: "ask",
+              answer: "",
+              first: null,
+              ticks: [],
+            };
+            t0 = EntryTicket.keep.begin();
+            run();
+          }
+          const save = () => Kit.save(s, t0);
+          function run() {
+            save();
+            ({ ask, write, check, example })[s.step]();
+            if (s.step === "ask") {
+              Kit.LIMIT = QUESTIONS_END;
+              Kit.clock.start(() => {
+                Kit.closePicture();
+                toWriting(true);
+              }, t0);
+            } else writingClock();
+          }
+          const writingClock = () => {
+            Kit.LIMIT = WRITING_END;
+            Kit.clock.start(() => end(true), t0);
+          };
+          function toWriting(late) {
+            if (s.tried !== null) {
+              const q = s.set.questions[s.log.length];
+              s.log.push({
+                prompt: q.prompt,
+                studentAnswer: s.tried,
+                correctAnswer: q.options[0],
+                correct: false,
+                note: q.why,
+                source: s.set.source,
+              });
+            } // missed once when time ran out
+            s.step = "write";
+            s.late = late;
+            s.tried = null;
+            save();
+            writingClock();
+            write();
+          }
+          // Draws a step: the source beside or above, then whatever belongs to the step
+          function draw(count, on, ...parts) {
+            const dots = el(
+              "div",
+              { className: "dots" },
+              ...[...s.set.questions, 0].map((_, i) => el("i", { className: i <= on ? "on" : "" })),
+            );
+            dots.setAttribute("aria-hidden", "true");
+            const src = EntryTicket.sourceCard(s.set);
+            box.className = "board";
+            box.replaceChildren(
+              el(
+                "div",
+                { className: "pad" },
+                dots,
+                el(
+                  "div",
+                  { className: "split" },
+                  src,
+                  el("div", {}, el("p", { className: "count", textContent: count }), ...parts),
+                ),
+              ),
+            );
+          }
+          const show = h => {
+            const wide = matchMedia("(min-width:900px)").matches;
+            wide
+              ? Kit.toQuestion(h)
+              : (h.focus({ preventScroll: true }), h.closest("div").scrollIntoView({ block: "start" }));
+          };
+          function ask() {
+            const n = s.log.length,
+              list = s.set.questions,
+              q = list[n],
+              right = q.options[0],
+              last = n + 1 === list.length;
+            const h = el("h2", { tabIndex: -1, textContent: q.prompt }),
+              say = el("div", { className: "say" });
+            say.setAttribute("role", "status");
+            const next = el("button", {
+              className: "main",
+              id: "next",
+              hidden: true,
+              textContent: last ? "Go to the writing part" : "Next question",
+              onclick() {
+                last ? toWriting(false) : ask();
+              },
+            });
+            const cross = b => {
+              b.disabled = true;
+              b.classList.add("tried");
+              b.setAttribute("aria-label", b.textContent + ". Your first answer, not right");
+            };
+            const opts = el(
+              "div",
+              { className: "opts" },
+              ...q.order
+                .map(i => q.options[i])
+                .map(o =>
+                  el("button", {
+                    textContent: o,
+                    onclick() {
+                      const ok = o === right,
+                        first = s.tried ?? o;
+                      EntryTicket.sound?.(ok ? "right" : "wrong");
+                      if (!ok && s.tried === null) {
+                        s.tried = o;
+                        save();
+                        cross(this);
+                        Kit.say(say, "Not quite.", "Look back at the source and take a second try.");
+                        say.scrollIntoView({ block: "nearest" });
+                        return;
+                      }
+                      s.log.push({
+                        prompt: q.prompt,
+                        studentAnswer: first,
+                        correctAnswer: right,
+                        correct: first === right,
+                        note: q.why,
+                        source: s.set.source,
+                        ...(first === right ? {} : { secondAnswer: o, secondCorrect: ok }),
+                      });
+                      s.tried = null;
+                      save();
+                      for (const b of opts.children) {
+                        b.disabled = true;
+                        if (b.textContent === right) b.classList.add("right");
+                      }
+                      if (!ok) this.classList.add("wrong");
+                      Kit.say(
+                        say,
+                        !ok
+                          ? "Not this time. The right answer is marked."
+                          : first === right
+                            ? "Correct!"
+                            : "Correct on your second try!",
+                        q.why,
+                      );
+                      next.hidden = false;
+                      next.focus({ preventScroll: true });
+                      next.scrollIntoView({ block: "nearest" });
+                    },
+                  }),
+                ),
+            );
+            if (s.tried !== null) {
+              for (const b of opts.children) if (b.textContent === s.tried) cross(b);
+              Kit.say(say, "Not quite.", "Look back at the source and take a second try.");
+            }
+            draw(`Question ${n + 1} of ${list.length}`, n, h, opts, say, next);
+            // The first question starts at the source, so it gets read
+            if (n) show(h);
+            else {
+              h.focus({ preventScroll: true });
+              box.scrollIntoView();
+            }
+          }
+          function write() {
+            const fixing = s.first !== null,
+              h = el("h2", { tabIndex: -1, textContent: s.set.write.prompt }),
+              say = el("p", { className: "hint" });
+            say.setAttribute("role", "status");
+            const area = el("textarea", {
+              id: "answer",
+              value: s.answer,
+              maxLength: 900,
+              oninput() {
+                s.answer = this.value;
+                save();
+                say.textContent = "";
+              },
+            });
+            area.setAttribute("aria-label", "Your answer");
+            const go = el("button", {
+              className: "main",
+              id: "check",
+              textContent: fixing ? "I fixed it" : "Check my answer",
+              onclick() {
+                if (words(s.answer) < 5) {
+                  say.textContent = "I need at least one full sentence from you first.";
+                  area.focus();
+                  return;
+                }
+                s.step = "check";
+                save();
+                check();
+              },
+            });
+            draw(
+              "Short answer" + (s.late ? ". Time was up on the questions." : ""),
+              3,
+              h,
+              el("p", {
+                className: "hint",
+                textContent: fixing
+                  ? "Go back and add what was missing."
+                  : "Two or three full sentences is plenty. Name something specific, then explain it to me.",
+              }),
+              ...(fixing
+                ? [
+                    el(
+                      "ul",
+                      { className: "need" },
+                      ...s.set.write.earns.filter((_, i) => !s.ticks[i]).map(t => el("li", { textContent: t })),
+                    ),
+                  ]
+                : []),
+              area,
+              say,
+              go,
+            );
+            show(h);
+          }
+          function check() {
+            const h = el("h2", { tabIndex: -1, textContent: "Would your answer earn the point?" }),
+              w = s.set.write;
+            const fix = el("button", {
+              id: "fix",
+              textContent: "Fix my answer",
+              onclick() {
+                s.first = s.answer;
+                s.step = "write";
+                save();
+                write();
+              },
+            });
+            const ready = () => {
+              fix.hidden = s.first !== null || w.earns.every((_, i) => s.ticks[i]);
+            };
+            const ticks = w.earns.map((t, i) =>
+              el(
+                "label",
+                { className: "tick" },
+                el("input", {
+                  type: "checkbox",
+                  checked: !!s.ticks[i],
+                  onchange() {
+                    s.ticks[i] = this.checked;
+                    save();
+                    ready();
+                  },
+                }),
+                el("span", { textContent: t }),
+              ),
+            );
+            const go = el("button", {
+              className: "main",
+              id: "next",
+              textContent: "See a sample answer",
+              onclick() {
+                s.step = "example";
+                save();
+                example();
+              },
+            });
+            ready();
+            draw(
+              "Check your own work",
+              3,
+              h,
+              el("p", { className: "hint", textContent: w.prompt }),
+              el("p", { className: "mine", textContent: s.answer }),
+              el(
+                "fieldset",
+                {},
+                el("legend", { textContent: "Check off each one your answer really does. Be honest with yourself." }),
+                ...ticks,
+              ),
+              el("div", { className: "acts" }, go, fix),
+            );
+            show(h);
+          }
+          function example() {
+            const h = el("h2", { tabIndex: -1, textContent: "One answer that earns the point" }),
+              w = s.set.write;
+            draw(
+              "Sample answer",
+              3,
+              h,
+              el("p", { className: "mine", textContent: w.example }),
+              el("h3", { className: "lab", textContent: "Your answer" }),
+              el("p", { className: "mine", textContent: s.answer }),
+              el("button", { className: "main", id: "next", textContent: "See my results", onclick: () => end(false) }),
+            );
+            show(h);
+          }
+          function end(ranOut) {
+            const w = s.set.write,
+              n = w.earns.filter((_, i) => s.ticks[i]).length,
+              done = s.step === "check" || s.step === "example",
+              text = s.answer.trim();
+            const answer = !text
+              ? "No answer written."
+              : (s.first !== null && s.first.trim() !== text
+                  ? `First answer: ${s.first.trim()}\nFixed answer: ${text}`
+                  : text) +
+                `\n\nSelf check: ${done || n ? `${n} of ${w.earns.length} parts checked off` : "not finished"}`;
+            Kit.finish(box, TITLE, pack, s.log, t0, begin, ranOut, { prompt: "Short answer: " + w.prompt, answer });
+          }
+          function resume(was, began) {
+            s = was;
+            t0 = began;
+            if (s.step === "ask" && s.log.length === s.set.questions.length) s.step = "write";
+            run();
+          }
+          const intro = () =>
+            Kit.intro(box, {
+              title: TITLE,
+              scene: Art.shelf(Art.course(pack.course)),
+              steps: [
+                "Read the source, then answer three questions about it. If you miss one, you get a second try right away.",
+                "Write a short answer, two or three sentences, just like you will on the AP exam.",
+                "Check your answer against what earns the point, then download your results and turn them in on Canvas.",
+              ],
+              onStart: begin,
+            });
+          Kit.open(box, { intro, begin, resume });
+        }
+        EntryTicket.loadUnit({ needs: { sets: 1 } }).then(play);
+      }
+    </script>
+  </body>
+</html>

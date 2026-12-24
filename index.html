@@ -1,94 +1,405 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>Entry tickets</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="shared/site.css">
-<style>
-.hero{padding-block:clamp(20px,4vw,44px) 28px}.hero p{font-size:19px;margin-top:10px}.title{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:26px}
-.stub{all:unset;box-sizing:border-box;cursor:pointer;color:#fff;background:var(--c);display:flex;flex-direction:column;border-radius:14px;overflow:hidden;position:relative}
-.stub+.stub::before{content:"";position:absolute;inset:0 auto 0 -2px;border-left:4px dotted var(--bg)}
-.stub:focus-visible{outline:4px solid var(--ink);outline-offset:3px;z-index:1}
-.stub svg{display:block;width:100%;aspect-ratio:4/3}
-.stub span{font:700 clamp(19px,3.4vw,34px)/1 "Passion One",Impact,sans-serif;padding:14px clamp(10px,2vw,20px) 4px}
-.stub small{font-size:clamp(14px,1.8vw,16px);padding:0 clamp(10px,2vw,20px) 16px}
-.stub[aria-current]{outline:5px solid var(--ink);outline-offset:-5px}
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-block:20px 14px}
-#today{margin-bottom:22px}#menu{margin-bottom:14px}#menu label{display:block;font-weight:700;margin-bottom:6px}
-.box{position:relative}.box::after{content:"";position:absolute;right:22px;top:20px;width:12px;height:12px;border:solid var(--ink);border-width:0 4px 4px 0;transform:rotate(45deg);pointer-events:none}
-select{-webkit-appearance:none;appearance:none;width:100%;min-height:60px;border:3px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);font:700 19px/1.2 Figtree,system-ui,sans-serif;padding:12px 52px 12px 16px;cursor:pointer;text-overflow:ellipsis}
-.game{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) auto;background:var(--paper);border-radius:14px;overflow:hidden}
-.game b{background:var(--c);color:#fff;padding:20px;display:flex;align-items:center;font-size:18px;line-height:1.2;border-right:4px dotted var(--bg)}
-.game div{padding:20px}.game p{margin-top:6px}.game .button{align-self:center;margin-right:20px;min-height:56px;padding-inline:28px;font-size:19px}
-.none{background:var(--paper);border-radius:14px;padding:24px}
-@media(max-width:640px){.game{grid-template-columns:minmax(0,1fr)}.game b{padding:10px 20px;border:0}.game .button{margin:0 20px 20px;align-self:auto}
-.strip{grid-template-columns:minmax(0,1fr);gap:0}.stub{display:grid;grid-template-columns:38% minmax(0,1fr);grid-template-rows:1fr 1fr;}.stub svg{grid-row:1/3;height:100%;aspect-ratio:4/3}.stub span{font-size:26px;align-self:end}.strip{grid-auto-rows:1fr}.stub+.stub::before{inset:-2px 0 auto;border-left:0;border-top:4px dotted var(--bg)}}
-</style></head><body>
-<header class="wrap hero">
-<div class="title"><h1>Entry tickets</h1><span data-font-switch></span></div>
-<p>Find your class and play a game. When you’re done, download your results and turn them in on Canvas.</p>
-<div class="strip" role="group" aria-label="Classes">
-<a class="stub" style="--c:var(--history)" data-c="us-history" href="index.html">
-<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="a" x2="0" y2="1"><stop stop-color="#f58a5b"/><stop offset="1" stop-color="#ffd08a"/></linearGradient></defs><path fill="url(#a)" d="M0 0h400v300H0z"/><circle cx="306" cy="84" r="38" fill="#fff0c4"/><path fill="#e2705a" d="M0 214q90-44 200-14t200-20v120H0z"/>
-<g fill="#fff6e4"><path d="M196 34h8v20h-8zM182 72q0-20 18-20t18 20z"/><path d="M146 134q0-62 54-62t54 62z"/><path d="M136 134h128v14H136zM144 148h112v34H144zM60 186h280v14H60zM70 200h260v52H70zM48 252h304v14H48z"/></g>
-<g fill="#d9a88c"><path d="M212 74q42 8 42 60h-26q2-40-16-60zM152 154h8v28h-8zM170 154h8v28h-8zM188 154h8v28h-8zM206 154h8v28h-8zM224 154h8v28h-8zM242 154h8v28h-8z"/><path d="M82 208h10v44H82zM104 208h10v44h-10zM126 208h10v44h-10zM148 208h10v44h-10zM242 208h10v44h-10zM264 208h10v44h-10zM286 208h10v44h-10zM308 208h10v44h-10z"/></g><path fill="#7d1524" d="M186 252v-28q0-14 14-14t14 14v28z"/><path fill="#94192b" d="M0 266h400v34H0z"/></svg>
-<span>US History</span><small></small></a>
-<a class="stub" style="--c:var(--geography)" data-c="human-geography" href="index.html">
-<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#5cc2e6"/><stop offset="1" stop-color="#d3f1f2"/></linearGradient></defs><path fill="url(#b)" d="M0 0h400v300H0z"/><path fill="#8fc7d8" d="M0 190l70-76 48 46 62-92 74 98 46-48 100 84v100H0z"/><path fill="#fff" d="M180 68l-26 39 16-6 10 12 12-12 18 8zM70 114l-20 22 14-3 8 8 12-10z"/>
-<path fill="#2d86a8" d="M0 206h400v94H0z"/><g fill="#0f4f70"><path d="M232 122h34v92h-34zM270 92h30v122h-30zM304 138h40v76h-40zM348 112h26v102h-26z"/></g><g fill="#ffd35c"><path d="M240 132h7v9h-7zM252 132h7v9h-7zM240 152h7v9h-7zM252 172h7v9h-7zM277 104h6v9h-6zM287 104h6v9h-6zM277 126h6v9h-6zM287 148h6v9h-6zM312 150h8v9h-8zM328 150h8v9h-8zM312 172h8v9h-8zM355 124h6v9h-6zM355 146h6v9h-6z"/></g>
-<path fill="#e9b04c" d="M0 214q120-22 250 4t150-4v86H0z"/><path fill="#c98a30" d="M0 262q140-34 400 0v38H0z"/><path d="M-10 288q120-10 170-40t96-36" fill="none" stroke="#fff3d6" stroke-width="16"/><g><path fill="#fff6e4" d="M46 178h54v40H46z"/><path fill="#c8283a" d="M36 180l37-32 37 32z"/><path fill="#0f4f70" d="M66 194h15v24H66z"/></g><g><path fill="#fff6e4" d="M126 194h38v28h-38z"/><path fill="#a31d2e" d="M119 196l26-23 26 23z"/><path fill="#0f4f70" d="M139 206h11v16h-11z"/></g></svg>
-<span>Human Geography</span><small></small></a>
-<a class="stub" style="--c:var(--finance)" data-c="personal-finance" href="index.html">
-<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="c" x2="0" y2="1"><stop stop-color="#c78be0"/><stop offset="1" stop-color="#ffd9cf"/></linearGradient></defs><path fill="url(#c)" d="M0 0h400v300H0z"/><path fill="#8e4aa3" d="M0 244h400v56H0z"/><path fill="#743a88" d="M40 262h330v10H40z"/>
-<g fill="#ef7f9c"><path d="M96 218h26v42H96zM190 218h26v42h-26z"/><ellipse cx="156" cy="172" rx="92" ry="66"/><path d="M222 136h34v46h-34zM182 116l34-24 6 40z"/></g><path fill="#d45f82" d="M68 190q30 42 88 42t88-42q-14 48-88 48t-88-48zM252 146h12v28h-12z"/><circle cx="214" cy="154" r="6" fill="#3a1546"/><path fill="#3a1546" d="M132 110h48v8h-48z"/><path d="M66 164q-24-4-16-22t18-2" fill="none" stroke="#d45f82" stroke-width="7"/>
-<circle cx="156" cy="66" r="29" fill="#ffc72e"/><circle cx="156" cy="66" r="20" fill="#e59d16"/><path fill="#fff0c4" d="M152 53h8v26h-8z"/><g fill="#ffc72e"><path d="M288 226h78v18h-78zM292 204h78v18h-78zM286 182h78v18h-78zM294 160h78v18h-78zM288 138h78v18h-78z"/></g><g fill="#e59d16"><path d="M288 238h78v6h-78zM292 216h78v6h-78zM286 194h78v6h-78zM294 172h78v6h-78zM288 150h78v6h-78z"/></g></svg>
-<span>Personal Finance</span><small></small></a>
-</div></header>
-<main class="wrap" id="games">
-<div class="head"><div><h2 id="heading">Pick your class to get started</h2><p id="topics"></p></div></div>
-<div id="today" hidden></div>
-<div id="menu" hidden><label for="pick">Game</label><div class="box"><select id="pick"></select></div></div>
-<div id="game" aria-live="polite"></div>
-<noscript><p>You need to turn on JavaScript to play these games.</p></noscript>
-</main>
-<footer class="wrap"><p>You don’t need an account for this. The site doesn’t collect your name or your answers, so I only see your results once you turn them in.</p></footer>
-<script src="content/courses.js"></script>
-<script src="shared/unit.js"></script>
-<script src="games.js"></script>
-<script src="shared/daily.js"></script>
-<script>{
-const {choice,query,content,unitGames,skillGames,currentUnits}=EntryTicket.site,$=i=>document.getElementById(i);
-const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
-const color={"us-history":"history","human-geography":"geography","personal-finance":"finance"};
-const at=choice(),units=currentUnits().catch(()=>({}));
-units.then(now=>document.querySelectorAll(".stub").forEach(a=>{
-  const c=COURSES.find(c=>c.id===a.dataset.c),mine=at&&at.course===c,u=mine?at.unit:now[c.id];
-  if(!u)return;
-  a.href="index.html"+query(c.id+"-"+u.id,mine?at.topics:[],mine?at.review:true)+"#games";
-  a.querySelector("small").textContent=u.name;
-  if(mine)a.setAttribute("aria-current","true");
-}));
-if(at)(async()=>{
-  document.title=at.course.name+" entry tickets";
-  $("heading").textContent=at.course.name+", "+at.unit.name;
-  $("topics").textContent=at.topics.map(t=>at.unit.topics[t]).join("; ");
-  const here=query(at.key,at.topics,at.review),pick=$("pick"),none=t=>`<p class="none">${t}</p>`;
-  const c=await content(at.key,at.topics),games=c.failed?[]:unitGames(c),skills=skillGames(at.course),all=[...games,...skills];
-  const group=(name,list)=>list.length?`<optgroup label="${name}">${list.map(g=>`<option value="${all.indexOf(g)}">${esc(g.title)}</option>`).join("")}</optgroup>`:"";
-  pick.innerHTML='<option value="">Pick a game</option>'+group("Games for this unit",games)+group("Skills practice, the same all year",skills);
-  $("menu").hidden=!all.length;
-  // Today's ticket, when this page shows the unit the class is on now. daily.html works out the game again, so a page left open overnight still opens the right one
-  const now=await units,{ticket,today}=EntryTicket.daily,t=!c.failed&&now[at.course.id]===at.unit&&!at.topics.length&&await ticket(at.course,at.unit,today()).catch(()=>null);
-  if(t){
-    $("today").innerHTML=`<div class="game" style="--c:var(--${color[at.course.id]})"><b>Today’s ticket</b><div><h3>${esc(t.game.title)}</h3><p>Everyone in class is playing this one today. It should take you about ${esc(t.game.minutes)} minutes.</p></div><a class="button main" href="daily.html?class=${at.course.id}" aria-label="Play today’s ticket">Play</a></div>`;
-    $("today").hidden=false;document.querySelector("#menu label").textContent="Or pick a different game";
-  }
-  const start=c.failed?none('The games for this unit didn’t load. Check your internet, then <a href="">try again</a>.'):games.length?"":none("I don’t have any games ready for this unit yet. If you see this in class, let me know.");
-  const show=()=>{
-    const g=all[pick.value||-1];
-    $("game").innerHTML=g?`<div class="game" style="--c:var(--${color[at.course.id]})"><b>About ${esc(g.minutes)} minutes</b><div><h3>${esc(g.title)}</h3><p>${esc(g.about)}</p></div><a class="button main" href="${esc(g.page+here)}" aria-label="Play ${esc(g.title)}">Play</a></div>`:start;
-    if(g)$("game").scrollIntoView({block:"nearest"});   // on a short screen, the Play button must not be left below the edge
-  };
-  pick.onchange=show;show();
-})();
-}</script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Entry tickets</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="shared/site.css" />
+    <style>
+      .hero {
+        padding-block: clamp(20px, 4vw, 44px) 28px;
+      }
+      .hero p {
+        font-size: 19px;
+        margin-top: 10px;
+      }
+      .title {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+      }
+      .strip {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        margin-top: 26px;
+      }
+      .stub {
+        all: unset;
+        box-sizing: border-box;
+        cursor: pointer;
+        color: #fff;
+        background: var(--c);
+        display: flex;
+        flex-direction: column;
+        border-radius: 14px;
+        overflow: hidden;
+        position: relative;
+      }
+      .stub + .stub::before {
+        content: "";
+        position: absolute;
+        inset: 0 auto 0 -2px;
+        border-left: 4px dotted var(--bg);
+      }
+      .stub:focus-visible {
+        outline: 4px solid var(--ink);
+        outline-offset: 3px;
+        z-index: 1;
+      }
+      .stub svg {
+        display: block;
+        width: 100%;
+        aspect-ratio: 4/3;
+      }
+      .stub span {
+        font:
+          700 clamp(19px, 3.4vw, 34px)/1 "Passion One",
+          Impact,
+          sans-serif;
+        padding: 14px clamp(10px, 2vw, 20px) 4px;
+      }
+      .stub small {
+        font-size: clamp(14px, 1.8vw, 16px);
+        padding: 0 clamp(10px, 2vw, 20px) 16px;
+      }
+      .stub[aria-current] {
+        outline: 5px solid var(--ink);
+        outline-offset: -5px;
+      }
+      .head {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        margin-block: 20px 14px;
+      }
+      #today {
+        margin-bottom: 22px;
+      }
+      #menu {
+        margin-bottom: 14px;
+      }
+      #menu label {
+        display: block;
+        font-weight: 700;
+        margin-bottom: 6px;
+      }
+      .box {
+        position: relative;
+      }
+      .box::after {
+        content: "";
+        position: absolute;
+        right: 22px;
+        top: 20px;
+        width: 12px;
+        height: 12px;
+        border: solid var(--ink);
+        border-width: 0 4px 4px 0;
+        transform: rotate(45deg);
+        pointer-events: none;
+      }
+      select {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 100%;
+        min-height: 60px;
+        border: 3px solid var(--line);
+        border-radius: 12px;
+        background: var(--paper);
+        color: var(--ink);
+        font:
+          700 19px/1.2 Figtree,
+          system-ui,
+          sans-serif;
+        padding: 12px 52px 12px 16px;
+        cursor: pointer;
+        text-overflow: ellipsis;
+      }
+      .game {
+        display: grid;
+        grid-template-columns: minmax(0, 190px) minmax(0, 1fr) auto;
+        background: var(--paper);
+        border-radius: 14px;
+        overflow: hidden;
+      }
+      .game b {
+        background: var(--c);
+        color: #fff;
+        padding: 20px;
+        display: flex;
+        align-items: center;
+        font-size: 18px;
+        line-height: 1.2;
+        border-right: 4px dotted var(--bg);
+      }
+      .game div {
+        padding: 20px;
+      }
+      .game p {
+        margin-top: 6px;
+      }
+      .game .button {
+        align-self: center;
+        margin-right: 20px;
+        min-height: 56px;
+        padding-inline: 28px;
+        font-size: 19px;
+      }
+      .none {
+        background: var(--paper);
+        border-radius: 14px;
+        padding: 24px;
+      }
+      @media (max-width: 640px) {
+        .game {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .game b {
+          padding: 10px 20px;
+          border: 0;
+        }
+        .game .button {
+          margin: 0 20px 20px;
+          align-self: auto;
+        }
+        .strip {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 0;
+        }
+        .stub {
+          display: grid;
+          grid-template-columns: 38% minmax(0, 1fr);
+          grid-template-rows: 1fr 1fr;
+        }
+        .stub svg {
+          grid-row: 1/3;
+          height: 100%;
+          aspect-ratio: 4/3;
+        }
+        .stub span {
+          font-size: 26px;
+          align-self: end;
+        }
+        .strip {
+          grid-auto-rows: 1fr;
+        }
+        .stub + .stub::before {
+          inset: -2px 0 auto;
+          border-left: 0;
+          border-top: 4px dotted var(--bg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="wrap hero">
+      <div class="title">
+        <h1>Entry tickets</h1>
+        <span data-font-switch></span>
+      </div>
+      <p>Find your class and play a game. When you’re done, download your results and turn them in on Canvas.</p>
+      <div class="strip" role="group" aria-label="Classes">
+        <a class="stub" style="--c: var(--history)" data-c="us-history" href="index.html">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="a" x2="0" y2="1">
+                <stop stop-color="#f58a5b" />
+                <stop offset="1" stop-color="#ffd08a" />
+              </linearGradient>
+            </defs>
+            <path fill="url(#a)" d="M0 0h400v300H0z" />
+            <circle cx="306" cy="84" r="38" fill="#fff0c4" />
+            <path fill="#e2705a" d="M0 214q90-44 200-14t200-20v120H0z" />
+            <g fill="#fff6e4">
+              <path d="M196 34h8v20h-8zM182 72q0-20 18-20t18 20z" />
+              <path d="M146 134q0-62 54-62t54 62z" />
+              <path
+                d="M136 134h128v14H136zM144 148h112v34H144zM60 186h280v14H60zM70 200h260v52H70zM48 252h304v14H48z"
+              />
+            </g>
+            <g fill="#d9a88c">
+              <path
+                d="M212 74q42 8 42 60h-26q2-40-16-60zM152 154h8v28h-8zM170 154h8v28h-8zM188 154h8v28h-8zM206 154h8v28h-8zM224 154h8v28h-8zM242 154h8v28h-8z"
+              />
+              <path
+                d="M82 208h10v44H82zM104 208h10v44h-10zM126 208h10v44h-10zM148 208h10v44h-10zM242 208h10v44h-10zM264 208h10v44h-10zM286 208h10v44h-10zM308 208h10v44h-10z"
+              />
+            </g>
+            <path fill="#7d1524" d="M186 252v-28q0-14 14-14t14 14v28z" />
+            <path fill="#94192b" d="M0 266h400v34H0z" />
+          </svg>
+          <span>US History</span><small></small
+        ></a>
+        <a class="stub" style="--c: var(--geography)" data-c="human-geography" href="index.html">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="b" x2="0" y2="1">
+                <stop stop-color="#5cc2e6" />
+                <stop offset="1" stop-color="#d3f1f2" />
+              </linearGradient>
+            </defs>
+            <path fill="url(#b)" d="M0 0h400v300H0z" />
+            <path fill="#8fc7d8" d="M0 190l70-76 48 46 62-92 74 98 46-48 100 84v100H0z" />
+            <path fill="#fff" d="M180 68l-26 39 16-6 10 12 12-12 18 8zM70 114l-20 22 14-3 8 8 12-10z" />
+            <path fill="#2d86a8" d="M0 206h400v94H0z" />
+            <g fill="#0f4f70">
+              <path d="M232 122h34v92h-34zM270 92h30v122h-30zM304 138h40v76h-40zM348 112h26v102h-26z" />
+            </g>
+            <g fill="#ffd35c">
+              <path
+                d="M240 132h7v9h-7zM252 132h7v9h-7zM240 152h7v9h-7zM252 172h7v9h-7zM277 104h6v9h-6zM287 104h6v9h-6zM277 126h6v9h-6zM287 148h6v9h-6zM312 150h8v9h-8zM328 150h8v9h-8zM312 172h8v9h-8zM355 124h6v9h-6zM355 146h6v9h-6z"
+              />
+            </g>
+            <path fill="#e9b04c" d="M0 214q120-22 250 4t150-4v86H0z" />
+            <path fill="#c98a30" d="M0 262q140-34 400 0v38H0z" />
+            <path d="M-10 288q120-10 170-40t96-36" fill="none" stroke="#fff3d6" stroke-width="16" />
+            <g>
+              <path fill="#fff6e4" d="M46 178h54v40H46z" />
+              <path fill="#c8283a" d="M36 180l37-32 37 32z" />
+              <path fill="#0f4f70" d="M66 194h15v24H66z" />
+            </g>
+            <g>
+              <path fill="#fff6e4" d="M126 194h38v28h-38z" />
+              <path fill="#a31d2e" d="M119 196l26-23 26 23z" />
+              <path fill="#0f4f70" d="M139 206h11v16h-11z" />
+            </g>
+          </svg>
+          <span>Human Geography</span><small></small
+        ></a>
+        <a class="stub" style="--c: var(--finance)" data-c="personal-finance" href="index.html">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="c" x2="0" y2="1">
+                <stop stop-color="#c78be0" />
+                <stop offset="1" stop-color="#ffd9cf" />
+              </linearGradient>
+            </defs>
+            <path fill="url(#c)" d="M0 0h400v300H0z" />
+            <path fill="#8e4aa3" d="M0 244h400v56H0z" />
+            <path fill="#743a88" d="M40 262h330v10H40z" />
+            <g fill="#ef7f9c">
+              <path d="M96 218h26v42H96zM190 218h26v42h-26z" />
+              <ellipse cx="156" cy="172" rx="92" ry="66" />
+              <path d="M222 136h34v46h-34zM182 116l34-24 6 40z" />
+            </g>
+            <path fill="#d45f82" d="M68 190q30 42 88 42t88-42q-14 48-88 48t-88-48zM252 146h12v28h-12z" />
+            <circle cx="214" cy="154" r="6" fill="#3a1546" />
+            <path fill="#3a1546" d="M132 110h48v8h-48z" />
+            <path d="M66 164q-24-4-16-22t18-2" fill="none" stroke="#d45f82" stroke-width="7" />
+            <circle cx="156" cy="66" r="29" fill="#ffc72e" />
+            <circle cx="156" cy="66" r="20" fill="#e59d16" />
+            <path fill="#fff0c4" d="M152 53h8v26h-8z" />
+            <g fill="#ffc72e">
+              <path
+                d="M288 226h78v18h-78zM292 204h78v18h-78zM286 182h78v18h-78zM294 160h78v18h-78zM288 138h78v18h-78z"
+              />
+            </g>
+            <g fill="#e59d16">
+              <path d="M288 238h78v6h-78zM292 216h78v6h-78zM286 194h78v6h-78zM294 172h78v6h-78zM288 150h78v6h-78z" />
+            </g>
+          </svg>
+          <span>Personal Finance</span><small></small
+        ></a>
+      </div>
+    </header>
+    <main class="wrap" id="games">
+      <div class="head">
+        <div>
+          <h2 id="heading">Pick your class to get started</h2>
+          <p id="topics"></p>
+        </div>
+      </div>
+      <div id="today" hidden></div>
+      <div id="menu" hidden>
+        <label for="pick">Game</label>
+        <div class="box"><select id="pick"></select></div>
+      </div>
+      <div id="game" aria-live="polite"></div>
+      <noscript><p>You need to turn on JavaScript to play these games.</p></noscript>
+    </main>
+    <footer class="wrap">
+      <p>
+        You don’t need an account for this. The site doesn’t collect your name or your answers, so I only see your
+        results once you turn them in.
+      </p>
+    </footer>
+    <script src="content/courses.js"></script>
+    <script src="shared/unit.js"></script>
+    <script src="games.js"></script>
+    <script src="shared/daily.js"></script>
+    <script>
+      {
+        const { choice, query, content, unitGames, skillGames, currentUnits } = EntryTicket.site,
+          $ = i => document.getElementById(i);
+        const esc = t => String(t).replace(/[&<>"']/g, c => "&#" + c.charCodeAt() + ";");
+        const color = { "us-history": "history", "human-geography": "geography", "personal-finance": "finance" };
+        const at = choice(),
+          units = currentUnits().catch(() => ({}));
+        units.then(now =>
+          document.querySelectorAll(".stub").forEach(a => {
+            const c = COURSES.find(c => c.id === a.dataset.c),
+              mine = at && at.course === c,
+              u = mine ? at.unit : now[c.id];
+            if (!u) return;
+            a.href = "index.html" + query(c.id + "-" + u.id, mine ? at.topics : [], mine ? at.review : true) + "#games";
+            a.querySelector("small").textContent = u.name;
+            if (mine) a.setAttribute("aria-current", "true");
+          }),
+        );
+        if (at)
+          (async () => {
+            document.title = at.course.name + " entry tickets";
+            $("heading").textContent = at.course.name + ", " + at.unit.name;
+            $("topics").textContent = at.topics.map(t => at.unit.topics[t]).join("; ");
+            const here = query(at.key, at.topics, at.review),
+              pick = $("pick"),
+              none = t => `<p class="none">${t}</p>`;
+            const c = await content(at.key, at.topics),
+              games = c.failed ? [] : unitGames(c),
+              skills = skillGames(at.course),
+              all = [...games, ...skills];
+            const group = (name, list) =>
+              list.length
+                ? `<optgroup label="${name}">${list.map(g => `<option value="${all.indexOf(g)}">${esc(g.title)}</option>`).join("")}</optgroup>`
+                : "";
+            pick.innerHTML =
+              '<option value="">Pick a game</option>' +
+              group("Games for this unit", games) +
+              group("Skills practice, the same all year", skills);
+            $("menu").hidden = !all.length;
+            // Today's ticket, when this page shows the unit the class is on now. daily.html works out the game again, so a page left open overnight still opens the right one
+            const now = await units,
+              { ticket, today } = EntryTicket.daily,
+              t =
+                !c.failed &&
+                now[at.course.id] === at.unit &&
+                !at.topics.length &&
+                (await ticket(at.course, at.unit, today()).catch(() => null));
+            if (t) {
+              $("today").innerHTML =
+                `<div class="game" style="--c:var(--${color[at.course.id]})"><b>Today’s ticket</b><div><h3>${esc(t.game.title)}</h3><p>Everyone in class is playing this one today. It should take you about ${esc(t.game.minutes)} minutes.</p></div><a class="button main" href="daily.html?class=${at.course.id}" aria-label="Play today’s ticket">Play</a></div>`;
+              $("today").hidden = false;
+              document.querySelector("#menu label").textContent = "Or pick a different game";
+            }
+            const start = c.failed
+              ? none('The games for this unit didn’t load. Check your internet, then <a href="">try again</a>.')
+              : games.length
+                ? ""
+                : none("I don’t have any games ready for this unit yet. If you see this in class, let me know.");
+            const show = () => {
+              const g = all[pick.value || -1];
+              $("game").innerHTML = g
+                ? `<div class="game" style="--c:var(--${color[at.course.id]})"><b>About ${esc(g.minutes)} minutes</b><div><h3>${esc(g.title)}</h3><p>${esc(g.about)}</p></div><a class="button main" href="${esc(g.page + here)}" aria-label="Play ${esc(g.title)}">Play</a></div>`
+                : start;
+              if (g) $("game").scrollIntoView({ block: "nearest" }); // on a short screen, the Play button must not be left below the edge
+            };
+            pick.onchange = show;
+            show();
+          })();
+      }
+    </script>
+  </body>
+</html>

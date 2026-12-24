@@ -1,88 +1,326 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>Mystery Portrait</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../shared/site.css">
-<link rel="stylesheet" href="kit.css">
-<style>
-.who{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 22px;align-items:start}
-.who .frame{grid-row:1/span 3;width:clamp(150px,26vw,230px)}
-.who .heading h2{margin-bottom:6px}
-.frame{position:relative;aspect-ratio:4/5;padding:clamp(7px,1.2vw,12px);background:#c98a30;box-shadow:inset 0 0 0 3px #ffc72e,inset 0 0 0 5px #8a5a16;border-radius:4px}
-.glass{position:relative;width:100%;height:100%;overflow:hidden;background:#efe3c6}
-.glass img{display:block;width:100%;height:100%;object-fit:cover;-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
-.cover{position:absolute;left:0;width:100.5%;height:20.6%;background:#6f1322;border-bottom:2px solid #4b0c17;transition:transform .55s cubic-bezier(.5,0,.2,1)}
-.cover.off{transform:translateX(102%)}
-.clue-list{margin:0 0 12px;padding-left:24px;max-width:60ch;line-height:1.4;color:var(--soft)}.clue-list li+li{margin-top:5px}.clue-list li:last-child{color:var(--ink);font-weight:700}.clue-list li:focus{outline:none}
-.done-case .clue-list li{color:var(--ink);font-weight:400}
-.names{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:16px}.names button{justify-content:center;text-align:center;padding:10px 8px}
-.pad>.say{margin-top:14px}
-@media(max-width:700px){.names{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-  .who{gap:4px 14px}.who .frame{width:clamp(92px,30vw,130px);grid-row:1/span 2}.who .clues{grid-column:1/-1;margin-top:8px}.clue-list{margin-bottom:0;font-size:16px}
-  .done-case .clues{display:none}}   /* on a phone the clues go away after an answer, so the portrait and the next button fit on the screen */
-@media(max-height:420px) and (min-width:560px){.who .frame{width:120px}.names{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:10px}}
-</style></head><body>
-<header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
-<script src="../content/courses.js"></script>
-<script src="../shared/unit.js"></script>
-<script src="../shared/results.js"></script>
-<script src="../shared/second-try.js"></script>
-<script src="kit.js"></script>
-<script>{
-const {$,el,mix}=Kit, box=$("#game"), TITLE="Mystery Portrait";
-const CASES=4, NAMES=6, ORDER=[4,0,3,1,2];   // ORDER: which strip of the picture each clue uncovers, counted from the top. The eyes come last
-const sound=(...a)=>EntryTicket.sound?.(...a);
-const bust=(x,c)=>`<g transform="translate(${x} 0)"><path d="M0 28h104v132H0z" fill="#c98a30"/><path d="M4 32h96v124H4z" fill="none" stroke="#ffc72e" stroke-width="3"/><path d="M12 40h80v108H12z" fill="#efe3c6"/><path d="M20 148c0-30 12-40 32-40s32 10 32 40z" fill="${c}"/><ellipse cx="52" cy="80" rx="19" ry="24" fill="${c}"/></g>`;
-const scene=`<svg class="scene" viewBox="0 0 900 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A gallery wall with three framed portraits. The one in the middle is covered by a question mark"><path fill="#0a6791" d="M0 0h900v200H0z"/><path fill="#085475" d="M0 0h900v10H0z"/><path fill="#7a4a1e" d="M0 180h900v20H0z"/><path fill="#5c3512" d="M0 176h900v6H0z"/>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Mystery Portrait</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="../shared/site.css" />
+    <link rel="stylesheet" href="kit.css" />
+    <style>
+      .who {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        gap: 4px 22px;
+        align-items: start;
+      }
+      .who .frame {
+        grid-row: 1 / span 3;
+        width: clamp(150px, 26vw, 230px);
+      }
+      .who .heading h2 {
+        margin-bottom: 6px;
+      }
+      .frame {
+        position: relative;
+        aspect-ratio: 4/5;
+        padding: clamp(7px, 1.2vw, 12px);
+        background: #c98a30;
+        box-shadow:
+          inset 0 0 0 3px #ffc72e,
+          inset 0 0 0 5px #8a5a16;
+        border-radius: 4px;
+      }
+      .glass {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #efe3c6;
+      }
+      .glass img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        -webkit-user-drag: none;
+        user-select: none;
+        -webkit-touch-callout: none;
+      }
+      .cover {
+        position: absolute;
+        left: 0;
+        width: 100.5%;
+        height: 20.6%;
+        background: #6f1322;
+        border-bottom: 2px solid #4b0c17;
+        transition: transform 0.55s cubic-bezier(0.5, 0, 0.2, 1);
+      }
+      .cover.off {
+        transform: translateX(102%);
+      }
+      .clue-list {
+        margin: 0 0 12px;
+        padding-left: 24px;
+        max-width: 60ch;
+        line-height: 1.4;
+        color: var(--soft);
+      }
+      .clue-list li + li {
+        margin-top: 5px;
+      }
+      .clue-list li:last-child {
+        color: var(--ink);
+        font-weight: 700;
+      }
+      .clue-list li:focus {
+        outline: none;
+      }
+      .done-case .clue-list li {
+        color: var(--ink);
+        font-weight: 400;
+      }
+      .names {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        margin-top: 16px;
+      }
+      .names button {
+        justify-content: center;
+        text-align: center;
+        padding: 10px 8px;
+      }
+      .pad > .say {
+        margin-top: 14px;
+      }
+      @media (max-width: 700px) {
+        .names {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 8px;
+        }
+        .who {
+          gap: 4px 14px;
+        }
+        .who .frame {
+          width: clamp(92px, 30vw, 130px);
+          grid-row: 1 / span 2;
+        }
+        .who .clues {
+          grid-column: 1/-1;
+          margin-top: 8px;
+        }
+        .clue-list {
+          margin-bottom: 0;
+          font-size: 16px;
+        }
+        .done-case .clues {
+          display: none;
+        }
+      } /* on a phone the clues go away after an answer, so the portrait and the next button fit on the screen */
+      @media (max-height: 420px) and (min-width: 560px) {
+        .who .frame {
+          width: 120px;
+        }
+        .names {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          margin-top: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="wrap top">
+      <a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span>
+    </header>
+    <main class="wrap">
+      <div id="game"></div>
+      <noscript><p>You need to turn on JavaScript to play this game.</p></noscript>
+    </main>
+    <script src="../content/courses.js"></script>
+    <script src="../shared/unit.js"></script>
+    <script src="../shared/results.js"></script>
+    <script src="../shared/second-try.js"></script>
+    <script src="kit.js"></script>
+    <script>
+      {
+        const { $, el, mix } = Kit,
+          box = $("#game"),
+          TITLE = "Mystery Portrait";
+        const CASES = 4,
+          NAMES = 6,
+          ORDER = [4, 0, 3, 1, 2]; // ORDER: which strip of the picture each clue uncovers, counted from the top. The eyes come last
+        const sound = (...a) => EntryTicket.sound?.(...a);
+        const bust = (x, c) =>
+          `<g transform="translate(${x} 0)"><path d="M0 28h104v132H0z" fill="#c98a30"/><path d="M4 32h96v124H4z" fill="none" stroke="#ffc72e" stroke-width="3"/><path d="M12 40h80v108H12z" fill="#efe3c6"/><path d="M20 148c0-30 12-40 32-40s32 10 32 40z" fill="${c}"/><ellipse cx="52" cy="80" rx="19" ry="24" fill="${c}"/></g>`;
+        const scene = `<svg class="scene" viewBox="0 0 900 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A gallery wall with three framed portraits. The one in the middle is covered by a question mark"><path fill="#0a6791" d="M0 0h900v200H0z"/><path fill="#085475" d="M0 0h900v10H0z"/><path fill="#7a4a1e" d="M0 180h900v20H0z"/><path fill="#5c3512" d="M0 176h900v6H0z"/>
 <g fill="#ffe9a8" opacity=".16"><path d="M450 0l110 180H340zM290 0l90 180H200zM610 0l90 180H520z"/></g>
-${bust(120,"#7f98a5")}${bust(256,"#4d6472")}${bust(540,"#4d6472")}${bust(676,"#7f98a5")}
+${bust(120, "#7f98a5")}${bust(256, "#4d6472")}${bust(540, "#4d6472")}${bust(676, "#7f98a5")}
 <path d="M388 16h124v156H388z" fill="#c98a30"/><path d="M393 21h114v146H393z" fill="none" stroke="#ffc72e" stroke-width="4"/><path d="M403 31h94v126h-94z" fill="#6f1322"/><g stroke="#4b0c17" stroke-width="3"><path d="M403 56h94M403 82h94M403 107h94M403 132h94"/></g><path d="M428 74c0-32 46-32 46-2 0 20-22 20-22 38" fill="none" stroke="#ffc72e" stroke-width="12" stroke-linecap="round"/><circle cx="452" cy="134" r="8" fill="#ffc72e"/></svg>`;
 
-function play(pack){
-  let list,lines,shown,log,t0;   // lines: the names to pick from for each person. shown: how many clues are out
-  $("#unit").textContent=pack.courseName;
-  const intro=()=>Kit.intro(box,{title:TITLE,scene,steps:["You’ll get one clue about someone from our unit, and a small piece of their portrait. When you know who it is, pick the name.","If you’re not sure, get another clue. Each person has five, and they get easier as you go.","You only get one guess on each person, and your results will show how many clues you used. If you miss one, you’ll get another shot at it at the end."],onStart:begin});
-  const save=()=>Kit.save({list,lines,shown,log},t0),end=out=>Kit.finish(box,TITLE,pack,log,t0,begin,out);
-  function begin(){
-    list=Kit.deal(pack.people,Math.min(pack.people.length,CASES));log=[];shown=1;
-    lines=list.map(p=>mix([p,...mix(pack.people.filter(x=>x!==p)).slice(0,NAMES-1)]).map(x=>x.name));
-    t0=EntryTicket.keep.begin();run();
-  }
-  function resume(s,began){({list,lines,shown,log}=s);t0=began;log.length<list.length?run():end()}
-  function run(){save();ask();Kit.clock.start(()=>end(log.length<list.length),t0)}
-  function ask(){
-    const n=log.length,p=list[n],last=n+1===list.length;
-    const pic=el("img",{alt:"",draggable:false,src:"../content/people/portraits/"+p.picture});pic.onerror=()=>pic.remove();
-    const covers=ORDER.map(strip=>{const c=el("i",{className:"cover"});c.style.top=strip*20+"%";return c});
-    const frame=el("div",{className:"frame"},el("div",{className:"glass"},pic,...covers));frame.setAttribute("role","img");frame.setAttribute("data-read","");
-    const clues=el("ol",{className:"clue-list"}),say=el("div",{className:"say"}),h=el("h2",{tabIndex:-1,textContent:"Who is this?"}),count=el("p",{className:"count"});
-    clues.setAttribute("aria-live","polite");say.setAttribute("role","status");
-    const more=el("button",{id:"more",onclick(){shown++;save();sound("whoosh");draw();const li=clues.lastChild;(shown<p.clues.length?more:li).focus({preventScroll:true});li.scrollIntoView({block:"nearest"})}});
-    const next=el("button",{className:"main",id:"next",hidden:true,textContent:last?"Finish":"Next portrait",onclick(){if(last)return end();shown=1;save();ask()}});
-    function draw(){
-      while(clues.children.length<shown)clues.append(el("li",{tabIndex:-1,textContent:p.clues[clues.children.length]+"."}));
-      covers.forEach((c,i)=>c.classList.toggle("off",i<shown));
-      frame.setAttribute("aria-label",`A portrait, ${shown} of 5 pieces uncovered`);
-      count.textContent=`Portrait ${n+1} of ${list.length}. Clue ${shown} of ${p.clues.length}.`;
-      more.hidden=shown>=p.clues.length;more.textContent="Give me another clue";
-    }
-    const opts=el("div",{className:"opts names"},...lines[n].map(name=>el("button",{textContent:name,onclick(){
-      const ok=name===p.name,used=shown===1?"1 clue":shown+" clues",hard=p.clues.slice(-3).join(". ")+".";
-      log.push({prompt:"Who is this? "+p.clues.at(-1)+".",studentAnswer:ok?`${name} (with ${used})`:name,correctAnswer:p.name,correct:ok,note:p.why,retry:{options:[p.name,...ok?[]:[name],...mix(lines[n].filter(x=>x!==p.name&&x!==name))].slice(0,4),tried:name,prompt:"Who is this? "+hard}});
-      shown=1;save();sound(ok?"right":"wrong");
-      for(const b of opts.children)b.disabled=true;this.classList.add(ok?"right":"wrong");
-      more.hidden=true;box.querySelector(".pad").classList.add("done-case");
-      if(ok){covers.forEach(c=>c.classList.add("off"));frame.setAttribute("aria-label","A portrait of "+p.name);h.textContent=p.name;count.textContent=`Portrait ${n+1} of ${list.length}. ${p.lived[0].toUpperCase()+p.lived.slice(1)}.`}
-      Kit.say(say,ok?`Correct! You got it with ${used}.`:`Not quite. This isn’t ${name}.`,ok?p.why:"You’ll get another shot at this one at the end.");
-      next.hidden=false;next.focus({preventScroll:true});if(box.getBoundingClientRect().top<0)box.scrollIntoView({block:"start"});next.scrollIntoView({block:"nearest"});
-    }})));
-    box.className="board";
-    box.replaceChildren(el("div",{className:"pad"},el("div",{className:"who"},frame,el("div",{className:"heading"},count,h,more),el("div",{className:"clues"},clues)),opts,say,next));
-    draw();Kit.toQuestion(h);
-    if(!last)new Image().src="../content/people/portraits/"+list[n+1].picture;   // the next picture starts to download now
-  }
-  Kit.open(box,{intro,begin,resume});
-}
-EntryTicket.loadUnit({needs:{people:4}}).then(play);
-}</script></body></html>
+        function play(pack) {
+          let list, lines, shown, log, t0; // lines: the names to pick from for each person. shown: how many clues are out
+          $("#unit").textContent = pack.courseName;
+          const intro = () =>
+            Kit.intro(box, {
+              title: TITLE,
+              scene,
+              steps: [
+                "You’ll get one clue about someone from our unit, and a small piece of their portrait. When you know who it is, pick the name.",
+                "If you’re not sure, get another clue. Each person has five, and they get easier as you go.",
+                "You only get one guess on each person, and your results will show how many clues you used. If you miss one, you’ll get another shot at it at the end.",
+              ],
+              onStart: begin,
+            });
+          const save = () => Kit.save({ list, lines, shown, log }, t0),
+            end = out => Kit.finish(box, TITLE, pack, log, t0, begin, out);
+          function begin() {
+            list = Kit.deal(pack.people, Math.min(pack.people.length, CASES));
+            log = [];
+            shown = 1;
+            lines = list.map(p =>
+              mix([p, ...mix(pack.people.filter(x => x !== p)).slice(0, NAMES - 1)]).map(x => x.name),
+            );
+            t0 = EntryTicket.keep.begin();
+            run();
+          }
+          function resume(s, began) {
+            ({ list, lines, shown, log } = s);
+            t0 = began;
+            log.length < list.length ? run() : end();
+          }
+          function run() {
+            save();
+            ask();
+            Kit.clock.start(() => end(log.length < list.length), t0);
+          }
+          function ask() {
+            const n = log.length,
+              p = list[n],
+              last = n + 1 === list.length;
+            const pic = el("img", { alt: "", draggable: false, src: "../content/people/portraits/" + p.picture });
+            pic.onerror = () => pic.remove();
+            const covers = ORDER.map(strip => {
+              const c = el("i", { className: "cover" });
+              c.style.top = strip * 20 + "%";
+              return c;
+            });
+            const frame = el("div", { className: "frame" }, el("div", { className: "glass" }, pic, ...covers));
+            frame.setAttribute("role", "img");
+            frame.setAttribute("data-read", "");
+            const clues = el("ol", { className: "clue-list" }),
+              say = el("div", { className: "say" }),
+              h = el("h2", { tabIndex: -1, textContent: "Who is this?" }),
+              count = el("p", { className: "count" });
+            clues.setAttribute("aria-live", "polite");
+            say.setAttribute("role", "status");
+            const more = el("button", {
+              id: "more",
+              onclick() {
+                shown++;
+                save();
+                sound("whoosh");
+                draw();
+                const li = clues.lastChild;
+                (shown < p.clues.length ? more : li).focus({ preventScroll: true });
+                li.scrollIntoView({ block: "nearest" });
+              },
+            });
+            const next = el("button", {
+              className: "main",
+              id: "next",
+              hidden: true,
+              textContent: last ? "Finish" : "Next portrait",
+              onclick() {
+                if (last) return end();
+                shown = 1;
+                save();
+                ask();
+              },
+            });
+            function draw() {
+              while (clues.children.length < shown)
+                clues.append(el("li", { tabIndex: -1, textContent: p.clues[clues.children.length] + "." }));
+              covers.forEach((c, i) => c.classList.toggle("off", i < shown));
+              frame.setAttribute("aria-label", `A portrait, ${shown} of 5 pieces uncovered`);
+              count.textContent = `Portrait ${n + 1} of ${list.length}. Clue ${shown} of ${p.clues.length}.`;
+              more.hidden = shown >= p.clues.length;
+              more.textContent = "Give me another clue";
+            }
+            const opts = el(
+              "div",
+              { className: "opts names" },
+              ...lines[n].map(name =>
+                el("button", {
+                  textContent: name,
+                  onclick() {
+                    const ok = name === p.name,
+                      used = shown === 1 ? "1 clue" : shown + " clues",
+                      hard = p.clues.slice(-3).join(". ") + ".";
+                    log.push({
+                      prompt: "Who is this? " + p.clues.at(-1) + ".",
+                      studentAnswer: ok ? `${name} (with ${used})` : name,
+                      correctAnswer: p.name,
+                      correct: ok,
+                      note: p.why,
+                      retry: {
+                        options: [
+                          p.name,
+                          ...(ok ? [] : [name]),
+                          ...mix(lines[n].filter(x => x !== p.name && x !== name)),
+                        ].slice(0, 4),
+                        tried: name,
+                        prompt: "Who is this? " + hard,
+                      },
+                    });
+                    shown = 1;
+                    save();
+                    sound(ok ? "right" : "wrong");
+                    for (const b of opts.children) b.disabled = true;
+                    this.classList.add(ok ? "right" : "wrong");
+                    more.hidden = true;
+                    box.querySelector(".pad").classList.add("done-case");
+                    if (ok) {
+                      covers.forEach(c => c.classList.add("off"));
+                      frame.setAttribute("aria-label", "A portrait of " + p.name);
+                      h.textContent = p.name;
+                      count.textContent = `Portrait ${n + 1} of ${list.length}. ${p.lived[0].toUpperCase() + p.lived.slice(1)}.`;
+                    }
+                    Kit.say(
+                      say,
+                      ok ? `Correct! You got it with ${used}.` : `Not quite. This isn’t ${name}.`,
+                      ok ? p.why : "You’ll get another shot at this one at the end.",
+                    );
+                    next.hidden = false;
+                    next.focus({ preventScroll: true });
+                    if (box.getBoundingClientRect().top < 0) box.scrollIntoView({ block: "start" });
+                    next.scrollIntoView({ block: "nearest" });
+                  },
+                }),
+              ),
+            );
+            box.className = "board";
+            box.replaceChildren(
+              el(
+                "div",
+                { className: "pad" },
+                el(
+                  "div",
+                  { className: "who" },
+                  frame,
+                  el("div", { className: "heading" }, count, h, more),
+                  el("div", { className: "clues" }, clues),
+                ),
+                opts,
+                say,
+                next,
+              ),
+            );
+            draw();
+            Kit.toQuestion(h);
+            if (!last) new Image().src = "../content/people/portraits/" + list[n + 1].picture; // the next picture starts to download now
+          }
+          Kit.open(box, { intro, begin, resume });
+        }
+        EntryTicket.loadUnit({ needs: { people: 4 } }).then(play);
+      }
+    </script>
+  </body>
+</html>

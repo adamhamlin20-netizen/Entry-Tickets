@@ -1,172 +1,596 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>Picnic Patrol</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="../shared/site.css">
-<link rel="stylesheet" href="kit.css">
-<style>
-/* Phones held upright: the field is above the question and stays in sight. Wider screens: the field is beside it. */
-.board{max-width:1120px}
-.lawn{display:contents}
-#field{position:relative;width:100%;aspect-ratio:5/3;max-height:38vh;background:#86bf5b;overflow:hidden}
-#field canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-@media(min-height:540px){.board:not(.reading) #field{position:sticky;top:var(--bar,0px);z-index:3}}
-@media(min-width:700px),(orientation:landscape) and (min-width:480px){
-  .board{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
-  .lawn{display:block;background:#86bf5b}
-  .board #field{position:sticky;top:var(--bar,0px);aspect-ratio:3/2;max-height:calc(100vh - var(--bar,0px));max-height:calc(100dvh - var(--bar,0px))}
-}
-#field .spot{position:absolute;translate:-50% -50%;width:46px;height:46px;min-height:0;padding:0;border-radius:50%;background:#fff8eae0;color:#1d1408;border:3px dashed #1d1408;font-size:24px;line-height:1;touch-action:manipulation}
-#field .spot:hover,#field .spot:focus-visible{background:#ffc72e}
-#field .spot.has{background:transparent;border-color:#fff;width:58px;height:58px;align-items:flex-start;justify-content:flex-end}
-#field .spot.has b{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#ffc72e;color:#1d1408;font-size:16px;line-height:1;border:2px solid #1d1408}
-#field .spot:focus-visible{outline-color:#1d1408}
-@media(max-width:360px),(max-height:420px){#field .spot{width:40px;height:40px}#field .spot.has{width:48px;height:48px}}
-#treats{position:absolute;left:8px;bottom:8px;background:#1d1408;color:#fff;border-radius:99px;padding:3px 12px;font-weight:700;font-size:15px;pointer-events:none}
-.panel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 10px}
-.panel button{flex-direction:column;gap:2px;padding:6px 2px 8px;font-size:15px;overflow-wrap:anywhere}
-.panel canvas{width:44px;height:44px}
-.panel [aria-pressed=true]{background:#ffc72e;color:#1d1408;border-color:#1d1408;box-shadow:inset 0 0 0 2px #1d1408}
-#about{min-height:3em}
-.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
-.pad h2{margin-bottom:12px}.pad h2+p{margin-bottom:12px}
-@media(max-height:420px){.pad{padding:12px}.pad h1{font-size:30px}.pad h2{font-size:21px}#field .spot{font-size:20px}}
-@media(max-width:699px) and (orientation:portrait) and (max-height:600px){#field{max-height:34vh}}
-@media(max-width:699px) and (orientation:portrait){.board:has(#begin) #field{max-height:25vh}}   /* room for the directions */
-</style></head><body>
-<header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
-<main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
-<script src="../content/courses.js"></script>
-<script src="../shared/unit.js"></script>
-<script src="../shared/results.js"></script>
-<script src="../shared/source.js"></script>
-<script src="../shared/second-try.js"></script>
-<script src="kit.js"></script>
-<script src="picnic.js"></script>
-<script>{
-const {$,el,mix}=Kit,box=$("#game"),TITLE="Picnic Patrol";
-const COUNT=6;        // questions. The ants march after every second one
-const PACE=1.4;       // how fast a march plays. All three take about 45 seconds
-const HURRY=200;      // seconds. After this the marches play faster, so a slow reader still gets to the questions
-const calm=matchMedia("(prefers-reduced-motion:reduce)"),plural=(n,w)=>n+" "+w+(n===1?"":"s");
-const scene='<div class="lawn"><div id="field"><canvas role="img" aria-label="A path winding across a lawn to a picnic blanket covered in food"></canvas><span id="treats" data-read=""></span></div></div>';
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Picnic Patrol</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="../shared/site.css" />
+    <link rel="stylesheet" href="kit.css" />
+    <style>
+      /* Phones held upright: the field is above the question and stays in sight. Wider screens: the field is beside it. */
+      .board {
+        max-width: 1120px;
+      }
+      .lawn {
+        display: contents;
+      }
+      #field {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 5/3;
+        max-height: 38vh;
+        background: #86bf5b;
+        overflow: hidden;
+      }
+      #field canvas {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+      @media (min-height: 540px) {
+        .board:not(.reading) #field {
+          position: sticky;
+          top: var(--bar, 0px);
+          z-index: 3;
+        }
+      }
+      @media (min-width: 700px), (orientation: landscape) and (min-width: 480px) {
+        .board {
+          display: grid;
+          grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+        }
+        .lawn {
+          display: block;
+          background: #86bf5b;
+        }
+        .board #field {
+          position: sticky;
+          top: var(--bar, 0px);
+          aspect-ratio: 3/2;
+          max-height: calc(100vh - var(--bar, 0px));
+          max-height: calc(100dvh - var(--bar, 0px));
+        }
+      }
+      #field .spot {
+        position: absolute;
+        translate: -50% -50%;
+        width: 46px;
+        height: 46px;
+        min-height: 0;
+        padding: 0;
+        border-radius: 50%;
+        background: #fff8eae0;
+        color: #1d1408;
+        border: 3px dashed #1d1408;
+        font-size: 24px;
+        line-height: 1;
+        touch-action: manipulation;
+      }
+      #field .spot:hover,
+      #field .spot:focus-visible {
+        background: #ffc72e;
+      }
+      #field .spot.has {
+        background: transparent;
+        border-color: #fff;
+        width: 58px;
+        height: 58px;
+        align-items: flex-start;
+        justify-content: flex-end;
+      }
+      #field .spot.has b {
+        display: grid;
+        place-items: center;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background: #ffc72e;
+        color: #1d1408;
+        font-size: 16px;
+        line-height: 1;
+        border: 2px solid #1d1408;
+      }
+      #field .spot:focus-visible {
+        outline-color: #1d1408;
+      }
+      @media (max-width: 360px), (max-height: 420px) {
+        #field .spot {
+          width: 40px;
+          height: 40px;
+        }
+        #field .spot.has {
+          width: 48px;
+          height: 48px;
+        }
+      }
+      #treats {
+        position: absolute;
+        left: 8px;
+        bottom: 8px;
+        background: #1d1408;
+        color: #fff;
+        border-radius: 99px;
+        padding: 3px 12px;
+        font-weight: 700;
+        font-size: 15px;
+        pointer-events: none;
+      }
+      .panel {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+        margin: 12px 0 10px;
+      }
+      .panel button {
+        flex-direction: column;
+        gap: 2px;
+        padding: 6px 2px 8px;
+        font-size: 15px;
+        overflow-wrap: anywhere;
+      }
+      .panel canvas {
+        width: 44px;
+        height: 44px;
+      }
+      .panel [aria-pressed="true"] {
+        background: #ffc72e;
+        color: #1d1408;
+        border-color: #1d1408;
+        box-shadow: inset 0 0 0 2px #1d1408;
+      }
+      #about {
+        min-height: 3em;
+      }
+      .acts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 10px;
+      }
+      .pad h2 {
+        margin-bottom: 12px;
+      }
+      .pad h2 + p {
+        margin-bottom: 12px;
+      }
+      @media (max-height: 420px) {
+        .pad {
+          padding: 12px;
+        }
+        .pad h1 {
+          font-size: 30px;
+        }
+        .pad h2 {
+          font-size: 21px;
+        }
+        #field .spot {
+          font-size: 20px;
+        }
+      }
+      @media (max-width: 699px) and (orientation: portrait) and (max-height: 600px) {
+        #field {
+          max-height: 34vh;
+        }
+      }
+      @media (max-width: 699px) and (orientation: portrait) {
+        .board:has(#begin) #field {
+          max-height: 25vh;
+        }
+      } /* room for the directions */
+    </style>
+  </head>
+  <body>
+    <header class="wrap top">
+      <a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span>
+    </header>
+    <main class="wrap">
+      <div id="game"></div>
+      <noscript><p>You need to turn on JavaScript to play this game.</p></noscript>
+    </main>
+    <script src="../content/courses.js"></script>
+    <script src="../shared/unit.js"></script>
+    <script src="../shared/results.js"></script>
+    <script src="../shared/source.js"></script>
+    <script src="../shared/second-try.js"></script>
+    <script src="kit.js"></script>
+    <script src="picnic.js"></script>
+    <script>
+      {
+        const { $, el, mix } = Kit,
+          box = $("#game"),
+          TITLE = "Picnic Patrol";
+        const COUNT = 6; // questions. The ants march after every second one
+        const PACE = 1.4; // how fast a march plays. All three take about 45 seconds
+        const HURRY = 200; // seconds. After this the marches play faster, so a slow reader still gets to the questions
+        const calm = matchMedia("(prefers-reduced-motion:reduce)"),
+          plural = (n, w) => n + " " + w + (n === 1 ? "" : "s");
+        const scene =
+          '<div class="lawn"><div id="field"><canvas role="img" aria-label="A path winding across a lawn to a picnic blanket covered in food"></canvas><span id="treats" data-read=""></span></div></div>';
 
-function play(pack){
-  let qs,log,helpers,treats,wave,owed,kind,t0,panel,field,over,stop=()=>{};
-  // The field stops under the bar at the top of the page, when that stays in place
-  const bar=$("header"),fit=()=>{const h=getComputedStyle(bar).position==="sticky"?bar.offsetHeight:0;box.style.setProperty("--bar",h+"px");return h};addEventListener("resize",fit);
-  $("#unit").textContent=pack.courseName;
-  const save=()=>Kit.save({qs,log,helpers,treats,wave,owed,kind},t0);
-  const draw=(more={})=>{field.draw({helpers,treats,...more});$("#treats").textContent=plural(treats,"treat")+" left"};
-  function lay(){stop();field?.stop();box.className="board";box.innerHTML=scene;field=Picnic.mount($("#field"))}
-  function intro(){
-    Kit.intro(box,{title:TITLE,scene,steps:[
-      "Ants are after our picnic. Every question you get right earns you a helper to guard the path.",
-      "After every two questions, the ants march. Each one that gets past your helpers takes a treat.",
-      "If you miss a question, you’ll get another shot at it at the end.",
-      "I’m looking at your answers, not how many treats you save."],onStart:begin});
-    field?.stop();field=Picnic.mount($("#field"));treats=Picnic.TREATS;
-    helpers=[{spot:0,kind:"sprinkler",level:1},{spot:3,kind:"slingshot",level:2},{spot:4,kind:"fan",level:1}];
-    draw({ants:[90,150,330,390,640,700].map((d,i)=>({d,hp:1,full:1,state:"walk",big:i===2}))});$("#treats").hidden=true;
-  }
-  function begin(){
-    qs=pack.pick("questions",COUNT);log=[];helpers=[];treats=Picnic.TREATS;wave=0;owed=false;kind="sprinkler";t0=EntryTicket.keep.begin();run();
-  }
-  function resume(s,began){({qs,log,helpers,treats,wave,owed,kind}=s);t0=began;run()}
-  function run(){
-    lay();panel=el("div",{className:"pad"});box.append(panel);
-    over=false;owed?reward():onward();
-    if(!over)Kit.clock.start(()=>end(log.length<qs.length),t0);   // last, because a page that reloads after the time is up ends the game right here
-  }
-  function end(late){over=true;stop();field.stop();Kit.finish(box,TITLE,pack,log,t0,begin,late)}
-  const marches=()=>Math.ceil(qs.length/2);
-  // What comes next: the ants, the end, or a question
-  const antsDue=()=>wave<marches()&&log.length>=Math.min(qs.length,(wave+1)*2);
-  function onward(){antsDue()?march():log.length>=qs.length?end(false):ask()}
-  const nextButton=()=>el("button",{className:"main",id:"next",textContent:antsDue()?"Here come the ants":log.length>=qs.length?"Finish":"Next question",onclick:onward});
-  // The field comes back into view when the page has scrolled past it
-  function toField(h){h.focus({preventScroll:true});const under=fit();if(box.getBoundingClientRect().top<under||panel.getBoundingClientRect().top>innerHeight*.6){box.style.scrollMarginTop=under+"px";box.scrollIntoView()}}
-  const heading=text=>el("h2",{tabIndex:-1,textContent:text});
+        function play(pack) {
+          let qs,
+            log,
+            helpers,
+            treats,
+            wave,
+            owed,
+            kind,
+            t0,
+            panel,
+            field,
+            over,
+            stop = () => {};
+          // The field stops under the bar at the top of the page, when that stays in place
+          const bar = $("header"),
+            fit = () => {
+              const h = getComputedStyle(bar).position === "sticky" ? bar.offsetHeight : 0;
+              box.style.setProperty("--bar", h + "px");
+              return h;
+            };
+          addEventListener("resize", fit);
+          $("#unit").textContent = pack.courseName;
+          const save = () => Kit.save({ qs, log, helpers, treats, wave, owed, kind }, t0);
+          const draw = (more = {}) => {
+            field.draw({ helpers, treats, ...more });
+            $("#treats").textContent = plural(treats, "treat") + " left";
+          };
+          function lay() {
+            stop();
+            field?.stop();
+            box.className = "board";
+            box.innerHTML = scene;
+            field = Picnic.mount($("#field"));
+          }
+          function intro() {
+            Kit.intro(box, {
+              title: TITLE,
+              scene,
+              steps: [
+                "Ants are after our picnic. Every question you get right earns you a helper to guard the path.",
+                "After every two questions, the ants march. Each one that gets past your helpers takes a treat.",
+                "If you miss a question, you’ll get another shot at it at the end.",
+                "I’m looking at your answers, not how many treats you save.",
+              ],
+              onStart: begin,
+            });
+            field?.stop();
+            field = Picnic.mount($("#field"));
+            treats = Picnic.TREATS;
+            helpers = [
+              { spot: 0, kind: "sprinkler", level: 1 },
+              { spot: 3, kind: "slingshot", level: 2 },
+              { spot: 4, kind: "fan", level: 1 },
+            ];
+            draw({
+              ants: [90, 150, 330, 390, 640, 700].map((d, i) => ({ d, hp: 1, full: 1, state: "walk", big: i === 2 })),
+            });
+            $("#treats").hidden = true;
+          }
+          function begin() {
+            qs = pack.pick("questions", COUNT);
+            log = [];
+            helpers = [];
+            treats = Picnic.TREATS;
+            wave = 0;
+            owed = false;
+            kind = "sprinkler";
+            t0 = EntryTicket.keep.begin();
+            run();
+          }
+          function resume(s, began) {
+            ({ qs, log, helpers, treats, wave, owed, kind } = s);
+            t0 = began;
+            run();
+          }
+          function run() {
+            lay();
+            panel = el("div", { className: "pad" });
+            box.append(panel);
+            over = false;
+            owed ? reward() : onward();
+            if (!over) Kit.clock.start(() => end(log.length < qs.length), t0); // last, because a page that reloads after the time is up ends the game right here
+          }
+          function end(late) {
+            over = true;
+            stop();
+            field.stop();
+            Kit.finish(box, TITLE, pack, log, t0, begin, late);
+          }
+          const marches = () => Math.ceil(qs.length / 2);
+          // What comes next: the ants, the end, or a question
+          const antsDue = () => wave < marches() && log.length >= Math.min(qs.length, (wave + 1) * 2);
+          function onward() {
+            antsDue() ? march() : log.length >= qs.length ? end(false) : ask();
+          }
+          const nextButton = () =>
+            el("button", {
+              className: "main",
+              id: "next",
+              textContent: antsDue() ? "Here come the ants" : log.length >= qs.length ? "Finish" : "Next question",
+              onclick: onward,
+            });
+          // The field comes back into view when the page has scrolled past it
+          function toField(h) {
+            h.focus({ preventScroll: true });
+            const under = fit();
+            if (box.getBoundingClientRect().top < under || panel.getBoundingClientRect().top > innerHeight * 0.6) {
+              box.style.scrollMarginTop = under + "px";
+              box.scrollIntoView();
+            }
+          }
+          const heading = text => el("h2", { tabIndex: -1, textContent: text });
 
-  function ask(){
-    const q=qs[log.length],right=q.options[0];save();draw();
-    const src=EntryTicket.sourceCard(q,panel);box.classList.toggle("reading",!!src);
-    const h=heading(q.prompt),say=el("div",{className:"say"});say.setAttribute("role","status");
-    const opts=el("div",{className:"opts"},...mix(q.options).map(o=>el("button",{textContent:o,onclick(){
-      const ok=o===right;log.push({prompt:q.prompt,studentAnswer:o,correctAnswer:right,correct:ok,note:q.why,review:q.review,source:q.source,retry:{options:q.options,tried:o}});
-      EntryTicket.sound?.(ok?"right":"wrong");box.classList.remove("reading");owed=ok;save();if(ok)return reward(q);
-      for(const b of opts.children)b.disabled=true;this.classList.add("wrong");
-      Kit.say(say,"Not that one.","No helper this time. You’ll get another shot at this question at the end.");
-      const next=nextButton();panel.append(next);next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});
-    }})));
-    panel.replaceChildren(el("p",{className:"count",textContent:`Question ${log.length+1} of ${qs.length}.`+Kit.from(q)}),...(src?[src]:[]),h,opts,say);
-    if(src){h.focus({preventScroll:true});panel.style.scrollMarginTop=fit()+"px";panel.scrollIntoView()}else toQuestion(h);
-  }
-  // Brings a new question out from under the field when the page has scrolled
-  function toQuestion(h){
-    h.focus({preventScroll:true});const c=panel.firstChild,f=$("#field"),b=f.getBoundingClientRect(),beside=panel.getBoundingClientRect().left>=b.right-1;
-    const low=fit()+(!beside&&getComputedStyle(f).position==="sticky"?f.offsetHeight:0);
-    if(c.getBoundingClientRect().top<low||h.getBoundingClientRect().bottom>innerHeight*.7){c.style.scrollMarginTop=low+8+"px";c.scrollIntoView()}
-  }
+          function ask() {
+            const q = qs[log.length],
+              right = q.options[0];
+            save();
+            draw();
+            const src = EntryTicket.sourceCard(q, panel);
+            box.classList.toggle("reading", !!src);
+            const h = heading(q.prompt),
+              say = el("div", { className: "say" });
+            say.setAttribute("role", "status");
+            const opts = el(
+              "div",
+              { className: "opts" },
+              ...mix(q.options).map(o =>
+                el("button", {
+                  textContent: o,
+                  onclick() {
+                    const ok = o === right;
+                    log.push({
+                      prompt: q.prompt,
+                      studentAnswer: o,
+                      correctAnswer: right,
+                      correct: ok,
+                      note: q.why,
+                      review: q.review,
+                      source: q.source,
+                      retry: { options: q.options, tried: o },
+                    });
+                    EntryTicket.sound?.(ok ? "right" : "wrong");
+                    box.classList.remove("reading");
+                    owed = ok;
+                    save();
+                    if (ok) return reward(q);
+                    for (const b of opts.children) b.disabled = true;
+                    this.classList.add("wrong");
+                    Kit.say(
+                      say,
+                      "Not that one.",
+                      "No helper this time. You’ll get another shot at this question at the end.",
+                    );
+                    const next = nextButton();
+                    panel.append(next);
+                    next.focus({ preventScroll: true });
+                    next.scrollIntoView({ block: "nearest" });
+                  },
+                }),
+              ),
+            );
+            panel.replaceChildren(
+              el("p", { className: "count", textContent: `Question ${log.length + 1} of ${qs.length}.` + Kit.from(q) }),
+              ...(src ? [src] : []),
+              h,
+              opts,
+              say,
+            );
+            if (src) {
+              h.focus({ preventScroll: true });
+              panel.style.scrollMarginTop = fit() + "px";
+              panel.scrollIntoView();
+            } else toQuestion(h);
+          }
+          // Brings a new question out from under the field when the page has scrolled
+          function toQuestion(h) {
+            h.focus({ preventScroll: true });
+            const c = panel.firstChild,
+              f = $("#field"),
+              b = f.getBoundingClientRect(),
+              beside = panel.getBoundingClientRect().left >= b.right - 1;
+            const low = fit() + (!beside && getComputedStyle(f).position === "sticky" ? f.offsetHeight : 0);
+            if (c.getBoundingClientRect().top < low || h.getBoundingClientRect().bottom > innerHeight * 0.7) {
+              c.style.scrollMarginTop = low + 8 + "px";
+              c.scrollIntoView();
+            }
+          }
 
-  // A right answer earned a helper: pick one, then a spot for it
-  function reward(q=qs.find(x=>x.prompt===log[log.length-1].prompt)){
-    const spots=[],about=el("p",{id:"about"}),show=i=>{const h=helpers.find(h=>h.spot===i);return{placing:true,show:{spot:i,kind:h?h.kind:kind}}};
-    const put=(i,byHand)=>{
-      const had=helpers.some(h=>h.spot===i),next=Picnic.add(helpers,i,kind);if(!next)return;helpers=next;owed=false;save();EntryTicket.sound?.(had?"ding":"drop");
-      spots.forEach(b=>b.remove());draw();const now=helpers.find(h=>h.spot===i),name=Picnic.KINDS[now.kind].name;
-      const h=heading(had?`Your ${name.toLowerCase()} is stronger now.`:`${name} in place!`),go=nextButton();
-      panel.replaceChildren(h,el("p",{textContent:q?.why||""}),go);go.focus({preventScroll:true});go.scrollIntoView({block:"nearest"});
-    };
-    const kinds=el("div",{className:"panel"},...Object.entries(Picnic.KINDS).map(([k,v])=>{
-      const b=el("button",{type:"button",onclick(){kind=k;pick()}},Picnic.icon(k),v.name);b.dataset.kind=k;b.dataset.read=v.name+". "+v.about;return b}));
-    function pick(){
-      for(const b of kinds.children)b.setAttribute("aria-pressed",b.dataset.kind===kind);
-      about.textContent=Picnic.KINDS[kind].about+(helpers.length?" Or tap a helper you have to make it stronger.":"");about.dataset.read="";
-      spots.forEach((b,i)=>{const h=helpers.find(h=>h.spot===i);
-        b.setAttribute("aria-label",h?`Make the ${Picnic.KINDS[h.kind].name.toLowerCase()} stronger, ${Picnic.PLACES[i]}`:`Put the ${Picnic.KINDS[kind].name.toLowerCase()} here, ${Picnic.PLACES[i]}`)});
-      draw({placing:true});
-    }
-    Picnic.SPOTS.forEach((_,i)=>{
-      const old=helpers.find(h=>h.spot===i),b=el("button",{type:"button",className:"spot"+(old?" has":""),onclick:()=>put(i)},old?el("b",{textContent:"+"}):"+");
-      b.hidden=old?.level>=Picnic.MOST;b.onpointerenter=b.onfocus=()=>draw(show(i));b.onpointerleave=b.onblur=()=>b.isConnected&&draw({placing:true});
-      spots.push(b);$("#field").append(b);field.place(b,i);
-    });
-    const h=heading("Correct! You earned a helper.");
-    panel.replaceChildren(h,el("p",{textContent:"Pick one, then tap a + on the lawn to put it there."}),kinds,about,
-      el("div",{className:"acts"},el("button",{id:"auto",textContent:"Pick a spot for me",onclick:()=>put(Picnic.best(helpers,kind,wave))})));
-    pick();toField(h);
-  }
+          // A right answer earned a helper: pick one, then a spot for it
+          function reward(q = qs.find(x => x.prompt === log[log.length - 1].prompt)) {
+            const spots = [],
+              about = el("p", { id: "about" }),
+              show = i => {
+                const h = helpers.find(h => h.spot === i);
+                return { placing: true, show: { spot: i, kind: h ? h.kind : kind } };
+              };
+            const put = (i, byHand) => {
+              const had = helpers.some(h => h.spot === i),
+                next = Picnic.add(helpers, i, kind);
+              if (!next) return;
+              helpers = next;
+              owed = false;
+              save();
+              EntryTicket.sound?.(had ? "ding" : "drop");
+              spots.forEach(b => b.remove());
+              draw();
+              const now = helpers.find(h => h.spot === i),
+                name = Picnic.KINDS[now.kind].name;
+              const h = heading(had ? `Your ${name.toLowerCase()} is stronger now.` : `${name} in place!`),
+                go = nextButton();
+              panel.replaceChildren(h, el("p", { textContent: q?.why || "" }), go);
+              go.focus({ preventScroll: true });
+              go.scrollIntoView({ block: "nearest" });
+            };
+            const kinds = el(
+              "div",
+              { className: "panel" },
+              ...Object.entries(Picnic.KINDS).map(([k, v]) => {
+                const b = el(
+                  "button",
+                  {
+                    type: "button",
+                    onclick() {
+                      kind = k;
+                      pick();
+                    },
+                  },
+                  Picnic.icon(k),
+                  v.name,
+                );
+                b.dataset.kind = k;
+                b.dataset.read = v.name + ". " + v.about;
+                return b;
+              }),
+            );
+            function pick() {
+              for (const b of kinds.children) b.setAttribute("aria-pressed", b.dataset.kind === kind);
+              about.textContent =
+                Picnic.KINDS[kind].about + (helpers.length ? " Or tap a helper you have to make it stronger." : "");
+              about.dataset.read = "";
+              spots.forEach((b, i) => {
+                const h = helpers.find(h => h.spot === i);
+                b.setAttribute(
+                  "aria-label",
+                  h
+                    ? `Make the ${Picnic.KINDS[h.kind].name.toLowerCase()} stronger, ${Picnic.PLACES[i]}`
+                    : `Put the ${Picnic.KINDS[kind].name.toLowerCase()} here, ${Picnic.PLACES[i]}`,
+                );
+              });
+              draw({ placing: true });
+            }
+            Picnic.SPOTS.forEach((_, i) => {
+              const old = helpers.find(h => h.spot === i),
+                b = el(
+                  "button",
+                  { type: "button", className: "spot" + (old ? " has" : ""), onclick: () => put(i) },
+                  old ? el("b", { textContent: "+" }) : "+",
+                );
+              b.hidden = old?.level >= Picnic.MOST;
+              b.onpointerenter = b.onfocus = () => draw(show(i));
+              b.onpointerleave = b.onblur = () => b.isConnected && draw({ placing: true });
+              spots.push(b);
+              $("#field").append(b);
+              field.place(b, i);
+            });
+            const h = heading("Correct! You earned a helper.");
+            panel.replaceChildren(
+              h,
+              el("p", { textContent: "Pick one, then tap a + on the lawn to put it there." }),
+              kinds,
+              about,
+              el(
+                "div",
+                { className: "acts" },
+                el("button", {
+                  id: "auto",
+                  textContent: "Pick a spot for me",
+                  onclick: () => put(Picnic.best(helpers, kind, wave)),
+                }),
+              ),
+            );
+            pick();
+            toField(h);
+          }
 
-  function march(){
-    const n=wave,before=treats,taken=Picnic.result(helpers,n).taken;
-    treats-=taken;wave++;save();   // saved first, so a page that reloads doesn't march the ants twice
-    const h=heading(`March ${wave} of ${marches()}: the ants are coming!`),say=el("p",{textContent:helpers.length?"Watch your helpers work.":"You have no helpers yet, so they will walk right in."});
-    let fast=EntryTicket.played(t0)/1000>HURRY?2.2:1;
-    const speed=el("button",{className:"fast",id:"speed",textContent:"Speed up",onclick(){fast=6;this.disabled=true;done.focus({preventScroll:true})}});
-    const done=el("button",{id:"skip",textContent:"Skip the march",onclick:()=>over()});
-    panel.replaceChildren(h,say,el("div",{className:"acts"},speed,done));toField(h);
-    const m=Picnic.March(helpers,n);let last=performance.now(),left=0,frame,ended=false,longest;
-    stop=()=>{ended=true;cancelAnimationFrame(frame);clearTimeout(longest);stop=()=>{}};
-    function over(){
-      if(ended)return;stop();draw();const saved=Picnic.WAVES[n].ants-taken,last=log.length>=qs.length;
-      const head=last?`The picnic is over. You saved ${treats} of ${Picnic.TREATS} treats!`:taken?`${plural(taken,"ant")} got through.`:"Not one ant got through!";
-      const text=last?(taken?`${plural(taken,"ant")} got through on the last march. `:"Not one ant got through on the last march. ")+"I’m looking at the questions, though, not the treats."
-        :`Your helpers chased off ${saved}. There ${treats===1?"is 1 treat":`are ${treats} treats`} left on the blanket.`+(taken?" The next march is bigger, so you’ll want more helpers.":" The next march is bigger.");
-      const h=heading(head),go=nextButton();panel.replaceChildren(h,el("p",{textContent:text}),go);go.focus({preventScroll:true});go.scrollIntoView({block:"nearest"});
-    }
-    if(calm.matches){over();return}
-    let chased=0,lost=0;EntryTicket.sound?.("whoosh");   // no moving picture for students who asked their device for less motion
-    longest=setTimeout(over,30000);    // in case the picture can't run
-    (function tick(now){
-      if(ended)return;frame=requestAnimationFrame(tick);left+=Math.min(.25,Math.max(0,(now-last)/1000))*PACE*fast;last=now;
-      while(left>=Picnic.STEP&&!m.over){left-=Picnic.STEP;m.step()}
-      if(m.stopped>chased){chased=m.stopped;EntryTicket.sound?.("hop")}if(m.taken>lost){lost=m.taken;EntryTicket.sound?.("fall")}
-      field.draw({helpers,treats:before-m.taken,march:m});$("#treats").textContent=plural(before-m.taken,"treat")+" left";
-      if(m.over)over();
-    })(last);
-  }
-  Kit.open(box,{intro,begin,resume});
-}
-EntryTicket.loadUnit({needs:{questions:8},sources:true}).then(play);
-}</script></body></html>
+          function march() {
+            const n = wave,
+              before = treats,
+              taken = Picnic.result(helpers, n).taken;
+            treats -= taken;
+            wave++;
+            save(); // saved first, so a page that reloads doesn't march the ants twice
+            const h = heading(`March ${wave} of ${marches()}: the ants are coming!`),
+              say = el("p", {
+                textContent: helpers.length
+                  ? "Watch your helpers work."
+                  : "You have no helpers yet, so they will walk right in.",
+              });
+            let fast = EntryTicket.played(t0) / 1000 > HURRY ? 2.2 : 1;
+            const speed = el("button", {
+              className: "fast",
+              id: "speed",
+              textContent: "Speed up",
+              onclick() {
+                fast = 6;
+                this.disabled = true;
+                done.focus({ preventScroll: true });
+              },
+            });
+            const done = el("button", { id: "skip", textContent: "Skip the march", onclick: () => over() });
+            panel.replaceChildren(h, say, el("div", { className: "acts" }, speed, done));
+            toField(h);
+            const m = Picnic.March(helpers, n);
+            let last = performance.now(),
+              left = 0,
+              frame,
+              ended = false,
+              longest;
+            stop = () => {
+              ended = true;
+              cancelAnimationFrame(frame);
+              clearTimeout(longest);
+              stop = () => {};
+            };
+            function over() {
+              if (ended) return;
+              stop();
+              draw();
+              const saved = Picnic.WAVES[n].ants - taken,
+                last = log.length >= qs.length;
+              const head = last
+                ? `The picnic is over. You saved ${treats} of ${Picnic.TREATS} treats!`
+                : taken
+                  ? `${plural(taken, "ant")} got through.`
+                  : "Not one ant got through!";
+              const text = last
+                ? (taken
+                    ? `${plural(taken, "ant")} got through on the last march. `
+                    : "Not one ant got through on the last march. ") +
+                  "I’m looking at the questions, though, not the treats."
+                : `Your helpers chased off ${saved}. There ${treats === 1 ? "is 1 treat" : `are ${treats} treats`} left on the blanket.` +
+                  (taken ? " The next march is bigger, so you’ll want more helpers." : " The next march is bigger.");
+              const h = heading(head),
+                go = nextButton();
+              panel.replaceChildren(h, el("p", { textContent: text }), go);
+              go.focus({ preventScroll: true });
+              go.scrollIntoView({ block: "nearest" });
+            }
+            if (calm.matches) {
+              over();
+              return;
+            }
+            let chased = 0,
+              lost = 0;
+            EntryTicket.sound?.("whoosh"); // no moving picture for students who asked their device for less motion
+            longest = setTimeout(over, 30000); // in case the picture can't run
+            (function tick(now) {
+              if (ended) return;
+              frame = requestAnimationFrame(tick);
+              left += Math.min(0.25, Math.max(0, (now - last) / 1000)) * PACE * fast;
+              last = now;
+              while (left >= Picnic.STEP && !m.over) {
+                left -= Picnic.STEP;
+                m.step();
+              }
+              if (m.stopped > chased) {
+                chased = m.stopped;
+                EntryTicket.sound?.("hop");
+              }
+              if (m.taken > lost) {
+                lost = m.taken;
+                EntryTicket.sound?.("fall");
+              }
+              field.draw({ helpers, treats: before - m.taken, march: m });
+              $("#treats").textContent = plural(before - m.taken, "treat") + " left";
+              if (m.over) over();
+            })(last);
+          }
+          Kit.open(box, { intro, begin, resume });
+        }
+        EntryTicket.loadUnit({ needs: { questions: 8 }, sources: true }).then(play);
+      }
+    </script>
+  </body>
+</html>
