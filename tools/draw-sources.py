@@ -112,6 +112,17 @@ def pairs(name,title,sub,groups,series,h=350,fmt=lambda v:f"{v:.1f}"):  # two co
         for v,x,(c,_) in zip(vs,(cx-bw-1,cx+1),series):H=(base-top)*v/m;p+=[bar(x,base-H,bw,H,c),T(x+bw/2,base-H-8,fmt(v),15,"middle",weight=600)]
         p.append(T(cx,base+22,k,15,"middle",SOFT))
     save(name,h,p+[f'<path d="M20 {base}H{W-20}" stroke="{SOFT}"/>'])
+# US History Period 5
+def stack(name,title,panels):  # two small column charts, one above the other
+    p=[T(20,30,title,19,weight=700)]
+    for m,(sub,data,fmt,c) in enumerate(panels):
+        base=206+m*190;top=base-112;mx=max(v for _,v in data);step=(W-40)/len(data);p.append(T(20,base-142,sub,15,fill=SOFT))
+        for i,(k,v) in enumerate(data):x=20+step*i+(step-58)/2;H=(base-top)*v/mx;p+=[bar(x,base-H,58,H,c),T(x+29,base-H-7,fmt(v),15,"middle",weight=600),T(x+29,base+20,k,15,"middle",SOFT)]
+        p.append(f'<path d="M20 {base}H{W-20}" stroke="{SOFT}"/>')
+    save(name,430,p)
+stack("cotton-and-slavery.svg","Cotton and slavery in the United States",(("Cotton grown (thousands of bales)",[("1800",75),("1820",335),("1840",1348),("1860",3841)],lambda v:f"{v:,}",BLUE),("People held in slavery (millions)",[("1800",.894),("1820",1.538),("1840",2.487),("1860",3.954)],lambda v:f"{v:.1f}",ORANGE)))
+pairs("north-south-1860.svg","Life in the North and South, 1860","Percent of people",[("Farmed for a living",40,84),("Lived in cities or towns",26,10)],((BLUE,"North"),(ORANGE,"South")),fmt=str)
+rows("north-resources-1860.svg","The North’s share of resources, 1860","Percent of the nation’s total",[("Factory goods",90),("Banks",87),("Railroad tracks",71)],100)
 pairs("us-stagflation.svg","Inflation and unemployment","Percent",[("1965",1.6,4.5),("1970",5.7,4.9),("1975",9.1,8.5),("1980",13.5,7.1)],((BLUE,"How much prices rose that year"),(ORANGE,"Workers without a job")))
 pairs("black-voter-registration.svg","Black adults registered to vote","Percent in four southern states",[("Mississippi",6.7,59.8),("Alabama",19.3,51.6),("Georgia",27.4,52.6),("Louisiana",31.6,58.9)],((BLUE,"Before the Voting Rights Act of 1965"),(ORANGE,"In 1967")),fmt=lambda v:f"{v:.0f}")
 pairs("us-foreign-born-regions.svg","Where US immigrants were born","Percent of people in the US born in another country",[("1960",75,14.5+1e-9),("1980",39,52.4),("2000",15.8,78.1),("2010",12.1,81.3)],((BLUE,"Europe"),(ORANGE,"Latin America and Asia")),fmt=lambda v:f"{v+.001:.0f}")
