@@ -9,12 +9,14 @@
 .clues{display:flex;gap:8px;margin-bottom:10px}.clues button{min-height:44px;width:44px;padding:0;border-radius:50%}
 .clues [aria-current=true]{background:var(--main);color:var(--on-main);border-color:transparent}.clues .hit{border-color:var(--good);box-shadow:inset 0 0 0 2px var(--good)}.clues .off{border-color:var(--bad);border-style:dashed}
 .trail h2{font:700 clamp(18px,2.6vw,23px)/1.25 Figtree,system-ui,sans-serif;margin-bottom:4px}
-.trail .say{margin-block:6px;min-height:26px}.trail .say:empty{display:block}
-.easy-font .land{--rest:310px}
-#next{margin-bottom:10px}
+/* The message and the buttons go under the map, or beside it on a wide screen, so an answer never moves the letters */
+.trail .say{margin-block:0 8px;min-height:50px}.trail .say:empty{display:block}
+.trail #next{display:block;margin-inline:auto}.trail #next[hidden],.tools[hidden]{display:none}
+@media(max-width:480px){.trail .say{min-height:0}.trail .land{--rest:290px}}
+.easy-font .land{--rest:350px}
 /* The map is light in both themes, so its letters are always dark */
-.land{position:relative;width:calc(var(--c)*var(--cols));height:calc(var(--c)*var(--rows));margin:4px auto 12px;color:#1d1408;touch-action:none;user-select:none;-webkit-user-select:none;
-  --rest:290px;--c:clamp(32px,min((100vw - 60px)/var(--cols),(100vh - var(--rest))/var(--rows)),62px);--c:clamp(32px,min((100vw - 60px)/var(--cols),(100svh - var(--rest))/var(--rows)),62px)}
+.land{position:relative;width:calc(var(--c)*var(--cols));height:calc(var(--c)*var(--rows));margin:4px auto 10px;color:#1d1408;touch-action:none;user-select:none;-webkit-user-select:none;
+  --rest:330px;--c:clamp(32px,min((100vw - 60px)/var(--cols),(100vh - var(--rest))/var(--rows)),62px);--c:clamp(32px,min((100vw - 60px)/var(--cols),(100svh - var(--rest))/var(--rows)),62px)}
 .land>svg{position:absolute;inset:0;width:100%;height:100%;border-radius:12px}
 .cells{position:relative;display:grid;grid-template-columns:repeat(var(--cols),var(--c));grid-auto-rows:var(--c)}
 .cells button{all:unset;display:grid;place-items:center;font:700 calc(var(--c)*.58)/1 "Passion One",Impact,sans-serif;cursor:pointer;border-radius:50%;-webkit-tap-highlight-color:transparent}
@@ -23,10 +25,14 @@
 .cells[aria-disabled=true] button{cursor:default}
 .tools{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.tools button{min-height:44px;padding:8px 16px}.tools button:disabled{opacity:.4;cursor:default}
 @media(max-width:480px){.tools button{padding:8px 11px;font-size:16px}.clues{margin-bottom:6px}}
-/* Phones held sideways: the clue goes beside the map */
-@media(max-height:480px) and (min-width:560px){
-  .trail .pad{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-content:start}.trail .panel-l{grid-column:1}.trail .land{grid-column:2;grid-row:1/span 2;margin:0;
-    --c:clamp(32px,min((100vw - 250px)/var(--cols),(100vh - 90px)/var(--rows)),50px)}.trail .tools{justify-content:flex-start}.clues{gap:5px}.trail h2{font-size:17px}}
+/* Wide screens: the clue goes beside the map */
+@media(min-aspect-ratio:1/1) and (min-width:560px){
+  .trail.board{max-width:1040px}
+  .trail .pad{display:grid;grid-template:auto 1fr/minmax(0,1fr) auto;column-gap:clamp(14px,2.4vw,24px)}
+  .trail .land{grid-area:1/2/3/3;margin:0;--rest:150px;--side:max(270px,44vw);
+    --c:clamp(32px,min((100vw - var(--side))/var(--cols),(100vh - var(--rest))/var(--rows)),62px);--c:clamp(32px,min((100vw - var(--side))/var(--cols),(100svh - var(--rest))/var(--rows)),62px)}
+  .trail .foot{padding-top:10px}.trail .tools{justify-content:flex-start}.trail .say{min-height:0}.trail .say:not(:empty){margin-bottom:12px}.trail #next{margin-inline:0}}
+@media(max-height:480px) and (min-aspect-ratio:1/1) and (min-width:560px){.trail .land{--rest:90px}.clues{gap:5px}.trail h2{font-size:17px}}
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
 <main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
@@ -65,17 +71,34 @@ function rude(cells,rows){
   const lines=[];for(let i=0;i<cells.length;i++)for(const[dx,dy]of[[1,0],[0,1],[1,1],[-1,1]]){let s="",x=i%SIDE,y=i/SIDE|0;while(x>=0&&x<SIDE&&y<rows){s+=cells[y*SIDE+x]||".";x+=dx;y+=dy}lines.push(s,[...s].reverse().join(""))}
   return lines.some(l=>RUDE.some(w=>l.includes(w)));
 }
+// How many terms could also be traced with letters that belong to another term. "Enough" stops the count early.
+function rivals(cells,paths,words,enough){
+  let n=0;const spots={};cells.forEach((c,i)=>{if(c)(spots[c]||=[]).push(i)});
+  words.forEach((w,k)=>{
+    if(n>=enough)return;const used=new Set();
+    const go=(at,strays)=>{
+      if(at===w.length)return strays;
+      for(const i of spots[w[at]])if(!used.has(i)&&(at===0||near(last,i))){const back=last;used.add(i);last=i;if(go(at+1,strays||!paths[k].includes(i)))return true;used.delete(i);last=back}
+      return false;
+    };let last=-1;
+    if(go(0,false))n++;
+  });
+  return n;
+}
 function makeMap(terms){
-  const total=terms.reduce((s,t)=>s+plain(t.term).length,0),rows=Math.max(5,Math.ceil(total/SIDE));let map;
-  for(let tries=0;tries<30;tries++){
-    const line=wind(rows),cells=Array(rows*SIDE).fill(""),paths=[];let spare=cells.length-total,at=0;
+  const words=terms.map(t=>plain(t.term)),stop=performance.now()+200;let best=null,fewest=99;
+  const total=terms.reduce((s,t)=>s+plain(t.term).length,0),rows=Math.max(5,Math.ceil(total/SIDE));let line;
+  for(let tries=0;fewest&&(tries<30||performance.now()<stop);tries++){
+    if(tries%8===0)line=wind(rows);
+    const cells=Array(rows*SIDE).fill(""),paths=[];let spare=cells.length-total,at=0;
     for(const i of mix(terms.map((_,i)=>i))){
       if(spare&&Math.random()<.5){const n=1+rand(spare);at+=n;spare-=n}
-      const w=plain(terms[i].term);paths[i]=line.slice(at,at+=w.length);paths[i].forEach((c,j)=>cells[c]=w[j]);
+      const w=words[i];paths[i]=line.slice(at,at+=w.length);if(Math.random()<.5)paths[i].reverse();paths[i].forEach((c,j)=>cells[c]=w[j]);
     }
-    map={rows,cells,paths};if(!rude(cells,rows))break;
+    const n=(rude(cells,rows)?20:0)+rivals(cells,paths,words,fewest);
+    if(n<fewest){fewest=n;best={rows,cells,paths}}
   }
-  return map;
+  return best;
 }
 /* Terms for one game: as many clues as fit on the map, a decoy if there is room. */
 function choose(pack){
@@ -113,7 +136,8 @@ function play(pack){
 
   function board(){
     off();again=new AbortController();const signal=again.signal;
-    const {map}=g,words=g.terms.map(t=>plain(t.term)),wide=matchMedia("(min-aspect-ratio:1/1)");
+    const {map}=g,words=g.terms.map(t=>plain(t.term)),turned=matchMedia("(min-aspect-ratio:1/1)");
+    let wide=turned.matches;
     let pick=[],bad=null,busy=false,drag=null,skipClick=false,spot=map.cells.findIndex(c=>c);
     if(g.got[g.now])g.now=open();
     const h=el("h2",{tabIndex:-1}),count=el("p",{className:"count"}),say=el("div",{className:"say"});say.setAttribute("role","status");
@@ -122,22 +146,26 @@ function play(pack){
     const land=el("div",{className:"land"}),cells=el("div",{className:"cells fast"});land.setAttribute("data-read","");cells.setAttribute("role","group");cells.setAttribute("aria-label","Letters on the map. Use the arrow keys to move and Enter to pick a letter.");
     const undo=el("button",{id:"undo",className:"fast",textContent:"Undo",onclick(){pick.pop();draw()}}),clear=el("button",{id:"clear",className:"fast",textContent:"Clear",onclick(){pick=[];draw()}});
     const hint=el("button",{id:"hint",onclick(){const n=g.tips[g.now]=(g.tips[g.now]||0)+1;save();draw();spot=map.paths[g.now][0];roving();Kit.say(say,n===1?"The red circle is the first letter.":"Every letter is circled now.","")}});
+    const tools=el("div",{className:"tools"},undo,clear,hint),panel=el("div",{className:"panel-l"},tabs,count,h);
     const buttons=[];
-    // Takes the message away but keeps its space, so the map doesn't move under a finger in the middle of a trail
-    const hush=()=>{say.style.minHeight=Math.max(parseFloat(say.style.minHeight)||0,say.offsetHeight)+"px";say.replaceChildren()};
+    const hush=()=>say.replaceChildren();
 
     function open(){for(let k=1;k<=g.clues;k++){const i=(g.now+k)%g.clues;if(!g.got[i])return i}return 0}
-    function show(i){
-      g.now=i;save();const t=g.terms[i];pick=[];say.replaceChildren();say.style.minHeight="";next.hidden=true;
-      const parts=t.term.split(/[\s-]+/).map(w=>plain(w).length);
+    function fill(i){
+      const t=g.terms[i],parts=t.term.split(/[\s-]+/).map(w=>plain(w).length);
       count.textContent=`Clue ${i+1} of ${g.clues}. ${parts.length>1?parts.length+" words, "+parts.slice(0,-1).join(", ")+" and "+parts.at(-1):parts[0]} letters.`+Kit.from(t);
-      h.textContent=t.meaning;draw();h.focus({preventScroll:true});
+      h.textContent=t.meaning;
+    }
+    // Leaves room for the longest clue, so the map stays in one place from clue to clue
+    function fit(){panel.style.minHeight="";let most=0;for(let i=0;i<g.clues;i++){fill(i);most=Math.max(most,panel.offsetHeight)}fill(g.now);panel.style.minHeight=most+"px"}
+    function show(i){
+      g.now=i;save();pick=[];hush();next.hidden=true;tools.hidden=false;fill(i);draw();h.focus({preventScroll:true});
       const r=box.getBoundingClientRect();if(r.top<0||r.bottom>innerHeight)box.scrollIntoView({block:"start"});
     }
     // Where a square goes on the screen. The map lies on its side on a wide screen.
-    const place=c=>{const a=c%SIDE,b=c/SIDE|0;return wide.matches?[b,a]:[a,b]};
+    const place=c=>{const a=c%SIDE,b=c/SIDE|0;return wide?[b,a]:[a,b]};
     function lay(){
-      const flip=wide.matches;land.style.setProperty("--cols",flip?map.rows:SIDE);land.style.setProperty("--rows",flip?SIDE:map.rows);
+      const flip=wide;land.style.setProperty("--cols",flip?map.rows:SIDE);land.style.setProperty("--rows",flip?SIDE:map.rows);
       const order=map.cells.map((_,i)=>i).sort((x,y)=>{const p=place(x),q=place(y);return p[1]-q[1]||p[0]-q[0]});
       cells.replaceChildren(...order.map(i=>{const [x,y]=place(i);let b=buttons[i];
         if(!b){b=buttons[i]=map.cells[i]?el("button",{textContent:map.cells[i],onclick(){tap(i)},onfocus(){spot=i;roving()}}):el("span");b.dataset&&(b.dataset.i=i)}
@@ -146,7 +174,7 @@ function play(pack){
     }
     const roving=()=>buttons.forEach((b,i)=>{if(b.tagName==="BUTTON")b.tabIndex=i===spot?0:-1});
     function draw(){
-      const [W,H]=wide.matches?[map.rows,SIDE]:[SIDE,map.rows],pts=p=>p.map(c=>place(c).map(v=>v+.5).join(" ")).join("L");
+      const [W,H]=wide?[map.rows,SIDE]:[SIDE,map.rows],pts=p=>p.map(c=>place(c).map(v=>v+.5).join(" ")).join("L");
       const road=(p,color)=>p.length?`<path d="M${pts(p)}${p.length===1?"h.001":""}" fill="none" stroke="#1d1408" stroke-width=".82" stroke-linecap="round" stroke-linejoin="round"/><path d="M${pts(p)}${p.length===1?"h.001":""}" fill="none" stroke="${color}" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round"/>`:"";
       const thread=p=>p.length>1?`<path d="M${pts(p)}" fill="none" stroke="#1d1408" stroke-width=".05" stroke-dasharray=".04 .14" stroke-linecap="round" opacity=".55"/>`:"";
       let s=`<path fill="#dfeac6" d="M0 0h${W}v${H}H0z"/><g fill="none" stroke="#bdd49f" stroke-width=".05"><ellipse cx="${W*.3}" cy="${H*.3}" rx="${W*.36}" ry="${H*.24}"/><ellipse cx="${W*.3}" cy="${H*.28}" rx="${W*.22}" ry="${H*.13}"/><ellipse cx="${W*.76}" cy="${H*.76}" rx="${W*.4}" ry="${H*.26}"/><ellipse cx="${W*.78}" cy="${H*.78}" rx="${W*.24}" ry="${H*.14}"/></g>`;
@@ -170,10 +198,11 @@ function play(pack){
       const i=g.now,t=g.terms[i],ok=k===i,n=g.tips[i]||0;
       g.got[i]=ok?1:2;
       g.log.push({prompt:"Which term means: "+t.meaning,studentAnswer:g.terms[k].term+(ok&&n?` (with ${n===1?"a hint":"2 hints"})`:""),correctAnswer:t.term,correct:ok,review:t.review,retry:retry(t,ok?null:g.terms[k])});
+      map.paths[k]=[...pick];   // the letters that were traced, in case the term can be spelled two ways
       busy=true;drag=null;pick=[];if(!ok)bad=k;save();draw();
       EntryTicket.sound?.(ok?"right":"wrong");
       const over=g.log.length>=g.clues;
-      Kit.say(say,ok?"Correct! It’s "+t.term+".":"Not quite.",ok?"":g.terms[k].term+" is on the map, but it doesn’t go with this clue. You’ll get another shot at it at the end.");
+      Kit.say(say,ok?"Correct! It’s "+t.term+".":"Not quite.",ok?"":g.terms[k].term+" doesn’t go with this clue. You’ll get another shot at it at the end.");tools.hidden=true;
       next.textContent=over?"Finish":"Next clue";next.hidden=false;next.focus({preventScroll:true});next.scrollIntoView({block:"nearest"});return true;
     }
     function retry(t,said){
@@ -188,14 +217,15 @@ function play(pack){
       hush();draw();check();
     }
     // The square under the finger. Corners belong to nobody, so a diagonal doesn't pick up the letter beside it.
-    function under(e){
-      const r=cells.getBoundingClientRect(),[W,H]=wide.matches?[map.rows,SIDE]:[SIDE,map.rows],x=(e.clientX-r.left)/r.width*W,y=(e.clientY-r.top)/r.height*H;
-      if(x<0||y<0||x>=W||y>=H||Math.hypot(x%1-.5,y%1-.5)>.42)return -1;
-      const a=x|0,b=y|0,i=wide.matches?a*SIDE+b:b*SIDE+a;return map.cells[i]?i:-1;
+    function under(e,reach=.42){
+      const r=cells.getBoundingClientRect(),[W,H]=wide?[map.rows,SIDE]:[SIDE,map.rows],x=(e.clientX-r.left)/r.width*W,y=(e.clientY-r.top)/r.height*H;
+      if(x<0||y<0||x>=W||y>=H||Math.hypot(x%1-.5,y%1-.5)>reach)return -1;
+      const a=x|0,b=y|0,i=wide?a*SIDE+b:b*SIDE+a;return map.cells[i]?i:-1;
     }
-    cells.addEventListener("pointerdown",e=>{skipClick=false;if(busy||e.button||drag)return;const i=+(e.target.closest("button")?.dataset.i??-1);if(i>=0)drag={from:i,id:e.pointerId,moved:false}});
+    cells.addEventListener("pointerdown",e=>{skipClick=false;if(busy||e.button||drag&&drag.id!==e.pointerId)return;const i=under(e,1);if(i>=0)drag={from:i,id:e.pointerId,moved:false}});
     addEventListener("pointermove",e=>{
       if(!drag||e.pointerId!==drag.id)return;
+      if(e.pointerType==="mouse"&&!(e.buttons&1))return drop(e);   // the button was let go somewhere this page couldn't see
       // A quick finger can jump over a letter between two events, so look at the points in between as well
       for(const p of e.getCoalescedEvents?.().length?e.getCoalescedEvents():[e]){
         const from=drag.at||{clientX:p.clientX,clientY:p.clientY};drag.at={clientX:p.clientX,clientY:p.clientY};
@@ -213,21 +243,26 @@ function play(pack){
     const drop=e=>{
       if(!drag||e.pointerId!==drag.id)return;const moved=drag.moved;drag=null;if(!moved)return;
       skipClick=true;setTimeout(()=>{skipClick=false},60);
-      if(!check()&&pick.length>3)Kit.say(say,"That isn’t a term on the map yet.","Keep going from the last letter, or start over.");
+      if(check()||pick.length<4)return;
+      if(g.got[words.indexOf(pick.map(c=>map.cells[c]).join(""))]===1){Kit.say(say,"You already found that one.");pick=[];draw()}
+      else Kit.say(say,"That isn’t a term on the map yet.","Keep going from the last letter, or start over.");
     };
     addEventListener("pointerup",drop,{signal});addEventListener("pointercancel",drop,{signal});
     cells.addEventListener("keydown",e=>{
       const d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
-      if(d){e.preventDefault();let [x,y]=place(spot);const [W,H]=wide.matches?[map.rows,SIDE]:[SIDE,map.rows];
-        for(;;){x+=d[0];y+=d[1];if(x<0||y<0||x>=W||y>=H)return;const i=wide.matches?x*SIDE+y:y*SIDE+x;if(map.cells[i]){buttons[i].focus();return}}}
+      if(d){e.preventDefault();let [x,y]=place(spot);const [W,H]=wide?[map.rows,SIDE]:[SIDE,map.rows];
+        for(;;){x+=d[0];y+=d[1];if(x<0||y<0||x>=W||y>=H)return;const i=wide?x*SIDE+y:y*SIDE+x;if(map.cells[i]){buttons[i].focus();return}}}
       if(busy)return;
       if(e.key==="Backspace"){e.preventDefault();pick.pop();draw()}else if(e.key==="Escape"){pick=[];draw()}
     });
-    wide.addEventListener("change",()=>{const f=cells.contains(document.activeElement);lay();if(f)buttons[spot].focus()},{signal});
+    // Only turning a phone or tablet turns the map. Resizing a window on a computer must not move the letters around.
+    turned.addEventListener("change",()=>{if(!matchMedia("(pointer:coarse)").matches)return;wide=turned.matches;const f=cells.contains(document.activeElement);lay();if(f)buttons[spot].focus()},{signal});
 
     land.append(cells);box.className="board trail";
-    box.replaceChildren(el("div",{className:"pad"},el("div",{className:"panel-l"},tabs,count,h,say,next),land,el("div",{className:"tools"},undo,clear,hint)));
-    lay();show(g.now);
+    box.replaceChildren(el("div",{className:"pad"},panel,land,el("div",{className:"foot"},say,tools,next)));
+    lay();fit();show(g.now);
+    addEventListener("resize",fit,{signal});document.fonts?.ready.then(()=>{if(!signal.aborted)fit()});
+    const font=new MutationObserver(fit);font.observe(document.documentElement,{attributes:true,attributeFilter:["class"]});signal.addEventListener("abort",()=>font.disconnect());
   }
   Kit.open(box,{intro,begin,resume});
 }
