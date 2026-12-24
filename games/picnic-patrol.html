@@ -340,16 +340,7 @@
                   textContent: o,
                   onclick() {
                     const ok = o === right;
-                    log.push({
-                      prompt: q.prompt,
-                      studentAnswer: o,
-                      correctAnswer: right,
-                      correct: ok,
-                      note: q.why,
-                      review: q.review,
-                      source: q.source,
-                      retry: { options: q.options, tried: o },
-                    });
+                    log.push(Kit.answer(q, o));
                     EntryTicket.sound?.(ok ? "right" : "wrong");
                     box.classList.remove("reading");
                     owed = ok;

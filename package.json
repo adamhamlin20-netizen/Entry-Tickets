@@ -1,0 +1,15 @@
+{
+  "name": "entry-tickets",
+  "private": true,
+  "description": "Only for the tests. The website itself needs nothing installed.",
+  "scripts": {
+    "check": "node tools/check.js",
+    "format": "prettier --write .",
+    "test": "node tools/check.js && node --test tests/bank.test.js tests/site.test.js",
+    "play": "node tests/play.js"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0",
+    "prettier": "3.10.3"
+  }
+}

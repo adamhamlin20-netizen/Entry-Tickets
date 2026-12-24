@@ -695,6 +695,7 @@ ${[
                 studentAnswer: g.terms[k].term + (ok && n ? ` (with ${n === 1 ? "a hint" : "2 hints"})` : ""),
                 correctAnswer: t.term,
                 correct: ok,
+                topic: t.topic,
                 review: t.review,
                 retry: retry(t, ok ? null : g.terms[k]),
               });

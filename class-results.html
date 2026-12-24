@@ -472,7 +472,7 @@
           const by = {};
           for (const r of list)
             for (const q of r.data.questions) {
-              const t = find(q.prompt);
+              const t = find(q, r.data);
               if (t) {
                 const g = (by[t] ||= { asked: 0, good: 0 });
                 g.asked++;
@@ -495,7 +495,8 @@
           const by = new Map();
           for (const r of list) {
             const w = r.data.written;
-            if (w && !/^(Wrong guesses|Study these first|Longest streak)/.test(w.prompt))
+            // Pictures from before December 25, 2026 don't say when the game wrote it, so the prompt has to tell
+            if (w && !w.auto && !/^(Wrong guesses|Study these first|Longest streak)/.test(w.prompt))
               by.set(w.prompt, [...(by.get(w.prompt) || []), [r.data.name, w.answer]]);
           }
           $("wrote").hidden = !by.size;

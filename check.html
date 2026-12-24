@@ -125,7 +125,10 @@
     <script>
       (async () => {
         const { find, currentUnits, bank } = EntryTicket.site;
-        await bank;
+        if (await bank.catch(() => true)) {
+          document.getElementById("summary").textContent = "The page didn’t load. Check your internet, then reload it.";
+          return;
+        }
         const $ = id => document.getElementById(id),
           esc = EntryTicket.esc,
           plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`,

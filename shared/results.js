@@ -4,7 +4,7 @@
    EntryTicket.showResults({
      container: '#results',            // element or selector; its contents are replaced
      gameTitle: 'Timeline Express',
-     questions: [{ prompt, studentAnswer, correctAnswer, correct: true, note, review, source,
+     questions: [{ prompt, studentAnswer, correctAnswer, correct: true, note, topic, review, source,
                    // optional, for a missed question that was tried again:
                    secondAnswer, secondCorrect: true, secondPrompt }],
      // Everything below is optional
@@ -12,7 +12,7 @@
      attempt: 1,                           // otherwise counted by EntryTicket.keep in unit.js
      score: { earned: 8, possible: 10 },   // otherwise counted from questions
      startedAt: Date, finishedAt: Date,    // finishedAt is now if left out
-     written: { prompt, answer },
+     written: { prompt, answer, auto },     // auto: true when the game wrote it and not the student
      askClassWord: true,                   // false hides the class word box
      onPlayAgain: function () {}
    });
@@ -142,6 +142,7 @@
         right: str(q.correctAnswer),
         ok: q.correct === true,
         note: str(q.note),
+        topic: str(q.topic),
         review: str(q.review),
         again: q.correct === true ? "" : str(q.secondAnswer),
         fixed: q.correct !== true && q.secondCorrect === true,
@@ -218,12 +219,15 @@
             answer: q.yours,
             right: q.right,
             ok: q.ok,
+            topic: q.topic || undefined,
             review: q.review || undefined,
             second: q.again || undefined,
             fixed: q.fixed || undefined,
           };
         }),
-        written: o.written ? { prompt: str(o.written.prompt), answer: str(o.written.answer) } : undefined,
+        written: o.written
+          ? { prompt: str(o.written.prompt), answer: str(o.written.answer), auto: o.written.auto || undefined }
+          : undefined,
       },
       took: secs > 0 ? (secs >= 60 ? Math.floor(secs / 60) + " min " : "") + (secs % 60) + " sec" : "",
     };

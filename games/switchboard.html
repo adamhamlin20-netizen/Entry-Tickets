@@ -339,6 +339,7 @@ ${[
                         studentAnswer: g.meaning,
                         correctAnswer: t.meaning,
                         correct: g === t,
+                        topic: t.topic,
                         review: t.review,
                         ...(second.has(t) && {
                           secondAnswer: second.get(t).meaning,
