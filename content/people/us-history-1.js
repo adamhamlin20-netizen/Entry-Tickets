@@ -9,7 +9,7 @@ addPeople("us-history", 1, [
     why: "Portugal’s trips along Africa started the search for new trade routes and the Atlantic trade in enslaved people." },
   { topic: "1.3", name: "Vasco da Gama", lived: "about 1460–1524", picture: "vasco-da-gama.webp", clues: [
     "Was hired by King Manuel I of Portugal",
-    "Lost about half the sailors, and many had scurvy from a lack of vitamin C",
+    "Lost more than half the sailors, and many had scurvy from a lack of vitamin C",
     "Left Lisbon with four ships in 1497",
     "Sailed around the southern tip of Africa",
     "Was the first European to reach India by sea"],
@@ -106,14 +106,14 @@ addPeople("us-history", 1, [
     "Founded St. Augustine in 1565"],
     why: "St. Augustine is the oldest European settlement in the mainland US that people have lived in ever since." },
   { topic: "1.3", name: "Elizabeth I", lived: "1533–1603", picture: "elizabeth-i.webp", clues: [
-    "Lost a mother, Anne Boleyn, to an execution at age two",
+    "Had a mother, Anne Boleyn, who was executed",
     "Was locked in the Tower of London by a sister",
     "Never married, so an American colony got the name Virginia",
     "Let sea captains rob Spanish treasure ships",
     "Was queen of England when the Spanish Armada was defeated"],
     why: "Under this queen England became a sea power and first tried to start a colony in North America." },
   { topic: "1.3", name: "Francis Drake", lived: "about 1540–1596", picture: "francis-drake.webp", clues: [
-    "Went on early voyages that sold enslaved Africans with a cousin, John Hawkins",
+    "Sailed with a cousin, John Hawkins, on early voyages that sold enslaved Africans",
     "Claimed land in California for England in 1579",
     "Sailed a ship called the Golden Hind",
     "Was knighted after becoming the first English captain to sail around the world",

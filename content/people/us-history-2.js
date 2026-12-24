@@ -16,9 +16,9 @@ addPeople("us-history", 2, [
     why: "The marriage brought about eight years of peace between the Powhatan people and the settlers in Virginia." },
   { topic: "2.2", name: "Samuel de Champlain", lived: "about 1574–1635", picture: "samuel-de-champlain.webp", clues: [
     "Drew careful maps of the coast of New England and Canada",
-    "Has a name on a lake between New York and Vermont",
     "Made friends with the Huron and Algonquin peoples",
     "Fought the Iroquois in 1609",
+    "Has a name on a lake between New York and Vermont",
     "Founded Quebec for France"],
     why: "The French sent few settlers. They depended on trade and alliances with Native peoples for furs." },
   { topic: "2.2", name: "Robert de La Salle", lived: "1643–1687", picture: "la-salle.webp", clues: [
@@ -72,9 +72,9 @@ addPeople("us-history", 2, [
     why: "Colonists threw out Andros in 1689, after the king lost the throne in the Glorious Revolution." },
   { topic: "2.7", name: "William III", lived: "1650–1702", picture: "william-iii.webp", clues: [
     "Was born in The Hague and led the Dutch against France",
-    "Is remembered in the name of the second oldest college in the US",
     "Landed in England with an army in 1688",
     "Accepted the English Bill of Rights",
+    "Is remembered in the name of the second oldest college in the US",
     "Ruled England with Queen Mary II after the Glorious Revolution"],
     why: "The Glorious Revolution limited the king’s power. Colonists later said they had the same rights as the English." },
   { topic: "2.7", name: "John Locke", lived: "1632–1704", picture: "john-locke.webp", clues: [
@@ -85,11 +85,11 @@ addPeople("us-history", 2, [
     "Said that people have natural rights to life, liberty and property"],
     why: "Enlightenment ideas spread to the colonies in the 1700s and later shaped the Declaration of Independence." },
   { topic: "2.3", name: "Increase Mather", lived: "1639–1723", picture: "increase-mather.webp", clues: [
-    "Was given an unusual first name that is also a common verb",
     "Was a minister at Boston’s North Church",
     "Was president of Harvard College",
     "Went to England and came back with a new charter for Massachusetts",
-    "Wrote that it was better for ten suspected witches to go free than for one innocent person to die"],
+    "Wrote that it was better for ten suspected witches to go free than for one innocent person to die",
+    "Was given an unusual first name that is also a common verb"],
     why: "The 1691 charter let people who owned property vote, not only church members." },
   { topic: "2.7", name: "Cotton Mather", lived: "1663–1728", picture: "cotton-mather.webp", clues: [
     "Went to Harvard at about age 11",
@@ -106,7 +106,7 @@ addPeople("us-history", 2, [
     "Founded Georgia"],
     why: "Georgia was meant to help poor people in Britain and to protect South Carolina from Spanish Florida." },
   { topic: "2.7", name: "Jonathan Edwards", lived: "1703–1758", picture: "jonathan-edwards.webp", clues: [
-    "Studied spiders as a boy and wrote about them",
+    "Studied spiders as a young man and wrote about them",
     "Was a minister in Northampton, Massachusetts",
     "Died after an inoculation for smallpox, soon after becoming a college president",
     "Was a leader of the First Great Awakening",
@@ -120,7 +120,7 @@ addPeople("us-history", 2, [
     "Preached outdoors to thousands during the First Great Awakening"],
     why: "Large outdoor meetings gave people in different colonies a shared experience." },
   { topic: "2.5", name: "Hendrick Theyanoguin", lived: "about 1692–1755", picture: "hendrick.webp", clues: [
-    "Became a Protestant Christian as a young adult",
+    "Was mixed up by historians for years with an older leader of the same name",
     "Was a friend of William Johnson, a British official in New York",
     "Spoke for the Mohawks at the Albany Congress in 1754",
     "Told the British that they were weak “like women” for not building forts",
