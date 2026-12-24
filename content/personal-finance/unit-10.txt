@@ -1,0 +1,1569 @@
+# Personal Finance, Unit 10: Budgeting
+# How to edit this file: content/README.md
+#
+# Update each year: household spending (BLS Consumer Expenditures), in the charts.
+
+=== QUESTIONS ===
+
+# 10.1 Budgeting Basics
+
+topic: 10.1
+question: What is a budget?
+right: A plan for how you will use your money
+wrong: A record of how well you repay your debts
+wrong: A limit that your bank sets on spending
+wrong: A savings account for one large purchase
+why: A budget decides where money goes before you spend it.
+
+topic: 10.1
+question: Which income should you use to build a monthly budget?
+right: Net pay
+wrong: Gross pay
+wrong: Pay you hope to earn next year
+wrong: Your credit limit
+why: Net pay is the money you really have to spend.
+
+topic: 10.1
+question: Which of these is a fixed expense?
+right: Rent
+wrong: Groceries
+wrong: Gas
+wrong: Eating out
+why: A fixed expense is about the same each month.
+
+topic: 10.1
+question: You earn $1,800 and spend $1,950 this month. What do you have?
+right: A $150 shortfall
+wrong: A $150 surplus
+wrong: A balanced budget
+wrong: A $3,750 surplus
+why: $1,800 - $1,950 = -$150. You need to spend less or earn more.
+
+topic: 10.1
+question: Which of these is a variable expense?
+right: Groceries
+wrong: Rent
+wrong: A car loan payment
+wrong: A flat-rate phone bill
+why: A variable expense changes from month to month.
+
+topic: 10.1
+question: What is the difference between a need and a want?
+right: You can’t live or work without a need
+wrong: You pay for a need with a credit card
+wrong: You buy a want only once in your life
+wrong: You always spend more on your wants
+why: Basic food is a need. A restaurant meal is usually a want.
+
+topic: 10.1
+question: Which list has only fixed expenses?
+right: Rent, car payment, streaming plan
+wrong: Groceries, gas, rent
+wrong: Car payment, eating out, gifts
+wrong: Clothes, haircuts, electricity
+why: Each one is about the same amount every month.
+
+topic: 10.1
+question: Your income is $2,300. You spend $1,150 on needs, $700 on wants and save the rest. How much do you save?
+right: $450
+wrong: $1,150
+wrong: $1,600
+wrong: $550
+why: $1,150 + $700 = $1,850, and $2,300 - $1,850 = $450.
+
+topic: 10.1
+question: What is cash flow?
+right: The money coming in and going out over a period
+wrong: The amount of paper money that is in your wallet
+wrong: The interest that your savings earn in a year
+wrong: The total value of everything that you own
+why: When more goes out than comes in, cash flow is negative.
+
+topic: 10.1
+question: Why should savings be a line in your budget?
+right: It gets saved before it can be spent
+wrong: It lowers your rent and other bills
+wrong: It counts as part of your gross pay
+wrong: It means you don’t need to track spending
+why: This is often called paying yourself first.
+
+topic: 10.1
+question: Which expense comes up only once in a while and often breaks a budget?
+right: Holiday gifts
+wrong: Monthly rent
+wrong: Daily lunch
+wrong: A weekly bus pass
+why: Costs that aren’t monthly are easy to forget, so set aside a little each month.
+
+topic: 10.1
+question: You spend $6 on a drink four times a week. About how much is that in a year?
+right: $1,248
+wrong: $288
+wrong: $312
+wrong: $2,190
+why: $6 x 4 = $24 a week, and $24 x 52 = $1,248.
+
+topic: 10.1
+question: What does it mean to live within your means?
+right: You spend no more than you earn
+wrong: You earn more than your friends do
+wrong: You buy only things that are on sale
+wrong: You keep all of your money in cash
+why: It leaves room to save and keeps you out of debt.
+
+topic: 10.1
+question: Which money goal is written the best?
+right: Save $600 by June 1 by putting away $100 a month
+wrong: Save a lot of money at some point in the near future
+wrong: Stop spending so much on things that I don’t need
+wrong: Get rich so that I never have to think about money
+why: It has an amount, a date and a plan.
+
+topic: 10.1
+question: You and a friend earn the same pay, but your budgets look different. What is the best explanation?
+right: You have different needs, goals and values
+wrong: One of you must have added it up wrong
+wrong: Budgets are supposed to be the same for all
+wrong: One of you doesn’t have to pay any taxes
+why: A good budget fits the person who uses it.
+
+topic: 10.1
+question: Last month you spent $480 on groceries, $390 on gas and $330 on fun. What was the average for these three categories?
+right: $400
+wrong: $1,200
+wrong: $390
+wrong: $430
+why: $480 + $390 + $330 = $1,200, and $1,200 / 3 = $400.
+
+# 10.2 Budgeting Strategies
+
+topic: 10.2
+question: What does the 50/30/20 rule suggest?
+right: 50% needs, 30% wants, 20% savings and debt
+wrong: 50% savings, 30% needs, 20% wants
+wrong: 50% wants, 30% savings, 20% needs
+wrong: 50% rent, 30% car, 20% food
+why: It is a starting point, and many people have to adjust it.
+
+topic: 10.2
+question: Your take-home pay is $2,000. By the 50/30/20 rule, how much goes to savings and extra debt payments?
+right: $400
+wrong: $200
+wrong: $600
+wrong: $1,000
+why: 20% of $2,000 is $400.
+
+topic: 10.2
+question: What is a zero-based budget?
+right: Every dollar of income is given a job
+wrong: Every dollar is kept in savings
+wrong: Every purchase is paid with cash
+wrong: Every bill is paid on day one
+why: Income minus all planned spending and saving equals zero.
+
+topic: 10.2
+question: How does the envelope method help control spending?
+right: When a category’s money is gone, you stop spending on it
+wrong: When a category’s money is gone, you borrow from your bank
+wrong: When a category’s money is gone, your bank adds some more
+wrong: When a category’s money is gone, your bills are canceled
+why: It works with cash or with an app that has categories.
+
+topic: 10.2
+question: Your budget says $100 for eating out, but you spent $160. What is the best next step?
+right: Look at why, then adjust your plan or your habits
+wrong: Give up on budgeting because the plan didn’t work
+wrong: Hide the extra $60 in a different category
+wrong: Skip a bill so that the totals match again
+why: A budget is meant to be adjusted as you learn how you spend.
+
+topic: 10.2
+question: Your take-home pay is $3,200. With the 50/30/20 rule, what is the most you’d spend on wants?
+right: $960
+wrong: $640
+wrong: $1,600
+wrong: $300
+why: 30% of $3,200 is $960.
+
+topic: 10.2
+question: Which habit is an example of “pay yourself first”?
+right: Sending $50 to savings on every payday
+wrong: Buying a treat as soon as you get paid
+wrong: Paying your bills in the order they came
+wrong: Saving what is left on the last day of the month
+why: An automatic transfer on payday makes it easy.
+
+topic: 10.2
+question: Which budgeting style best fits a person who hates tracking each purchase?
+right: Pay yourself first, then spend what’s left
+wrong: Zero-based, with a job for every dollar
+wrong: Envelopes, with cash in each category
+wrong: A notebook that lists every penny spent
+why: It takes less work. It still helps to check that your bills are covered.
+
+topic: 10.2
+question: In a zero-based budget, you take home $1,900 and have planned $1,820. What should you do with the other $80?
+right: Give it a job, such as savings or a debt payment
+wrong: Leave it out, because it’s too small to matter
+wrong: Add it to your gross pay for the next month
+wrong: Return it to your employer before the month ends
+why: Every dollar gets a purpose, so nothing slips away.
+
+topic: 10.2
+question: You live in an expensive city and spend 62% of your pay on needs. How could you adapt the 50/30/20 rule?
+right: Lower the share for wants and keep saving something
+wrong: Stop budgeting, because the rule no longer works
+wrong: Move all of your savings into the category for wants
+wrong: Leave your rent out so that the numbers fit the rule
+why: The percentages are a guide, not a law.
+
+topic: 10.2
+question: What is a main benefit of using a budgeting app?
+right: It can sort your spending as it happens
+wrong: It can raise the limit on your credit card
+wrong: It can stop your bills from ever going up
+wrong: It can earn you a higher wage at your job
+why: Check its cost and privacy rules before you link your accounts.
+
+topic: 10.2
+question: You use envelopes. The one for eating out has $12 left with 10 days to go. What does the method tell you to do?
+right: Spend up to $12, then cook at home
+wrong: Take what you want from the rent money
+wrong: Put the extra meals on a credit card
+wrong: Start next month’s envelope early
+why: The empty envelope is the limit. You can plan a different amount next month.
+
+topic: 10.2
+question: Jada’s pay went up 20% in three years, but she saves no more than before. What probably happened?
+right: Her spending grew along with her income
+wrong: Her employer took back part of each raise
+wrong: Her bank stopped paying interest on savings
+wrong: Her taxes took all of the extra money she earned
+why: This is called lifestyle creep. Saving part of each raise helps you avoid it.
+
+topic: 10.2
+question: You get a raise of $200 a month. Which plan helps your future the most and still lets you enjoy it?
+right: Save $120 and spend $80
+wrong: Save $0 and spend $200
+wrong: Spend $200 and borrow $80
+wrong: Save $20 and spend $180
+why: You’ve already been living without it, so saving half or more is easier now.
+
+topic: 10.2
+question: A friend sets a “no-spend weekend.” What is the main point?
+right: To see which spending is just a habit
+wrong: To avoid paying the rent that is due
+wrong: To make the bank pay more interest
+wrong: To save enough for a car in two days
+why: Short challenges can show you where your money goes.
+
+topic: 10.2
+question: What is a good way to handle a category that goes over budget every month?
+right: Give it a more honest amount and cut somewhere else
+wrong: Keep the same amount and hope that next month is better
+wrong: Take that category out so that you don’t have to see it
+wrong: Pay for that category with a credit card you don’t track
+why: If you miss by the same amount each month, the plan is probably wrong.
+
+topic: 10.2
+question: How often should you compare your budget with what you really spent?
+right: At least once a month
+wrong: Once every five years
+wrong: Only when you’re in debt
+wrong: Only when you change jobs
+why: Many people take a few minutes each week, so a problem never gets very big.
+
+topic: 10.2
+picture: budget-vs-actual.svg
+describe: Noah’s budget for March, with take-home pay of $2,600. Each line shows planned, then spent. Rent: $950, $950. Utilities and phone: $160, $175. Groceries: $300, $285. Transportation: $240, $260. Eating out and fun: $250, $410. Everything else: $200, $200. Savings: $500, $320.
+credit: Sample budget made for this site. The person is made up.
+question: Which category went over the plan by the most?
+right: Eating out and fun
+wrong: Transportation
+wrong: Utilities and phone
+wrong: Groceries
+why: It went over by $160: $410 - $250. The others were off by $20 or less.
+
+topic: 10.2
+picture: budget-vs-actual.svg
+describe: Noah’s budget for March, with take-home pay of $2,600. Each line shows planned, then spent. Rent: $950, $950. Utilities and phone: $160, $175. Groceries: $300, $285. Transportation: $240, $260. Eating out and fun: $250, $410. Everything else: $200, $200. Savings: $500, $320.
+credit: Sample budget made for this site. The person is made up.
+question: How did Noah cover the extra spending?
+right: He saved $180 less than he planned
+wrong: He took out a loan for $180
+wrong: He paid $180 less for his rent
+wrong: He earned $180 more than he planned
+why: Savings dropped from $500 to $320. That is why it helps to move savings first.
+
+# 10.3 Budgeting for Food and Rent
+
+topic: 10.3
+question: A common guideline is to spend no more than 30% of gross income on housing. What is that for someone who earns $3,500 a month?
+right: $1,050
+wrong: $350
+wrong: $1,750
+wrong: $3,000
+why: 30% of $3,500 is $1,050.
+
+topic: 10.3
+question: Which choice usually saves the most on food?
+right: Planning meals and cooking at home
+wrong: Ordering delivery
+wrong: Buying lunch at a convenience store
+wrong: Shopping while hungry with no list
+why: A plan cuts waste and impulse buys.
+
+topic: 10.3
+question: A 12-ounce box of cereal costs $3.60. An 18-ounce box costs $4.50. Which has the lower unit price?
+right: The 18-ounce box
+wrong: The 12-ounce box
+wrong: They are the same
+wrong: You can’t tell
+why: $3.60 / 12 is 30 cents an ounce. $4.50 / 18 is 25 cents an ounce.
+
+topic: 10.3
+question: What is a security deposit for?
+right: Covering damage or unpaid rent when you move out
+wrong: Paying the electric bill for the first month
+wrong: Buying a renters insurance policy for you
+wrong: Paying the property tax that the landlord owes
+why: You can usually get it back if you leave the place in good shape.
+
+topic: 10.3
+question: Which cost do first-time renters most often forget?
+right: Utilities, such as power, water and internet
+wrong: The monthly rent that is listed in the ad
+wrong: The number of bedrooms in the apartment
+wrong: The name of the company that owns it
+why: Ask which utilities are included before you sign a lease.
+
+topic: 10.3
+question: What does a lease do?
+right: Sets the rules and price for renting a place
+wrong: Gives you ownership of a place after a year
+wrong: Lists places for rent in your neighborhood
+wrong: Protects your belongings from fire and theft
+why: Read all of it before you sign, because it’s a legal contract.
+
+topic: 10.3
+question: Rent is $1,100, and the deposit equals one month’s rent. What will you pay to move in, with the first month’s rent?
+right: $2,200
+wrong: $1,100
+wrong: $3,300
+wrong: $1,200
+why: $1,100 + $1,100 = $2,200. Some landlords ask for application fees too.
+
+topic: 10.3
+question: Which step best protects your security deposit?
+right: Take dated photos on the day you move in
+wrong: Paint the walls a color that you like more
+wrong: Pay your last month’s rent a few days late
+wrong: Leave without telling your landlord the date
+why: Photos show which damage was there before you.
+
+topic: 10.3
+question: A landlord asks applicants to earn three times the rent. Rent is $1,000. How much monthly income do you need?
+right: $3,000
+wrong: $1,000
+wrong: $333
+wrong: $4,000
+why: 3 x $1,000 = $3,000, usually before taxes.
+
+topic: 10.3
+question: An apartment ad has a very low price, and the owner wants a deposit before you see it. What is it most likely?
+right: A rental scam
+wrong: A government program
+wrong: A student discount
+wrong: A normal lease
+why: Never send money for a place you haven’t seen or checked on.
+
+topic: 10.3
+question: Which grocery habit cuts waste the most?
+right: Check what you have and make a list
+wrong: Shop when you’re hungry and in a rush
+wrong: Buy the largest size of everything
+wrong: Choose food by how the package looks
+why: You buy what you’ll use and nothing twice.
+
+topic: 10.3
+question: Cooking chili costs $14 and makes 7 servings. A bowl at a restaurant is $11. How much do you save per serving at home?
+right: $9
+wrong: $2
+wrong: $3
+wrong: $7
+why: $14 / 7 = $2 a serving, and $11 - $2 = $9.
+
+topic: 10.3
+question: A 5-pound bag of rice is $6.50. A 1-pound bag is $1.80. How much do you save per pound with the big bag?
+right: $0.50
+wrong: $4.70
+wrong: $1.30
+wrong: $0.36
+why: $6.50 / 5 = $1.30 a pound, and $1.80 - $1.30 = $0.50.
+
+topic: 10.3
+question: When is buying in bulk a poor choice?
+right: When the food will spoil before you eat it
+wrong: When the unit price is lower than usual
+wrong: When you have a place to store it all
+wrong: When you use the item almost every day
+why: A low price doesn’t help if you throw half of it away.
+
+topic: 10.3
+question: A $30 meal delivered has a $5 delivery fee, a $4 service fee and a $6 tip. By what percent do the extras raise the cost?
+right: 50%
+wrong: 15%
+wrong: 30%
+wrong: 45%
+why: $5 + $4 + $6 = $15, and $15 / $30 = 50%.
+
+topic: 10.3
+question: Which program helps many people with low incomes buy groceries?
+right: SNAP
+wrong: FICA
+wrong: FAFSA
+wrong: HSA
+why: SNAP stands for Supplemental Nutrition Assistance Program. It used to be called food stamps.
+
+topic: 10.3
+question: Two apartments are alike. One is $950 with utilities extra, about $140. The other is $1,060 with utilities included. Which costs less?
+right: The $1,060 one, by $30
+wrong: The $950 one, by $110
+wrong: The $950 one, by $30
+wrong: The $1,060 one, by $140
+why: $950 + $140 = $1,090, which is $30 more than $1,060.
+
+topic: 10.3
+picture: lease-summary.svg
+describe: A summary of a lease for Apartment 4B, from August 1, 2027 to July 31, 2028. Rent: $1,200, due on the 1st. Late fee: $60 after the 5th. Security deposit: $1,200. Landlord pays: water and trash. Tenant pays: electricity and internet. Fee to leave early: two months’ rent.
+credit: Sample lease summary made for this site. The apartment is made up.
+question: How much does the tenant need on move-in day for the first month’s rent and the deposit?
+right: $2,400
+wrong: $1,200
+wrong: $1,260
+wrong: $3,600
+why: $1,200 + $1,200 = $2,400.
+
+topic: 10.3
+picture: lease-summary.svg
+describe: A summary of a lease for Apartment 4B, from August 1, 2027 to July 31, 2028. Rent: $1,200, due on the 1st. Late fee: $60 after the 5th. Security deposit: $1,200. Landlord pays: water and trash. Tenant pays: electricity and internet. Fee to leave early: two months’ rent.
+credit: Sample lease summary made for this site. The apartment is made up.
+question: Which bill does the tenant need to set up?
+right: Electricity
+wrong: Water
+wrong: Trash pickup
+wrong: Property tax
+why: The landlord pays for water and trash. The tenant pays for electricity and internet.
+
+# 10.4 Sharing Living Expenses
+
+topic: 10.4
+question: Three roommates share rent of $1,800 and utilities of $240 equally. What does each pay?
+right: $680
+wrong: $600
+wrong: $840
+wrong: $2,040
+why: $1,800 + $240 = $2,040, and $2,040 / 3 = $680.
+
+topic: 10.4
+question: What is the best way to avoid money fights with a roommate?
+right: Agree in writing on who pays what and when
+wrong: Wait to talk about it until there’s a problem
+wrong: Pay for everything yourself, and don’t mention it
+wrong: Let whoever earns the most make all the choices
+why: Clear rules help when a bill is late or someone moves out.
+
+topic: 10.4
+question: Both roommates signed the same lease, and one stops paying. What is often true?
+right: The landlord can ask the other one for the full rent
+wrong: The landlord must cut the rent in half for the other
+wrong: The lease ends that day, and both have to move out
+wrong: The other one owes only their own half, by federal law
+why: Many shared leases make every tenant responsible for all of the rent.
+
+topic: 10.4
+question: Two roommates have different-sized bedrooms. Which is a fair way to split $1,500 in rent?
+right: Agree that the bigger room pays more
+wrong: Flip a coin to see who pays the full $1,500
+wrong: Have the newer roommate pay all of the rent
+wrong: Let each pay whatever they want each month
+why: There’s no single right split. What matters is that you agree on it ahead of time.
+
+topic: 10.4
+question: Which cost can you usually cut the most by having roommates?
+right: Housing
+wrong: Clothing
+wrong: Phone
+wrong: Car insurance
+why: Sharing rent and utilities can save hundreds of dollars a month.
+
+topic: 10.4
+question: Four friends rent a house for $2,400, and utilities are $320. What is each person’s share?
+right: $680
+wrong: $600
+wrong: $2,720
+wrong: $80
+why: $2,400 + $320 = $2,720, and $2,720 / 4 = $680.
+
+topic: 10.4
+question: Which topic matters most to talk about before you become roommates?
+right: How you’ll split and pay the bills
+wrong: Which posters each of you likes
+wrong: How you each did in high school
+wrong: Which phones you each have
+why: Talk about guests, noise, cleaning and food, too.
+
+topic: 10.4
+question: The electric bill is only in your name, and your roommate doesn’t pay their half. Who does the company hold responsible?
+right: You
+wrong: Your roommate
+wrong: Your landlord
+wrong: Both of you equally
+why: The company can look only to the person on the account. Agree on due dates ahead of time.
+
+topic: 10.4
+question: Your roommate moves out in the middle of the lease, and you both signed it. What should you do first?
+right: Talk to the landlord about your choices
+wrong: Move out too, and don’t tell anyone
+wrong: Stop paying rent until someone new comes
+wrong: Pay only half of the rent from now on
+why: You may be able to add a new roommate. You’re likely still responsible for the full rent.
+
+topic: 10.4
+question: What is subletting?
+right: Renting your place to someone else during your lease
+wrong: Paying your rent in small parts during the month
+wrong: Buying a home together with one of your friends
+wrong: Lowering your rent by doing work for the landlord
+why: Many leases require the landlord’s permission first.
+
+topic: 10.4
+question: One roommate earns $4,000 a month and the other earns $2,000. They split $1,500 in rent by income. What does the one who earns less pay?
+right: $500
+wrong: $750
+wrong: $1,000
+wrong: $375
+why: Their income is one third of the $6,000 total, and one third of $1,500 is $500.
+
+topic: 10.4
+question: What is a fair way to handle shared items such as dish soap and trash bags?
+right: Each put $10 a month into a shared fund
+wrong: Let the cleanest person buy all of them
+wrong: Take them from the neighbor’s place
+wrong: Buy them only when guests are coming
+why: Small costs cause big fights if one person always pays.
+
+topic: 10.4
+question: What is a cost of having roommates that doesn’t show up in a budget?
+right: Less privacy and quiet
+wrong: Lower rent each month
+wrong: Shared cost of internet
+wrong: Help with the cleaning
+why: Think about how you live as well as what you save.
+
+topic: 10.4
+question: Living alone costs $1,250 a month. Sharing costs $780. How much would you save in a 12-month lease by sharing?
+right: $5,640
+wrong: $470
+wrong: $9,360
+wrong: $15,000
+why: $1,250 - $780 = $470, and $470 x 12 = $5,640.
+
+topic: 10.4
+question: Your roommate wants to pay you back “later” for the third time. What should you do?
+right: Set a due date together and use a bill-splitting app
+wrong: Stop talking to them until they notice you’re upset
+wrong: Take something of theirs and keep it until they pay
+wrong: Pay both shares from now on so that you avoid a fight
+why: A calm talk and a written record work better than silence.
+
+topic: 10.4
+question: What should a roommate agreement include?
+right: Each person’s share of the bills and the due dates
+wrong: A promise that no one will ever move out early
+wrong: A list of everything that each person has bought
+wrong: The credit scores of each person living there
+why: It isn’t always a legal contract, but it makes everyone’s duties clear.
+
+topic: 10.4
+question: Why do most landlords want every adult in the apartment on the lease?
+right: So each one is responsible for the rent
+wrong: So each one gets their own mailbox
+wrong: So each one pays for a full apartment
+wrong: So each one can choose a new landlord
+why: If your name isn’t on it, you also have fewer rights to stay.
+
+topic: 10.4
+picture: lease-summary.svg
+describe: A summary of a lease for Apartment 4B, from August 1, 2027 to July 31, 2028. Rent: $1,200, due on the 1st. Late fee: $60 after the 5th. Security deposit: $1,200. Landlord pays: water and trash. Tenant pays: electricity and internet. Fee to leave early: two months’ rent.
+credit: Sample lease summary made for this site. The apartment is made up.
+question: Two roommates share this apartment. They leave in March, before the lease ends. What is each one’s half of the fee?
+right: $1,200
+wrong: $2,400
+wrong: $600
+wrong: $4,800
+why: The fee is two months’ rent, or $2,400, and half of that is $1,200.
+
+# 10.5 Budgeting for Transportation
+
+topic: 10.5
+question: Which cost of owning a car do people most often forget?
+right: Maintenance and repairs
+wrong: The price on the window
+wrong: The first tank of gas
+wrong: The color
+why: Insurance, repairs, registration and parking add up.
+
+topic: 10.5
+question: You drive 600 miles a month. Your car gets 30 miles per gallon and gas is $3.50. What do you spend on gas?
+right: $70
+wrong: $20
+wrong: $105
+wrong: $210
+why: 600 / 30 = 20 gallons, and 20 x $3.50 = $70.
+
+topic: 10.5
+question: A monthly bus pass is $60. Owning a car costs $650 a month. How much would you save in a year with the bus?
+right: $7,080
+wrong: $590
+wrong: $7,800
+wrong: $720
+why: $650 - $60 = $590 a month, and $590 x 12 = $7,080.
+
+topic: 10.5
+question: Car A costs $5,000 and needs $150 a month in gas. Car B costs $6,000 and needs $90. After two years, which has cost less for price and gas?
+right: Car B, by $440
+wrong: Car A, by $1,000
+wrong: Car A, by $440
+wrong: Car B, by $1,440
+why: Car A: $5,000 + $3,600 = $8,600. Car B: $6,000 + $2,160 = $8,160.
+
+topic: 10.5
+question: What usually happens to a new car’s value in its first year?
+right: It drops faster than in later years
+wrong: It stays the same until it’s paid off
+wrong: It rises by about the rate of inflation
+wrong: It rises if you drive it more often
+why: This drop is called depreciation. It’s one reason used cars can be a good value.
+
+topic: 10.5
+question: Which cost of a car stays about the same no matter how much you drive?
+right: The loan payment
+wrong: Gas
+wrong: New tires
+wrong: Oil changes
+why: Gas, tires and oil changes go up with the miles.
+
+topic: 10.5
+question: Your car gets 25 miles per gallon. You drive 500 miles a month and gas is $3.40. A 40-mpg car would cost how much less for gas each month?
+right: $25.50
+wrong: $68.00
+wrong: $42.50
+wrong: $15.00
+why: 500 / 25 = 20 gallons, or $68. 500 / 40 = 12.5 gallons, or $42.50. The difference is $25.50.
+
+topic: 10.5
+question: Ride-hailing trips cost you $18 each, and you take 10 a month. A bus pass is $70. How much would the pass save you?
+right: $110
+wrong: $52
+wrong: $180
+wrong: $250
+why: $18 x 10 = $180, and $180 - $70 = $110.
+
+topic: 10.5
+question: A new car costs $32,000 and loses 20% of its value in the first year. What is it worth after a year?
+right: $25,600
+wrong: $6,400
+wrong: $31,980
+wrong: $28,800
+why: 20% of $32,000 is $6,400, and $32,000 - $6,400 = $25,600.
+
+topic: 10.5
+question: Before you buy a used car from a private seller, what is the smartest step?
+right: Pay a mechanic to inspect it
+wrong: Ask the seller if it runs well
+wrong: Check that you like the color
+wrong: Pay in full before you drive it
+why: An inspection might cost $100 to $200 and could save you thousands. A vehicle history report helps too.
+
+topic: 10.5
+question: What does skipping regular oil changes usually lead to?
+right: Bigger and more costly repairs later
+wrong: Better gas mileage on long trips
+wrong: A lower price for car insurance
+wrong: A longer warranty from the maker
+why: Regular maintenance costs far less than a new engine.
+
+topic: 10.5
+question: Two workers split a 40-mile daily commute by carpooling. Gas for the trip is $6. What does each one save in 20 workdays?
+right: $60
+wrong: $120
+wrong: $3
+wrong: $30
+why: Each pays $3 instead of $6. $3 x 20 = $60.
+
+topic: 10.5
+question: What is a car’s total cost of ownership?
+right: The price plus gas, insurance, repairs and fees
+wrong: The amount that you still owe on the car loan
+wrong: The price that the dealer paid to the factory
+wrong: The price on the window, plus the sales tax
+why: A cheaper car can cost more in the long run if it uses more gas or breaks down often.
+
+topic: 10.5
+question: You lease a car. What is true when the lease ends?
+right: You return the car or pay to buy it
+wrong: You own the car with no more cost
+wrong: You get back all of your payments
+wrong: You must lease the same car again
+why: Leases also have mileage limits, and you can be charged for extra miles or damage.
+
+topic: 10.5
+question: A common guide is to keep total car costs under 15% of take-home pay. What is that for someone who takes home $2,600?
+right: $390
+wrong: $260
+wrong: $150
+wrong: $520
+why: 15% of $2,600 is $390, counting the payment, insurance, gas and repairs.
+
+topic: 10.5
+question: You live a mile and a half from work. Which choice probably saves the most over a year?
+right: Walking or biking on most days
+wrong: Leasing a new car for the trip
+wrong: Taking a ride-hailing car each day
+wrong: Buying a second car as a backup
+why: It can save on gas, parking and repairs.
+
+topic: 10.5
+question: Your car needs a $900 repair, and the car is worth $1,000. What should you think about?
+right: Whether the money is better put toward another car
+wrong: Whether the repair shop will also wash your car
+wrong: Whether you can drive it without fixing the brakes
+wrong: Whether the car would be worth more if it were red
+why: Compare the repair with what a replacement would cost each month.
+
+topic: 10.5
+picture: car-costs.svg
+describe: Monthly costs of two used cars. Compact car: loan $240, insurance $130, gas $90, repairs $60. SUV: loan $310, insurance $155, gas $170, repairs $85. The loan for each car lasts 48 months.
+credit: Sample costs made for this site.
+question: How much more does the SUV cost each month in total?
+right: $200
+wrong: $70
+wrong: $80
+wrong: $720
+why: The compact costs $520, and the SUV costs $720.
+
+topic: 10.5
+picture: car-costs.svg
+describe: Monthly costs of two used cars. Compact car: loan $240, insurance $130, gas $90, repairs $60. SUV: loan $310, insurance $155, gas $170, repairs $85. The loan for each car lasts 48 months.
+credit: Sample costs made for this site.
+question: Which SUV cost would drop the most if the owner drove half as much?
+right: Gas
+wrong: The loan
+wrong: Insurance
+wrong: Repairs
+why: Gas depends directly on miles. The loan stays the same.
+
+topic: 10.5
+picture: car-costs.svg
+describe: Monthly costs of two used cars. Compact car: loan $240, insurance $130, gas $90, repairs $60. SUV: loan $310, insurance $155, gas $170, repairs $85. The loan for each car lasts 48 months.
+credit: Sample costs made for this site.
+question: In the month after its loan is paid off, what would the compact car cost?
+right: $280
+wrong: $520
+wrong: $240
+wrong: $150
+why: $130 + $90 + $60 = $280. Keeping a car after the loan ends can save a lot.
+
+# 10.6 Your First Budget
+
+topic: 10.6
+question: Your car registration costs $120 once a year. How should it appear in a monthly budget?
+right: Set aside $10 each month
+wrong: Ignore it until the bill comes
+wrong: Set aside $120 each month
+wrong: Put it on a credit card every year
+why: $120 / 12 = $10. Saving a little at a time stops the bill from being a surprise.
+
+topic: 10.6
+question: Your budget is $80 short each month. Which change is the best first step?
+right: Cut back on a want, such as eating out
+wrong: Skip your rent
+wrong: Use a credit card for the gap every month
+wrong: Stop tracking your spending
+why: Wants are usually the easiest costs to change.
+
+topic: 10.6
+question: What should you do first when you make a budget?
+right: Add up your monthly take-home pay
+wrong: Cancel all of your subscriptions
+wrong: Decide what to buy with leftover money
+wrong: Open a new credit card for emergencies
+why: You can’t plan spending until you know how much money you have coming in.
+
+topic: 10.6
+question: Kai takes home $2,400 and budgets $1,000 for rent, $900 for other needs and $300 for wants. How much is left for savings?
+right: $200
+wrong: $300
+wrong: $500
+wrong: $100
+why: $1,000 + $900 + $300 = $2,200, and $2,400 - $2,200 = $200.
+
+topic: 10.6
+question: Your pay changes every week. What is the safest way to budget?
+right: Plan around your lowest usual month
+wrong: Plan around the best month you’ve had
+wrong: Plan around the pay you hope to get
+wrong: Don’t plan, because pay can change
+why: In better months, you can put the extra into savings.
+
+topic: 10.6
+question: You want $1,500 for an emergency fund in 10 months. How much should you save each month?
+right: $150
+wrong: $15
+wrong: $100
+wrong: $1,500
+why: $1,500 / 10 = $150.
+
+topic: 10.6
+question: How big do many experts say a full emergency fund should be?
+right: Three to six months of needed expenses
+wrong: One week of spending on fun
+wrong: Ten years of rent payments
+wrong: Exactly one month of groceries
+why: Start small. Even $500 can cover many surprises.
+
+topic: 10.6
+question: Your yearly car insurance is $1,080, and your yearly registration is $120. What should you set aside each month for both?
+right: $100
+wrong: $90
+wrong: $1,200
+wrong: $110
+why: $1,080 + $120 = $1,200, and $1,200 / 12 = $100.
+
+topic: 10.6
+question: Your first budget didn’t match real life. What does that mean?
+right: It’s normal, and next month’s plan can be better
+wrong: You’re bad with money and should stop trying
+wrong: Your bank has made a mistake with your account
+wrong: You should hide some of your spending next time
+why: It usually takes a few months to learn what things cost.
+
+topic: 10.6
+question: What should you gather before you write your first budget?
+right: Recent bank statements and pay stubs
+wrong: Photos of the things you want to buy
+wrong: Your friends’ monthly spending plans
+wrong: Last year’s holiday shopping catalogs
+why: Real numbers beat guesses.
+
+topic: 10.6
+question: You’re about to move out. Which one-time costs are easiest to forget?
+right: Dishes, bedding and cleaning supplies
+wrong: The monthly rent and the internet bill
+wrong: The gas for driving to work each week
+wrong: The phone bill and a streaming plan
+why: Setting up a first home can cost hundreds of dollars. Used items help.
+
+topic: 10.6
+question: Your hours get cut, and you’ll take home $300 less each month. What should you do first?
+right: Redo the budget and trim wants right away
+wrong: Keep spending the same until it’s all gone
+wrong: Take out a loan so that nothing changes
+wrong: Skip the budget until your hours come back
+why: Acting early keeps a small gap from turning into debt.
+
+topic: 10.6
+question: You budget $2,500 in spending but take home $2,350. Which fix balances the budget?
+right: Cut spending by $150
+wrong: Cut spending by $50
+wrong: Raise spending by $150
+wrong: Cut savings and add $150 to wants
+why: $2,500 - $2,350 = $150.
+
+topic: 10.6
+question: You get a $400 birthday gift. Your budget is balanced and you have no emergency savings. What is the strongest choice?
+right: Save most of it for emergencies
+wrong: Use it to start a monthly subscription
+wrong: Spend it on a down payment for a new phone
+wrong: Lend it all to a friend until next year
+why: One surprise bill could cost more than $400.
+
+topic: 10.6
+question: Which sign tells you that a budget is working?
+right: You’re paying bills on time and saving a little
+wrong: You never look at your bank account anymore
+wrong: You use a credit card to reach the next payday
+wrong: You have more bills this month than last month
+why: A budget doesn’t have to be perfect to help.
+
+topic: 10.6
+question: Rent is $850, food is $320, transportation is $210, phone is $45 and savings is $200. What is the least take-home pay that covers it all?
+right: $1,625
+wrong: $1,425
+wrong: $1,580
+wrong: $1,825
+why: $850 + $320 + $210 + $45 + $200 = $1,625.
+
+topic: 10.6
+picture: budget-vs-actual.svg
+describe: Noah’s budget for March, with take-home pay of $2,600. Each line shows planned, then spent. Rent: $950, $950. Utilities and phone: $160, $175. Groceries: $300, $285. Transportation: $240, $260. Eating out and fun: $250, $410. Everything else: $200, $200. Savings: $500, $320.
+credit: Sample budget made for this site. The person is made up.
+question: Noah goes over on eating out every month. Which change is most realistic?
+right: Raise that line to $300 and trim another want
+wrong: Keep it at $250 and stop checking on it
+wrong: Cut it to $0 for the rest of the year
+wrong: Move his rent money into that category
+why: A plan he can keep is better than one he breaks each month.
+
+=== TERMS ===
+
+# 10.1 Budgeting Basics
+
+topic: 10.1
+term: Budget
+meaning: A plan for how you’ll use your money
+
+topic: 10.1
+term: Fixed expense
+meaning: A cost that is about the same every month
+
+topic: 10.1
+term: Variable expense
+meaning: A cost that changes from month to month
+
+topic: 10.1
+term: Surplus
+meaning: Money left over after all your spending
+
+topic: 10.1
+term: Deficit
+meaning: What you have when you spend more than you earn
+
+topic: 10.1
+term: Income
+meaning: Money that comes in, such as your paycheck
+
+topic: 10.1
+term: Need
+meaning: Something you must have to live or work
+
+topic: 10.1
+term: Want
+meaning: Something nice to have that you could live without
+
+topic: 10.1
+term: Cash flow
+meaning: Money coming in and going out over a period of time
+
+topic: 10.1
+term: Expense
+meaning: Anything you spend money on
+
+# 10.2 Budgeting Strategies
+
+topic: 10.2
+term: Discretionary
+meaning: Describes spending on things you want but could skip
+
+topic: 10.2
+term: Envelope method
+meaning: Dividing cash into categories and stopping when one runs out
+
+topic: 10.2
+term: Zero-based budget
+meaning: A plan that gives every dollar a job
+
+topic: 10.2
+term: Tracking
+meaning: Writing down what you spend to see where it goes
+
+topic: 10.2
+term: Fifty thirty twenty
+meaning: A rule that splits pay among needs, wants and savings
+
+topic: 10.2
+term: Pay yourself first
+meaning: Moving money to savings before you spend on anything else
+
+topic: 10.2
+term: Lifestyle creep
+meaning: When spending rises each time your income does
+
+topic: 10.2
+term: Budgeting app
+meaning: A phone tool that sorts your spending by category
+
+topic: 10.2
+term: Impulse buy
+meaning: Something you purchase without planning to
+
+# 10.3 Budgeting for Food and Rent
+
+topic: 10.3
+term: Lease
+meaning: A contract to rent a home or a car
+
+topic: 10.3
+term: Security deposit
+meaning: Money a landlord holds in case of damage
+
+topic: 10.3
+term: Unit price
+meaning: The cost per ounce, pound or item
+
+topic: 10.3
+term: Meal planning
+meaning: Deciding what you’ll eat before you shop
+
+topic: 10.3
+term: Landlord
+meaning: The owner who rents out a home
+
+topic: 10.3
+term: Tenant
+meaning: A person who pays to live in someone else’s property
+
+topic: 10.3
+term: Generic brand
+meaning: A store’s own version of a product, often for less
+
+topic: 10.3
+term: Bulk buying
+meaning: Getting a large amount at once for a lower cost per item
+
+topic: 10.3
+term: SNAP
+meaning: A federal program that helps people with low incomes buy groceries
+
+topic: 10.3
+term: Eviction
+meaning: A legal process that forces a renter to leave
+
+# 10.4 Sharing Living Expenses
+
+topic: 10.4
+term: Utilities
+meaning: Services such as water, power and heat
+
+topic: 10.4
+term: Roommate agreement
+meaning: A written plan for who pays what at home
+
+topic: 10.4
+term: Split evenly
+meaning: To divide a cost so that everyone pays the same amount
+
+topic: 10.4
+term: Co-tenant
+meaning: A person who signs the same rental contract as you
+
+topic: 10.4
+term: Sublet
+meaning: To rent your place to someone else during your lease
+
+topic: 10.4
+term: Bill splitting
+meaning: Dividing shared costs such as power and internet
+
+topic: 10.4
+term: Shared fund
+meaning: Money each roommate adds to for things everyone uses
+
+topic: 10.4
+term: House rules
+meaning: What roommates agree on about noise, guests and chores
+
+# 10.5 Budgeting for Transportation
+
+topic: 10.5
+term: Depreciation
+meaning: The loss in a car’s value over time
+
+topic: 10.5
+term: Registration
+meaning: What you pay the state so your car is legal to drive
+
+topic: 10.5
+term: Maintenance
+meaning: Regular care, such as oil changes and new tires
+
+topic: 10.5
+term: Fuel economy
+meaning: How many miles a car goes on a gallon
+
+topic: 10.5
+term: Public transit
+meaning: Buses and trains that anyone can ride
+
+topic: 10.5
+term: Commute
+meaning: The trip between home and work
+
+topic: 10.5
+term: Carpool
+meaning: Sharing a ride to split the cost of gas
+
+topic: 10.5
+term: Mileage limit
+meaning: The most you can drive a leased car without paying extra
+
+topic: 10.5
+term: Vehicle history report
+meaning: A record of a used car’s past crashes and owners
+
+topic: 10.5
+term: Ride-hailing
+meaning: Using an app to book a driver for a trip
+
+# 10.6 Your First Budget
+
+topic: 10.6
+term: Sinking fund
+meaning: Money saved a little at a time for a known future cost
+
+topic: 10.6
+term: Take-home pay
+meaning: The part of your earnings that reaches your bank account
+
+topic: 10.6
+term: Adjust
+meaning: To change your plan when life changes
+
+topic: 10.6
+term: Emergency savings
+meaning: Money set aside for surprises
+
+topic: 10.6
+term: Emergency fund
+meaning: Three to six months of expenses, kept for surprises
+
+topic: 10.6
+term: Moving costs
+meaning: What you spend on a truck, boxes and setting up a new place
+
+topic: 10.6
+term: Balanced budget
+meaning: A plan where money coming in equals money going out
+
+topic: 10.6
+term: Irregular income
+meaning: Pay that changes from week to week
+
+=== SORTS (for Sorting Office) ===
+
+topic: 10.1
+sort: Is this a fixed or variable expense?
+group: Fixed
+item: Rent
+why: It stays the same during the lease.
+item: Car loan payment
+why: The payment is set by the loan.
+item: Phone plan with a flat rate
+why: The bill is the same each month.
+item: Streaming subscription
+why: It’s a set monthly price.
+group: Variable
+item: Groceries
+why: It depends on what you buy.
+item: Gas for your car
+why: It depends on miles and prices.
+item: Eating out
+why: You decide how often.
+item: Clothes
+why: It changes from month to month.
+
+topic: 10.2
+sort: Where does this go in a 50/30/20 budget?
+group: Needs
+item: Rent
+why: Housing is a need.
+item: Basic groceries
+why: Food is a need.
+item: Minimum loan payment
+why: Payments you must make usually count as needs.
+group: Wants
+item: Concert tickets
+why: Entertainment is a want.
+item: Takeout
+why: Eating out is usually a want.
+group: Savings and debt
+item: Emergency fund
+why: This is savings.
+item: Extra payment on a credit card
+why: Paying more than the minimum goes in the 20%.
+
+topic: 10.3
+sort: Does this lower or raise your food and housing costs?
+group: Lowers
+item: Cooking a big meal and eating leftovers
+why: One meal’s work feeds you twice.
+item: Buying the store brand
+why: It’s often similar for less.
+item: Comparing unit prices
+why: You find the better deal by size.
+group: Raises
+item: Letting groceries go bad
+why: You paid for food you didn’t eat.
+item: Ordering delivery several times a week
+why: Fees and tips add up.
+item: Renting a bigger place than you need
+why: You pay more for rent and heat.
+
+topic: 10.3
+sort: You’re about to rent your first apartment. Is this a one-time cost or a monthly cost?
+group: One-time
+item: Security deposit
+why: You pay it when you move in.
+item: Rental application fee
+why: You pay it when you apply.
+item: A moving truck
+why: You need it for one day.
+item: Pots, pans and dishes
+why: You buy them once and keep them.
+group: Monthly
+item: Rent
+why: It’s due every month.
+item: Internet
+why: The bill comes every month.
+item: Electricity
+why: The bill changes, but it keeps coming.
+
+topic: 10.4
+sort: Do roommates usually share this cost or pay for it on their own?
+group: Usually shared
+item: Rent
+why: Everyone uses the home.
+item: Internet
+why: One connection serves everyone.
+item: Electricity
+why: Everyone uses the power.
+group: Usually separate
+item: Car insurance
+why: It covers one person’s car.
+item: Phone plan
+why: Each person has their own line.
+item: Student loan payment
+why: The debt belongs to one person.
+
+topic: 10.5
+sort: Is this car cost fixed or does it depend on how much you drive?
+group: Mostly fixed
+item: Car loan payment
+why: It’s the same each month.
+item: Yearly registration
+why: You pay it even if the car sits.
+item: Monthly parking spot
+why: The price is set.
+group: Depends on driving
+item: Gas
+why: More miles use more gas.
+item: New tires
+why: Tires wear out as you drive.
+item: Oil changes
+why: They’re usually based on miles.
+
+topic: 10.6
+sort: Does this make a first budget stronger or weaker?
+group: Stronger
+item: Using take-home pay
+why: It’s the money you can really spend.
+item: Including a line for savings
+why: Saving becomes part of the plan.
+item: Setting aside money for yearly bills
+why: Big bills won’t surprise you.
+group: Weaker
+item: Guessing instead of checking past spending
+why: Guesses are often too low.
+item: Leaving out small daily purchases
+why: Small costs add up.
+item: Counting on a bonus you may not get
+why: You could spend money that never comes.
+
+topic: 10.6
+sort: Your budget is short this month. Is this a safe place to cut or a risky one?
+group: Safe to cut
+item: Eating out
+why: You can cook at home for less.
+item: A streaming service you rarely use
+why: You can sign up again later.
+item: New clothes you don’t need yet
+why: They can wait.
+group: Risky to cut
+item: Rent
+why: You could owe late fees or lose your home.
+item: Car insurance
+why: Driving without it is illegal in most states.
+item: Medicine your doctor prescribed
+why: Skipping it can hurt your health. Ask about a cheaper version.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 10.1, 10.2
+group: Usually fixed expenses
+words: Rent, Car payment, Phone plan, Gym membership
+why: They cost about the same each month.
+group: Usually variable expenses
+words: Groceries, Gasoline, Eating out, Clothing
+why: These change with your choices, so they’re easier to cut.
+group: Ways to budget
+words: 50/30/20, Zero-based, Envelopes, Pay yourself first
+why: Choose the one that you’ll really use.
+group: Money coming in
+words: Wages, Tips, Birthday cash, Bank interest
+why: Build your budget on the income you can count on.
+
+topic: 10.3, 10.4
+group: Common utilities
+words: Water, Electricity, Internet, Heat
+why: Ask which ones are included in the rent.
+group: Ways to spend less on food
+words: Meal plan, Shopping list, Store brands, Leftovers
+why: Together these can cut a grocery bill by a lot.
+group: Find these in a lease
+words: Rent amount, Due date, Pet policy, Late fee
+why: Read all of it before you sign.
+group: Things roommates should discuss
+words: Guests, Chores, Noise, Sharing groceries
+why: Talking early prevents fights later.
+
+topic: 10.5
+group: Ways to get around without a car
+words: Bus, Train, Bicycle, Walking
+why: These cost far less than owning a car.
+group: Costs that rise with miles
+words: Gas, Tires, Oil changes, Brake pads
+why: Driving less cuts all four.
+group: Car costs even when it’s parked
+words: Loan payment, Insurance, Registration, Garage rent
+why: You pay these even if you never drive.
+group: Check before you buy a used car
+words: History report, Mechanic’s inspection, Test drive, Number of owners
+why: An hour of checking can save you thousands of dollars.
+
+topic: 10.6
+group: Steps to make a budget
+words: Add up income, List expenses, Subtract, Adjust
+why: Repeat these every month.
+group: Yearly costs people forget
+words: Holiday gifts, Car registration, Back-to-school items, Dentist visit
+why: Divide each one by 12 and save a little each month.
+group: Surprises savings can cover
+words: Flat tire, Broken phone, Lost job, Emergency vet bill
+why: This is what an emergency fund is for.
+group: Good places to cut first
+words: Takeout, Unused subscription, Concert tickets, Brand-name clothes
+why: Start with wants before you touch any needs.
+
+=== CHARTS (for Skyline) ===
+
+topic: 10.1
+chart: What the average household spends
+number: $#
+unit: a year
+when: 2025
+credit: US Bureau of Labor Statistics, Consumer Expenditures 2025
+think: The average household spent $81,905. Two things took half of it. Start with needs, then think about wants.
+bar: Housing
+amount: 27790
+why: It’s one dollar in every three, counting rent or a mortgage, power, water and furniture.
+bar: Transportation
+short: Trans­portation
+amount: 13492
+why: Cars, gas, repairs and insurance add up to about 16% of spending.
+bar: Food
+amount: 10633
+why: About $6,500 went to groceries and $4,100 to eating out.
+bar: Health care
+amount: 6470
+why: Most of this is the cost of insurance.
+bar: Entertainment
+short: Entertain­ment
+amount: 4084
+why: This includes streaming, tickets, pets and hobbies.
+bar: Clothes and shoes
+short: Clothes
+amount: 2010
+why: It feels like a lot when you shop, but it’s a small part of the year.
+question: You need to cut your spending by a lot. Where should you look first?
+right: Housing and transportation, because they cost the most
+wrong: Clothes, because they’re the smallest part
+wrong: Savings, because you can always start later
+wrong: Groceries only, because food is a want
+why: A small cut to a big cost can save more than a big cut to a small one. A roommate or a cheaper car changes the whole budget.
+
+topic: 10.2
+chart: What a habit costs in a year
+number: $#
+unit: a year
+credit: Made-up prices. Worked out for a full year
+think: Small amounts hide in a budget because you pay them often. Multiply by 52 weeks, 12 months or 365 days.
+bar: One $30 food delivery a week
+short: Food delivery
+amount: 1560
+why: Fees and tips are often a third of the bill.
+bar: A $5 coffee, five days a week
+short: Coffee
+amount: 1300
+why: It’s $25 a week.
+bar: A $3 energy drink every day
+short: Energy drink
+amount: 1095
+why: It’s the smallest price here, but you pay it 365 times.
+bar: A $75 phone plan each month
+short: Phone plan
+amount: 900
+why: Some plans cost $25 a month, which would save $600 a year.
+bar: Three $15 streaming services
+short: Streaming
+amount: 540
+why: Taking turns with one at a time would save $360 a year.
+bar: A $40 gym membership each month
+short: Gym
+amount: 480
+why: It’s a good deal if you go, and a waste if you don’t.
+question: What does “pay yourself first” mean?
+right: Move money to savings before you spend anything
+wrong: Buy what you want before you pay the bills
+wrong: Pay the smallest bill first each month
+wrong: Ask for part of your pay in cash
+why: Set up a transfer for payday. If you wait to save what’s left at the end of the month, there’s often nothing left.
+
+topic: 10.3
+chart: Share of income that goes to rent
+number: #%
+unit: of monthly income
+credit: Made-up renters. Worked out as rent divided by monthly income
+think: A common guide is to keep housing to about 30% of your income. Divide the rent by the income. The cheapest rent isn’t always the easiest to afford.
+bar: $1,500 rent on $3,000 a month
+short: $1,500 of $3,000
+amount: 50
+why: Half the money is gone before food, a car or savings.
+bar: $2,000 rent on $5,000 a month
+short: $2,000 of $5,000
+amount: 40
+why: Even with a good income, this doesn’t leave much room.
+bar: $700 rent on $2,000 a month
+short: $700 of $2,000
+amount: 35
+why: It’s the lowest rent here, but the income is low too.
+bar: $900 rent on $3,000 a month
+short: $900 of $3,000
+amount: 30
+why: This is right at the guide.
+bar: $1,200 rent on $4,800 a month
+short: $1,200 of $4,800
+amount: 25
+why: This leaves space for savings and surprises.
+bar: $2,400 rent on $12,000 a month
+short: $2,400 of $12,000
+amount: 20
+why: It’s the highest rent, but the easiest to afford.
+question: You find a place for $1,000 a month. What else should go in your budget before you say yes?
+right: Power, internet, a deposit and renters insurance
+wrong: The landlord’s property tax
+wrong: The cost of fixing the roof
+wrong: Rent for the person who lived there before
+why: Rent is only the start. Many landlords want the first month and a deposit before you move in.
+
+topic: 10.3
+chart: Cost of one dinner for one person
+number: $#
+unit: for one dinner
+credit: Made-up prices, close to what these cost in many cities
+think: You pay for the food, and you may also pay for cooking, service and delivery. Where is someone else doing the most work for you?
+bar: Restaurant meal with a tip
+short: Restaurant
+amount: 28
+why: You pay for the cook, the server and the building.
+bar: Burger and fries, delivered
+short: Delivery
+amount: 22
+why: It could be the same food as the fast food meal, with fees and a tip on top.
+bar: Fast food meal you pick up
+short: Fast food
+amount: 11
+why: It’s quick, but it costs more than twice as much as cooking.
+bar: Chicken, rice and vegetables you cook
+short: Home cooked
+amount: 5
+why: Cooking enough for two nights makes it even cheaper.
+bar: Beans and rice you cook
+short: Beans and rice
+amount: 2
+why: Dry beans and rice cost very little and keep for months.
+question: What is a good first step to spend less on food?
+right: Plan the week’s meals and shop with a list
+wrong: Shop when you’re hungry
+wrong: Buy the largest size of everything
+wrong: Skip lunch and eat out for dinner
+why: A plan means less waste and fewer nights when delivery is the only idea you have.
+
+topic: 10.4
+chart: Your part of the rent
+number: $#
+unit: a month for you
+credit: Made-up apartments. Worked out as rent divided by the people who share it
+think: A bigger place has a higher rent, but more people can split it. Divide the rent by the number of roommates, and count yourself.
+bar: One-bedroom for $1,400, living alone
+short: One bedroom, alone
+amount: 1400
+why: You pay for the kitchen and bathroom by yourself.
+bar: Studio for $1,150, living alone
+short: Studio, alone
+amount: 1150
+why: The total rent is low, but nobody shares it with you.
+bar: Two-bedroom for $1,900, two people
+short: $1,900, two people
+amount: 950
+why: Sharing saves $450 a month compared with a one-bedroom.
+bar: Three-bedroom for $2,400, three people
+short: $2,400, three people
+amount: 800
+why: Power and internet get split three ways too.
+bar: Four-bedroom for $2,800, four people
+short: $2,800, four people
+amount: 700
+why: It has the highest total rent, but one of the lowest shares.
+bar: Room in a family’s house for $500
+short: A room, $500
+amount: 500
+why: It’s the cheapest, but you follow the family’s rules.
+question: You and two friends all sign one lease. One friend moves out and stops paying. What usually happens?
+right: The two of you still owe the full rent
+wrong: The rent drops by a third
+wrong: The landlord finds a new roommate for you
+wrong: The lease ends that day
+why: On a shared lease, each person is usually responsible for all of the rent. Pick roommates who pay on time, and write down who pays what.
+
+topic: 10.5
+chart: What the average household spends to get around
+number: $#
+unit: a year
+when: 2024
+credit: US Bureau of Labor Statistics, Consumer Expenditures 2024
+think: The price of the car is only one part. Think about everything it takes to keep a car on the road for a year.
+bar: Buying cars and trucks
+short: Buying cars
+amount: 5337
+why: It’s the biggest part, but less than half of the total.
+bar: Gas
+amount: 2411
+why: That’s about $200 a month. A car that gets better mileage cuts it every week.
+bar: Repairs, loan interest, parking and fees
+short: Repairs and fees
+amount: 2213
+why: Oil, tires, brakes, registration and interest on the loan all land here.
+bar: Car insurance
+amount: 1993
+why: This is for a whole household. A teen driver would push it much higher.
+bar: Buses, trains and flights
+short: Buses and flights
+amount: 1131
+why: Most households use a car for nearly every trip.
+question: A used car costs $250 a month in loan payments. Why should you budget more than $250?
+right: Gas, insurance and repairs come on top of it
+wrong: The payment goes up every month
+wrong: The dealer adds sales tax each month
+wrong: You have to buy a new car every year
+why: Those extra costs can be larger than the payment. Get an insurance quote before you buy the car.

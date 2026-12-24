@@ -1,14 +1,7 @@
 /* Helpers shared by the picture games. A game page loads this after ../shared/results.js. */
 const Kit = {
   $: (s, r = document) => r.querySelector(s),
-  mix(a) {
-    a = [...a];
-    for (let i = a.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [a[i], a[j]] = [a[j], a[i]];
-    }
-    return a;
-  },
+  mix: a => EntryTicket.mix(a),
   /* Takes n in random order, taking turns between topics. Items used last time wait until the rest have had a turn. */
   used: new Set(),
   deal(list, n) {

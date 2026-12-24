@@ -1,0 +1,2461 @@
+# Human Geography, Unit 6: Cities and Urban Land-Use Patterns and Processes
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 6.1 The Origin and Influences of Urbanization
+
+topic: 6.1
+question: A city grew because it lay on the trade route between two larger cities. Which idea is this?
+right: Situation
+wrong: Threshold
+wrong: Gentrification
+wrong: Filtering
+why: Situation is a place’s location compared with other places and routes. Site is the land it sits on.
+
+topic: 6.1
+question: Which of these describes a city’s site?
+right: It sits on a flat plain with fresh water
+wrong: It is close to several other large cities
+wrong: It lies on a major trade route
+wrong: It is a day’s travel from the capital
+why: Site means the physical features of the place itself.
+
+topic: 6.1
+question: Which change most helped US suburbs grow after World War II?
+right: Highways and widespread car ownership
+wrong: The end of low-cost home loans
+wrong: A drop in the number of births
+wrong: New subway lines in the city center
+why: Cars, highways and government-backed loans let many families live farther from their jobs.
+
+topic: 6.1
+question: Which change in Britain in the 1800s led many people to move to cities?
+right: Factory jobs
+wrong: Cheaper farmland
+wrong: The closing of railroads
+wrong: A ban on farming
+why: Industrialization drew workers from farms to cities.
+
+topic: 6.1
+question: Why did many early cities grow up along rivers?
+right: Rivers gave water, food and transportation
+wrong: Rivers kept people from trading
+wrong: River land was usually too poor for farming
+wrong: Rivers made the climate colder
+why: A good site has the resources that people need.
+
+topic: 6.1
+question: A government builds a new capital in the middle of the country and moves its offices there. What will most likely happen?
+right: People will move there for jobs
+wrong: The city will lose people each year
+wrong: Nearby towns will become rural again
+wrong: The old capital will turn into farmland
+why: Government policies can drive urban growth. Brasília, in Brazil, grew this way after 1960.
+
+topic: 6.1
+question: Constantinople, now Istanbul, controlled the water route between the Black Sea and the Mediterranean. What does this describe?
+right: Its situation
+wrong: Its site
+wrong: Its threshold
+wrong: Its density
+why: Situation is about connections to other places. A strong situation can make a city rich and powerful.
+
+topic: 6.1
+question: In the late 1800s, streetcars let some workers live miles from downtown. What did this lead to?
+right: Suburbs along the streetcar lines
+wrong: A return to walled cities
+wrong: The end of factory work in cities
+wrong: Fewer people living in cities
+why: Each change in transportation has let cities spread out farther.
+
+topic: 6.1
+question: Which is a push factor that helps explain fast urban growth in many developing countries?
+right: Too few jobs in the countryside
+wrong: New universities in the city
+wrong: Better hospitals in the city
+wrong: Higher wages in city factories
+why: Push factors drive people out of an area. The other three are pull factors that draw people to the city.
+
+topic: 6.1
+question: An inland mining town shrinks after its mine closes. Which idea does this best show?
+right: A city’s function affects its growth
+wrong: A city’s climate decides its size
+wrong: Every city grows larger over time
+wrong: Cities near mountains never last
+why: Many cities grow because of one main function. When that function ends, people may leave.
+
+topic: 6.1
+question: Which pair of changes made it possible for early cities to form?
+right: Farm surpluses and specialized jobs
+wrong: Steam engines and railroads
+wrong: Printed books and public schools
+wrong: Paper money and stock markets
+why: Extra food meant that some people could stop farming and become builders, traders, priests or rulers.
+
+# 6.2 Cities Across the World
+
+topic: 6.2
+question: What is a megacity?
+right: A city with more than 10 million people
+wrong: A city with more than 1 million people
+wrong: Any national capital
+wrong: A city with very tall buildings
+why: Tokyo, Delhi and Lagos are examples. Many of the fastest-growing megacities are in Asia and Africa.
+
+topic: 6.2
+question: A large business district with offices and malls grows beside a highway far from downtown. What is it called?
+right: An edge city
+wrong: A primate city
+wrong: A greenbelt
+wrong: A disamenity zone
+why: Edge cities have their own jobs, shops and entertainment outside the old downtown.
+
+topic: 6.2
+question: Where are most of today’s fastest-growing megacities?
+right: In Asia and Africa
+wrong: In Western Europe
+wrong: In North America
+wrong: In Australia and New Zealand
+why: Migration from rural areas and natural increase are driving fast growth in the periphery and semiperiphery.
+
+topic: 6.2
+question: A community of farms and large houses lies beyond the suburbs, and many people commute to the city. What is it called?
+right: An exurb
+wrong: An inner city
+wrong: A primate city
+wrong: A world city
+why: Exurbs are farther out and less dense than suburbs.
+
+topic: 6.2
+question: What is a boomburb?
+right: A suburb that has grown very fast into a large city
+wrong: A downtown that has lost most of its people and shops
+wrong: A village that depends on one mine
+wrong: A city built on top of older ruins
+why: Mesa, Arizona, is an example of a large, fast-growing suburban city.
+
+topic: 6.2
+question: How does a metacity differ from a megacity?
+right: It has more than 20 million people
+wrong: It is always a national capital
+wrong: It is found only in rich countries
+wrong: It has no suburbs around it
+why: A megacity has more than 10 million people, and a metacity has more than 20 million. Tokyo and Delhi are metacities.
+
+topic: 6.2
+question: Offices, stores and jobs move out of downtown and into the suburbs. What is this process called?
+right: Decentralization
+wrong: Gentrification
+wrong: Centralization
+wrong: Infilling
+why: Decentralization spreads the city’s functions over a wide area. Edge cities are one result.
+
+topic: 6.2
+question: Which challenge is most common when a megacity in the periphery grows very fast?
+right: Housing and services can’t keep up
+wrong: Too few people want to live there
+wrong: There are more jobs than workers
+wrong: Rural areas gain most new residents
+why: Clean water, sewers, transit and housing take time and money to build.
+
+topic: 6.2
+question: A worker lives in a suburb, works in an edge city and rarely goes downtown. What does this show?
+right: Suburbs can have their own job centers
+wrong: Downtowns hold all of a city’s jobs
+wrong: Edge cities have homes but no offices
+wrong: Suburbs exist only for retired people
+why: Many trips in large US cities now go from suburb to suburb.
+
+topic: 6.2
+question: Which place best fits the idea of an edge city?
+right: Tysons, Virginia, with offices and malls near a beltway
+wrong: Venice, Italy, with canals through its old center
+wrong: Brasília, Brazil, planned as a new national capital
+wrong: Santa Fe, New Mexico, built around a plaza from the 1600s
+why: Tysons grew where major highways meet outside Washington, DC.
+
+# 6.3 Cities and Globalization
+
+topic: 6.3
+question: Why are New York, London and Tokyo called world cities?
+right: They are centers of global finance and influence
+wrong: They are the three oldest cities found on Earth
+wrong: They have no poor neighborhoods
+wrong: They cover the most land of any cities
+why: World cities are linked to one another and have a strong effect on the world economy.
+
+topic: 6.3
+question: What usually makes a city a world city?
+right: Its influence on finance, media and politics
+wrong: Its age compared with other cities in the region
+wrong: Its distance from the ocean
+wrong: Its total land area
+why: Population size alone does not make a world city.
+
+topic: 6.3
+question: How are world cities connected to one another?
+right: By flights, banks and communication networks
+wrong: By a shared mayor and city council
+wrong: By a single language that everyone speaks
+wrong: By a wall that surrounds all of them
+why: Networks move money, people and ideas between major cities.
+
+topic: 6.3
+question: A decision at a bank in London changes prices in Singapore within minutes. What does this show?
+right: Cities are linked in a global economy
+wrong: Cities depend only on nearby farms
+wrong: Distance now matters more than ever
+wrong: London controls the government of Singapore
+why: World cities help run a connected world economy.
+
+topic: 6.3
+question: Which organization’s headquarters helps make New York a center of world politics?
+right: United Nations
+wrong: European Union
+wrong: African Union
+wrong: Arctic Council
+why: World cities often host international organizations as well as major companies.
+
+topic: 6.3
+question: What is the urban hierarchy?
+right: A ranking of cities by size and influence
+wrong: A list of a city’s leaders and their jobs
+wrong: The order in which cities were founded
+wrong: The height of the buildings downtown
+why: World cities are at the top. They offer the most functions and have the widest influence.
+
+topic: 6.3
+question: Large banks, law firms and advertising companies cluster in the same few cities. Why?
+right: They need to be near clients and each other
+wrong: Laws ban them from opening in small towns
+wrong: Office rent is lowest in the largest cities
+wrong: They need to be close to mines and farms
+why: Firms that serve companies around the world gain from being close together, even at a high cost.
+
+topic: 6.3
+question: A fashion trend starts in Paris and soon shows up in Seoul, São Paulo and New York. Which pattern is this?
+right: Hierarchical diffusion between major cities
+wrong: Relocation diffusion by migrant farmers
+wrong: Contagious diffusion between villages
+wrong: Distance decay across one country
+why: Trends often move from one major city to another before they reach smaller places.
+
+topic: 6.3
+question: Lagos has more people than London. Why does London rank higher as a world city?
+right: It has more control over global finance
+wrong: It covers a much larger area of land than Lagos
+wrong: It has a warmer climate for trade
+wrong: It is growing faster than Lagos
+why: Rank depends on economic and political influence, not on population.
+
+topic: 6.3
+question: How can global links between cities make inequality worse inside a city?
+right: Finance jobs pay far more than service jobs
+wrong: All of the workers earn the same wages
+wrong: Rents fall as large companies and workers move in
+wrong: Foreign firms hire no local workers
+why: World cities often have both very high salaries and many low-paid workers who keep the city running.
+
+topic: 6.3
+question: Undersea cables, airports and shipping ports all help cities do what?
+right: Act as nodes in a global network
+wrong: Stay separate from other economies
+wrong: Grow all their own food nearby
+wrong: Keep their populations from rising
+why: A node is a connecting point. Money, goods and information pass through these cities.
+
+# 6.4 The Size and Distribution of Cities
+
+topic: 6.4
+question: A country’s largest city has far more than twice the population of its second-largest city. What is the largest city called?
+right: A primate city
+wrong: An edge city
+wrong: A boomburb
+wrong: A gateway city
+why: Mexico City and Bangkok are examples. A primate city usually dominates the economy and culture as well.
+
+topic: 6.4
+question: Under the rank-size rule, the largest city has 8 million people. About how many live in the fourth-largest city?
+right: 2 million
+wrong: 4 million
+wrong: 1 million
+wrong: 8 million
+why: Divide the largest city’s population by the rank: 8 million divided by 4 is 2 million.
+
+topic: 6.4
+question: In central place theory, what is the threshold of a store?
+right: The smallest number of customers it needs
+wrong: The farthest that people will travel to it
+wrong: The amount of rent it pays each month
+wrong: The number of workers it hires
+why: Threshold is about the number of customers. Range is about the distance they will travel.
+
+topic: 6.4
+question: The gravity model predicts the most interaction between which two cities?
+right: Two large cities that are close together
+wrong: Two small cities that are far apart
+wrong: Two large cities on opposite sides of the world
+wrong: Two small cities on different continents
+why: Interaction rises with population and falls with distance.
+
+topic: 6.4
+question: In central place theory, which service would have the largest range?
+right: A heart surgeon
+wrong: A gas station
+wrong: A convenience store
+wrong: A barber shop
+why: People travel far for rare, specialized services but not for everyday ones.
+
+topic: 6.4
+question: A country’s largest city has 9 million people, and its second has 4.5 million. Its third has 3 million. Which pattern is this?
+right: Rank-size rule
+wrong: Primate city
+wrong: Gravity model
+wrong: Bid-rent curve
+why: Each city’s population is the largest city’s divided by its rank: 9 divided by 2, then 9 divided by 3.
+
+topic: 6.4
+question: In central place theory, why are the market areas drawn as hexagons?
+right: They cover the land with no gaps or overlaps
+wrong: They match the shape of most real cities
+wrong: They show where the rivers and hills are
+wrong: They are the shape that farmers’ fields take
+why: Circles would overlap or leave some people out. Hexagons fit together.
+
+topic: 6.4
+question: Why might a new baseball stadium not be built in a town of 5,000 people?
+right: The town is below the threshold
+wrong: The town is outside the range
+wrong: The town has too high a density
+wrong: The town breaks the rank-size rule
+why: The threshold is the number of customers needed. A stadium needs a very large market.
+
+topic: 6.4
+question: What is one problem that a primate city can create for its country?
+right: Jobs and services gather in one place
+wrong: Every other city becomes too crowded
+wrong: Rural areas receive most of the money
+wrong: The country has no center for trade
+why: People and investment flow to the largest city, so other regions may fall behind.
+
+topic: 6.4
+question: City A and City B are the same distance from City C. City A is twice as large. What does the gravity model predict?
+right: C has more contact with A than with B
+wrong: C has more contact with B than with A
+wrong: C has the same contact with A and B
+wrong: C has no contact with either A or B
+why: At equal distances, the larger population has the stronger pull.
+
+topic: 6.4
+question: Which assumption of Christaller’s central place theory is least true in the real world?
+right: Land is flat, and travel is equally easy everywhere
+wrong: People need goods and services close to home
+wrong: Large cities offer more kinds of services than villages do
+wrong: Businesses need enough customers to survive
+why: Mountains, rivers and highways change where settlements grow, so real maps rarely show perfect hexagons.
+
+# 6.5 The Internal Structure of Cities
+
+topic: 6.5
+question: Which model shows a city as a set of rings around its downtown?
+right: Concentric zone model
+wrong: Sector model
+wrong: Multiple nuclei model
+wrong: Galactic city model
+why: Ernest Burgess based the concentric zone model on Chicago in the 1920s.
+
+topic: 6.5
+question: Which model shows a city growing in wedges along transportation lines?
+right: Sector model
+wrong: Concentric zone model
+wrong: Multiple nuclei model
+wrong: Galactic city model
+why: Homer Hoyt’s sector model shows wedges, such as industry along a railroad.
+
+topic: 6.5
+question: According to bid-rent theory, where is land usually the most expensive?
+right: In the central business district
+wrong: In the farthest suburbs
+wrong: On farmland outside the city
+wrong: Beside the airport at the edge of town
+why: Many businesses want the most accessible location, so they compete and push the price up.
+
+topic: 6.5
+question: Which model says that a city can have several centers, such as a port, a university and an airport?
+right: Multiple nuclei model
+wrong: Concentric zone model
+wrong: Sector model
+wrong: Rank-size model
+why: Chauncy Harris and Edward Ullman argued that cities grow around more than one center.
+
+topic: 6.5
+question: In many models of Latin American cities, what runs outward from the downtown?
+right: A spine of businesses and wealthy homes
+wrong: A ring of protected farmland
+wrong: A line of old factories only
+wrong: A wall that divides the city in half
+why: The commercial spine often has the best services, while many poorer areas are at the edges of the city.
+
+topic: 6.5
+question: In the concentric zone model, what is found in the zone of transition?
+right: Older housing mixed with factories
+wrong: Large new houses with wide yards
+wrong: Farms that sell food to the city
+wrong: The tallest office towers in the city
+why: This ring next to downtown was where many new immigrants first found cheap housing.
+
+topic: 6.5
+question: What is one weakness of the concentric zone model?
+right: It ignores highways, hills and rivers
+wrong: It leaves out the business district
+wrong: It has no place for people with low incomes
+wrong: It was based on cities in Africa
+why: The model was drawn from Chicago in the 1920s, before most families had cars.
+
+topic: 6.5
+question: Which model best fits a city where edge cities along a beltway do much of what downtown once did?
+right: Galactic city model
+wrong: Concentric zone model
+wrong: Sector model
+wrong: Central place model
+why: In the galactic, or peripheral, model, a highway loop links suburban centers around an older city.
+
+topic: 6.5
+question: Many models of Southeast Asian cities have no single business district. What is often the main center instead?
+right: An old colonial port zone
+wrong: A ring of high mountains
+wrong: A national park
+wrong: A large farm market in the suburbs
+why: Many of these cities grew around trade by sea, so the port was the focus.
+
+topic: 6.5
+question: Some models of African cities show three business districts. What explains this?
+right: Colonial, traditional and market areas each remain
+wrong: Three rivers divide most cities on the continent
+wrong: Three waves of car ownership built new highways
+wrong: Each district belongs to a different country
+why: Colonial powers built new centers beside older ones, and open-air markets formed a third.
+
+topic: 6.5
+question: A store owner will pay high rent for a spot downtown, but a homeowner will not. Which theory explains this?
+right: Bid-rent theory
+wrong: Rank-size rule
+wrong: Dependency theory
+wrong: Central place theory
+why: Stores earn more from a spot that many people can reach, so they outbid other uses.
+
+topic: 6.5
+question: In the Latin American city model, where do many of the poorest residents live?
+right: In settlements on the outer edge
+wrong: In towers along the main spine
+wrong: In mansions near the old plaza
+wrong: In lofts above downtown offices
+why: Newcomers often build homes at the edge of the city, where land is cheap but services are few.
+
+# 6.6 Density and Land Use
+
+topic: 6.6
+question: A city lets developers build new homes on empty lots inside the city. What is this called?
+right: Infilling
+wrong: Sprawl
+wrong: Redlining
+wrong: Annexation
+why: Infilling uses empty or underused land in built-up areas instead of spreading outward.
+
+topic: 6.6
+question: Which type of housing has the highest density?
+right: A high-rise apartment building
+wrong: A single-family house with a yard
+wrong: A pair of attached houses
+wrong: A farmhouse
+why: High-rises place many homes on a small amount of land.
+
+topic: 6.6
+question: Why are buildings usually taller near the center of a large city?
+right: Land costs more, so builders use more height
+wrong: The ground is softer in the center
+wrong: Laws require all suburbs to have low buildings
+wrong: People downtown prefer to climb stairs
+why: When land is expensive, building upward spreads the cost over more space.
+
+topic: 6.6
+question: A builder replaces two old houses with a 12-unit building. How does this change the neighborhood?
+right: Its housing density goes up
+wrong: Its housing density goes down
+wrong: It becomes a rural area
+wrong: It becomes a brownfield
+why: More homes on the same land means higher density.
+
+topic: 6.6
+question: Which feature is typical of low-density suburbs?
+right: Large yards and heavy use of cars
+wrong: Subway stations on almost every block
+wrong: Apartments above most of the shops
+wrong: Very little space between buildings
+why: Homes are spread out, so most trips are made by car.
+
+topic: 6.6
+question: A block of row houses and small apartment buildings has about 20 homes per acre. How would a planner describe it?
+right: Medium density
+wrong: Low density
+wrong: Rural density
+wrong: High density
+why: It has more homes per acre than single-family suburbs but fewer than high-rise areas.
+
+topic: 6.6
+question: Which invention made high-density office and apartment towers practical?
+right: The elevator
+wrong: The automobile
+wrong: The telephone
+wrong: The streetcar
+why: Safe elevators and steel frames in the late 1800s let cities build up instead of out.
+
+topic: 6.6
+question: A city’s rules allow only one house on each large lot. What is the most likely effect?
+right: Low density and higher housing costs
+wrong: High density and more bus riders
+wrong: More apartments near downtown
+wrong: More small shops on each block
+why: Zoning shapes density. When fewer homes can be built, each one tends to cost more.
+
+topic: 6.6
+question: Why does public transit usually work better in high-density areas?
+right: More riders live close to each stop
+wrong: Fewer people there need to travel
+wrong: Roads there are too short for cars
+wrong: Land there costs less to buy
+why: Buses and trains need many riders to pay for frequent service.
+
+topic: 6.6
+question: Houses in many US suburbs have garages facing the street. What does this show about the culture when they were built?
+right: Cars were central to daily life
+wrong: People rarely left their homes
+wrong: Most families worked at home
+wrong: Land was too costly for yards
+why: Homes reflect the technology and values of their time.
+
+topic: 6.6
+question: Which change is the best example of infilling?
+right: Townhouses on an old downtown parking lot
+wrong: A new subdivision on former cornfields
+wrong: A park at the edge of the suburbs
+wrong: A highway around the outside of the city
+why: Infilling builds on empty or underused land in areas that are already built up.
+
+# 6.7 Infrastructure
+
+topic: 6.7
+question: How can a new light rail line affect the area around its stations?
+right: It can attract homes and businesses
+wrong: It usually ends all car traffic
+wrong: It makes land there impossible to build on
+wrong: It lowers access to jobs
+why: The location and quality of infrastructure affect where economic and social development happens.
+
+topic: 6.7
+question: Which of these is part of a city’s infrastructure?
+right: Water pipes
+wrong: Population growth
+wrong: Local customs
+wrong: Election results
+why: Infrastructure includes roads, bridges, power lines, transit, water and sewer systems.
+
+topic: 6.7
+question: One neighborhood has poor bus service and few paved roads. What is a likely effect?
+right: Residents have a harder time reaching jobs
+wrong: Businesses rush to open there
+wrong: Land there becomes the most expensive in the city
+wrong: Residents have shorter trips than anyone else
+why: Uneven infrastructure can lead to uneven development.
+
+topic: 6.7
+question: A city’s old water pipes leak and contain lead. Why is this an infrastructure problem?
+right: Basic systems are failing to serve people safely
+wrong: The city has set aside too much land for parks
+wrong: The city’s population is spread too evenly
+wrong: The pipes were built by another country
+why: Poor infrastructure can harm health, and repairs often depend on local politics and money.
+
+topic: 6.7
+question: A new highway is built through the middle of an older neighborhood. What is one likely negative effect?
+right: It can divide the community and push people out
+wrong: It can make it impossible to drive to the suburbs
+wrong: It can lower the number of cars in the city
+wrong: It can turn the area into farmland
+why: In the mid-1900s, highway projects in many US cities cut through poor and minority neighborhoods.
+
+topic: 6.7
+question: A mayor adds bus routes only in neighborhoods that voted for the mayor. What does this show?
+right: Local politics can shape infrastructure
+wrong: Transit always follows population size
+wrong: Bus routes don’t affect where people work
+wrong: Cities have no choice about bus routes
+why: Decisions about infrastructure reflect who has power in a city.
+
+topic: 6.7
+question: A new subway station opens in an area with low rents. What is the most likely change over ten years?
+right: Property values rise near the station
+wrong: Shops leave because of the crowds
+wrong: The area’s population falls to zero
+wrong: Homes near the station lose power
+why: Better access makes land more valuable. That can help owners but hurt renters.
+
+topic: 6.7
+question: Heavy rain causes sewers to overflow into a city’s river. Which kind of project would best address the cause?
+right: Larger storm drains and more green space
+wrong: A new airport beside the river
+wrong: Taller office buildings downtown
+wrong: A longer highway to the newest outer suburbs
+why: Drains carry more water, and parks and rain gardens soak it up. Pavement makes flooding worse.
+
+topic: 6.7
+question: Why do businesses often choose cities with fast internet, good roads and reliable power?
+right: They lower the cost of doing business
+wrong: They remove the need for any workers
+wrong: They make the land free to use
+wrong: They keep all other companies away
+why: Good infrastructure attracts investment, so places that already have it often pull further ahead.
+
+topic: 6.7
+question: In some fast-growing cities, wealthy areas have piped water while poorer areas buy it from trucks. What is this an example of?
+right: Uneven access to infrastructure
+wrong: A high level of walkability
+wrong: Smart growth in the suburbs
+wrong: A gap between site and situation
+why: People without pipes often pay more for each gallon than people who have them.
+
+topic: 6.7
+question: Medellín, Colombia, built cable cars from hillside neighborhoods to its metro. What was a main goal?
+right: To link poorer residents to jobs and services
+wrong: To move farm goods down from the mountains
+wrong: To keep hillside residents out of downtown
+wrong: To replace the city’s metro with a cheaper system
+why: Steep hills had cut off these areas. Better transit cut travel time.
+
+# 6.8 Urban Sustainability
+
+topic: 6.8
+question: A neighborhood has shops, homes and offices within walking distance of each other. What is this called?
+right: Mixed land use
+wrong: Urban sprawl
+wrong: Single-use zoning
+wrong: Blockbusting
+why: Mixed land use can cut down on driving and make streets more active.
+
+topic: 6.8
+question: Why do some cities keep a greenbelt?
+right: To limit sprawl with a ring of protected open land
+wrong: To give factories and warehouses space to expand
+wrong: To mark the route of a subway line
+wrong: To separate rich and poor neighborhoods
+why: A greenbelt is land around a city where building is restricted.
+
+topic: 6.8
+question: What is one common criticism of smart growth and New Urbanist projects?
+right: They can make housing cost more
+wrong: They always create more sprawl
+wrong: They ban walking and cycling
+wrong: They remove all parks from a city
+why: These projects can improve an area, but higher prices may push out some residents.
+
+topic: 6.8
+question: What is transportation-oriented development?
+right: Homes and shops built close to transit stations
+wrong: Factories built far from all roads
+wrong: Parking lots built in place of parks and homes
+wrong: Highways built with no exits
+why: Living near transit lets people drive less.
+
+topic: 6.8
+question: Which feature best fits New Urbanism?
+right: Walkable streets with different types of housing
+wrong: Separate areas for homes, shops and offices
+wrong: Large lots that can be reached only by car
+wrong: A single factory surrounded by worker housing
+why: New Urbanism plans neighborhoods where daily needs are close to home.
+
+topic: 6.8
+question: What is one goal of slow-growth policies?
+right: To limit how fast a city adds buildings and people
+wrong: To stop people from walking or cycling in the city center
+wrong: To move all residents out to rural areas
+wrong: To raise the speed limits on city streets
+why: Some cities cap building permits. Critics say that this can raise housing prices.
+
+topic: 6.8
+question: Zoning in many suburbs keeps homes apart from stores. What is a likely result?
+right: Most errands need a car
+wrong: More people walk to work
+wrong: Homes and offices share buildings
+wrong: Transit serves every street
+why: Single-use zoning puts distance between daily activities.
+
+topic: 6.8
+question: A planner wants more people to walk to school and shops. Which change would help the most?
+right: Short blocks with sidewalks and crosswalks
+wrong: Wider roads with faster traffic
+wrong: Larger parking lots in front of grocery stores
+wrong: Longer streets that end in a circle
+why: Walkability depends on short, safe and direct routes.
+
+topic: 6.8
+question: A New Urbanist neighborhood opens, but only wealthy families can afford it. Which criticism does this support?
+right: It may cause de facto segregation
+wrong: It uses too much farmland
+wrong: It has too many kinds of residents
+wrong: It is too far from any sidewalk
+why: De facto means in practice, not by law. High prices can separate people by income and race.
+
+topic: 6.8
+question: Longtime residents say that new buildings make their old district look like everywhere else. What are they worried about losing?
+right: Its sense of place
+wrong: Its threshold
+wrong: Its rank in size
+wrong: Its situation
+why: Critics of some new projects say that they erase historic character.
+
+topic: 6.8
+question: Which plan is the best example of smart growth?
+right: Building homes and shops near an existing train line
+wrong: Building a mall beside a highway outside the city
+wrong: Adding lanes to a freeway through farmland
+wrong: Dividing a forest into five-acre house lots
+why: Smart growth puts new building where services already exist, which protects open land.
+
+# 6.9 Urban Data
+
+topic: 6.9
+question: A city surveys residents about how they feel about their neighborhood. Which kind of data is this?
+right: Qualitative
+wrong: Census counts
+wrong: Remote sensing
+wrong: Quantitative
+why: Field studies and stories give qualitative data about attitudes toward urban change.
+
+topic: 6.9
+question: Which source would give quantitative data about a city’s population?
+right: A census
+wrong: A resident’s diary
+wrong: A photo of a street
+wrong: An interview
+why: The census gives counts, ages and incomes in numbers.
+
+topic: 6.9
+question: Census data show that a neighborhood’s average income doubled in ten years. What might this suggest?
+right: Gentrification may be taking place
+wrong: The neighborhood has become rural
+wrong: Everyone there has the same job
+wrong: The city has stopped collecting data
+why: A fast rise in income can mean that wealthier people are moving in.
+
+topic: 6.9
+question: Why might a planner use interviews as well as census data?
+right: To learn why people feel the way they do
+wrong: To get an exact count of the population
+wrong: To measure the land area of the city
+wrong: To avoid talking with any residents
+why: Numbers show what changed. Stories help explain what it means to people.
+
+topic: 6.9
+question: Survey data show that a district’s population is getting younger. What might the city plan for?
+right: More schools and playgrounds
+wrong: More retirement homes and clinics
+wrong: Fewer teachers
+wrong: Fewer parks
+why: Changes in population help cities decide which services are needed.
+
+topic: 6.9
+question: A city wants to know how many people of each age live in each neighborhood. What should it use?
+right: Census data
+wrong: A photo essay
+wrong: A field interview
+wrong: A resident’s blog
+why: Census data are quantitative and cover every neighborhood.
+
+topic: 6.9
+question: A resident says, “I don’t know my neighbors anymore. All the old stores are gone.” How is this evidence useful?
+right: It shows an attitude toward change
+wrong: It gives the exact number of closed stores
+wrong: It proves that every resident agrees
+wrong: It measures the change in average rent
+why: Narratives are qualitative data. They show how change feels to one person.
+
+topic: 6.9
+question: Between two censuses, a district’s population rises, but its number of children falls. What is most likely moving in?
+right: Young adults without children
+wrong: Large families with babies
+wrong: Whole farm villages
+wrong: Families looking for schools
+why: Looking at population composition, not just size, shows who is moving in.
+
+topic: 6.9
+question: What is one limit of using only average income to study a city?
+right: It hides differences between neighborhoods
+wrong: It can’t be compared from one year to the next
+wrong: It is collected only from farmers
+wrong: It shows feelings but not facts
+why: An average can look healthy even when some areas are very poor. Smaller scales show more detail.
+
+topic: 6.9
+question: A student counts empty storefronts on ten blocks and interviews five shop owners. What has the student collected?
+right: Both quantitative and qualitative data
+wrong: Two sets of quantitative data
+wrong: Two sets of qualitative data
+wrong: Remote sensing and census data
+why: The count is quantitative. The interviews are qualitative.
+
+topic: 6.9
+question: Maps show that the homes with the most lead pipes are in the lowest-income areas. What can planners do with this pattern?
+right: Decide where to replace pipes first
+wrong: Prove that income causes lead pipes
+wrong: Show that all of the city is equally at risk
+wrong: Find out how residents feel about the city
+why: Comparing data on a map shows where needs overlap. It does not prove the cause.
+
+# 6.10 Challenges of Urban Changes
+
+topic: 6.10
+question: Banks once marked certain neighborhoods, often Black neighborhoods, as too risky for loans. What was this practice called?
+right: Redlining
+wrong: Blockbusting
+wrong: Infilling
+wrong: Gentrification
+why: Redlining kept many families from buying homes. It is now illegal, but its effects remain.
+
+topic: 6.10
+question: Wealthier people move into an older neighborhood, and rents rise. What is this process called?
+right: Gentrification
+wrong: Suburbanization
+wrong: Redlining
+wrong: Urban decay
+why: Gentrification can bring investment, but it can also push out longtime residents.
+
+topic: 6.10
+question: Real estate agents scared white homeowners into selling cheaply by saying that Black families were moving in. What was this called?
+right: Blockbusting
+wrong: Redlining
+wrong: Smart growth
+wrong: Filtering
+why: Agents then resold the homes at higher prices. The practice is now illegal.
+
+topic: 6.10
+question: Families build homes from scrap material on land they do not own at the edge of a fast-growing city. What is this area called?
+right: A squatter settlement
+wrong: An edge city
+wrong: A greenbelt
+wrong: A planned gated community
+why: Squatter settlements often lack clean water, power and legal rights to the land.
+
+topic: 6.10
+question: A city requires new apartment projects to include some lower-cost units. What is this policy called?
+right: Inclusionary zoning
+wrong: Redlining
+wrong: Blockbusting
+wrong: Urban sprawl
+why: Inclusionary zoning is one response to a lack of affordable housing.
+
+topic: 6.10
+question: What is a disamenity zone?
+right: A very poor area that lacks basic services
+wrong: A shopping district with many tourists
+wrong: A park that protects land from building
+wrong: A gated suburb with its own security
+why: These areas may lack water, sewers, power or police. Some are on steep hills or land that floods.
+
+topic: 6.10
+question: A city tears down an old, poor neighborhood to build a convention center. What is this kind of program called?
+right: Urban renewal
+wrong: Redlining
+wrong: Inclusionary zoning
+wrong: Suburbanization
+why: In the mid-1900s, urban renewal cleared many US neighborhoods. It brought new investment but forced many families to move.
+
+topic: 6.10
+question: A metropolitan area has 90 separate town governments. What problem does this fragmentation cause?
+right: Regional issues are hard to solve together
+wrong: Residents pay no taxes to any government
+wrong: All towns must follow the same mayor
+wrong: People can’t move from town to town
+why: Traffic, housing and pollution cross town lines, but each government makes its own rules.
+
+topic: 6.10
+question: Residents turn an empty lot into a community garden and start a farmers’ market. What problem are they most likely addressing?
+right: Poor access to fresh food
+wrong: A lack of highway lanes
+wrong: Too much office space
+wrong: High threshold for stores
+why: Local food movements are one response to food deserts in cities.
+
+topic: 6.10
+question: Why is land tenure a problem for families in squatter settlements?
+right: They can be forced out without legal title
+wrong: They must pay taxes in several countries
+wrong: They own more land than they can farm
+wrong: They can’t sell goods inside the city
+why: Tenure means the legal right to land. Without it, families risk eviction and rarely get loans.
+
+topic: 6.10
+question: A waste incinerator, a truck depot and a landfill are all placed near one low-income neighborhood. What is this an example of?
+right: Environmental injustice
+wrong: Inclusionary zoning
+wrong: Infilling
+wrong: Blockbusting
+why: Poor and minority communities often have less power to keep out polluting sites.
+
+topic: 6.10
+question: Which is a positive effect of gentrification that its supporters point to?
+right: Old buildings are repaired and tax income rises
+wrong: Longtime renters pay lower rents than before
+wrong: The neighborhood keeps all of its older stores
+wrong: Poor residents gain from fewer services
+why: Supporters point to investment and lower vacancy. Critics point to residents who are pushed out.
+
+# 6.11 Challenges of Urban Sustainability
+
+topic: 6.11
+question: An old factory site is polluted and cannot be reused until it is cleaned. What is it called?
+right: A brownfield
+wrong: A greenbelt
+wrong: An exurb
+wrong: An edge city
+why: Cities can clean up brownfields and turn them into parks, homes or businesses.
+
+topic: 6.11
+question: Which is a common result of urban sprawl?
+right: More driving and loss of farmland
+wrong: Shorter trips to work for everyone
+wrong: Smaller cities with higher density
+wrong: Less need for new roads
+why: Sprawl spreads low-density building over a wide area, which uses more land and energy.
+
+topic: 6.11
+question: Portland, Oregon, draws a line and limits building outside it. What is this line called?
+right: An urban growth boundary
+wrong: A relict boundary
+wrong: A fault line
+wrong: A zone of abandonment
+why: Growth boundaries are meant to protect farmland and steer building into the city.
+
+topic: 6.11
+question: What does a city’s ecological footprint measure?
+right: The land and resources needed to support it
+wrong: The number of parks and trees inside its borders
+wrong: The size of its largest building
+wrong: The age of its oldest streets
+why: Large cities use food, water and energy from far beyond their borders.
+
+topic: 6.11
+question: Several cities and counties plan their roads and water use together. What is this called?
+right: Regional planning
+wrong: Blockbusting
+wrong: Filtering
+wrong: Gerrymandering
+why: Pollution and traffic cross city limits, so cooperation can help.
+
+topic: 6.11
+question: Why do cities often stay hotter at night than the countryside around them?
+right: Pavement and buildings store heat
+wrong: Cities are closer to the equator
+wrong: Rural areas use more electricity
+wrong: City parks release heat after dark
+why: This is the urban heat island effect. Trees and light-colored roofs can lower it.
+
+topic: 6.11
+question: What is one criticism of urban growth boundaries?
+right: They can raise the price of housing
+wrong: They always destroy nearby farmland
+wrong: They force cities to use more land
+wrong: They stop any building in the city
+why: Limiting land for building can push up prices if the city does not build at higher density.
+
+topic: 6.11
+question: A state pays farmers to promise that their land will never be built on. What is this policy meant to do?
+right: Protect farmland from sprawl
+wrong: Move farms into the city center
+wrong: Turn farms into brownfields
+wrong: Raise the price of city apartments
+why: Farmland protection keeps open land near cities and slows sprawl.
+
+topic: 6.11
+question: Why can cleaning up a brownfield be better for a city than building on open land?
+right: It reuses land that already has roads and pipes
+wrong: It always costs less than building on a field
+wrong: It moves pollution into rural areas
+wrong: It keeps jobs far away from where people live
+why: Cleanup can be expensive, but it puts empty land back to use without adding sprawl.
+
+topic: 6.11
+question: Compared with a spread-out city of the same population, a compact city usually has which feature?
+right: Less energy used for each person’s travel
+wrong: More land used for each person’s home
+wrong: Longer drives between home and work
+wrong: More miles of road for each person
+why: Shorter trips and shared walls cut energy use.
+
+topic: 6.11
+question: In a fast-growing city, sewage flows untreated into a river that also supplies drinking water. What is the most direct risk?
+right: Waterborne disease
+wrong: Acid rain
+wrong: Soil erosion
+wrong: A heat island
+why: Sanitation is a major challenge where cities grow faster than their sewers.
+
+# 6.1 The Origin and Influences of Urbanization
+
+topic: 6.1
+picture: world-urban-share.svg
+describe: Column chart of the percent of the world’s population living in cities and towns. 1950: 30 percent. 1970: 37 percent. 1990: 43 percent. 2018: 55 percent.
+credit: Chart made for this site. Data: UN World Urbanization Prospects, 2018.
+question: Which change helps explain the pattern in this chart?
+right: People moved from farms to cities for work
+wrong: People left cities to start small farms
+wrong: Most countries closed their largest cities
+wrong: Rural families had fewer children than city families
+why: Migration to cities and births within cities raised the urban share. More than half of the world now lives in urban areas.
+
+topic: 6.1
+picture: city-sites.svg
+describe: Map of a coast with four places marked. A is high in the mountains. B is where a river meets a sheltered bay on the sea. C is in the middle of a desert. D is on a straight, open stretch of coast with no river.
+credit: Diagram made for this site.
+question: In 1700, merchants want to ship goods both inland and overseas. Which site is best?
+right: B
+wrong: A
+wrong: C
+wrong: D
+why: B has a sheltered harbor for ships and a river that leads inland. A city’s site shapes what it can do.
+
+# 6.2 Cities Across the World
+
+topic: 6.2
+picture: megacity-growth.svg
+describe: Bar chart of millions of people in four urban areas in 1990 and 2018. Tokyo, Japan: 32.5, then 37.5. New York, United States: 16.1, then 18.8. Delhi, India: 9.4, then 28.5. Lagos, Nigeria: 4.8, then 13.5.
+credit: Chart made for this site. Data: UN World Urbanization Prospects, 2018.
+question: Which conclusion does the chart support?
+right: Cities in developing countries grew the fastest
+wrong: Cities in the wealthiest countries lost people
+wrong: Lagos passed New York in total population
+wrong: All four cities grew at about the same rate
+why: Delhi and Lagos about tripled, while Tokyo and New York grew slowly.
+
+topic: 6.2
+picture: megacities.svg
+describe: World map with a dot for each of 33 urban areas of more than 10 million people in 2018. About 20 dots are in Asia, most of them in India, China and nearby countries. Six are in Latin America, three in Africa, two in the United States and two in Europe.
+credit: Map made for this site. Data: UN World Urbanization Prospects, 2018. Borders: Natural Earth, public domain.
+question: In 1950, only New York and Tokyo had more than 10 million people. What has changed since then?
+right: Most megacities are now outside the core
+wrong: Most megacities are now in Western Europe
+wrong: Megacities are now spread evenly over the land
+wrong: Megacities are now found only near the equator
+why: Most of today’s megacities are in the periphery and semiperiphery, above all in Asia.
+
+# 6.3 Cities and Globalization
+
+topic: 6.3
+picture: born-abroad.svg
+describe: Bar chart of the percent of people born in another country. London: 40.6 percent. All of England and Wales: 16.8 percent. New York City: 37.5 percent. All of the United States: 14.3 percent.
+credit: Chart made for this site. Data: UK Office for National Statistics, 2021; New York City Department of City Planning, 2023.
+question: What best explains the difference between each city and its country?
+right: World cities draw people from many countries
+wrong: World cities have fewer jobs than small towns
+wrong: Migrants are banned from living in rural areas
+wrong: Large cities have the cheapest housing
+why: Jobs, airports and existing migrant communities make world cities a common first stop.
+
+topic: 6.3
+picture: city-network.svg
+describe: Diagram of seven cities joined by lines for daily flights. City A has a line to all six other cities. B and C are also joined to each other, and so are F and G. D and E are joined only to A.
+credit: Diagram made for this site. The cities are made up.
+question: Based only on this map, which city is most likely a hub at the top of the urban hierarchy?
+right: A
+wrong: B
+wrong: F
+wrong: D
+why: City A is linked to all of the others, so people, money and ideas pass through it.
+
+# 6.4 The Size and Distribution of Cities
+
+topic: 6.4
+picture: largest-cities.svg
+describe: Two column charts of the three largest urban areas in millions of people. France, 2021: Paris 13.2, Lyon 2.3, Marseille 1.9. United States, 2020: New York 20.1, Los Angeles 13.2, Chicago 9.6.
+credit: Chart made for this site. Data: Insee, France; US Census Bureau.
+question: What does the chart show about Paris?
+right: It is a primate city
+wrong: It fits the rank-size rule
+wrong: It is larger than New York
+wrong: It is a boomburb
+why: Paris has far more than twice the population of Lyon. The US has no primate city.
+
+topic: 6.4
+picture: largest-cities.svg
+describe: Two column charts of the three largest urban areas in millions of people. France, 2021: Paris 13.2, Lyon 2.3, Marseille 1.9. United States, 2020: New York 20.1, Los Angeles 13.2, Chicago 9.6.
+credit: Chart made for this site. Data: Insee, France; US Census Bureau.
+question: What is a likely effect of the pattern shown for France?
+right: Jobs and investment gather around Paris
+wrong: Lyon has more power than the capital
+wrong: Services are spread evenly over the country
+wrong: People are leaving Paris for Marseille
+why: A primate city tends to draw a large share of a country’s business, transportation and culture.
+
+topic: 6.4
+picture: central-places.svg
+describe: Diagram of settlements on a flat plain divided into hexagons. One large settlement, X, is in the center. Several medium settlements, Y, are spaced evenly around it. Many small settlements, Z, are at the corners of the small hexagons.
+credit: Diagram made for this site, based on Walter Christaller’s model.
+question: In central place theory, where would you expect to find a heart surgeon?
+right: Only at X
+wrong: Only at Z
+wrong: At every Y and Z
+wrong: At X, Y and Z equally
+why: A rare service has a high threshold, so it needs the customers of the largest market area.
+
+topic: 6.4
+picture: city-pull.svg
+describe: Diagram of a city called Metro, with 8 million people, and three other cities. A has 4 million people and is 100 miles away. B has 1 million people and is 100 miles away. C has 4 million people and is 400 miles away.
+credit: Diagram made for this site. The cities are made up.
+question: The gravity model predicts that Metro has the most interaction with which city?
+right: A
+wrong: B
+wrong: C
+wrong: B and C equally
+why: A is as large as C but closer, and as close as B but larger.
+
+# 6.5 The Internal Structure of Cities
+
+topic: 6.5
+picture: city-models.svg
+describe: Three drawings of a city, colored by land use. A: a business center with rings around it. Factories are in the first ring, then lower-, middle- and higher-income homes. B: a business center with wedges of factories and homes that run outward. C: an irregular city with three separate business centers.
+credit: Diagram made for this site, based on well-known models of US cities.
+question: Which model did Homer Hoyt draw after studying rents along transportation lines?
+right: B
+wrong: A
+wrong: C
+wrong: A and C together
+why: B is the sector model. Hoyt found that rents followed wedges along railroads and main roads.
+
+topic: 6.5
+picture: city-models.svg
+describe: Three drawings of a city, colored by land use. A: a business center with rings around it. Factories are in the first ring, then lower-, middle- and higher-income homes. B: a business center with wedges of factories and homes that run outward. C: an irregular city with three separate business centers.
+credit: Diagram made for this site, based on well-known models of US cities.
+question: A city grew around a downtown, a port and an airport. Which drawing fits it best, and why?
+right: C, because it has more than one center
+wrong: A, because each area is a ring
+wrong: B, because its homes follow the roads
+wrong: A, because factories are near downtown
+why: C is the multiple nuclei model, by Chauncy Harris and Edward Ullman.
+
+topic: 6.5
+quote: The typical processes of the expansion of the city can best be illustrated, perhaps, by a series of concentric circles …
+credit: Ernest W. Burgess, “The Growth of the City,” 1925
+question: Which model was this sociologist describing?
+right: Concentric zone model
+wrong: Multiple nuclei model
+wrong: Central place theory
+wrong: Sector model
+why: Burgess studied Chicago. He argued that each zone tends to spread into the next one as a city grows.
+
+topic: 6.5
+picture: latin-american-city.svg
+describe: Diagram of a city with seven numbered parts. 1 is downtown and the market. 2 is a main road with shops and offices that runs out from downtown to 3, a mall. 4, homes of wealthy families, lies along that road. Around downtown are three rings: 5, older, well-built homes; 6, a mix of homes, some unfinished; and 7, homes the residents built themselves.
+credit: Diagram made for this site, based on the Griffin-Ford model.
+question: In this model, how does the location of the poorest residents differ from the concentric zone model?
+right: They live at the edge, not close to downtown
+wrong: They live close to downtown, not at the edge
+wrong: They live along the main road, not in a ring
+wrong: They live beside the mall, not near factories
+why: This is the Latin American city model. In Burgess’s model of a US city, the poorest residents live near downtown.
+
+# 6.6 Density and Land Use
+
+topic: 6.6
+picture: us-city-density.svg
+describe: Bar chart of people per square mile in 2020. New York: 29,298. San Francisco: 18,635. Chicago: 12,061. Houston: 3,599. Phoenix: 3,105.
+credit: Chart made for this site. Data: US Census Bureau, public domain.
+question: Houston and Phoenix grew mostly after cars became common. How does this help explain the chart?
+right: People could live far from work, so homes spread out
+wrong: People stopped moving to cities, so homes stayed empty
+wrong: People needed to walk to work, so homes were close
+wrong: People lost their cars, so homes moved downtown
+why: Older cities were built for walking, streetcars and trains, so more people live on each square mile.
+
+topic: 6.6
+picture: housing-types.svg
+describe: Drawing of three ways to build homes on the same amount of land. A: single-family houses with yards, 6 homes. B: a line of row houses, 24 homes. C: tall apartment towers, 200 homes.
+credit: Diagram made for this site.
+question: Which kind of housing would best support a subway line, and why?
+right: C, because many riders live close together
+wrong: A, because each house has room for a car
+wrong: B, because every home shares its walls
+wrong: A, because land there costs the least
+why: Trains cost a lot to run, so they need many riders near each station.
+
+# 6.7 Infrastructure
+
+topic: 6.7
+picture: rail-access.svg
+describe: Map of a city with one rail line. Neighborhoods A, B and C have stations, and the trip downtown takes 15, 12 and 25 minutes. Neighborhood D has no station, and the trip takes 70 minutes. Most jobs are downtown.
+credit: Diagram made for this site. The city is made up.
+question: A worker without a car lives in Neighborhood D. What is the most likely effect?
+right: It is harder to reach jobs than from A, B or C
+wrong: It is easier to reach jobs than from A, B or C
+wrong: The trip to work is shorter than from B
+wrong: The worker lives closest to a rail station
+why: Where infrastructure goes affects who can reach jobs, schools and hospitals.
+
+topic: 6.7
+picture: rail-access.svg
+describe: Map of a city with one rail line. Neighborhoods A, B and C have stations, and the trip downtown takes 15, 12 and 25 minutes. Neighborhood D has no station, and the trip takes 70 minutes. Most jobs are downtown.
+credit: Diagram made for this site. The city is made up.
+question: The city plans to add a station in Neighborhood D. Which policy would best protect the renters who live there now?
+right: Keep some homes there at lower rents
+wrong: Allow only new high-priced apartments
+wrong: Close the bus before the station opens
+wrong: Replace the homes with parking lots
+why: A new station can raise land values and rents. Affordable housing rules help residents stay and gain from the change.
+
+# 6.8 Urban Sustainability
+
+topic: 6.8
+picture: street-patterns.svg
+describe: Two street maps. In both, a home and a store are the same distance apart in a straight line. A has a grid of short blocks, and the walk takes 6 minutes. B has curved streets with dead ends that join one main road, and the walk takes 25 minutes.
+credit: Diagram made for this site.
+question: Which neighborhood better fits New Urbanism, and why?
+right: A, because short blocks make walking easy
+wrong: B, because dead ends keep traffic away
+wrong: A, because it has fewer places to cross
+wrong: B, because it has only one main road
+why: Connected streets shorten trips on foot. New Urbanism uses this idea to cut down on driving.
+
+topic: 6.8
+quote: Town and country must be married, and out of this joyous union will spring a new hope, a new life, a new civilisation.
+credit: Ebenezer Howard, Garden Cities of To-morrow, 1902
+question: Howard planned new towns surrounded by farmland. Which design idea of today is closest to his?
+right: Greenbelts
+wrong: Edge cities
+wrong: Blockbusting
+wrong: Highway loops
+why: Howard wanted a belt of open land to stop each town from sprawling. Cities such as London later created greenbelts.
+
+# 6.9 Urban Data
+
+topic: 6.9
+picture: detroit-population.svg
+describe: Column chart of the population of Detroit, Michigan, in thousands. 1950: 1,850. 1970: 1,511. 1990: 1,028. 2010: 714. 2020: 639.
+credit: Chart made for this site. Data: US Census Bureau, public domain.
+question: Which question about Detroit can this chart NOT answer?
+right: How did residents feel about the change?
+wrong: Did the city lose people after 1950?
+wrong: About how many people lived there in 1990?
+wrong: Was the city larger in 1970 than in 2010?
+why: Census counts are quantitative. Attitudes need qualitative data, such as interviews.
+
+topic: 6.9
+picture: neighborhood-survey.svg
+describe: Table of survey results for one neighborhood in Year 1 and Year 20. Population: 6,200, then 6,000. Typical monthly rent: $700, then $2,100. Adults with a college degree: 18 percent, then 64 percent. Lived there 10 years or more: 61 percent, then 22 percent. Empty buildings: 41, then 3.
+credit: Diagram made for this site. The neighborhood is made up.
+question: Which process do these survey results most likely show?
+right: Gentrification
+wrong: Redlining
+wrong: Counterurbanization
+wrong: Urban decay
+why: Rents and education levels rose, and most longtime residents were gone. The total population hardly changed.
+
+# 6.10 Challenges of Urban Changes
+
+topic: 6.10
+quote: … it is necessary that properties shall continue to be occupied by the same social and racial classes.
+credit: Federal Housing Administration, Underwriting Manual, 1936
+question: This government manual guided decisions about home loans. What did rules like this one lead to?
+right: Segregated neighborhoods with unequal wealth
+wrong: Mixed neighborhoods with equal wealth
+wrong: Lower prices for homes in every suburb
+wrong: More loans for Black families in new suburbs
+why: Most of these loans went to white families in white neighborhoods. Others lost the chance to build wealth by owning a home.
+
+topic: 6.10
+picture: detroit-population.svg
+describe: Column chart of the population of Detroit, Michigan, in thousands. 1950: 1,850. 1970: 1,511. 1990: 1,028. 2010: 714. 2020: 639.
+credit: Chart made for this site. Data: US Census Bureau, public domain.
+question: What new challenge did a change like this create for the city government?
+right: Fewer taxpayers to pay for the same streets and pipes
+wrong: Too many children for the schools that were open
+wrong: A shortage of empty land for any new buildings
+wrong: Too many workers for the factories to train
+why: Jobs and people moved to the suburbs and other regions. Many buildings were left empty, which formed zones of abandonment.
+
+# 6.11 Challenges of Urban Sustainability
+
+topic: 6.11
+picture: two-city-sizes.svg
+describe: Diagram of the land used by two urban areas that each have about 5 million people. Atlanta covers more than 4,000 square kilometers. Barcelona covers 162 square kilometers.
+credit: Diagram made for this site. Data: World Resources Institute, 2014.
+question: Which statement best explains how land use affects pollution in these two places?
+right: People in Atlanta drive farther, which burns more fuel
+wrong: People in Barcelona drive farther, which burns more fuel
+wrong: Atlanta has more people, so it creates more pollution
+wrong: Barcelona has less land, so its people use more fuel
+why: Atlanta’s emissions from transportation are about ten times Barcelona’s. Sprawl makes long car trips part of daily life.
+
+topic: 6.11
+picture: heat-island.svg
+describe: Line graph of air temperature across one city on a summer afternoon. Farms at the edge: 85 degrees. Suburb: 87. Shops: 89. Downtown: 92. A park next to downtown: 88. Suburb: 87. Farms: 85.
+credit: Diagram made for this site. The temperatures are an example of a common pattern.
+question: Based on this diagram, which change downtown would most likely lower the temperature there?
+right: Planting trees and adding parks
+wrong: Paving over the last empty lots
+wrong: Putting up taller office towers
+wrong: Widening the roads for more cars
+why: The park is cooler than the blocks around it. Plants give shade and release water, while pavement stores heat.
+
+=== TERMS ===
+
+# 6.1 The Origin and Influences of Urbanization
+
+topic: 6.1
+term: Urbanization
+meaning: The growth of cities and of the share of people who live in them
+
+topic: 6.1
+term: Site
+meaning: The physical features of the place where a city is built
+
+topic: 6.1
+term: Situation
+meaning: A city’s location compared with other places and routes
+
+topic: 6.1
+term: Suburbanization
+meaning: The movement of people from the city to communities just outside it
+
+topic: 6.1
+term: Streetcar suburb
+meaning: A community that grew along an early electric rail line in the late 1800s
+
+topic: 6.1
+term: Function
+meaning: The main job of a city, such as trade, mining or government
+
+topic: 6.1
+term: Natural harbor
+meaning: A deep, sheltered place on a coast that makes a good site for a port
+
+topic: 6.1
+term: Hinterland
+meaning: The area around a city that supplies it and buys from it
+
+# 6.2 Cities Across the World
+
+topic: 6.2
+term: Megacity
+meaning: An urban place with more than 10 million people
+
+topic: 6.2
+term: Edge city
+meaning: A business and shopping center outside the old downtown
+
+topic: 6.2
+term: Exurb
+meaning: A community beyond the suburbs
+
+topic: 6.2
+term: Metacity
+meaning: An urban area with more than 20 million people
+
+topic: 6.2
+term: Boomburb
+meaning: A suburb that grows very quickly into a large city
+
+topic: 6.2
+term: Decentralization
+meaning: The spread of jobs and stores from downtown to outer areas
+
+topic: 6.2
+term: Metropolitan area
+meaning: A large city together with its suburbs
+
+topic: 6.2
+term: Megalopolis
+meaning: A chain of cities that have grown together, such as Boston to Washington, DC
+
+topic: 6.2
+term: Suburb
+meaning: A mostly residential community just outside a city
+
+topic: 6.2
+term: Commuter
+meaning: A person who travels regularly between home and work
+
+# 6.3 Cities and Globalization
+
+topic: 6.3
+term: World city
+meaning: A center of global finance, culture and politics
+
+topic: 6.3
+term: Urban hierarchy
+meaning: A ranking of cities by size, functions and influence
+
+topic: 6.3
+term: Command center
+meaning: A city where decisions are made for companies around the world
+
+topic: 6.3
+term: Linkages
+meaning: Connections between cities, such as flights, trade and data cables
+
+topic: 6.3
+term: Network hub
+meaning: A central point in a network, such as an airport where many routes meet
+
+topic: 6.3
+term: Producer services
+meaning: Business help such as banking, law and advertising
+
+# 6.4 The Size and Distribution of Cities
+
+topic: 6.4
+term: Primate city
+meaning: The largest one in a country, with more than twice the people of the second
+
+topic: 6.4
+term: Threshold
+meaning: The smallest number of customers a business needs
+
+topic: 6.4
+term: Gravity model
+meaning: A way to predict contact between places from their size and distance
+
+topic: 6.4
+term: Rank-size rule
+meaning: A pattern where the second-largest city has half the people of the largest
+
+topic: 6.4
+term: Central place theory
+meaning: A model of how settlements are spaced to provide goods and services
+
+topic: 6.4
+term: Range
+meaning: The farthest distance people will travel to buy something
+
+topic: 6.4
+term: Hexagon
+meaning: The six-sided shape of a market area in Christaller’s model
+
+topic: 6.4
+term: Walter Christaller
+meaning: The German geographer who explained the spacing of settlements in 1933
+
+topic: 6.4
+term: Hamlet
+meaning: The smallest kind of settlement, with very few services
+
+topic: 6.4
+term: High-order good
+meaning: An expensive item that people rarely buy, such as a car
+
+topic: 6.4
+term: Low-order good
+meaning: A cheap item that people buy often, such as milk
+
+# 6.5 The Internal Structure of Cities
+
+topic: 6.5
+term: Bid-rent theory
+meaning: The idea that land costs more closer to the city center
+
+topic: 6.5
+term: Concentric zone model
+meaning: A city drawn as rings around downtown
+
+topic: 6.5
+term: Sector model
+meaning: A city drawn as wedges along transportation lines
+
+topic: 6.5
+term: Multiple nuclei model
+meaning: A city drawn with several separate centers of activity
+
+topic: 6.5
+term: Galactic city model
+meaning: A city drawn with edge cities joined by a highway loop
+
+topic: 6.5
+term: Ernest Burgess
+meaning: The sociologist who drew Chicago as a set of rings
+
+topic: 6.5
+term: Homer Hoyt
+meaning: The economist who drew cities as wedges in 1939
+
+topic: 6.5
+term: Zone of transition
+meaning: The ring beside downtown with factories and old, crowded housing
+
+topic: 6.5
+term: Commercial spine
+meaning: The line of shops and offices that runs out from downtown in the Latin American model
+
+# 6.6 Density and Land Use
+
+topic: 6.6
+term: Infilling
+meaning: Building on empty lots inside a city
+
+topic: 6.6
+term: Housing density
+meaning: The number of homes in an area of land
+
+topic: 6.6
+term: High-rise
+meaning: A tall building with many apartments or offices
+
+topic: 6.6
+term: Row house
+meaning: A home that shares side walls with the homes beside it
+
+topic: 6.6
+term: Single-family home
+meaning: A house built for one household, often with its own yard
+
+topic: 6.6
+term: Zoning
+meaning: Local rules about how each piece of land may be used
+
+# 6.7 Infrastructure
+
+topic: 6.7
+term: Infrastructure
+meaning: Basic systems such as roads, water pipes and power lines
+
+topic: 6.7
+term: Public transit
+meaning: Buses, trains and subways that anyone can ride for a fare
+
+topic: 6.7
+term: Sewer system
+meaning: Pipes that carry waste away from homes and streets
+
+topic: 6.7
+term: Power grid
+meaning: The network that brings electricity to homes and businesses
+
+topic: 6.7
+term: Light rail
+meaning: Electric trains that run on city streets or their own tracks
+
+# 6.8 Urban Sustainability
+
+topic: 6.8
+term: Greenbelt
+meaning: A ring of protected open land around a city
+
+topic: 6.8
+term: Mixed land use
+meaning: Homes, shops and offices together in one area
+
+topic: 6.8
+term: New Urbanism
+meaning: Planning walkable neighborhoods with many kinds of housing
+
+topic: 6.8
+term: Walkability
+meaning: How easy and safe it is to get around on foot
+
+topic: 6.8
+term: Smart growth
+meaning: Policies that guide new building toward areas that already have services
+
+topic: 6.8
+term: Slow-growth city
+meaning: A place that limits how quickly new homes and people are added
+
+topic: 6.8
+term: Sense of place
+meaning: The feelings and meaning that people attach to a location
+
+topic: 6.8
+term: De facto segregation
+meaning: Separation of groups that happens in practice, not by law
+
+# 6.9 Urban Data
+
+topic: 6.9
+term: Census
+meaning: An official count of a country’s population
+
+topic: 6.9
+term: Quantitative data
+meaning: Information in the form of numbers
+
+topic: 6.9
+term: Qualitative data
+meaning: Information in words or images, such as interviews
+
+topic: 6.9
+term: Field study
+meaning: Research done by visiting and observing a place
+
+topic: 6.9
+term: Census tract
+meaning: A small area used to report population counts for neighborhoods
+
+# 6.10 Challenges of Urban Changes
+
+topic: 6.10
+term: Redlining
+meaning: Refusing loans to people because of the neighborhood they live in
+
+topic: 6.10
+term: Blockbusting
+meaning: Using racial fear to get homeowners to sell cheaply
+
+topic: 6.10
+term: Gentrification
+meaning: Wealthier people moving into a poorer area and raising its costs
+
+topic: 6.10
+term: Squatter settlement
+meaning: Homes built on land the residents do not own or rent
+
+topic: 6.10
+term: Inclusionary zoning
+meaning: Rules that require some lower-cost homes in new projects
+
+topic: 6.10
+term: Environmental injustice
+meaning: Pollution that falls mostly on poor or minority neighborhoods
+
+topic: 6.10
+term: Urban renewal
+meaning: Clearing and rebuilding older parts of a city
+
+topic: 6.10
+term: Disamenity zone
+meaning: A very poor area without basic services such as water and power
+
+topic: 6.10
+term: Zone of abandonment
+meaning: An area where owners have left buildings empty
+
+topic: 6.10
+term: Land tenure
+meaning: The legal right to own or use a piece of ground
+
+topic: 6.10
+term: Food desert
+meaning: An area with little access to healthy, affordable groceries
+
+# 6.11 Challenges of Urban Sustainability
+
+topic: 6.11
+term: Brownfield
+meaning: A polluted former industrial site
+
+topic: 6.11
+term: Urban sprawl
+meaning: The spread of low-density building out from a city
+
+topic: 6.11
+term: Urban growth boundary
+meaning: A line that limits how far a city can spread
+
+topic: 6.11
+term: Ecological footprint
+meaning: The land and water needed to supply people and absorb their waste
+
+topic: 6.11
+term: Urban heat island
+meaning: A city area that stays warmer than the land around it
+
+topic: 6.11
+term: Regional planning
+meaning: Cities and counties working together on shared problems
+
+topic: 6.11
+term: Remediation
+meaning: Cleaning up pollution so that land can be used again
+
+topic: 6.11
+term: Sanitation
+meaning: Safe removal of sewage and garbage
+
+=== SORTS (for Sorting Office) ===
+
+topic: 6.1
+sort: Does each one describe a city’s site or its situation?
+group: Site (the place itself)
+item: It is built on a hill
+why: A hill is a physical feature of the place.
+item: It has a deep natural harbor
+why: The harbor is a physical feature of the place.
+item: It has rich soil
+why: Soil is a physical feature of the place.
+item: It has a mild climate
+why: Climate is a feature of the place itself.
+group: Situation (its connections)
+item: It is halfway between two large cities
+why: This compares it with other places.
+item: It lies on a major trade route
+why: This describes its connection to other places.
+item: It is an hour by train from the capital
+why: This describes its connection to the capital.
+item: It is near the border with Canada
+why: This compares it with another place.
+
+topic: 6.2
+sort: Which kind of place does each one describe?
+group: Megacity
+item: Delhi, with more than 28 million people
+why: It has far more than 10 million people.
+item: An urban area of 15 million people
+why: A megacity has more than 10 million people.
+group: Edge city
+item: Office towers and a mall beside a suburban highway
+why: An edge city is a business center outside downtown.
+item: Suburban workers drive here instead of downtown
+why: It has its own jobs and shops.
+group: Exurb
+item: Large houses among farms, past the last suburb
+why: Exurbs lie beyond the suburbs.
+item: Low-density homes with a very long commute
+why: Exurbs are far from most jobs.
+
+topic: 6.3
+sort: Is each one a sign of a world city?
+group: Sign of a world city
+item: Headquarters of global banks
+why: Finance is a key function of world cities.
+item: Nonstop flights to every continent people live on
+why: World cities are hubs of global networks.
+item: Offices of the United Nations
+why: International organizations add political influence.
+item: Media companies with viewers around the world
+why: World cities spread culture.
+group: Not a sign of one
+item: The largest land area in its country
+why: Influence matters, not land.
+item: An economy based on one nearby mine
+why: Its links depend on one product.
+item: Shops that serve only the farms nearby
+why: Its market area is local.
+
+topic: 6.4
+sort: Which concept about the size and spacing of cities does each one describe?
+group: Primate city
+item: Bangkok is many times larger than Thailand’s second-largest city
+why: One city is far larger than the rest.
+item: One city dominates a country’s economy and culture
+why: A primate city leads in more than population.
+group: Central place theory
+item: Small towns have a gas station, and big cities have surgeons
+why: Larger places offer more specialized services.
+item: Settlements are spaced to serve the people around them
+why: Each place serves its own market area.
+group: Gravity model
+item: Two big cities close together have the most travel between them
+why: Size and distance predict contact.
+item: Contact drops as the distance between cities grows
+why: Distance weakens the pull between places.
+
+topic: 6.5
+sort: Which model of a city does each one describe?
+group: Concentric zone
+item: Rings spread out from downtown
+why: Burgess drew the city as rings.
+item: New arrivals live close to downtown, and wealthier people live farther out
+why: Each ring has its own type of housing.
+group: Sector
+item: Wedges follow railroads and main roads
+why: Hoyt drew the city as wedges.
+item: Factories stretch along a rail line from the center
+why: Industry forms its own wedge.
+group: Multiple nuclei
+item: An airport and a university each become a center
+why: The city has more than one center.
+item: Downtown is only one of several business areas
+why: Activities gather around different centers.
+
+topic: 6.6
+sort: What density of housing does each one describe?
+group: Low density
+item: Houses with large yards and garages
+why: Few homes fit on each acre.
+item: A ranch house on a two-acre lot
+why: One home uses a lot of land.
+group: Medium density
+item: A line of row houses that share walls
+why: More homes fit than with separate houses.
+item: A building with four apartments on a small lot
+why: It is denser than a house but lower than a tower.
+group: High density
+item: A 40-story apartment tower
+why: Hundreds of homes stand on one lot.
+item: Blocks of ten-story buildings near a subway
+why: Many people live on each acre.
+
+topic: 6.7
+sort: Which kind of infrastructure is each one part of?
+group: Transportation
+item: Subway tunnels
+why: They move people.
+item: Bike lanes
+why: They move people.
+item: A bus station
+why: It moves people.
+group: Utilities
+item: Sewer pipes
+why: They carry waste away.
+item: Power lines
+why: They bring electricity.
+item: Water treatment plant
+why: It makes water safe to drink.
+group: Social services
+item: Public hospital
+why: It provides health care.
+item: Fire station
+why: It protects people.
+item: Public library
+why: It gives everyone access to information.
+
+topic: 6.8
+sort: Does each one limit sprawl or add to it?
+group: Limits sprawl
+item: A greenbelt around the city
+why: Building there is restricted.
+item: New homes on empty city lots
+why: Growth happens inside the city.
+item: Apartments above shops
+why: Mixed use puts more in less space.
+item: Homes built close to a transit station
+why: People can live at higher density and drive less.
+group: Adds to sprawl
+item: Large single-family lots far from downtown
+why: Low-density homes use a lot of land.
+item: A new highway to distant farmland
+why: It makes building farther out easier.
+item: Shopping centers that can be reached only by car
+why: They spread building out along roads.
+
+topic: 6.9
+sort: Is each source quantitative or qualitative?
+group: Quantitative (numbers)
+item: Census count of people in each block
+why: It is a count.
+item: Average rent in a neighborhood
+why: It is a number.
+item: The share of residents who ride the bus
+why: It is a percentage.
+item: The number of homes built in a year
+why: It is a count.
+group: Qualitative (descriptions)
+item: An interview with a longtime resident
+why: It records views in words.
+item: A video tour of a changing street
+why: It describes a place.
+item: Notes from a walk through a market
+why: They describe what someone saw.
+
+topic: 6.10
+sort: Which urban practice does each one describe?
+group: Redlining
+item: A bank refuses loans in certain neighborhoods
+why: The bank judged people by where they lived.
+item: Maps mark minority areas as “hazardous” for lending
+why: These maps shaped who could buy a home.
+group: Blockbusting
+item: An agent uses racial fear to get people to sell
+why: The agent profits by reselling the homes.
+item: Agents tell homeowners to sell before prices fall
+why: Panic selling was the goal.
+group: Gentrification
+item: Coffee shops and high rents replace older stores
+why: Wealthier newcomers change the area.
+item: Longtime renters can no longer afford to stay
+why: Rising costs push residents out.
+
+topic: 6.11
+sort: Is each one a challenge to urban sustainability or a response to it?
+group: Challenge
+item: Low-density building spreads over farms
+why: Sprawl uses land and energy.
+item: Untreated sewage flows into a river
+why: Poor sanitation harms health.
+item: Car exhaust creates smog
+why: Air quality is a major urban problem.
+item: Pavement traps heat in the summer
+why: Heat islands raise energy use and health risks.
+group: Response
+item: Cleaning up an old factory site for homes
+why: This is brownfield redevelopment.
+item: Drawing an urban growth boundary
+why: It limits how far building can spread.
+item: Paying farmers to keep their land as farms
+why: This is farmland protection.
+item: Counties sharing one transit plan
+why: This is regional planning.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 6.5
+year: 1811
+event: New York plans a grid of streets for most of Manhattan
+why: Straight streets made land easy to divide and sell as the city grew north.
+
+topic: 6.1
+year: 1825
+event: The Erie Canal opens and links New York City to the Great Lakes
+why: The better situation for trade helped make New York the country’s leading port.
+
+topic: 6.1
+year: 1851
+event: A census shows that more people in Britain live in towns than in the countryside
+why: Britain was the first large country to pass this point, because of its early factories.
+
+topic: 6.7
+year: 1863
+event: London opens the world’s first underground railway
+why: Trains let people live farther from their jobs.
+
+topic: 6.6
+year: 1885
+event: The Home Insurance Building, often called the first skyscraper, is finished in Chicago
+why: Steel frames and elevators let cities grow upward.
+
+topic: 6.1
+year: 1888
+event: Richmond, Virginia, opens a large electric streetcar system
+why: Streetcars soon helped suburbs grow in many US cities.
+
+topic: 6.9
+year: 1890
+event: Jacob Riis publishes How the Other Half Lives, about New York’s slums
+why: His photos and stories gave readers qualitative evidence of crowded housing.
+
+topic: 6.8
+year: 1898
+event: Ebenezer Howard publishes his plan for garden cities
+why: His idea of towns ringed by open land shaped later greenbelts.
+
+topic: 6.6
+year: 1916
+event: New York City passes the first citywide zoning law in the US
+why: It set rules for the height and use of buildings.
+
+topic: 6.5
+year: 1925
+event: Ernest Burgess publishes his concentric zone model of Chicago
+why: It was the first well-known model of a city’s internal structure.
+
+topic: 6.4
+year: 1933
+event: Walter Christaller publishes central place theory
+why: It explained the size and spacing of settlements in southern Germany.
+
+topic: 6.10
+year: 1934
+event: Congress creates the Federal Housing Administration
+why: It made home loans easier to get, but its rules favored white neighborhoods.
+
+topic: 6.5
+year: 1945
+event: Chauncy Harris and Edward Ullman publish the multiple nuclei model
+why: They showed that a city can grow around several centers.
+
+topic: 6.1
+year: 1947
+event: Building begins on Levittown, New York, a suburb of thousands of similar houses
+why: Mass-produced homes and government-backed loans sped up suburbanization. Black families were kept out.
+
+topic: 6.7
+year: 1956
+event: The Federal-Aid Highway Act funds the US interstate system
+why: Highways sped up suburban growth and cut through many city neighborhoods.
+
+topic: 6.2
+year: 1960
+event: Brazil moves its capital inland to the new city of Brasília
+why: The government hoped to draw people and investment away from the coast.
+
+topic: 6.10
+year: 1968
+event: The Fair Housing Act bans housing discrimination in the US
+why: It outlawed practices such as blockbusting and redlining.
+
+topic: 6.11
+year: 1979
+event: Portland, Oregon, adopts its urban growth boundary
+why: It limits building outside the line to protect farms and forests.
+
+topic: 6.2
+year: 1991
+event: Joel Garreau’s book Edge City names a new kind of suburban center
+why: He described places with more jobs than bedrooms.
+
+topic: 6.1
+year: 2007
+event: The world’s urban population passes its rural population, by UN estimates
+why: For the first time, more than half of all people lived in cities and towns.
+
+topic: 6.7
+year: 2014
+event: Flint, Michigan, switches its water source, and lead begins to enter its tap water
+why: Old pipes and poor decisions put residents of a low-income city at risk.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 6.3, 6.5, 6.7, 6.10
+group: World cities
+words: New York, London, Tokyo, Paris
+why: These cities have a strong effect on the world economy and culture.
+group: Parts of a city’s infrastructure
+words: Bridges, Sewers, Power lines, Subways
+why: These systems keep a city running.
+group: Models of city structure
+words: Concentric zone, Sector, Multiple nuclei, Galactic
+why: Each model explains how land is used in a city.
+group: Housing problems
+words: Redlining, Blockbusting, High rents, Evictions
+why: Each one has made it harder for people to find or keep a home.
+
+topic: 6.1, 6.2
+group: Places outside downtown
+words: Suburb, Exurb, Edge city, Boomburb
+why: Each one grew as cities spread outward.
+group: Metacities
+words: Tokyo, Delhi, Shanghai, Mexico City
+why: Each has more than 20 million people.
+group: Good features of a city’s site
+words: Harbor, Fresh water, Flat land, Rich soil
+why: These physical features help a city begin and grow.
+group: What drives urbanization
+words: Migration, Factory jobs, New highways, Birth rates
+why: Each one can make cities grow.
+
+topic: 6.3, 6.4
+group: Words in central place theory
+words: Threshold, Range, Hexagon, Market area
+why: Christaller used these ideas to explain the spacing of settlements.
+group: Primate cities
+words: Bangkok, Paris, Buenos Aires, Cairo
+why: Each is far larger than any other city in its country.
+group: Low-order goods
+words: Milk, Bread, Gasoline, Toothpaste
+why: People buy these often and close to home.
+group: What links world cities
+words: Airlines, Data cables, Shipping, Bank transfers
+why: These networks move people, information, goods and money.
+
+topic: 6.5, 6.6
+group: People who modeled US cities
+words: Burgess, Hoyt, Harris, Ullman
+why: They made the concentric zone, sector and multiple nuclei models.
+group: Kinds of homes
+words: Row house, High-rise, Duplex, Ranch house
+why: They differ in density.
+group: Shapes in city models
+words: Ring, Wedge, Spine, Cluster
+why: Different models use different shapes.
+group: What downtown land often holds
+words: Banks, Theaters, Law offices, Hotels
+why: These uses can pay high rent for a central spot.
+
+topic: 6.7, 6.8
+group: Public transit
+words: Bus, Subway, Light rail, Ferry
+why: These carry many riders at once.
+group: Utilities
+words: Water, Electricity, Sewer, Natural gas
+why: Homes and businesses depend on these systems.
+group: Helps make a street walkable
+words: Sidewalk, Crosswalk, Short block, Street trees
+why: Each one makes walking safer or easier.
+group: Praise for smart growth
+words: Less sprawl, Shorter trips, Varied housing, Cleaner air
+why: Supporters list these as benefits.
+
+topic: 6.9, 6.10
+group: Quantitative urban data
+words: Census count, Average rent, Crime rate, Median age
+why: Each one is a number.
+group: Qualitative urban data
+words: Interview, Diary, Photo essay, Field notes
+why: Each one describes a place in words or pictures.
+group: Services a disamenity zone may lack
+words: Clean water, Police, Paved roads, Trash pickup
+why: These areas are cut off from basic city services.
+group: Causes of residents being pushed out
+words: Eviction, Rising rent, Urban renewal, Higher taxes
+why: Each one can force people to move.
+
+topic: 6.10, 6.11
+group: Unfair housing practices
+words: Redlining, Blockbusting, Steering, Race covenants
+why: Each one kept neighborhoods segregated.
+group: Ways to limit sprawl
+words: Greenbelt, Growth boundary, Infilling, Farmland trust
+why: Each one protects land outside the city.
+group: Air and water problems
+words: Smog, Sewage, Runoff, Acid rain
+why: Cities must manage pollution.
+group: Names for informal settlements
+words: Favela, Shantytown, Barriada, Bidonville
+why: Different countries use different words for areas where residents built their own homes.
+
+topic: 6.2, 6.4, 6.11
+group: Concepts about city size
+words: Primate city, Rank-size rule, Gravity model, Hierarchy
+why: Each one helps explain the size of cities or the links between them.
+group: Causes of an urban heat island
+words: Dark roofs, Asphalt, Few trees, Car engines
+why: Each one adds or traps heat.
+group: Megacities in South Asia
+words: Dhaka, Karachi, Mumbai, Kolkata
+why: Each has more than 10 million people.
+group: Reuses for a brownfield
+words: Park, Solar farm, Apartments, Stadium
+why: Cleaned-up land can serve the city again.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 6.4
+picture: largest-cities.svg
+describe: Two column charts of the three largest urban areas in millions of people. France, 2021: Paris 13.2, Lyon 2.3, Marseille 1.9. United States, 2020: New York 20.1, Los Angeles 13.2, Chicago 9.6.
+credit: Chart made for this site. Data: Insee, France; US Census Bureau.
+question: Which country has a primate city, and how does the chart show it?
+right: France, because Paris is several times larger than Lyon
+wrong: France, because it has three cities on the chart
+wrong: The United States, because New York is largest
+wrong: The United States, because its cities are far apart
+why: A primate city is more than twice as large as the next city and holds a large share of a country’s power. Paris is more than five times as large as Lyon.
+question: Under the rank-size rule, about how large would Lyon be?
+right: 6.6 million
+wrong: 13.2 million
+wrong: 2.3 million
+wrong: 26.4 million
+why: The rule says the second-largest city should have half the population of the largest: 13.2 divided by 2 is 6.6.
+question: Which best explains how Paris became so dominant?
+right: Government and railroads were centered there
+wrong: It is the only city in France with access to a river
+wrong: French law stops people from moving to other cities
+wrong: It has the lowest housing costs in the country
+why: France’s kings and later governments put power, roads and rail lines in Paris, so businesses and people followed.
+write: Explain ONE negative effect that a primate city can have on the rest of a country.
+earns: Describes a specific effect, such as jobs, money or young workers leaving other places
+earns: Explains how the primate city’s size or power causes it
+example: A primate city attracts most of the new jobs and investment. Young people leave smaller cities and rural areas to find work there, so those places have fewer workers and less tax money for schools and roads.
+
+topic: 6.10
+picture: neighborhood-survey.svg
+describe: Table of survey results for one neighborhood in Year 1 and Year 20. Population: 6,200, then 6,000. Typical monthly rent: $700, then $2,100. Adults with a college degree: 18 percent, then 64 percent. Lived there 10 years or more: 61 percent, then 22 percent. Empty buildings: 41, then 3.
+credit: Diagram made for this site. The neighborhood is made up.
+question: Which process do these numbers show?
+right: Gentrification
+wrong: White flight
+wrong: Redlining
+wrong: Suburbanization
+why: Rent and education levels rose sharply while most longtime residents left. Those are signs of gentrification.
+question: Which number best shows that longtime residents were displaced?
+right: The share living there 10 years or more
+wrong: The number of empty buildings
+wrong: The total population of the neighborhood
+wrong: The share of adults with a college degree
+why: That share fell from 61 to 22 percent while the population hardly changed, so new people replaced old residents.
+question: Which piece of qualitative data would help explain these numbers?
+right: Interviews with families who moved away
+wrong: The average age of residents in each year
+wrong: The number of buses that stop there each day
+wrong: The price of homes in Year 10
+why: Qualitative data describes experiences and opinions in words. The other choices are numbers, which are quantitative data.
+write: Explain ONE policy a city could use to help longtime residents stay in a neighborhood like this one.
+earns: Names a specific policy, such as limits on rent increases or affordable housing rules
+earns: Explains how it would help people with lower incomes stay
+example: The city could use inclusionary zoning, which requires builders to set aside some new apartments at lower rents. Families who can’t pay the higher prices would still have a place to live near their jobs and schools.
+
+topic: 6.8
+picture: street-patterns.svg
+describe: Two street maps. In both, a home and a store are the same distance apart in a straight line. A has a grid of short blocks, and the walk takes 6 minutes. B has curved streets with dead ends that join one main road, and the walk takes 25 minutes.
+credit: Diagram made for this site.
+question: Why does the walk take longer in B?
+right: The streets don’t connect to each other
+wrong: The store is farther away in a straight line
+wrong: The blocks in B are shorter than those in A
+wrong: People in B walk more slowly than people in A
+why: Dead ends push everyone out to one main road, so a short distance turns into a long trip.
+question: Which pattern of growth is B most typical of?
+right: Suburban sprawl
+wrong: Infill development
+wrong: A greenbelt
+wrong: A squatter settlement
+why: Sprawl often has curved streets, dead ends and homes separated from stores, so people need cars.
+question: Which change would make B more sustainable?
+right: Adding walking paths and stores near homes
+wrong: Widening the main road for faster traffic
+wrong: Building larger yards around each home
+wrong: Moving the store farther from the homes
+why: Mixed land use and walking paths let people make trips without a car, which cuts pollution.
+write: Explain ONE criticism of New Urbanism or other smart growth policies.
+earns: Gives a specific criticism, such as higher housing costs or loss of a place’s character
+earns: Explains how the policy causes that problem
+example: Walkable neighborhoods with shops and transit are popular, so homes there often become expensive. People with lower incomes may not be able to afford them, which can increase segregation by income.
+
+topic: 6.2
+picture: megacity-growth.svg
+describe: Bar chart of millions of people in four urban areas in 1990 and 2018. Tokyo, Japan: 32.5, then 37.5. New York, United States: 16.1, then 18.8. Delhi, India: 9.4, then 28.5. Lagos, Nigeria: 4.8, then 13.5.
+credit: Chart made for this site. Data: UN World Urbanization Prospects, 2018.
+question: Which two urban areas more than doubled between 1990 and 2018?
+right: Delhi and Lagos
+wrong: Tokyo and New York
+wrong: Tokyo and Delhi
+wrong: New York and Lagos
+why: Delhi went from 9.4 to 28.5 million and Lagos from 4.8 to 13.5 million. Tokyo and New York grew much more slowly.
+question: What best explains why those two grew so quickly?
+right: Migration from rural areas and high birth rates
+wrong: Migration from Europe to find factory jobs
+wrong: The movement of people from cities to suburbs
+wrong: A rise in the average age of the population
+why: In developing countries, people move from farms to cities for work, and cities also grow from natural increase.
+question: Which problem is most likely when a city grows faster than its services?
+right: Homes are built without clean water or sewers
+wrong: Too many apartments sit empty for years
+wrong: Public transit runs with too few riders
+wrong: Schools close because there are too few children
+why: Newcomers often settle in informal settlements, where the government has not yet built water, sewer or power lines.
+write: Explain ONE way a city government could improve life in informal settlements.
+earns: Describes a specific action, such as giving residents legal rights to land or adding water lines
+earns: Explains how it would improve residents’ lives
+example: The government could give residents legal ownership of the land they live on. People who know they won’t be forced out are more willing to improve their homes, and the city can add water and power lines.
+
+=== CHARTS (for Skyline) ===
+
+topic: 6.1
+chart: People living in cities and towns
+number: #%
+unit: of the country
+when: 2025
+credit: World Bank, from United Nations estimates
+think: Countries with more factory and service jobs tend to be more urban. Where most people still farm, more of them live in the countryside.
+bar: Singapore
+amount: 100
+why: The whole country is one city.
+bar: Japan
+amount: 92.3
+why: Its mountains leave little flat land, so people crowd into coastal cities.
+bar: Brazil
+amount: 88.2
+why: People left the poor, dry northeast for large cities in the last century.
+bar: United States
+amount: 80.2
+why: Suburbs count as part of urban areas.
+bar: China
+amount: 66.3
+why: Hundreds of millions of people have moved from farms to cities since 1980.
+bar: India
+amount: 35.7
+why: It has huge cities, but most people still live in villages.
+bar: Ethiopia
+amount: 24.1
+why: Most families farm, though its cities are growing fast.
+bar: Niger
+amount: 18.4
+why: Most people raise crops and animals outside the cities.
+question: Where are cities growing the fastest today?
+right: In less developed countries in Africa and Asia
+wrong: In the oldest industrial cities of Europe
+wrong: In rural parts of North America
+wrong: In countries that are already over 90% urban
+why: Countries that are mostly rural have the most people left to move. High birth rates add to their cities as well.
+
+topic: 6.2
+chart: Population of the urban area
+unit: million people
+when: 2025
+credit: United Nations estimates, as listed on Wikipedia, List of largest cities
+think: A megacity has more than 10 million people. The biggest ones used to be in rich countries. Which regions have most of them now?
+bar: Dhaka
+amount: 36.6
+why: People leave flooded farmland in Bangladesh for jobs in its clothing factories.
+bar: Tokyo
+amount: 33.4
+why: It was the world’s largest for decades, but Japan’s population is now shrinking.
+bar: Delhi
+amount: 30.2
+why: It has more than tripled since 1990 as people arrived from northern India.
+bar: Cairo
+amount: 25.6
+why: Almost all of Egypt’s people live along the Nile, and it’s the largest city there.
+bar: Mumbai
+amount: 20.2
+why: It’s India’s center for banking and film, on a crowded peninsula.
+bar: New York
+amount: 13.9
+why: It’s a world city, but it isn’t growing nearly as fast as cities in Asia.
+bar: London
+amount: 10.4
+why: It was the largest city on Earth in the 1800s.
+question: London and New York are smaller than Dhaka. Why are they still called world cities?
+right: Their banks and companies shape the world economy
+wrong: They have the most people per square mile
+wrong: They are the capitals of the largest countries
+wrong: They are growing faster than any megacity
+why: A world city has power over money, culture and politics. That isn’t the same thing as having the most people.
+
+topic: 6.2
+chart: People living in Shenzhen, China
+unit: million people
+credit: China’s national censuses
+think: In 1980 China made Shenzhen a special economic zone, where foreign companies could build factories. It’s next to Hong Kong, a major port.
+bar: 1982
+amount: 0.4
+why: Two years into the zone, it was still mostly fishing towns and farms.
+bar: 1990
+amount: 1.7
+why: Factories were drawing young workers from all over China.
+bar: 2000
+amount: 7
+why: It had grown to four times its size in ten years.
+bar: 2010
+amount: 10.4
+why: It had become a megacity.
+bar: 2020
+amount: 17.6
+why: It’s now a center for technology companies, not only factories.
+question: What kind of migration built Shenzhen?
+right: People moving from rural areas for factory jobs
+wrong: Refugees leaving a war in a nearby country
+wrong: Retired people looking for warm weather
+wrong: Farmers looking for more land to plant
+why: This is rural-to-urban migration. Jobs were the pull factor, and low farm incomes were the push factor.
+
+topic: 6.6
+chart: People per square mile
+unit: people
+when: 2020
+credit: US Census Bureau, as listed on Wikipedia, List of United States cities by population
+think: Cities that grew up before cars were built close together. Cities that grew after cars spread out. City limits matter too, since some cities took in a lot of empty land.
+bar: New York
+amount: 29298
+why: It’s full of apartment towers and grew up around trains and walking.
+bar: San Francisco
+amount: 18635
+why: It has water on three sides, so it couldn’t spread out.
+bar: Boston
+amount: 13989
+why: It’s an old port city with row houses and narrow streets.
+bar: Los Angeles
+amount: 8304
+why: It’s known for sprawl, but its houses and apartments sit close together.
+bar: Denver
+amount: 4674
+why: It has many single-family homes with yards. The airport covers a lot of land too.
+bar: Houston
+amount: 3599
+why: It grew with the car, has no zoning code, and spread across flat land.
+bar: Jacksonville
+short: Jackson­ville
+amount: 1271
+why: It merged with its county, so its limits take in a lot of open land.
+bar: Anchorage
+amount: 171
+why: Its city limits take in mountains and forest where almost no one lives.
+question: Why are older eastern cities usually denser than cities in the South and West?
+right: They were built before most people had cars
+wrong: They have more land inside their city limits
+wrong: They banned apartment buildings early on
+wrong: They have more farms inside the city
+why: People had to walk or ride a streetcar, so homes, shops and jobs were built close together. Cars let later cities spread out.
+
+topic: 6.7
+chart: Workers who ride transit to work
+number: #%
+unit: of workers
+when: 2024
+credit: US Census Bureau, as listed on Wikipedia, List of US cities with high transit ridership
+think: Trains and buses work best where many people live and work close to a stop. Low density makes transit cost more for each rider.
+bar: New York City
+amount: 48.7
+why: The subway runs all night, and most jobs and homes are near a station.
+bar: Washington, DC
+amount: 26.6
+why: Its Metro was planned to carry federal workers downtown.
+bar: San Francisco
+amount: 25
+why: It’s dense, and parking is hard to find and costs a lot.
+bar: Chicago
+amount: 20.5
+why: Its elevated trains have run downtown since the 1890s.
+bar: Seattle
+amount: 15
+why: It relies on buses and has been adding light rail.
+bar: Los Angeles
+amount: 6.2
+why: Jobs are spread over a huge area, so most people drive.
+question: What would do the most to help a city’s transit system get more riders?
+right: Building homes and shops close to stations
+wrong: Spreading new homes farther from downtown
+wrong: Adding free parking next to every office
+wrong: Allowing only houses near the train line
+why: This is called transit-oriented development. Riders need homes and places to go that they can walk to from a stop.
+
+topic: 6.10
+chart: City residents who live in slums
+number: #%
+unit: of people in cities
+when: 2022
+credit: World Bank, from UN-Habitat estimates
+think: The UN counts a home as a slum when it lacks something basic, such as clean water, a toilet, or enough space. It happens when cities grow faster than they can build.
+bar: Niger
+amount: 70.4
+why: It’s one of the poorest countries, and its cities have little money for pipes and roads.
+bar: Ethiopia
+amount: 64.3
+why: People move to its cities faster than housing and water lines can be built.
+bar: Bangladesh
+amount: 51.5
+why: Many people come to Dhaka after floods and find only crowded housing.
+bar: Nigeria
+amount: 48.5
+why: Part of Lagos is built on stilts over the water.
+bar: Kenya
+amount: 40.5
+why: Kibera, in Nairobi, is one of the best-known informal settlements in Africa.
+bar: China
+amount: 26.3
+why: Cities built a great deal of housing, but many migrants still live in crowded rooms.
+bar: Mexico
+amount: 17.6
+why: Many homes on the edges of cities were built by the families who live in them.
+bar: South Korea
+amount: 4.5
+why: It cleared most of its slums and built apartment towers as it grew richer.
+question: Why do squatter settlements often form at the edge of a city?
+right: The land is cheap or unclaimed, and new arrivals can’t afford more
+wrong: City governments build them there for tourists
+wrong: Factories and offices are always at the edge
+wrong: Wealthy families move there to be near transit
+why: People who arrive with little money build where no one stops them. These places often lack legal ownership, water and power.
+
+topic: 6.10
+chart: People living in Detroit
+unit: thousand people
+credit: US Census Bureau
+think: Detroit grew with the car industry. Then highways and new suburbs pulled people out, and car plants closed or moved.
+bar: 1950
+amount: 1850
+why: This was the peak, when car plants were hiring.
+bar: 1970
+amount: 1511
+why: White families were leaving for the suburbs, and plants were moving out of the city.
+bar: 1990
+amount: 1028
+why: Car companies had closed plants as foreign cars gained ground.
+bar: 2010
+amount: 714
+why: The recession that began in 2007 hit car makers and homeowners hard.
+bar: 2020
+amount: 639
+why: It had lost about two thirds of its people since 1950.
+question: What problem does a city face when it loses this many people?
+right: Fewer taxpayers have to pay for the same streets and pipes
+wrong: Rents rise because there aren’t enough homes
+wrong: Traffic gets worse on every street
+wrong: It has to build new schools every year
+why: The roads, pipes and schools were built for many more people. With less tax money, services get worse, and more people leave.

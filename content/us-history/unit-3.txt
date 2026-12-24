@@ -1,0 +1,2493 @@
+# US History, Period 3: 1754–1800
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 3.1 Contextualizing Period 3
+
+topic: 3.1
+question: What led to the American Revolution?
+right: Britain tightened control over the colonies
+wrong: France offered the colonies their independence
+wrong: Britain gave the colonies seats in Parliament
+wrong: Spain claimed all the land east of the Mississippi
+why: Colonists who were used to self-government resisted new taxes and rules.
+
+topic: 3.1
+question: What challenge did the new nation face after independence?
+right: Creating a government that would last
+wrong: Paying Britain for the cost of the war
+wrong: Choosing a king from among the generals
+wrong: Winning back land lost to Spain
+why: Americans tried the Articles of Confederation before writing the Constitution.
+
+topic: 3.1
+question: What did many colonists believe about their rights before 1763?
+right: They had the same rights as people in England
+wrong: They had fewer rights than people in France
+wrong: They had rights only if the king liked them
+wrong: They had given up their rights by moving
+why: This belief made new British taxes feel like an attack on their freedom.
+
+topic: 3.1
+question: What had Britain mostly done with the colonies before the 1760s?
+right: Let them run many of their own affairs
+wrong: Let them trade freely with every nation
+wrong: Kept large armies in every colonial town
+wrong: Sent members of Parliament to govern them
+why: This loose control is called salutary neglect. Colonists did not want to lose it.
+
+topic: 3.1
+question: Which event began the fight over who would control land west of the Appalachians?
+right: The French and Indian War
+wrong: The Whiskey Rebellion
+wrong: The Boston Tea Party
+wrong: The signing of the Constitution
+why: British, French and Native people all claimed the Ohio Valley in 1754.
+
+topic: 3.1
+question: What did Americans argue about after winning independence?
+right: How strong the national government should be
+wrong: Whether to become part of Spain
+wrong: Whether to bring back King George III
+wrong: How to return the western land to France
+why: This debate led from the Articles of Confederation to the Constitution.
+
+# 3.2 The Seven Years’ War (The French and Indian War)
+
+topic: 3.2
+question: What was a main cause of the French and Indian War?
+right: Rival claims to the Ohio River Valley
+wrong: A dispute over taxes on tea and paper
+wrong: A slave uprising in the British West Indies
+wrong: The colonies’ demand for independence
+why: Britain, France and Native nations all had interests in the region.
+
+topic: 3.2
+question: What did Britain gain by winning the war in 1763?
+right: France’s land in Canada
+wrong: Spain’s silver mines in Mexico
+wrong: All of the land west of the Rocky Mountains
+wrong: The port of New Orleans
+why: France gave up nearly all of its land in mainland North America.
+
+topic: 3.2
+question: How did the French and Indian War affect Britain’s finances?
+right: It left Britain deeply in debt
+wrong: It gave Britain great wealth in gold
+wrong: It had almost no cost at all
+wrong: It was paid for by France
+why: Britain then tried to raise money from the colonies.
+
+topic: 3.2
+question: What did the Proclamation of 1763 forbid?
+right: Settling west of the Appalachians
+wrong: Trading with the French in Canada
+wrong: Printing newspapers without permission
+wrong: Building new ships in New England
+why: Britain hoped to avoid costly conflicts with Native nations. Many colonists were angry.
+
+topic: 3.2
+question: Why did Pontiac and other Native leaders fight the British in 1763?
+right: To resist British control and settlers
+wrong: To help the colonists win independence
+wrong: To force France to give up the war
+wrong: To open new trade with Spain
+why: France, a trading partner and ally of many nations, had just lost its land.
+
+topic: 3.2
+question: What was the Albany Plan of 1754?
+right: Benjamin Franklin’s idea to unite the colonies for defense
+wrong: George Washington’s idea to attack British forts
+wrong: King George’s idea to tax colonial newspapers
+wrong: Pontiac’s idea to unite Native nations in the West
+why: The colonies rejected it, but it was an early step toward working together.
+
+topic: 3.2
+question: Why did many Native nations side with France in the French and Indian War?
+right: French traders took less land than British settlers
+wrong: French soldiers had already conquered them
+wrong: The French king had promised them seats in his government
+wrong: The British refused to buy any furs
+why: British farming towns kept growing, while the French mostly came to trade.
+
+topic: 3.2
+question: How did France’s defeat in 1763 hurt Native nations?
+right: They could no longer play France against Britain
+wrong: They were forced to move to Canada
+wrong: They had to pay the debts of France
+wrong: They lost the right to live in Virginia
+why: Native leaders had gained better terms by dealing with both empires.
+
+topic: 3.2
+question: Why were colonists angry about the Proclamation of 1763?
+right: They expected to settle the land won in the war
+wrong: They wanted to give the land back to France
+wrong: They had been ordered to move to the West
+wrong: They had to share the land with Spain
+why: Many settlers ignored the line and moved west anyway.
+
+topic: 3.2
+question: Which young officer from Virginia fought in the first battles of the French and Indian War?
+right: George Washington
+wrong: Thomas Jefferson
+wrong: Alexander Hamilton
+wrong: Benedict Arnold
+why: He was sent to the Ohio Valley in 1754.
+
+topic: 3.2
+question: How did many British leaders think the war’s costs should be paid?
+right: The colonists should pay a larger share
+wrong: The colonists should be paid for their help
+wrong: Spain should give gold to Parliament
+wrong: Native nations should pay a yearly tax
+why: This thinking led to new taxes on the colonies.
+
+# 3.3 Taxation Without Representation
+
+topic: 3.3
+question: What did “no taxation without representation” mean?
+right: Only elected assemblies should tax colonists
+wrong: Colonists should never have to pay any taxes
+wrong: Only people who owned land should pay taxes
+wrong: Colonists should pay taxes only during a war
+why: Colonists had no elected members in Parliament.
+
+topic: 3.3
+question: What did the Stamp Act of 1765 tax?
+right: Printed paper goods
+wrong: Sugar and molasses
+wrong: Tea from India
+wrong: Land and houses
+why: It covered newspapers, legal papers and even playing cards.
+
+topic: 3.3
+question: How did women take part in protests against British taxes?
+right: They made cloth at home instead of buying British goods
+wrong: They voted against the taxes in the colonial assemblies
+wrong: They served as members of the Continental Congress
+wrong: They sailed to London to speak to Parliament
+why: Groups such as the Daughters of Liberty supported boycotts.
+
+topic: 3.3
+question: How did Britain respond to the Boston Tea Party?
+right: With harsh laws that closed Boston’s port
+wrong: With an end to every tax on the colonies
+wrong: With an offer of seats in Parliament
+wrong: With free tea for every colony
+why: Colonists called these laws the Intolerable Acts.
+
+topic: 3.3
+question: Why did the First Continental Congress meet in 1774?
+right: To plan a joint response to Britain
+wrong: To write the US Constitution
+wrong: To choose George Washington as president
+wrong: To elect a new Parliament
+why: Twelve colonies sent delegates to Philadelphia.
+
+topic: 3.3
+question: What did Britain mean by “virtual representation”?
+right: Parliament spoke for all British people, even those who could not vote
+wrong: Each colony could send one member to speak in Parliament
+wrong: The king would visit the colonies once each year to hear complaints
+wrong: Colonial assemblies could cancel acts of Parliament
+why: Colonists rejected this idea and said that only their own assemblies could tax them.
+
+topic: 3.3
+question: What was the Sugar Act of 1764 meant to do?
+right: Raise money and stop smuggling
+wrong: Lower the price of sugar in Boston
+wrong: End slavery in the sugar islands
+wrong: Help colonists build sugar factories
+why: Smugglers could be tried in courts without a jury.
+
+topic: 3.3
+question: What did the Townshend Acts of 1767 tax?
+right: Imports such as glass, paper and tea
+wrong: Houses and farms in the colonies
+wrong: The wages of colonial workers
+wrong: Furs sold by Native traders
+why: Colonists answered with another boycott.
+
+topic: 3.3
+question: What was the job of the Committees of Correspondence?
+right: To share news between towns and colonies
+wrong: To deliver letters from the king
+wrong: To print money for the British Army
+wrong: To translate laws into French
+why: They helped the colonies act together against Britain.
+
+topic: 3.3
+question: Why did Parliament end the Stamp Act in 1766?
+right: A boycott hurt British merchants
+wrong: The king had lost all of his power
+wrong: The colonies had already declared independence
+wrong: The tax had paid off the whole war debt
+why: At the same time, Parliament said that it still had the right to make laws for the colonies.
+
+topic: 3.3
+question: Why did the Tea Act of 1773 anger colonists, even though it made tea cheaper?
+right: It helped one company and kept a tax on tea
+wrong: It banned colonists from growing their own tea
+wrong: It sent all of the tea money to France
+wrong: It forced every family to buy a pound of tea
+why: Colonists saw it as a trick to make them accept a British tax.
+
+# 3.4 Philosophical Foundations of the American Revolution
+
+topic: 3.4
+question: What did Thomas Paine argue in “Common Sense”?
+right: The colonies should break away from Britain
+wrong: The colonies should ask the king for mercy
+wrong: The colonies should join the French Empire
+wrong: The colonies should create their own royal family
+why: His plain language reached a wide audience in 1776.
+
+topic: 3.4
+question: Which idea from John Locke appears in the Declaration of Independence?
+right: People have natural rights
+wrong: Kings rule by the will of God
+wrong: Only landowners can be free
+wrong: The strongest nation should lead
+why: Jefferson wrote of “life, liberty and the pursuit of happiness”.
+
+topic: 3.4
+question: According to the Declaration, where does government get its power?
+right: From the consent of the people
+wrong: From the wealth of its leaders
+wrong: From the approval of the church
+wrong: From victory in war
+why: If a government abuses rights, the people may change it.
+
+topic: 3.4
+question: What does “republicanism” mean in the Revolutionary era?
+right: Citizens elect leaders who serve the common good
+wrong: One strong ruler makes decisions for everyone
+wrong: The states obey a strong king and a noble class
+wrong: Each family makes its own laws
+why: It rejected inherited power and depended on virtuous citizens.
+
+topic: 3.4
+question: What did Enlightenment thinkers value more than a noble birth?
+right: Individual talent
+wrong: Military rank
+wrong: A large family fortune
+wrong: Royal favor
+why: This idea challenged the power of kings and nobles.
+
+topic: 3.4
+question: Why did “Common Sense” reach so many readers?
+right: It used plain language that anyone could follow
+wrong: It was given away free by the British Army
+wrong: It was written by the king’s own adviser
+wrong: It was the only pamphlet printed in the colonies
+why: It sold more than 100,000 copies in 1776.
+
+topic: 3.4
+question: Who was the main author of the Declaration of Independence?
+right: Thomas Jefferson
+wrong: George Washington
+wrong: Patrick Henry
+wrong: James Madison
+why: Congress made some changes before approving it on July 4, 1776.
+
+topic: 3.4
+question: What takes up the longest part of the Declaration of Independence?
+right: A list of complaints against the king
+wrong: A plan for a new national government
+wrong: A list of the rights of women
+wrong: A description of battles won so far
+why: It was meant to prove that breaking away was fair.
+
+topic: 3.4
+question: What did John Locke say people may do if a government breaks its promise to them?
+right: Replace it
+wrong: Obey it anyway
+wrong: Pay it higher taxes
+wrong: Leave the country
+why: This idea of a social contract shaped the Declaration.
+
+topic: 3.4
+question: Which part of colonial life clearly broke the ideals of the Declaration?
+right: Slavery
+wrong: Town meetings
+wrong: Farming
+wrong: Newspapers
+why: Many signers, including Jefferson, held people in slavery.
+
+# 3.5 The American Revolution
+
+topic: 3.5
+question: Why was the Battle of Saratoga a turning point?
+right: It convinced France to help the Americans
+wrong: It ended the war with a British surrender
+wrong: It gave the British control of New York City
+wrong: It forced George Washington to resign
+why: French money, troops and ships were vital to the American victory.
+
+topic: 3.5
+question: What advantage did Britain have at the start of the war?
+right: A larger, better-funded military
+wrong: Shorter supply lines from home
+wrong: Support from nearly every colonist
+wrong: Better knowledge of the land
+why: The Patriots faced an army and navy that were among the strongest in the world.
+
+topic: 3.5
+question: Who were the Loyalists?
+right: Colonists who sided with Britain
+wrong: Soldiers sent by the king of France
+wrong: Members of the Continental Congress
+wrong: People who wanted to end slavery
+why: Perhaps one in five white colonists stayed loyal to the king.
+
+topic: 3.5
+question: What helped the Patriots win the war?
+right: Washington’s leadership and French aid
+wrong: A navy larger than Britain’s
+wrong: The support of most Native nations
+wrong: British laws that freed all of the colonies early
+why: The Patriots’ knowledge of the land and strong beliefs also mattered.
+
+topic: 3.5
+question: What happened at Yorktown in 1781?
+right: A British army surrendered
+wrong: The Declaration of Independence was signed
+wrong: Washington’s army nearly froze in winter
+wrong: The first shots of the war were fired
+why: American and French forces trapped General Cornwallis in Virginia.
+
+topic: 3.5
+question: How did the Continental Army change at Valley Forge in 1778?
+right: It was trained and became more skilled
+wrong: It surrendered and was sent home in spring
+wrong: It captured the city of New York
+wrong: It was joined by the British Navy
+why: A Prussian officer, Baron von Steuben, drilled the troops during a hard winter.
+
+topic: 3.5
+question: What did Lord Dunmore offer enslaved people in Virginia in 1775?
+right: Freedom if they joined the British side
+wrong: Land if they fought for the Patriots
+wrong: A trip back to West Africa
+wrong: The right to vote in Virginia
+why: Thousands of enslaved people ran to British lines during the war.
+
+topic: 3.5
+question: Why did most Native nations that took sides support Britain?
+right: They hoped Britain would hold back settlers
+wrong: They wanted to live under a king
+wrong: They had been paid by France to do so
+wrong: They thought the war was about the fur tax
+why: Some, such as the Oneida, helped the Patriots instead.
+
+topic: 3.5
+question: What did the Treaty of Paris of 1783 give the United States?
+right: Land as far west as the Mississippi River
+wrong: All of Canada and Florida
+wrong: The port of New Orleans
+wrong: The islands of the Caribbean
+why: Britain also recognized American independence.
+
+topic: 3.5
+question: How did Washington’s attack on Trenton help the Patriots?
+right: It raised spirits at a low point in the war
+wrong: It brought France into the war
+wrong: It ended the British control of Boston
+wrong: It captured the main British general and his staff
+why: His army crossed the icy Delaware River on Christmas night in 1776.
+
+topic: 3.5
+question: Which country gave the Patriots soldiers, ships and money?
+right: France
+wrong: Russia
+wrong: Portugal
+wrong: Prussia
+why: French ships trapped the British army at Yorktown.
+
+# 3.6 The Influence of Revolutionary Ideals
+
+topic: 3.6
+question: What was “republican motherhood”?
+right: The idea that women should raise good citizens
+wrong: The belief that women should serve in Congress
+wrong: A law that gave mothers the right to vote
+wrong: A group that fed soldiers during the war
+why: It encouraged more education for women, but kept their role mostly in the home.
+
+topic: 3.6
+question: How did the Revolution affect slavery in the North?
+right: States began to end it, often slowly
+wrong: It grew faster there than in the South
+wrong: Congress banned it in every northern state
+wrong: It was not affected in any way
+why: Pennsylvania passed a gradual emancipation law in 1780.
+
+topic: 3.6
+question: What did Abigail Adams ask John Adams to do in 1776?
+right: “Remember the ladies” in the new laws
+wrong: Give up the fight for independence
+wrong: Make peace with King George III
+wrong: Choose a new king for America
+why: She warned that husbands held too much power over their wives.
+
+topic: 3.6
+question: Which revolution was led by enslaved people inspired in part by ideas of liberty?
+right: The Haitian Revolution
+wrong: The French Revolution
+wrong: The Glorious Revolution
+wrong: The Russian Revolution
+why: Haiti became independent from France in 1804.
+
+topic: 3.6
+question: How did the American Revolution influence the world?
+right: It inspired other independence movements
+wrong: It ended monarchy in every country
+wrong: It stopped wars between European nations
+wrong: It led Britain to free all of its colonies
+why: Its ideals spread to France, Haiti and Latin America.
+
+topic: 3.6
+question: What happened to many Loyalists after the war?
+right: They left for Canada or Britain
+wrong: They were elected to the new Congress
+wrong: They were given land in Ohio
+wrong: They moved to France
+why: About 60,000 left, and some took enslaved people with them.
+
+topic: 3.6
+question: How did some enslaved people use the ideas of the Revolution?
+right: They asked courts and lawmakers for freedom
+wrong: They voted for leaders who opposed slavery
+wrong: They formed their own state in the West
+wrong: They wrote parts of the Constitution
+why: Elizabeth Freeman won her freedom in a Massachusetts court in 1781.
+
+topic: 3.6
+question: How did state governments change religion after the Revolution?
+right: Many stopped supporting one official church
+wrong: Most made every citizen attend church on Sundays
+wrong: Most closed all of the Baptist churches
+wrong: Many named the king as head of the church
+why: Virginia passed a famous law for religious freedom in 1786.
+
+topic: 3.6
+question: What was one limit of the American Revolution?
+right: Married women still had few legal rights
+wrong: Men without titles could not serve in office
+wrong: The king still chose the state governors
+wrong: States could not write their own constitutions
+why: In most cases, a wife’s property belonged to her husband.
+
+# 3.7 The Articles of Confederation
+
+topic: 3.7
+question: What was a major weakness of the Articles of Confederation?
+right: Congress could not collect taxes
+wrong: The president had too much power
+wrong: Small states had no votes
+wrong: The courts had too much power
+why: The national government had to ask the states for money.
+
+topic: 3.7
+question: What did Shays’s Rebellion show many leaders?
+right: The national government was too weak
+wrong: The army had grown too large
+wrong: Farmers had too few debts
+wrong: The states were ready to rejoin Britain
+why: Indebted Massachusetts farmers rose up in 1786 and 1787.
+
+topic: 3.7
+question: What did the Northwest Ordinance of 1787 do?
+right: Set rules for new states and banned slavery there
+wrong: Gave the Northwest back to Britain in return for peace
+wrong: Sold all western land to one large company
+wrong: Made the Ohio River the border with Canada
+why: It also promoted public education in the territory.
+
+topic: 3.7
+question: Why did the first state constitutions often limit governors’ power?
+right: People feared rule by one strong leader
+wrong: Governors were still chosen by the king
+wrong: Britain had ordered them to do so
+wrong: Congress made all laws for the states
+why: Many states gave most power to their legislatures.
+
+topic: 3.7
+question: What trouble did states have with trade under the Articles?
+right: They taxed one another’s goods
+wrong: They were not allowed to trade with Europe
+wrong: They could not own ships
+wrong: They all used one tax set by Congress
+why: Congress had no power to regulate trade between states.
+
+topic: 3.7
+question: How were western lands divided under the Land Ordinance of 1785?
+right: Into square townships to be sold
+wrong: Into large farms given to generals
+wrong: Into plots shared with Native nations
+wrong: Into colonies owned by Great Britain
+why: One section in each township was set aside for schools.
+
+topic: 3.7
+question: Why was it so hard to change the Articles of Confederation?
+right: Every state had to agree
+wrong: Only the president could make changes
+wrong: The king had to sign each change
+wrong: The Supreme Court had banned changes
+why: One state could block any change.
+
+topic: 3.7
+question: What pushed Daniel Shays and other farmers to rebel in 1786?
+right: High taxes and debts
+wrong: A new tax on tea
+wrong: A law that ended slavery
+wrong: The loss of the right to vote
+why: Many were veterans who were about to lose their farms.
+
+topic: 3.7
+question: What did the national government do well under the Articles?
+right: It planned how to settle and govern the Northwest
+wrong: It paid off all of the debts from the war
+wrong: It built a strong navy to protect trade
+wrong: It kept states from printing money
+why: The Northwest Ordinance set a path for territories to become equal states.
+
+topic: 3.7
+question: Why did leaders call a meeting in Philadelphia in 1787?
+right: To fix the weak national government
+wrong: To declare war on Great Britain
+wrong: To elect the first president
+wrong: To sell land in the Northwest
+why: They were meant to improve the Articles, but they wrote a new constitution.
+
+# 3.8 The Constitutional Convention and Debates over Ratification
+
+topic: 3.8
+question: What did the Great Compromise create?
+right: A Congress with two houses
+wrong: A president elected for life
+wrong: A court with nine judges
+wrong: A national bank
+why: States are equal in the Senate. In the House, seats depend on population.
+
+topic: 3.8
+question: What did the Three-Fifths Compromise do?
+right: Counted part of the enslaved population for representation
+wrong: Gave enslaved people three-fifths of a vote in each election
+wrong: Freed three-fifths of the enslaved people in the South
+wrong: Required three-fifths of the states to approve new laws
+why: It gave slave states more seats in the House and more electoral votes.
+
+topic: 3.8
+question: What worried Anti-Federalists about the Constitution?
+right: It gave the central government too much power
+wrong: It gave the states too much power
+wrong: It included a bill of rights that was too long
+wrong: It did not create a strong enough president
+why: They feared that individual rights were not protected.
+
+topic: 3.8
+question: What was the purpose of the Federalist Papers?
+right: To persuade people to support the Constitution
+wrong: To list complaints against King George III
+wrong: To defend the Articles of Confederation
+wrong: To argue for leaving the British Empire
+why: Alexander Hamilton, James Madison and John Jay wrote them.
+
+topic: 3.8
+question: What promise helped win support for ratifying the Constitution?
+right: Adding a bill of rights
+wrong: Ending slavery within ten years
+wrong: Making Washington king
+wrong: Lowering taxes on farmland
+why: The first ten amendments were ratified in 1791.
+
+topic: 3.8
+question: What did the Virginia Plan propose?
+right: Representation based on a state’s population
+wrong: One vote in Congress for each state
+wrong: A king chosen by the largest states
+wrong: A return to the Articles of Confederation
+why: Large states liked this plan. Small states preferred the New Jersey Plan.
+
+topic: 3.8
+question: What did the Constitution say about the international slave trade?
+right: Congress could not ban it until 1808
+wrong: It had to end at once
+wrong: It was allowed forever
+wrong: It was left to the Supreme Court
+why: This was a deal between northern and southern delegates.
+
+topic: 3.8
+question: Who wrote most of the Federalist Papers?
+right: Hamilton, Madison and Jay
+wrong: Jefferson, Adams and Paine
+wrong: Henry, Mason and Gerry
+wrong: Washington, Franklin and Knox
+why: They wrote them as essays for New York newspapers.
+
+topic: 3.8
+question: How was the Constitution approved?
+right: Special meetings in the states voted on it
+wrong: The president signed it into law
+wrong: Every adult citizen in the nation voted on it
+wrong: Parliament gave its permission
+why: Nine of the 13 states had to approve it.
+
+topic: 3.8
+question: What does the Electoral College do?
+right: It chooses the president
+wrong: It writes tax laws
+wrong: It trains new judges
+wrong: It counts the population
+why: The framers did not want Congress or the people alone to choose the president.
+
+# 3.9 The Constitution
+
+topic: 3.9
+question: What is federalism?
+right: Power shared by national and state governments
+wrong: Rule by a single leader who serves for life
+wrong: Power held only by the state governments
+wrong: A system in which only judges make laws
+why: Some powers belong to the nation, some to the states, and some to both.
+
+topic: 3.9
+question: What is the purpose of separation of powers?
+right: To keep any one branch from gaining too much control
+wrong: To let the president make and enforce all laws
+wrong: To keep the states from having their own governments
+wrong: To allow Congress to choose all of the judges alone
+why: The Constitution divides power among three branches.
+
+topic: 3.9
+question: Which is an example of checks and balances?
+right: The president vetoes a bill
+wrong: A state sets its own speed limits
+wrong: A citizen votes in a local election
+wrong: A senator gives a speech to voters
+why: Each branch has ways to limit the others.
+
+topic: 3.9
+question: Which branch of government interprets the laws?
+right: Judicial
+wrong: Legislative
+wrong: Executive
+wrong: Military
+why: Congress makes laws, and the president carries them out.
+
+topic: 3.9
+question: How did the Constitution differ from the Articles of Confederation?
+right: It gave the national government power to tax
+wrong: It took all power away from the state governments
+wrong: It ended the need for a Congress
+wrong: It let each state print its own money
+why: The new government was stronger but still limited.
+
+topic: 3.9
+question: Which power belongs to Congress?
+right: Passing laws
+wrong: Commanding the army in battle
+wrong: Deciding court cases
+wrong: Choosing state governors
+why: Congress is the legislative branch.
+
+topic: 3.9
+question: How can Congress check the president?
+right: It can override a veto
+wrong: It can fire Supreme Court judges at will
+wrong: It can cancel an election
+wrong: It can lead the army in a war
+why: It takes a two-thirds vote in both houses.
+
+topic: 3.9
+question: What did the First Amendment protect?
+right: Freedom of speech, religion and the press
+wrong: The right of all adults to vote in elections
+wrong: Freedom from slavery
+wrong: The right to a public education
+why: It is part of the Bill of Rights, added in 1791.
+
+topic: 3.9
+question: What did the Tenth Amendment promise?
+right: Powers not given to the nation belong to states or the people
+wrong: Congress may take over any state that breaks the law
+wrong: States must obey the governor of the largest state
+wrong: The president may serve no more than ten years
+why: It answered the fear that the national government would grow too strong.
+
+topic: 3.9
+question: Why did the framers divide power among branches and levels of government?
+right: They feared that leaders would abuse power
+wrong: They wanted decisions to be made faster
+wrong: They copied the system used by King George III
+wrong: They did not trust the states to hold elections
+why: Their years under British rule shaped this choice.
+
+# 3.10 Shaping a New Republic
+
+topic: 3.10
+question: What was a main goal of Alexander Hamilton’s financial plan?
+right: To build the nation’s credit and economy
+wrong: To pay farmers to move to western lands
+wrong: To end trade with Great Britain and France
+wrong: To close all state and local banks
+why: It included a national bank and federal payment of state war debts.
+
+topic: 3.10
+question: What did Jefferson’s supporters fear about Hamilton’s plan?
+right: It favored the wealthy and a strong central government
+wrong: It gave too much money to farmers in the South and West
+wrong: It would lead the country to join the French Empire
+wrong: It would leave the nation with no banks of any kind
+why: These disagreements led to the first political parties.
+
+topic: 3.10
+question: What did Washington warn against in his Farewell Address?
+right: Political parties and permanent alliances
+wrong: A strong national government and a national bank
+wrong: Trade with any foreign country
+wrong: Letting new states join the Union
+why: He feared both could divide the country or pull it into wars.
+
+topic: 3.10
+question: Why was Washington’s response to the Whiskey Rebellion important?
+right: It showed the new government could enforce its laws
+wrong: It proved that farmers could end any federal tax they disliked
+wrong: It led to the first war with France
+wrong: It ended the sale of alcohol in the country
+why: He led a large force toward western Pennsylvania in 1794.
+
+topic: 3.10
+question: What did the Alien and Sedition Acts of 1798 do?
+right: Punished critics and made immigrants easier to deport
+wrong: Gave citizenship to immigrants after one year in the country
+wrong: Ended the war between Britain and France
+wrong: Protected newspapers from government control
+why: Jefferson and Madison answered with the Kentucky and Virginia Resolutions.
+
+topic: 3.10
+question: What did Hamilton want to do with the states’ war debts?
+right: Have the national government pay them
+wrong: Ask France to pay them back with interest
+wrong: Refuse to pay any of them
+wrong: Make farmers pay them in crops
+why: Southern states agreed in return for a capital city on the Potomac River.
+
+topic: 3.10
+question: Why did Washington stay out of the war between Britain and France in 1793?
+right: The new nation was too weak for a war
+wrong: The Constitution banned all wars
+wrong: France had attacked New York City
+wrong: Congress had already joined Britain’s side
+why: His decision is called the Proclamation of Neutrality.
+
+topic: 3.10
+question: What did Pinckney’s Treaty of 1795 give Americans?
+right: Use of the Mississippi River and New Orleans
+wrong: Control of Quebec and the rest of eastern Canada
+wrong: The right to trade with China
+wrong: Ownership of Florida
+why: The treaty with Spain helped western farmers ship their goods.
+
+topic: 3.10
+question: Why did many people dislike Jay’s Treaty of 1794?
+right: They thought it gave too much to Britain
+wrong: They thought it sold Ohio to Spain
+wrong: They thought it started a war with France
+wrong: They thought it ended trade with Europe
+why: It avoided a war but did little to protect American ships.
+
+topic: 3.10
+question: What did the Virginia and Kentucky Resolutions claim?
+right: States could reject federal laws they saw as unconstitutional
+wrong: States could make their own treaties with foreign nations
+wrong: States had to obey every law that Congress passed
+wrong: States could elect their own president
+why: Madison and Jefferson wrote them against the Alien and Sedition Acts.
+
+topic: 3.10
+question: What was the XYZ Affair?
+right: French officials asked American diplomats for a bribe
+wrong: British spies stole letters from George Washington
+wrong: Spanish ships attacked the port of Charleston
+wrong: Three senators sold land that they did not own
+why: It led to an undeclared war at sea with France in the late 1790s.
+
+# 3.11 Developing an American Identity
+
+topic: 3.11
+question: How did many Americans show a new national identity after independence?
+right: Through art, books and buildings
+wrong: By copying the British royal court
+wrong: By choosing one national church
+wrong: By ending ties with every other country
+why: Noah Webster, for example, promoted American spelling in his books.
+
+topic: 3.11
+question: Which hero was often used in art and stories as a symbol of national unity?
+right: George Washington
+wrong: King George III
+wrong: Benedict Arnold
+wrong: Napoleon Bonaparte
+why: Portraits and popular tales celebrated him as a model citizen.
+
+topic: 3.11
+question: Why did many new public buildings copy ancient Greek and Roman styles?
+right: To link the nation to ancient republics
+wrong: To save money on materials and workers
+wrong: To honor the kings of ancient Europe
+wrong: To show loyalty to the Catholic Church
+why: The style suggested democracy and civic virtue.
+
+topic: 3.11
+question: What remained true even as a national culture developed?
+right: Regions kept their own differences
+wrong: All states shared one economy
+wrong: Most people lived in large cities
+wrong: Everyone belonged to the same church
+why: New England, the middle states, the South and the frontier each had their own ways of life.
+
+topic: 3.11
+question: Which American artist painted famous portraits of George Washington?
+right: Gilbert Stuart
+wrong: Paul Revere
+wrong: Thomas Cole
+wrong: Winslow Homer
+why: One of his portraits is the model for the one-dollar bill.
+
+topic: 3.11
+question: What did Phillis Wheatley show many readers in the 1770s?
+right: An enslaved African woman could write great poetry
+wrong: A woman could be elected to the Continental Congress
+wrong: A former soldier could become a popular painter
+wrong: A colonist could speak for America in Parliament
+why: Her poems praised liberty. Her book came out in 1773.
+
+topic: 3.11
+question: What made it hard to form a single American culture in the 1790s?
+right: Regions had different economies and ways of life
+wrong: Every state had its own language and king
+wrong: The government banned books and paintings
+wrong: Most Americans had moved back to Europe
+why: People often felt closer to their state than to the nation.
+
+# 3.12 Movement in the Early Republic
+
+topic: 3.12
+question: What did Little Turtle and other Native leaders fight for in the 1790s?
+right: To stop settlers from taking the Ohio country
+wrong: To help Britain win back the city of Boston
+wrong: To gain seats in the US Senate
+wrong: To sell the Ohio country to France
+why: Their confederacy won major battles before losing at Fallen Timbers in 1794.
+
+topic: 3.12
+question: Why did tension grow between settlers and Native nations after 1783?
+right: Settlers moved onto Native land
+wrong: Native nations claimed land in New England
+wrong: Settlers refused to trade with Native nations
+wrong: Britain gave the Ohio Valley back to France
+why: The government often failed to honor its treaties.
+
+topic: 3.12
+question: How did slavery change in the late 1700s?
+right: It spread west in the South while fading in the North
+wrong: It ended in every state by 1800
+wrong: It spread quickly through New England’s farms and towns
+wrong: It moved from farms to large factories
+why: This began to create distinct regional attitudes about slavery.
+
+topic: 3.12
+question: What did the Spanish build along the California coast beginning in 1769?
+right: Missions
+wrong: Cotton mills
+wrong: Canals
+wrong: Gold mines
+why: Missions relied on the forced labor of Native Californians.
+
+topic: 3.12
+question: What did the Treaty of Greenville do in 1795?
+right: Native nations gave up much of Ohio
+wrong: Britain gave up all of Canada
+wrong: Spain gave up Florida
+wrong: France gave up the port of New Orleans
+why: It followed a US victory at the Battle of Fallen Timbers.
+
+topic: 3.12
+question: Who were the Paxton Boys?
+right: Settlers who attacked Native people in Pennsylvania
+wrong: Soldiers who served under George Washington
+wrong: Farmers who closed the courts in Massachusetts
+wrong: Sailors who threw tea into the harbor
+why: Many Scots-Irish settlers felt that leaders in the East did not protect them.
+
+topic: 3.12
+question: Why did settlers keep moving west after the Revolution?
+right: They wanted cheap, fertile land
+wrong: They were looking for cotton mills
+wrong: They were ordered to leave the East
+wrong: They hoped to join New France
+why: Kentucky and Tennessee became states in the 1790s.
+
+topic: 3.12
+question: How did the cotton gin of 1793 affect where slavery spread?
+right: It pushed slavery into the southern backcountry
+wrong: It moved slavery to the farms of New England
+wrong: It brought slavery to the Ohio country
+wrong: It ended slavery in Georgia
+why: Short-staple cotton could now be grown at a profit far from the coast.
+
+# 3.13 Continuity and Change in Period 3
+
+topic: 3.13
+question: Which idea became more widely accepted from 1754 to 1800?
+right: People should choose their own leaders
+wrong: Kings have a natural right to rule
+wrong: Colonies exist to serve the home country
+wrong: Women should hold political office
+why: Many people were still left out, including women and enslaved people.
+
+topic: 3.13
+question: Which was a continuity from 1754 to 1800?
+right: Slavery remained central to the South
+wrong: The colonies stayed under British rule
+wrong: France controlled the land in Canada
+wrong: Native nations kept all of their lands
+why: Even with talk of liberty, slavery grew in the southern states.
+
+topic: 3.13
+question: What changed most in American government between 1754 and 1800?
+right: Rule by a king gave way to elected leaders
+wrong: Elected leaders gave way to rule by generals
+wrong: Local assemblies were replaced by French laws
+wrong: Power moved from the states to the churches
+why: The Constitution created a republic.
+
+topic: 3.13
+question: What stayed the same for Native nations from 1754 to 1800?
+right: Settlers kept pushing onto their land
+wrong: They controlled the whole Ohio Valley
+wrong: They had seats in the national government
+wrong: They traded only with other Native nations
+why: This was true under both British and American rule.
+
+topic: 3.13
+question: What did the Revolution fail to do?
+right: End slavery across the nation
+wrong: End British rule
+wrong: Create state governments
+wrong: Inspire people in other countries
+why: Slavery faded in the North but grew stronger in the South.
+
+topic: 3.13
+question: Which of these came first?
+right: The end of the French and Indian War
+wrong: The Boston Tea Party
+wrong: The Declaration of Independence
+wrong: The writing of the Constitution
+why: The war ended in 1763. British taxes, protest and independence followed.
+
+# 3.2 The Seven Years’ War (The French and Indian War)
+
+topic: 3.2
+picture: proclamation-line.svg
+describe: Map of eastern North America. A line runs along the Appalachian Mountains. Land to the west is labeled as reserved for Native nations and land to the east as open to colonists.
+credit: Drawn for this site. The line is approximate.
+question: What was the purpose of the line on this map?
+right: To keep colonists out of Native lands
+wrong: To divide the northern and southern colonies
+wrong: To mark the land won by France
+wrong: To show the route of a new road
+why: The king drew it after Native nations fought British control in 1763. Many settlers ignored it.
+
+topic: 3.2
+quote: … any Lands whatever, which, not having been ceded to or purchased by Us as aforesaid, are reserved to the said Indians …
+credit: King George III, Royal Proclamation of October 7, 1763
+question: How did many colonists react to this order?
+right: They were angry and kept moving west
+wrong: They were pleased and moved back to Britain
+wrong: They asked for the line to be moved farther east
+wrong: They paid the king to buy the land
+why: They felt that they had earned the land by helping to win the war.
+
+# 3.3 Taxation Without Representation
+
+topic: 3.3
+quote: … no taxes be imposed on them, but with their own consent, given personally, or by their representatives.
+credit: Resolutions of the Stamp Act Congress, 1765
+question: Which British action was this statement a response to?
+right: The Stamp Act
+wrong: The Proclamation of 1763
+wrong: The closing of Boston’s port
+wrong: The Battle of Bunker Hill
+why: Leaders from nine colonies met in New York to protest the tax.
+
+topic: 3.3
+picture: boston-massacre.jpg
+describe: Old engraving of a city street. On the right, a row of British soldiers fires muskets in a line. On the left, unarmed people fall, bleeding, as others carry them away.
+credit: Engraving by Paul Revere, 1770, National Archives
+question: Why did the artist show the soldiers firing in a neat line at the crowd?
+right: To make the British look cruel
+wrong: To make the crowd look dangerous
+wrong: To praise the bravery of the soldiers
+wrong: To show that the event was an accident
+why: The real scene was confused. The crowd had thrown snowballs and ice, and soldiers fired without a clear order.
+
+topic: 3.3
+picture: boston-massacre.jpg
+describe: Old engraving of a city street. On the right, a row of British soldiers fires muskets in a line. On the left, unarmed people fall, bleeding, as others carry them away.
+credit: Engraving by Paul Revere, 1770, National Archives
+question: How did Patriots use pictures like this one?
+right: To turn people against British rule
+wrong: To invite more soldiers to Boston
+wrong: To raise money for Parliament
+wrong: To warn people against protests
+why: Copies spread quickly. Using art or words to push one view is called propaganda.
+
+topic: 3.3
+quote: … but as for me, give me liberty, or give me death!
+credit: Patrick Henry, speech in Virginia, March 1775, as told by William Wirt, 1817
+question: What was the speaker asking Virginians to do?
+right: Get ready to fight Britain
+wrong: Make a new deal with the king
+wrong: Pay the tax on tea
+wrong: Move west to avoid the war
+why: This account was written down years later from the memories of people who were there.
+
+# 3.4 Philosophical Foundations of the American Revolution
+
+topic: 3.4
+quote: … there is something very absurd, in supposing a Continent to be perpetually governed by an island.
+credit: Thomas Paine, Common Sense, 1776
+question: What was the writer’s argument?
+right: It makes no sense for Britain to rule America
+wrong: America is too small to live without Britain
+wrong: Islands are safer than large continents
+wrong: The colonies should rule over Great Britain
+why: Paine said that the colonies should be independent.
+
+topic: 3.4
+quote: We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights …
+credit: Declaration of Independence, July 4, 1776
+question: Which thinker’s ideas are closest to this passage?
+right: John Locke
+wrong: King George III
+wrong: Niccolò Machiavelli
+wrong: Jonathan Edwards
+why: Locke wrote that people have natural rights that no ruler may take away.
+
+topic: 3.4
+quote: We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights …
+credit: Declaration of Independence, July 4, 1776
+question: How did later reformers use this passage?
+right: They demanded that the nation live up to it
+wrong: They asked for it to be removed
+wrong: They said it should apply only to landowners
+wrong: They used it to defend the power of kings
+why: Abolitionists and women’s rights leaders both quoted it.
+
+# 3.5 The American Revolution
+
+topic: 3.5
+quote: THESE are the times that try men’s souls. The summer soldier and the sunshine patriot will, in this crisis, shrink from the service of their country …
+credit: Thomas Paine, The American Crisis, December 23, 1776
+question: What was the writer trying to do?
+right: Keep soldiers fighting at a hard time
+wrong: Convince soldiers to go home for the summer
+wrong: Celebrate the end of the war
+wrong: Ask the British for peace
+why: The army had lost battle after battle. Washington won at Trenton a few days later.
+
+topic: 3.5
+picture: valley-forge.jpg
+describe: Engraving of a snowy camp. Two officers in long cloaks look at soldiers who huddle around a small fire, some wrapped in rags.
+credit: Engraving after Alonzo Chappel, 1800s, National Archives
+question: What problem of the Continental Army does this picture show?
+right: Soldiers lacked food, clothing and shelter
+wrong: Soldiers had too many officers to follow
+wrong: Soldiers refused to serve under Washington
+wrong: Soldiers had no experience with cold weather
+why: The picture was made many years later, but letters from the time also describe hunger and cold.
+
+# 3.6 The Influence of Revolutionary Ideals
+
+topic: 3.6
+quote: … I desire you would remember the ladies, and be more generous and favorable to them than your ancestors. Do not put such unlimited power into the hands of husbands.
+credit: Abigail Adams, letter to John Adams, March 31, 1776
+question: What was the writer asking for?
+right: Laws that treated wives more fairly
+wrong: A seat for herself in Congress
+wrong: An end to the war with Britain
+wrong: More soldiers to protect Boston
+why: John Adams did not take her advice. Married women kept few legal rights.
+
+topic: 3.6
+quote: … whereby they may be restored to the enjoyment of that freedom, which is the natural right of all men …
+credit: Petition of Lancaster Hill, Prince Hall and other Black men to the Massachusetts government, January 1777
+question: How did the writers use the ideas of the Revolution?
+right: They said that slavery broke the natural right to freedom
+wrong: They said that only soldiers in the war should be set free
+wrong: They said that Britain would end slavery sooner
+wrong: They said that freedom should be bought with money
+why: Slavery ended in Massachusetts in the 1780s after enslaved people sued in court.
+
+# 3.7 The Articles of Confederation
+
+topic: 3.7
+quote: Each state retains its sovereignty, freedom and independence, and every Power, Jurisdiction and right, which is not by this confederation expressly delegated to the United States …
+credit: Articles of Confederation, Article II, 1781
+question: What weakness did this rule create?
+right: Congress could not make states work together
+wrong: The president could ignore the votes of Congress
+wrong: The courts could cancel state laws
+wrong: The largest states controlled the army
+why: The nation was more like a friendship among states than one government.
+
+topic: 3.7
+quote: There shall be neither slavery nor involuntary servitude in the said territory …
+credit: Northwest Ordinance, Article 6, July 13, 1787
+question: What was one long-term effect of this rule?
+right: States north of the Ohio River became free states
+wrong: Slavery ended in every southern state by 1800 or so
+wrong: The Northwest was closed to new settlers
+wrong: The territory became part of Canada
+why: The Ohio River became a border between slave and free states.
+
+topic: 3.7
+picture: northwest-territory.svg
+describe: Map of the United States around 1790. The Northwest Territory, between the Ohio River and the Great Lakes, is shaded.
+credit: Drawn for this site from historical boundary data
+question: Which law set the rules for how the shaded land would become new states?
+right: The Northwest Ordinance
+wrong: The Proclamation of 1763
+wrong: The Missouri Compromise
+wrong: The Homestead Act
+why: Ohio, Indiana, Illinois, Michigan and Wisconsin came from this land.
+
+# 3.8 The Constitutional Convention and Debates over Ratification
+
+topic: 3.8
+picture: state-population-1790.svg
+describe: Bar chart of state populations in 1790, in thousands: Virginia 748, Pennsylvania 434, Massachusetts 379, Rhode Island 69 and Delaware 59.
+credit: Data: US Census Bureau
+question: Why did a state like Delaware want each state to have an equal vote?
+right: It had far fewer people than large states
+wrong: It had far more enslaved people than Virginia
+wrong: It had not joined the war against Britain
+wrong: It had more land than Pennsylvania
+why: The Great Compromise gave each state two senators but based the House on population.
+
+topic: 3.8
+picture: free-enslaved-1790.svg
+describe: Column chart of people in 1790, in thousands. Virginia: 455 free and 293 enslaved. South Carolina: 142 and 107. Pennsylvania: 431 and 4. Massachusetts: 379 and 0.
+credit: Data: US Census Bureau
+question: How would counting enslaved people help states like South Carolina?
+right: They would gain seats in the House
+wrong: They would pay no taxes at all
+wrong: They would have to end slavery
+wrong: They would lose votes for president
+why: The Three-Fifths Compromise gave slave states extra power, though enslaved people could not vote.
+
+# 3.9 The Constitution
+
+topic: 3.9
+quote: Ambition must be made to counteract ambition.
+credit: Federalist No. 51, 1788
+question: What did the writer think would protect liberty?
+right: Branches of government that limit one another
+wrong: Leaders who promise to have no ambition at all
+wrong: One strong branch that controls the others
+wrong: A president who serves for life
+why: This is the idea behind checks and balances.
+
+topic: 3.9
+quote: Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press …
+credit: First Amendment, ratified in 1791
+question: Which concern did this amendment answer?
+right: The new government might take away basic rights
+wrong: The states might stop paying taxes to the nation
+wrong: The army might refuse to fight
+wrong: The Senate might grow too large
+why: Anti-Federalists had demanded a bill of rights.
+
+topic: 3.9
+quote: We the People of the United States, in Order to form a more perfect Union …
+credit: Preamble to the Constitution, 1787
+question: How are the first words different from the Articles of Confederation?
+right: Power comes from the people, not just the states
+wrong: Power comes from the king, not the people
+wrong: Power belongs to the states, not the nation
+wrong: Power belongs to the army, not to Congress
+why: The Articles described a “league of friendship” between states.
+
+# 3.10 Shaping a New Republic
+
+topic: 3.10
+quote: It is our true policy to steer clear of permanent alliances with any portion of the foreign world …
+credit: George Washington, Farewell Address, 1796
+question: Which later action went against this advice?
+right: Joining NATO in 1949
+wrong: Buying Louisiana in 1803
+wrong: Building the Erie Canal
+wrong: Passing the Homestead Act
+why: The US made no lasting military alliance in peacetime for about 150 years.
+
+topic: 3.10
+quote: … if any person shall write, print, utter or publish … any false, scandalous and malicious writing or writings against the government of the United States …
+credit: Sedition Act, July 14, 1798
+question: What did critics say about this law?
+right: It broke the right to free speech
+wrong: It gave too much power to the states
+wrong: It helped newspapers print lies
+wrong: It was too kind to France
+why: Several editors who supported Jefferson were jailed under the Sedition Act.
+
+topic: 3.10
+quote: … whensoever the general government assumes undelegated powers, its acts are unauthoritative, void, and of no force …
+credit: Kentucky Resolutions, 1798
+question: What was this writer worried about?
+right: The national government taking powers it was not given
+wrong: The states refusing to pay for a national army
+wrong: The courts giving too much power to the states
+wrong: The president refusing to sign new laws from Congress
+why: Jefferson wrote this in secret to protest the Alien and Sedition Acts.
+
+# 3.11 Developing an American Identity
+
+topic: 3.11
+picture: washington-resigns.jpg
+describe: Painting of a large room. George Washington, in uniform, stands in the center and holds out a paper to seated members of Congress as a crowd watches.
+credit: John Trumbull, painting of 1824 showing December 1783, National Archives
+question: What idea about leaders did Americans see in this scene?
+right: A good leader gives up power willingly
+wrong: A good leader stays in power for life
+wrong: A good leader comes from a noble family
+wrong: A good leader must be chosen by generals
+why: Washington gave his command back to Congress instead of trying to rule. The painting hangs in the US Capitol.
+
+# 3.12 Movement in the Early Republic
+
+topic: 3.12
+quote: The utmost good faith shall always be observed towards the Indians; their lands and property shall never be taken from them without their consent …
+credit: Northwest Ordinance, Article 3, July 13, 1787
+question: How well did the United States keep this promise?
+right: Poorly, since settlers and the army took Native land
+wrong: Well, since no settlers crossed the Ohio River
+wrong: Well, since the Native nations of Ohio kept all of their land
+wrong: Poorly, since the land was given back to Britain
+why: War broke out in the Ohio country, and Native nations lost most of the land by 1795.
+
+=== TERMS ===
+
+# 3.1 Contextualizing Period 3
+
+topic: 3.1
+term: Independence
+meaning: Freedom from control by another country
+
+topic: 3.1
+term: Salutary neglect
+meaning: Britain’s habit of leaving the colonies mostly alone before the 1760s
+
+topic: 3.1
+term: Self-government
+meaning: When people make and carry out their own laws
+
+# 3.2 The Seven Years’ War (The French and Indian War)
+
+topic: 3.2
+term: Ohio River Valley
+meaning: Region that both Britain and France claimed in the 1750s
+
+topic: 3.2
+term: Proclamation Line
+meaning: Boundary of 1763 that settlers were told not to cross
+
+topic: 3.2
+term: Pontiac
+meaning: Ottawa leader who fought the British in 1763
+
+topic: 3.2
+term: Albany Plan
+meaning: Franklin’s 1754 idea to join the colonies together for defense
+
+topic: 3.2
+term: French and Indian War
+meaning: Conflict of 1754 to 1763 that drove France out of Canada
+
+topic: 3.2
+term: Debt
+meaning: Money that is owed
+
+topic: 3.2
+term: Iroquois Confederacy
+meaning: League of six nations in New York that dealt with both Britain and France
+
+# 3.3 Taxation Without Representation
+
+topic: 3.3
+term: Stamp Act
+meaning: British tax of 1765 on printed paper
+
+topic: 3.3
+term: Sons of Liberty
+meaning: Group that organized protests against British taxes
+
+topic: 3.3
+term: Intolerable Acts
+meaning: Harsh British laws passed after the Boston Tea Party
+
+topic: 3.3
+term: Parliament
+meaning: The lawmaking body of Great Britain
+
+topic: 3.3
+term: Boycott
+meaning: Refusing to buy goods as a form of protest
+
+topic: 3.3
+term: Townshend Acts
+meaning: 1767 taxes on glass, paper, paint and tea
+
+topic: 3.3
+term: Boston Massacre
+meaning: 1770 clash in which British soldiers killed five colonists
+
+topic: 3.3
+term: Boston Tea Party
+meaning: 1773 protest in which colonists dumped cargo into the harbor
+
+topic: 3.3
+term: Virtual representation
+meaning: British claim that Parliament spoke for all subjects
+
+topic: 3.3
+term: Samuel Adams
+meaning: Boston leader who helped organize protests against British taxes
+
+topic: 3.3
+term: Continental Congress
+meaning: Meeting of leaders from the colonies that later ran the war
+
+# 3.4 Philosophical Foundations of the American Revolution
+
+topic: 3.4
+term: Common Sense
+meaning: Thomas Paine’s pamphlet calling for independence
+
+topic: 3.4
+term: Natural rights
+meaning: Freedoms that all people are born with
+
+topic: 3.4
+term: Republic
+meaning: A government in which citizens elect their leaders
+
+topic: 3.4
+term: Thomas Paine
+meaning: Author of the pamphlet that called for independence in 1776
+
+topic: 3.4
+term: Social contract
+meaning: Idea that people agree to be governed in return for protection of their rights
+
+topic: 3.4
+term: Enlightenment
+meaning: Movement in Europe that valued reason and natural rights
+
+topic: 3.4
+term: John Locke
+meaning: English thinker who wrote about life, liberty and property
+
+# 3.5 The American Revolution
+
+topic: 3.5
+term: Loyalist
+meaning: A colonist who sided with Britain
+
+topic: 3.5
+term: Patriot
+meaning: A colonist who supported independence
+
+topic: 3.5
+term: Continental Army
+meaning: Force led by George Washington
+
+topic: 3.5
+term: Saratoga
+meaning: Battle that brought France into the war
+
+topic: 3.5
+term: Yorktown
+meaning: Virginia site of the last major battle of the Revolution
+
+topic: 3.5
+term: Valley Forge
+meaning: Pennsylvania camp where Washington’s army spent a hard winter
+
+topic: 3.5
+term: Militia
+meaning: Citizens who serve as soldiers in an emergency
+
+topic: 3.5
+term: Marquis de Lafayette
+meaning: French noble who fought beside Washington
+
+topic: 3.5
+term: Treaty of Paris
+meaning: 1783 agreement in which Britain recognized American independence
+
+# 3.6 The Influence of Revolutionary Ideals
+
+topic: 3.6
+term: Republican motherhood
+meaning: Idea that women should raise good citizens
+
+topic: 3.6
+term: Gradual emancipation
+meaning: Ending slavery slowly over many years
+
+topic: 3.6
+term: Abigail Adams
+meaning: Writer who asked her husband to “remember the ladies”
+
+topic: 3.6
+term: Haiti
+meaning: Nation born from a successful revolt of enslaved people
+
+topic: 3.6
+term: Daughters of Liberty
+meaning: Women who made cloth at home to support the boycotts
+
+# 3.7 The Articles of Confederation
+
+topic: 3.7
+term: Shays's Rebellion
+meaning: Uprising of indebted Massachusetts farmers
+
+topic: 3.7
+term: Northwest Ordinance
+meaning: Law that set steps for new states north of the Ohio River
+
+topic: 3.7
+term: Confederation
+meaning: A loose union of states with a weak central government
+
+topic: 3.7
+term: Land Ordinance
+meaning: 1785 law that divided western land into square townships
+
+topic: 3.7
+term: Sovereignty
+meaning: A state’s or nation’s power to rule itself
+
+topic: 3.7
+term: State constitution
+meaning: Written plan of government for one of the 13 former colonies
+
+# 3.8 The Constitutional Convention and Debates over Ratification
+
+topic: 3.8
+term: Federalist
+meaning: Supporter of the Constitution in the ratification debate
+
+topic: 3.8
+term: Anti-Federalist
+meaning: Person who opposed ratifying the Constitution
+
+topic: 3.8
+term: Great Compromise
+meaning: Deal that created a House and a Senate
+
+topic: 3.8
+term: Ratify
+meaning: To officially approve
+
+topic: 3.8
+term: Bill of Rights
+meaning: The first ten amendments to the Constitution
+
+topic: 3.8
+term: James Madison
+meaning: Virginian known as the Father of the Constitution
+
+topic: 3.8
+term: Virginia Plan
+meaning: Proposal to base votes in Congress on population
+
+topic: 3.8
+term: New Jersey Plan
+meaning: Proposal to give each state one equal vote in Congress
+
+topic: 3.8
+term: Three-Fifths Compromise
+meaning: Deal about how to count enslaved people for seats in the House
+
+topic: 3.8
+term: Electoral College
+meaning: Group of people who formally choose the president
+
+# 3.9 The Constitution
+
+topic: 3.9
+term: Federalism
+meaning: Sharing of power between national and state governments
+
+topic: 3.9
+term: Checks and balances
+meaning: System in which each branch can limit the others
+
+topic: 3.9
+term: Veto
+meaning: A president’s power to reject a bill
+
+topic: 3.9
+term: Legislative branch
+meaning: The part of government that makes laws
+
+topic: 3.9
+term: Separation of powers
+meaning: Dividing government into three branches with different jobs
+
+topic: 3.9
+term: Executive branch
+meaning: Part of government that carries out the laws
+
+topic: 3.9
+term: Judicial branch
+meaning: Part of government that interprets the laws
+
+topic: 3.9
+term: Amendment
+meaning: A formal change to the Constitution
+
+# 3.10 Shaping a New Republic
+
+topic: 3.10
+term: Whiskey Rebellion
+meaning: Pennsylvania farmers’ protest against a tax in 1794
+
+topic: 3.10
+term: Precedent
+meaning: An action that becomes an example for later
+
+topic: 3.10
+term: Sedition
+meaning: Speech or action that encourages people to resist the government
+
+topic: 3.10
+term: Neutrality
+meaning: Not taking sides in a war
+
+topic: 3.10
+term: Alexander Hamilton
+meaning: First secretary of the treasury, who favored a national bank
+
+topic: 3.10
+term: Farewell Address
+meaning: Message in which Washington warned against parties and alliances
+
+topic: 3.10
+term: National bank
+meaning: Institution Hamilton wanted to hold federal money and give loans
+
+topic: 3.10
+term: Cabinet
+meaning: Group of advisers to the president
+
+topic: 3.10
+term: XYZ Affair
+meaning: Scandal in which French officials demanded a bribe
+
+# 3.11 Developing an American Identity
+
+topic: 3.11
+term: Nationalism
+meaning: Strong pride in and loyalty to one’s country
+
+topic: 3.11
+term: Phillis Wheatley
+meaning: Enslaved poet in Boston whose book was published in 1773
+
+# 3.12 Movement in the Early Republic
+
+topic: 3.12
+term: Frontier
+meaning: Land at the edge of settled areas
+
+topic: 3.12
+term: Treaty
+meaning: A formal agreement between nations
+
+topic: 3.12
+term: Little Turtle
+meaning: Miami leader who defeated US troops in the Ohio country
+
+topic: 3.12
+term: Spanish missions
+meaning: Religious settlements built along the coast of California
+
+topic: 3.12
+term: Backcountry
+meaning: Thinly settled land near the Appalachian Mountains
+
+=== SORTS (for Sorting Office) ===
+
+topic: 3.1
+sort: Which side made each argument in the 1760s and 1770s?
+group: British leaders
+item: The colonies should help pay for the war
+why: It had left Britain in debt.
+item: Parliament speaks for every British subject
+why: This was called virtual representation.
+item: Soldiers are needed to protect the frontier
+why: Colonists did not want to pay for them.
+group: Colonial protesters
+item: Only our own assemblies may tax us
+why: Colonists had no seats in Parliament.
+item: We have the same rights as people in England
+why: These included trial by jury.
+item: Do not keep an army here in peacetime
+why: Colonists saw soldiers as a threat.
+
+topic: 3.2
+sort: Before or after 1763: when did each happen?
+group: Before
+item: France controlled Canada
+why: Britain won it in the war.
+item: Britain mostly left the colonies alone
+why: This was called salutary neglect.
+item: The Albany Plan was proposed
+why: Franklin suggested it in 1754.
+group: After
+item: Britain drew a line along the Appalachians
+why: It was meant to stop settlers.
+item: Parliament passed the Stamp Act
+why: Britain needed money to pay its debts.
+item: Pontiac led attacks on British forts
+why: He fought against British control.
+
+topic: 3.3
+sort: Who took each action before the Revolution?
+group: British government
+item: Passed the Stamp Act
+why: It was meant to help pay war debts.
+item: Closed the port of Boston
+why: This punished the city for the Tea Party.
+item: Sent troops to live in Boston
+why: Tension with residents led to the Boston Massacre.
+group: Colonists
+item: Boycotted imported goods
+why: Lost sales put pressure on British merchants.
+item: Formed the Sons of Liberty
+why: The group organized protests.
+item: Set up committees to share news
+why: Committees of correspondence linked the colonies.
+item: Dumped tea into the harbor
+why: It was a protest against the Tea Act.
+
+topic: 3.4
+sort: Where does each idea belong?
+group: Common Sense
+item: Written by Thomas Paine
+why: It came out in January 1776.
+item: Sold as a cheap pamphlet
+why: Many ordinary people read it.
+item: Mocked the idea of kings
+why: Paine said that kings were not needed.
+group: Declaration of Independence
+item: Written mostly by Thomas Jefferson
+why: Franklin and Adams helped.
+item: Lists complaints against King George III
+why: It blames him for many abuses.
+item: Approved by Congress on July 4
+why: That is why the date is a holiday.
+
+topic: 3.5
+sort: Patriot or British advantage in the Revolutionary War?
+group: Patriots
+item: Knowledge of the land
+why: They were fighting at home.
+item: Aid from France
+why: It brought money, troops and a navy.
+item: Fighting for a cause they believed in
+why: Many kept fighting through great hardship.
+group: British
+item: A powerful navy
+why: It could move troops along the coast.
+item: Well-trained professional soldiers
+why: The army had long experience.
+item: More money for supplies
+why: The Continental Congress was often short of funds.
+
+topic: 3.6
+sort: What did the Revolution change?
+group: Changed
+item: Who ruled the former colonies
+why: Elected leaders replaced the king.
+item: Slavery in many northern states
+why: It began to end there, often slowly.
+item: Official churches in many states
+why: States stopped paying for one church.
+item: Noble titles
+why: The new nation banned them.
+group: Mostly stayed the same
+item: Slavery in the South
+why: It remained and later spread.
+item: Women’s right to vote in most states
+why: Only New Jersey allowed some women to vote.
+item: Pressure on Native land
+why: Settlers kept moving west.
+
+topic: 3.7
+sort: Articles of Confederation or Constitution?
+group: Articles
+item: Congress could not tax
+why: It could only ask states for money.
+item: No president
+why: There was no separate executive branch.
+item: Each state had one vote in a single house
+why: Large and small states had equal power.
+group: Constitution
+item: Three branches of government
+why: Power was divided among them.
+item: Congress can regulate trade between states
+why: This fixed a major problem.
+item: A national court system
+why: The Supreme Court sits at the top.
+item: A House based on population
+why: The Senate gives states equal votes.
+
+topic: 3.8
+sort: Federalist or Anti-Federalist view?
+group: Federalist
+item: The nation needs a stronger central government
+why: They pointed to problems under the Articles.
+item: Checks and balances will prevent abuse
+why: James Madison made this case.
+item: The Constitution should be ratified
+why: They wrote essays to win support.
+group: Anti-Federalist
+item: The states should keep most of the power
+why: They trusted governments closer to home.
+item: A bill of rights is needed
+why: They won this promise.
+item: The president could become like a king
+why: They remembered British rule.
+
+topic: 3.9
+sort: Which branch of government does each job?
+group: Legislative
+item: Writes and passes laws
+why: Congress does this.
+item: Declares war
+why: Only Congress has this power.
+item: Decides how to spend tax money
+why: This is called the power of the purse.
+group: Executive
+item: Carries out the laws
+why: The president leads this branch.
+item: Commands the armed forces
+why: The president is commander in chief.
+group: Judicial
+item: Decides what laws mean
+why: Judges do this.
+item: Hears federal court cases
+why: The Supreme Court is the highest court.
+
+topic: 3.10
+sort: Who would have supported each idea in the 1790s?
+group: Hamilton
+item: A national bank
+why: He said it would steady the economy.
+item: Close ties with Britain
+why: Trade with Britain brought in needed money.
+item: Support for manufacturing
+why: He wanted a varied economy.
+group: Jefferson
+item: A nation of small farmers
+why: He believed farmers made the best citizens.
+item: Sympathy for the French Revolution
+why: His supporters saw a shared cause.
+item: A strict reading of the Constitution
+why: Government should use only the powers listed.
+
+topic: 3.11
+sort: Did it help build a national identity or show regional differences?
+group: National identity
+item: Portraits of George Washington
+why: He was a hero in every state.
+item: Fourth of July celebrations
+why: Towns across the nation held them.
+item: Public buildings in Greek and Roman style
+why: They linked the nation to old republics.
+group: Regional differences
+item: Plantations in the South and small farms in New England
+why: People earned their living in different ways.
+item: Slavery ending in the North but not in the South
+why: This gap grew over time.
+item: German-speaking towns in Pennsylvania
+why: Local cultures stayed strong.
+
+topic: 3.12
+sort: Who wanted each thing in the 1780s and 1790s?
+group: American settlers
+item: Cheap land in the Ohio Valley
+why: Farmers wanted to own land.
+item: Army protection on the frontier
+why: They feared attacks.
+group: Native nations
+item: The Ohio River as a lasting border
+why: They wanted settlers to stay south of it.
+item: Weapons and trade from the British in Canada
+why: This helped them resist the US.
+group: Spain
+item: Missions along the California coast
+why: Priests tried to convert Native people.
+item: Control of New Orleans
+why: It could close the Mississippi River to trade.
+
+topic: 3.13
+sort: Continuity or change from 1754 to 1800?
+group: Change
+item: Colonies became independent states
+why: This happened in 1776.
+item: France lost its land in North America
+why: It gave up Canada in 1763.
+item: A written constitution limited the government
+why: It took effect in 1789.
+item: Political parties formed
+why: They grew out of fights over Hamilton’s plans.
+group: Continuity
+item: Most Americans lived on farms
+why: About nine in ten did.
+item: Slavery supported the southern economy
+why: It lasted until 1865.
+item: Settlers fought Native nations over land
+why: This went on for another century.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 3.2
+year: 1754
+event: Fighting begins between Britain and France in the Ohio River Valley
+why: The war that followed left Britain with a huge debt.
+
+topic: 3.2
+year: 1759
+event: British troops capture Quebec from France
+why: This victory all but ended French rule in Canada.
+
+topic: 3.2
+year: 1763
+event: Britain forbids colonists to settle west of the Appalachians
+why: Many colonists were angry about being kept off the land.
+
+topic: 3.3
+year: 1765
+event: Parliament passes the Stamp Act
+why: Colonists protested being taxed without representation.
+
+topic: 3.3
+year: 1767
+event: Parliament passes the Townshend Acts
+why: They taxed glass, paper, paint and tea.
+
+topic: 3.3
+year: 1770
+event: British soldiers fire on a crowd in Boston
+why: Patriots called it the Boston Massacre.
+
+topic: 3.3
+year: 1773
+event: Protesters dump tea into Boston Harbor
+why: Britain responded with the Intolerable Acts.
+
+topic: 3.3
+year: 1774
+event: The First Continental Congress meets in Philadelphia
+why: Twelve colonies sent leaders to plan a response to Britain.
+
+topic: 3.5
+year: 1775
+event: The first shots of the Revolution are fired at Lexington and Concord
+why: Militia members fought British troops in Massachusetts.
+
+topic: 3.4
+year: 1776
+event: The Declaration of Independence is adopted
+why: It drew on ideas about natural rights.
+
+topic: 3.5
+year: 1777
+event: The Americans win at Saratoga
+why: The victory convinced France to join the war.
+
+topic: 3.5
+year: 1778
+event: France signs an alliance with the United States
+why: The American victory at Saratoga had convinced France to help.
+
+topic: 3.5
+year: 1781
+event: A British army surrenders at Yorktown
+why: It was the last major battle of the war.
+
+topic: 3.5
+year: 1783
+event: The Treaty of Paris recognizes US independence
+why: The nation now reached west to the Mississippi River.
+
+topic: 3.7
+year: 1786
+event: Farmers in Massachusetts begin Shays’s Rebellion
+why: They were angry about debts and taxes.
+
+topic: 3.8
+year: 1787
+event: Delegates write the Constitution in Philadelphia
+why: They replaced the weak Articles of Confederation.
+
+topic: 3.8
+year: 1788
+event: Enough states ratify the Constitution for it to take effect
+why: New Hampshire was the ninth state.
+
+topic: 3.10
+year: 1789
+event: George Washington becomes the first president
+why: His actions set examples for later presidents.
+
+topic: 3.8
+year: 1791
+event: The Bill of Rights is ratified
+why: It answered a main complaint of the Anti-Federalists.
+
+topic: 3.10
+year: 1793
+event: President Washington says the nation will stay neutral in Europe’s war
+why: Britain and France were fighting each other.
+
+topic: 3.10
+year: 1794
+event: Washington puts down the Whiskey Rebellion
+why: He showed that the new government could enforce its laws.
+
+topic: 3.12
+year: 1795
+event: Native nations give up much of Ohio in the Treaty of Greenville
+why: They had lost the Battle of Fallen Timbers the year before.
+
+topic: 3.10
+year: 1796
+event: George Washington publishes his Farewell Address
+why: He warned against parties and permanent alliances.
+
+topic: 3.10
+year: 1798
+event: Congress passes the Alien and Sedition Acts
+why: Critics said the laws attacked free speech.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 3.3, 3.5, 3.8, 3.9
+group: Battles of the Revolution
+words: Lexington, Saratoga, Yorktown, Trenton
+why: The war began at Lexington and Concord, and its last major battle was at Yorktown.
+group: Founders
+words: Hamilton, Madison, Franklin, Jefferson
+why: They helped shape the new nation’s government.
+group: Goes before the word Act
+words: Stamp, Sugar, Tea, Quartering
+why: These British laws angered colonists.
+group: Ideas in the Constitution
+words: Veto, Federalism, Checks and balances, Separation of powers
+why: They limit and divide the government’s power.
+
+topic: 3.2, 3.3, 3.5
+group: British leaders
+words: George III, Townshend, Cornwallis, Howe
+why: They governed or fought for Britain.
+group: Boston protests
+words: Tea Party, Massacre, Liberty Tree, Sons of Liberty
+why: All are tied to Boston before the war.
+group: French and Indian War
+words: Ohio Valley, Quebec, Fort Duquesne, Albany Plan
+why: All are tied to the fight between Britain and France.
+group: Ways to protest
+words: Boycott, Petition, Pamphlet, Homespun cloth
+why: Colonists used all of these against British taxes.
+
+topic: 3.4, 3.5, 3.6
+group: Words in the Declaration
+words: Life, Liberty, Happiness, Equal
+why: All appear in its second paragraph.
+group: Women of the Revolution
+words: Abigail Adams, Mercy Otis Warren, Molly Pitcher, Phillis Wheatley
+why: They wrote, spoke out or helped in battle.
+group: Helped from abroad
+words: Lafayette, Steuben, Kosciuszko, Rochambeau
+why: These men came from Europe to help the Patriots.
+group: Revolutions
+words: American, French, Haitian, Latin American
+why: All drew on ideas of liberty between 1775 and 1825.
+
+topic: 3.7, 3.8, 3.9
+group: Articles of Confederation
+words: No taxes, No president, One vote each, No national courts
+why: These were its weaknesses.
+group: Convention plans
+words: Virginia, New Jersey, Great Compromise, Three-fifths
+why: Delegates debated all of these in 1787.
+group: Branches and houses
+words: Senate, House, Presidency, Supreme Court
+why: The Constitution created them.
+group: Bill of Rights
+words: Speech, Religion, Press, Jury trial
+why: The first ten amendments protect these.
+
+topic: 3.8, 3.10
+group: Federalist Papers
+words: Publius, Madison, Jay, Essays
+why: Three men wrote them under one pen name.
+group: Anti-Federalists
+words: Patrick Henry, George Mason, Brutus, Cato
+why: They wrote or spoke against the Constitution.
+group: Hamilton’s plan
+words: National bank, Tariff, Whiskey tax, Pay the debt
+why: He wanted to build the nation’s credit.
+group: Washington’s cabinet
+words: Jefferson, Hamilton, Knox, Randolph
+why: They were his first advisers.
+
+topic: 3.10, 3.12
+group: Treaties
+words: Jay, Pinckney, Greenville, Paris
+why: All were signed between 1783 and 1795.
+group: Alien and Sedition Acts
+words: Deportation, Jailed editors, John Adams, Longer wait to vote
+why: All are tied to the laws of 1798.
+group: Native nations
+words: Miami, Shawnee, Delaware, Wyandot
+why: They fought to keep the Ohio country.
+group: First states added
+words: Vermont, Kentucky, Tennessee, Ohio
+why: They joined after the original 13.
+
+topic: 3.1, 3.3, 3.5, 3.11
+group: Battles
+words: Bunker Hill, Trenton, Princeton, Cowpens
+why: All were fought in the Revolution.
+group: Symbols of the nation
+words: Eagle, Flag, Liberty Bell, Great Seal
+why: They stood for the new country.
+group: Taxed goods
+words: Tea, Glass, Paper, Sugar
+why: Parliament taxed all of these in the colonies.
+group: Artists and writers
+words: Stuart, Trumbull, Paine, Wheatley
+why: They told the story of the new nation.
+
+topic: 3.2, 3.7, 3.9, 3.12
+group: Limits on power
+words: Impeachment, Elections, Override, Judicial review
+why: Each can check a leader or a branch.
+group: Northwest Territory
+words: Ohio, Indiana, Illinois, Michigan
+why: These states were made from it.
+group: Uprisings
+words: Pontiac, Shays, Whiskey, Paxton Boys
+why: Each was a violent protest on the frontier or in farm country.
+group: Spanish North America
+words: Florida, California, New Orleans, Missions
+why: Spain claimed or built these in the late 1700s.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 3.4
+quote: Small islands, not capable of protecting themselves, are the proper objects for government to take under their care; but there is something very absurd, in supposing a Continent to be perpetually governed by an island.
+credit: Thomas Paine, Common Sense, 1776
+question: What is Paine’s main point?
+right: Britain should not rule America
+wrong: Britain needs a stronger navy
+wrong: America should have its own king
+wrong: Small islands should not have governments
+why: The “island” is Britain and the “Continent” is America. He says it makes no sense for the smaller to rule the larger forever.
+question: How did this pamphlet change the debate in the colonies?
+right: It convinced many ordinary people to support independence
+wrong: It led the colonies to accept new taxes from Parliament
+wrong: It ended the fighting that had begun at Lexington
+wrong: It persuaded Britain to give the colonies seats in Parliament
+why: Before 1776, many colonists wanted only fair treatment. Paine’s plain language made full independence seem reasonable.
+question: Which set of ideas most influenced Paine and other Patriot writers?
+right: The Enlightenment
+wrong: Mercantilism
+wrong: Romanticism
+wrong: Feudalism
+why: Enlightenment thinkers such as John Locke argued for natural rights and government by consent.
+write: Briefly explain how ONE British action between 1763 and 1775 led colonists toward independence.
+earns: Names a specific action, such as the Stamp Act, the Tea Act or the Coercive Acts
+earns: Explains why it angered colonists or united them
+example: Parliament passed the Stamp Act in 1765, which taxed newspapers and legal papers. Colonists had no representatives in Parliament, so they called it taxation without representation and joined together in boycotts of British goods.
+
+topic: 3.8
+quote: By a faction, I understand a number of citizens, whether amounting to a majority or a minority of the whole, who are united and actuated by some common impulse of passion, or of interest, adverse to the rights of other citizens …
+credit: James Madison, The Federalist, No. 10, 1787. “Actuated” means moved to act.
+question: Why does Madison see factions as a danger?
+right: They may act against other people’s rights
+wrong: They usually want to bring back the king
+wrong: They have too few members to win elections
+wrong: They keep states from collecting taxes
+why: He defines a faction as a group whose goals are “adverse to the rights of other citizens.”
+question: What did Madison say would best control the effects of factions?
+right: A large republic with many different groups
+wrong: A small democracy where everyone votes on laws
+wrong: A law that bans groups from meeting in public
+wrong: A president who serves for life
+why: In a large republic there are so many interests that no single faction can easily take over.
+question: What was the purpose of The Federalist?
+right: To win support for ratifying the Constitution
+wrong: To defend the Articles of Confederation
+wrong: To call for a second war against Britain
+wrong: To list the rights that a bill of rights should have
+why: Madison, Alexander Hamilton and John Jay wrote the essays to persuade people in New York to ratify the Constitution.
+write: Briefly explain ONE reason that Anti-Federalists opposed the Constitution.
+earns: Gives a specific reason, such as no bill of rights or a central government that was too strong
+earns: Explains why that worried them
+example: Anti-Federalists pointed out that the Constitution had no bill of rights. They had just fought a war against a strong government, and they feared that a new one could take away freedoms such as speech and trial by jury.
+
+topic: 3.10
+quote: The alternate domination of one faction over another, sharpened by the spirit of revenge, natural to party dissension, which in different ages and countries has perpetrated the most horrid enormities, is itself a frightful despotism.
+credit: President George Washington, Farewell Address, 1796. “Enormities” means terrible crimes.
+question: What is Washington warning Americans about?
+right: Political parties
+wrong: Foreign alliances
+wrong: Standing armies
+wrong: National debt
+why: He says parties that take turns seeking revenge can become a kind of tyranny.
+question: Which situation in the 1790s most likely led to this warning?
+right: The split between Hamilton’s and Jefferson’s supporters
+wrong: The debate between Patriots and Loyalists over the war
+wrong: The argument over the borders of the Louisiana Territory
+wrong: The fight between Congress and the Supreme Court
+why: Federalists and Democratic-Republicans were fighting over the national bank, the power of the government and the French Revolution.
+question: What does the election of 1800 show about this warning?
+right: Parties lasted, but power changed hands peacefully
+wrong: Parties disappeared soon after Washington left office
+wrong: Parties caused a civil war between North and South
+wrong: Parties agreed to share the office of president
+why: The campaign was bitter, but John Adams gave up the presidency to his rival, Thomas Jefferson, without violence.
+write: Briefly explain ONE issue that divided Federalists and Democratic-Republicans in the 1790s.
+earns: Names a specific issue, such as the national bank or relations with France and Britain
+earns: Explains what each side wanted
+example: The parties disagreed about a national bank. Hamilton and the Federalists believed it would make the economy stronger, but Jefferson’s supporters said the Constitution did not give Congress the power to create one.
+
+topic: 3.7
+quote: There shall be neither slavery nor involuntary servitude in the said territory, otherwise than in the punishment of crimes whereof the party shall have been duly convicted …
+credit: Northwest Ordinance, passed by Congress under the Articles of Confederation, 1787
+question: Which area did this law cover?
+right: Land north of the Ohio River
+wrong: Land west of the Mississippi River
+wrong: The thirteen original states
+wrong: Florida and the Gulf Coast
+why: The Northwest Territory later became Ohio, Indiana, Illinois, Michigan and Wisconsin.
+question: Which other rule did this law set?
+right: Territories could become states equal to the others
+wrong: New states had to pay higher taxes than old ones
+wrong: Only Congress could own land in the West
+wrong: Native nations would govern the new states
+why: A territory could apply to become a state once it had 60,000 free people, on equal terms with the original states.
+question: What long-term effect did this part of the law have?
+right: It helped divide the nation into free and slave regions
+wrong: It ended slavery in all of the northern states at once
+wrong: It brought an end to the cotton trade in the South
+wrong: It stopped conflict over slavery until the 1900s
+why: The Ohio River became a line between free states and slave states, which shaped later conflicts over the West.
+write: Briefly explain ONE weakness of the national government under the Articles of Confederation.
+earns: Names a specific weakness, such as no power to tax or no president
+earns: Explains a problem that the weakness caused
+example: Congress could not tax. It had to ask the states for money and often did not get it, so it struggled to pay its war debts and could not raise troops to stop Shays’ Rebellion.
+
+=== PEOPLE (for Mystery Portrait) ===
+
+# 3.2 The Seven Years’ War (The French and Indian War)
+
+topic: 3.2
+person: George Washington
+lived: 1732–1799
+picture: george-washington.webp
+clue: Worked as a land surveyor as a teenager
+clue: Lost a battle at Fort Necessity in 1754
+clue: Led troops to stop the Whiskey Rebellion
+clue: Warned against political parties and foreign alliances in a farewell message
+clue: Commanded the Continental Army and became the first president
+why: Choices such as leaving after two terms set examples that later presidents followed.
+
+# 3.3 Taxation Without Representation
+
+topic: 3.3
+person: Benjamin Franklin
+lived: 1706–1790
+picture: benjamin-franklin.webp
+clue: Ran away from Boston to Philadelphia at age 17
+clue: Printed a “Join, or Die” cartoon of a snake in pieces
+clue: Told Parliament in 1766 why it should end the Stamp Act
+clue: Persuaded France to help the Americans in the Revolution
+clue: Is remembered for a story about flying a kite in a storm
+why: France’s soldiers, ships and money helped win the war. Franklin’s work in Paris made that alliance possible.
+
+topic: 3.3
+person: Samuel Adams
+lived: 1722–1803
+picture: samuel-adams.webp
+clue: Lost money in business and worked at a family company that made malt for beer
+clue: Was a tax collector who often did not collect the taxes
+clue: Helped start committees of correspondence to spread news between towns
+clue: Was governor of Massachusetts in the 1790s
+clue: Helped lead Boston’s Sons of Liberty before the Tea Party
+why: Groups like the Sons of Liberty turned anger about taxes into organized resistance.
+
+topic: 3.3
+person: James Otis
+lived: 1725–1783
+picture: james-otis.webp
+clue: Had a sister, Mercy, who wrote plays and a history of the Revolution
+clue: Argued in 1761 against search orders called writs of assistance
+clue: Was badly hurt in a coffeehouse fight with a British official in 1769
+clue: Was killed by lightning
+clue: Is linked to the words “Taxation without representation is tyranny”
+why: Colonists said that only their own elected assemblies could tax them.
+
+topic: 3.3
+person: Patrick Henry
+lived: 1736–1799
+picture: patrick-henry.webp
+clue: Failed as a shopkeeper and taught himself law
+clue: Proposed resolutions against the Stamp Act in Virginia in 1765
+clue: Was the first governor of the state of Virginia
+clue: Opposed the Constitution because it had no bill of rights
+clue: Is remembered for saying, “Give me liberty, or give me death!”
+why: Antifederalists feared a strong national government. Their criticism led to the Bill of Rights.
+
+topic: 3.3
+person: John Hancock
+lived: 1737–1793
+picture: john-hancock.webp
+clue: Was raised by a rich uncle who was a merchant
+clue: Owned a ship called Liberty that the British took in 1768
+clue: Was the first governor of the state of Massachusetts
+clue: Was president of the Second Continental Congress
+clue: Has the largest signature on the Declaration of Independence
+why: Merchants joined the protests because British trade laws hurt their business.
+
+topic: 3.3
+person: Paul Revere
+lived: 1735–1818
+picture: paul-revere.webp
+clue: Had a father who came from France as a Huguenot
+clue: Made silver bowls and even false teeth
+clue: Opened a copper mill that made sheets for the USS Constitution
+clue: Made a famous picture of the Boston Massacre
+clue: Rode at night to warn that British troops were coming
+why: The Boston Massacre print was propaganda. It showed the British firing on a peaceful crowd.
+
+topic: 3.3
+person: George III
+lived: 1738–1820
+picture: george-iii.webp
+clue: Loved farming and had the nickname “Farmer”
+clue: Bought the house that is now Buckingham Palace
+clue: Suffered from a serious mental illness later in life
+clue: Rejected the Olive Branch Petition in 1775
+clue: Is called a tyrant in the Declaration of Independence
+why: At first, colonists blamed Parliament. The Declaration put the blame on the king to explain breaking away.
+
+# 3.4 Philosophical Foundations of the American Revolution
+
+topic: 3.4
+person: Thomas Paine
+lived: 1737–1809
+picture: thomas-paine.webp
+clue: Made corsets for women as a young man in England
+clue: Came to Philadelphia in 1774 with a letter from Benjamin Franklin
+clue: Was later put in prison in France during its revolution
+clue: Wrote, “These are the times that try men’s souls”
+clue: Wrote Common Sense
+why: Common Sense used plain words to argue for independence, and it sold widely in 1776.
+
+topic: 3.4
+person: Thomas Jefferson
+lived: 1743–1826
+picture: thomas-jefferson.webp
+clue: Played the violin and designed buildings
+clue: Wrote Virginia’s law for religious freedom
+clue: Was the first secretary of state
+clue: Enslaved more than 600 people over a lifetime
+clue: Wrote most of the Declaration of Independence
+why: The Declaration says that all men are created equal. Many groups later used those words to ask for their rights.
+
+# 3.5 The American Revolution
+
+topic: 3.5
+person: John Burgoyne
+lived: 1722–1792
+picture: john-burgoyne.webp
+clue: Wrote plays that were performed in London
+clue: Was known for fine clothes and gambling
+clue: Planned to cut off New England by marching south from Canada
+clue: Took back Fort Ticonderoga in 1777
+clue: Was the British general who surrendered at Saratoga
+why: The American victory at Saratoga convinced France to join the war.
+
+topic: 3.5
+person: Marquis de Lafayette
+lived: 1757–1834
+picture: marquis-de-lafayette.webp
+clue: Lost both parents by age 13 and inherited a fortune
+clue: Bought a ship to cross the Atlantic at age 19
+clue: Was wounded at the Battle of Brandywine
+clue: Helped write France’s Declaration of the Rights of Man
+clue: Was the young French noble who fought beside George Washington
+why: France’s help was a main reason that the Americans won the war.
+
+topic: 3.5
+person: Baron von Steuben
+lived: 1730–1794
+picture: baron-von-steuben.webp
+clue: Served in the army of Frederick the Great
+clue: Spoke little English and needed translators to give orders
+clue: Was introduced as a Prussian general, which was not true
+clue: Wrote the army’s first drill manual
+clue: Trained the soldiers at Valley Forge
+why: Better training after the winter of 1777–1778 helped the Continental Army stand up to the British.
+
+topic: 3.5
+person: Benedict Arnold
+lived: 1741–1801
+picture: benedict-arnold.webp
+clue: Sold medicine and books in Connecticut
+clue: Marched an army through Maine to attack Quebec
+clue: Was badly wounded in the leg at Saratoga
+clue: Commanded the American fort at West Point
+clue: Is the most famous traitor in American history
+why: People stayed divided during the Revolution. Many colonists were Loyalists, and some changed sides.
+
+topic: 3.5
+person: Joseph Brant
+lived: 1743–1807
+picture: joseph-brant.webp
+clue: Went to a school in Connecticut that led to the founding of Dartmouth College
+clue: Translated parts of the Bible into a Native language
+clue: Met King George III in London
+clue: Led followers to new land in Canada after the war
+clue: Was the Mohawk leader who fought for the British in the Revolution
+why: Many Native nations sided with the British, hoping to stop settlers from taking their land.
+
+# 3.6 The Influence of Revolutionary Ideals
+
+topic: 3.6
+person: Abigail Adams
+lived: 1744–1818
+picture: abigail-adams.webp
+clue: Never went to school, but read many books at home
+clue: Ran a farm in Massachusetts during the war
+clue: Watched the smoke from the Battle of Bunker Hill with a young son
+clue: Was married to one president and was the mother of another
+clue: Wrote “Remember the Ladies” in a letter
+why: The Revolution made some people ask why its ideas about liberty did not include women.
+
+topic: 3.6
+person: Phillis Wheatley
+lived: about 1753–1784
+picture: phillis-wheatley.webp
+clue: Was named after the ship that came from West Africa
+clue: Learned Latin and Greek while enslaved in Boston
+clue: Sent a poem to George Washington in 1775
+clue: Had to answer questions from leading men who doubted the work was real
+clue: Was the first African American to publish a book of poems
+why: These poems were used to argue that slavery did not fit with the ideas of the Revolution.
+
+topic: 3.6
+person: Deborah Sampson
+lived: 1760–1827
+picture: deborah-sampson.webp
+clue: Worked as an indentured servant on a farm until age 18
+clue: Taught school and wove cloth in Massachusetts
+clue: Removed a musket ball from one leg to avoid being found out
+clue: Later gave talks in uniform and received a pension
+clue: Joined the Continental Army dressed as a man
+why: Women helped in the war in many ways, from running farms to working in army camps and even fighting.
+
+# 3.8 The Constitutional Convention and Debates over Ratification
+
+topic: 3.8
+person: James Madison
+lived: 1751–1836
+picture: james-madison.webp
+clue: Was the shortest president, at about 5 feet 4 inches
+clue: Took detailed notes at a secret meeting in Philadelphia
+clue: Helped write The Federalist Papers
+clue: Introduced the Bill of Rights in Congress
+clue: Is called the “Father of the Constitution”
+why: The Virginia Plan called for three branches and set the starting point for the Constitutional Convention.
+
+topic: 3.8
+person: John Jay
+lived: 1745–1829
+picture: john-jay.webp
+clue: Was a governor of New York who signed a law to end slavery slowly
+clue: Helped make the treaty that ended the Revolution
+clue: Wrote five of The Federalist Papers
+clue: Made an unpopular treaty with Britain in 1794
+clue: Was the first chief justice of the United States
+why: The 1794 treaty avoided a war with Britain, but it made the new political parties even angrier at each other.
+
+# 3.10 Shaping a New Republic
+
+topic: 3.10
+person: Alexander Hamilton
+lived: about 1755–1804
+picture: alexander-hamilton.webp
+clue: Was born in the Caribbean and became an orphan as a boy
+clue: Helped George Washington as an officer during the Revolution
+clue: Wrote 51 of The Federalist Papers
+clue: Created a national bank as the first secretary of the treasury
+clue: Was killed in a duel with Aaron Burr
+why: Fights over the bank and the national debt helped create the first two political parties.
+
+topic: 3.10
+person: John Adams
+lived: 1735–1826
+picture: john-adams.webp
+clue: Defended the British soldiers in court after the Boston Massacre
+clue: Died on July 4, 1826, exactly 50 years after independence
+clue: Avoided a full war with France after the XYZ Affair
+clue: Signed the Alien and Sedition Acts
+clue: Was the second president
+why: The Sedition Act made it a crime to criticize the government, and it helped the other party win in 1800.
+
+topic: 3.10
+person: Edmond Genêt
+lived: 1763–1834
+picture: edmond-genet.webp
+clue: Knew several languages as a child
+clue: Married the daughter of a New York governor and became a farmer
+clue: Hired American ships to attack the British in 1793
+clue: Ignored George Washington’s wish to stay neutral
+clue: Was the French diplomat known as “Citizen”
+why: This affair showed how the French Revolution divided Americans and tested the nation’s neutrality.
+
+# 3.12 Movement in the Early Republic
+
+topic: 3.12
+person: Anthony Wayne
+lived: 1745–1796
+picture: anthony-wayne.webp
+clue: Worked in a family tannery in Pennsylvania
+clue: Captured Stony Point in a night attack with bayonets in 1779
+clue: Had the nickname “Mad” for bold attacks
+clue: Has a name on a city in Indiana
+clue: Defeated a Native alliance at Fallen Timbers in 1794
+why: The battle led to the Treaty of Greenville, in which Native nations gave up most of what is now Ohio.

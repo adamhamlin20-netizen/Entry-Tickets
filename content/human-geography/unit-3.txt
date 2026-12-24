@@ -1,0 +1,2003 @@
+# Human Geography, Unit 3: Cultural Patterns and Processes
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 3.1 Introduction to Culture
+
+topic: 3.1
+question: Which of these is an example of material culture?
+right: Traditional clothing
+wrong: A belief in an afterlife
+wrong: Respect for elders
+wrong: A family’s values
+why: Material culture is made of things you can touch. Beliefs and values are nonmaterial culture.
+
+topic: 3.1
+question: A traveler decides a local custom is wrong only because it differs from customs at home. What is this attitude called?
+right: Ethnocentrism
+wrong: Cultural relativism
+wrong: Syncretism
+wrong: Multiculturalism
+why: Ethnocentrism is judging another culture by the standards of your own.
+
+topic: 3.1
+question: A researcher tries to understand a custom by looking at it from that culture’s own point of view. What is this called?
+right: Cultural relativism
+wrong: Ethnocentrism
+wrong: Assimilation
+wrong: Cultural imperialism
+why: Cultural relativism means understanding a practice within its own cultural setting.
+
+topic: 3.1
+question: What is a culture trait?
+right: A single part of a culture, such as a food or a greeting
+wrong: The whole way of life shared by everyone in the world
+wrong: A physical feature such as a mountain or a river
+wrong: The official laws of a country’s government
+why: Many traits together make up a culture.
+
+topic: 3.1
+question: How is culture passed from one generation to the next?
+right: It is learned from family, school and community
+wrong: It is inherited through a person’s genes
+wrong: It is assigned by the national government
+wrong: It is decided by the climate where a person lives
+why: Culture is learned behavior. People are not born with it.
+
+topic: 3.1
+question: Which of these is an example of nonmaterial culture?
+right: The idea that guests should be fed first
+wrong: A clay pot used for cooking rice
+wrong: A cotton shirt with a woven border
+wrong: A wooden boat used for catching fish
+why: Values and beliefs can’t be touched. Pots, shirts and boats are material culture.
+
+topic: 3.1
+question: A visitor says, “Eating with your hands is wrong. Forks are the proper way.” What does this show?
+right: Ethnocentrism
+wrong: Cultural relativism
+wrong: Syncretism
+wrong: Acculturation
+why: The visitor uses their own culture as the standard for everyone.
+
+topic: 3.1
+question: Which question would someone who practices cultural relativism ask?
+right: What does this custom mean to the people here?
+wrong: Why don’t these people act the way that we do?
+wrong: How soon will these people learn better customs?
+wrong: Which culture in the world has the best customs?
+why: Cultural relativism tries to understand a practice in its own setting.
+
+topic: 3.1
+question: Why do people on tropical islands often eat more fish than beef?
+right: Local resources shape food traditions
+wrong: Island people can’t learn to raise cattle
+wrong: Beef is against the law on most islands
+wrong: Fish has the same meaning in every culture
+why: Physical geography and available resources influence culture, including food.
+
+topic: 3.1
+question: A group bows to greet others, eats rice at most meals and builds with wood. What are these three things called?
+right: Culture traits
+wrong: Language families
+wrong: Cultural hearths
+wrong: Centrifugal forces
+why: Each one is a single part of the group’s culture.
+
+topic: 3.1
+question: Which is the best example of folk culture?
+right: A dance taught in one valley for many generations
+wrong: A song that tops the charts in 40 countries
+wrong: A brand of shoes that is sold around the world
+wrong: A movie made for viewers on every continent
+why: Folk culture is traditional and local. Popular culture is widespread and changes quickly.
+
+topic: 3.1
+question: A country bans a food that is common elsewhere because of religious beliefs. What is this rule called?
+right: A taboo
+wrong: A dialect
+wrong: A hearth
+wrong: A toponym
+why: A taboo is a strong rule against a behavior. Many cultures have taboos about certain foods.
+
+topic: 3.1
+question: A baby born in Japan is raised by a family in Brazil. Which culture will the child most likely learn?
+right: The one that surrounds the child in Brazil
+wrong: The one the child’s birth parents know
+wrong: The one that has the largest population
+wrong: The one that is most like the child’s genes
+why: Culture is learned from the people around us, not inherited.
+
+# 3.2 Cultural Landscapes
+
+topic: 3.2
+question: What is a cultural landscape?
+right: The visible marks people leave on the land
+wrong: The natural landforms people have never changed
+wrong: A painting of a famous place
+wrong: The weather patterns of a region
+why: Buildings, farms, signs and places of worship all show how people have shaped an area.
+
+topic: 3.2
+question: Mexico City has Aztec ruins, Spanish colonial churches and modern towers. Which idea does this show?
+right: Sequent occupance
+wrong: Distance decay
+wrong: Contagious diffusion
+wrong: Environmental determinism
+why: Sequent occupance means that each group living in a place leaves its own layer on the landscape.
+
+topic: 3.2
+question: Which feature shows religion on the cultural landscape?
+right: A mosque with a tall minaret
+wrong: A deep river valley
+wrong: A gas station beside a highway
+wrong: A field of wild grass
+why: Places of worship, cemeteries and shrines are visible signs of religion.
+
+topic: 3.2
+question: Street signs in Montreal are in French. What does this show?
+right: Language can shape the cultural landscape
+wrong: French is the only language spoken in Canada
+wrong: Signs are part of the physical landscape
+wrong: Montreal is controlled by the government of France
+why: Signs and place names show which languages matter in an area.
+
+topic: 3.2
+question: Which style mixes playful shapes, bright colors and pieces of older styles in modern cities?
+right: Postmodern architecture
+wrong: Traditional architecture
+wrong: Subsistence housing
+wrong: Relict architecture
+why: Postmodern buildings break from plain modern boxes with color, curves and details borrowed from the past.
+
+topic: 3.2
+question: Farmers in Asia have cut hillsides into steps for growing rice. What are these terraces?
+right: Part of the cultural landscape
+wrong: Part of the natural landscape
+wrong: An example of postmodern design
+wrong: An example of an ethnic enclave
+why: People shaped the land to meet their needs, so it shows their culture.
+
+topic: 3.2
+question: Which building is the best example of traditional architecture?
+right: An adobe home made from local clay
+wrong: A glass office tower in a downtown
+wrong: A chain restaurant beside a highway
+wrong: An airport terminal with a steel roof
+why: Traditional buildings use local materials and long-used styles that fit the climate.
+
+topic: 3.2
+question: A town in Arizona has a sacred mountain that a Native nation asks hikers not to climb. What does this show?
+right: Beliefs can shape how land is used
+wrong: All land has the same meaning to everyone
+wrong: Sacred places must have a building on them
+wrong: Physical features have no link to culture
+why: The mountain is a physical feature, but it has cultural meaning.
+
+topic: 3.2
+question: In some places, offices have added rooms for nursing mothers. What does this change reflect?
+right: The growing role of women in the workforce
+wrong: The falling number of women in the workforce
+wrong: The spread of a new language in the workforce
+wrong: The return of traditional building materials
+why: Attitudes about gender shape how people design and use space.
+
+topic: 3.2
+question: Many US cities have a neighborhood with a gate, signs in Chinese and shops that sell Asian foods. What can a geographer learn from it?
+right: Which ethnic group has shaped the area
+wrong: How much rain the area gets each year
+wrong: Which country governs the neighborhood
+wrong: How old each person living there is
+why: Signs, food and building styles are clues on the cultural landscape.
+
+topic: 3.2
+question: A church in Spain was once a mosque, and before that the site held a Roman temple. Which idea does this show?
+right: Sequent occupance
+wrong: Stimulus diffusion
+wrong: Cultural divergence
+wrong: Ethnocentrism
+why: Each group left its layer on the same place.
+
+topic: 3.2
+question: Colorado has a grid of square farm fields, but parts of Quebec have long, thin fields beside rivers. Why do they differ?
+right: Different groups divided the land in different ways
+wrong: Square fields grow more food than long ones do
+wrong: The two places have the same history of settlement
+wrong: Rivers in Colorado are too deep for farms nearby
+why: French settlers in Quebec used long lots, so each farm could reach the river. The US used a survey grid.
+
+topic: 3.2
+question: Which clue would best show that many Muslims live in a neighborhood?
+right: A mosque and shops that sell halal meat
+wrong: A large park with a baseball field
+wrong: A street with many parked cars and trucks
+wrong: A tall apartment building near a train stop
+why: Places of worship and food stores show religion on the landscape.
+
+# 3.3 Cultural Patterns
+
+topic: 3.3
+question: A neighborhood has many shops, signs and restaurants that serve immigrants from one country. What is it called?
+right: An ethnic enclave
+wrong: A cultural hearth
+wrong: A relict boundary
+wrong: A failed state
+why: An ethnic enclave is an area where one ethnic group is concentrated within a larger place.
+
+topic: 3.3
+question: How can a shared language help a country?
+right: It can act as a centripetal force that unites people
+wrong: It can act as a centrifugal force that divides people
+wrong: It ends the need for a government
+wrong: It stops all migration
+why: Shared culture can bring people together. The same traits can divide a country when groups differ.
+
+topic: 3.3
+question: What does “sense of place” mean?
+right: The feelings and meaning people attach to a location
+wrong: The exact coordinates of a location
+wrong: The ability to read a map without help from anyone
+wrong: The distance between two locations
+why: Language, religion and ethnicity help give a place its own character.
+
+topic: 3.3
+question: Two language groups in one country want separate schools and separate governments. Which force does language act as here?
+right: Centrifugal
+wrong: Centripetal
+wrong: Physical
+wrong: Gravitational
+why: Centrifugal forces divide a country.
+
+topic: 3.3
+question: A city paints murals and adds plazas to celebrate its neighborhoods. What is this called?
+right: Placemaking
+wrong: Assimilation
+wrong: Redistricting
+wrong: Domestication
+why: Placemaking is shaping shared spaces so that people feel connected to them.
+
+topic: 3.3
+question: Which example shows religion acting as a centrifugal force?
+right: Two faiths fight for control of one country
+wrong: A whole nation celebrates a shared holy day
+wrong: A temple offers free meals to its visitors
+wrong: Followers of a faith travel to a holy city
+why: Centrifugal forces pull a country apart.
+
+topic: 3.3
+question: A country with many languages picks one shared language for schools and government. What is its most likely goal?
+right: To unite people who speak different languages
+wrong: To help each region become its own country
+wrong: To bring back languages that have died out
+wrong: To end trade with the country’s neighbors
+why: A common language can be a centripetal force, although some groups may feel left out.
+
+topic: 3.3
+question: Why might Boston, New Orleans and Santa Fe each feel so different to a visitor?
+right: Each has its own mix of ethnic groups and history
+wrong: Each has the same buildings but another climate
+wrong: Each has only one religion and one language
+wrong: Each has been moved from its first location
+why: Patterns of language, religion and ethnicity give places a character of their own.
+
+topic: 3.3
+question: In which part of the US are Baptist churches most common?
+right: The South
+wrong: New England
+wrong: The Southwest
+wrong: The Great Lakes
+why: Baptist churches are clustered in the South, part of the area often called the Bible Belt.
+
+topic: 3.3
+question: Why do many people in Utah belong to the same church?
+right: Members of the faith settled the area in the 1800s
+wrong: The US government gave the land to one religion
+wrong: The climate there is a part of the church’s beliefs
+wrong: State law asks all people who live there to join
+why: Latter-day Saints moved to the Salt Lake Valley beginning in 1847, an example of relocation diffusion.
+
+topic: 3.3
+question: The Basque people of Spain and France speak a language unlike any other nearby. How does the language affect the region?
+right: It strengthens a separate identity
+wrong: It makes the people feel more French
+wrong: It shows that the people came from Asia
+wrong: It ends all contact with other groups
+why: A distinct language often supports a strong regional identity.
+
+topic: 3.3
+question: How is ethnicity different from nationality?
+right: Ethnicity is shared culture, and nationality is ties to a country
+wrong: Ethnicity is ties to a country, and nationality is a shared faith
+wrong: Ethnicity can be changed by law, and nationality can never change
+wrong: Ethnicity depends on age, and nationality depends on income
+why: A person can be ethnically Kurdish, for example, and have Turkish nationality.
+
+topic: 3.3
+question: In some cities, women avoid certain streets after dark because they don’t feel safe. What does this show?
+right: Gender can affect how people use space
+wrong: Everyone uses public space the same way
+wrong: Streets have no effect on how people feel
+wrong: City streets are part of nature
+why: Geographers study how gender shapes where people go and what they feel able to do.
+
+# 3.4 Types of Diffusion
+
+topic: 3.4
+question: A video is shared from friend to friend until almost everyone has seen it. Which type of diffusion is this?
+right: Contagious
+wrong: Relocation
+wrong: Hierarchical
+wrong: Stimulus
+why: Contagious diffusion spreads widely from person to person, like a cold.
+
+topic: 3.4
+question: A fashion starts in Paris and New York, then reaches smaller cities, then small towns. Which type of diffusion is this?
+right: Hierarchical
+wrong: Relocation
+wrong: Contagious
+wrong: Stimulus
+why: Hierarchical diffusion moves through levels, often from large cities to smaller places.
+
+topic: 3.4
+question: Immigrants bring their religion with them when they settle in a new country. Which type of diffusion is this?
+right: Relocation
+wrong: Stimulus
+wrong: Hierarchical
+wrong: Contagious
+why: In relocation diffusion, people carry a trait with them as they move.
+
+topic: 3.4
+question: A burger chain opens in India and sells burgers without beef to fit local customs. Which type of diffusion is this?
+right: Stimulus
+wrong: Contagious
+wrong: Relocation
+wrong: Hierarchical
+why: In stimulus diffusion the main idea spreads but is changed to fit the new place.
+
+topic: 3.4
+question: Which three are all types of expansion diffusion?
+right: Contagious, hierarchical and stimulus
+wrong: Relocation, contagious and seasonal
+wrong: Hierarchical, relocation and step
+wrong: Stimulus, chain and relocation
+why: In expansion diffusion a trait spreads while staying strong where it began. Relocation is a separate type.
+
+topic: 3.4
+question: A new slang word starts with a famous singer, spreads to fans in big cities and then reaches small towns. Which type of diffusion is this?
+right: Hierarchical
+wrong: Contagious
+wrong: Relocation
+wrong: Stimulus
+why: The word moves from an influential person and large places down to others.
+
+topic: 3.4
+question: How is relocation diffusion different from expansion diffusion?
+right: People carry the trait with them to a new place
+wrong: The trait stays strong and grows from its hearth
+wrong: The trait spreads only through television and radio
+wrong: People change the trait before they begin to use it
+why: In expansion diffusion, the trait spreads to more people while it stays strong at its source.
+
+topic: 3.4
+question: Yoga began as a spiritual practice in India. In the US, many people do it mainly for exercise. Which type of diffusion is this?
+right: Stimulus
+wrong: Contagious
+wrong: Relocation
+wrong: Reverse
+why: The idea spread, but it changed to fit a new culture.
+
+topic: 3.4
+question: Amish communities are found in Pennsylvania, Ohio and Indiana because families moved there. Which type of diffusion is this?
+right: Relocation
+wrong: Contagious
+wrong: Hierarchical
+wrong: Stimulus
+why: The Amish took their way of life with them. It has rarely spread to outsiders.
+
+topic: 3.4
+question: Which is the best example of contagious diffusion?
+right: Neighbors tell neighbors about a new game
+wrong: A queen wears a color, and nobles copy it
+wrong: A family takes its recipes to a new country
+wrong: A restaurant changes its menu in each nation
+why: Contagious diffusion spreads through direct contact to people nearby.
+
+topic: 3.4
+question: Hip-hop began in the Bronx in the 1970s and is now heard worldwide, including in the Bronx. Which broad type of diffusion is this?
+right: Expansion diffusion
+wrong: Relocation diffusion
+wrong: Reverse migration
+wrong: Cultural divergence
+why: The music spread outward and stayed strong in its hearth.
+
+topic: 3.4
+question: What usually slows the diffusion of a new idea?
+right: Distance and strong local traditions
+wrong: Cheap travel between two places
+wrong: Many people using the same language
+wrong: A large number of social media users
+why: Physical barriers, cultural barriers and distance all make diffusion slower.
+
+topic: 3.4
+question: A company gives new phones to celebrities before it sells them in stores. Which type of diffusion does it hope to start?
+right: Hierarchical
+wrong: Relocation
+wrong: Stimulus
+wrong: Contagious
+why: The company wants people to copy influential users.
+
+# 3.5 Historical Causes of Diffusion
+
+topic: 3.5
+question: A pilot from Brazil and a controller from Japan both use English to talk. What is English in this case?
+right: A lingua franca
+wrong: A creole language
+wrong: A dialect
+wrong: An extinct language
+why: A lingua franca is a shared language used by people whose first languages are different.
+
+topic: 3.5
+question: Haitian Creole grew from contact between French and African languages. What helped cause this mixing?
+right: Colonialism and the slave trade
+wrong: The invention of the internet
+wrong: The rise of modern tourism
+wrong: A vote to pick a new language
+why: Colonialism brought groups together by force, and new languages grew from that contact.
+
+topic: 3.5
+question: Why is Spanish spoken in most of Latin America today?
+right: Spain colonized much of the region
+wrong: Spanish began in Latin America
+wrong: People there voted to adopt it in 1900
+wrong: It is the easiest language to learn
+why: Colonialism spread European languages, religions and laws.
+
+topic: 3.5
+question: How did trade along the Silk Road affect culture?
+right: Religions and ideas spread along with goods
+wrong: Each region stopped having contact with others
+wrong: All of Asia began to speak a single language
+wrong: Only goods moved, and ideas stayed at home
+why: Merchants and travelers carried Buddhism, Islam, art and technology.
+
+topic: 3.5
+question: What is creolization?
+right: The mixing of cultures or languages into a new form
+wrong: The loss of population in a rural area
+wrong: The strict separation of two cultures or languages
+wrong: The movement of herders with the seasons
+why: Creole languages in the Caribbean are one result of contact during colonialism.
+
+topic: 3.5
+question: Swahili mixes a Bantu language with many Arabic words. What best explains this?
+right: Trade between Africans and Arabs along the coast
+wrong: A law passed by the government of East Africa
+wrong: Farmers who moved from Arabia to grow wheat
+wrong: Radio programs that began in the 1950s
+why: Trade on the Indian Ocean brought the groups together. Swahili became a lingua franca in East Africa.
+
+topic: 3.5
+question: Why do people in Quebec speak French?
+right: France settled the area in the 1600s
+wrong: France won the war of 1763 in Canada
+wrong: Quebec shares a border with France
+wrong: Canada bought Quebec from France
+why: Britain took control in 1763, but French speakers kept their language.
+
+topic: 3.5
+question: How did European empires change religion in the Americas?
+right: Missionaries spread Christianity
+wrong: Traders spread Buddhism
+wrong: Settlers spread Hinduism
+wrong: Rulers ended all religions
+why: Spain and Portugal spread Catholicism, and Britain spread Protestant churches.
+
+topic: 3.5
+question: What is a pidgin?
+right: A simple mix of languages used for trade
+wrong: A sacred language used only in worship
+wrong: An old language that no one speaks now
+wrong: A regional accent within one language
+why: A pidgin has few words and simple grammar. If children grow up speaking it, it can become a creole.
+
+topic: 3.5
+question: Why is English an official language in both Nigeria and India?
+right: Both were once British colonies
+wrong: Both are close to Great Britain
+wrong: Both have mostly English settlers
+wrong: Both had no languages of their own
+why: English is also useful as a shared language in countries with hundreds of languages.
+
+topic: 3.5
+question: How did Islam first reach Indonesia, which now has more Muslims than almost any other country?
+right: Merchants brought it along sea routes
+wrong: Roman soldiers brought it by road
+wrong: Spanish priests taught it in missions
+wrong: Settlers from Australia carried it north
+why: Traders from the Middle East and India spread Islam to port cities.
+
+topic: 3.5
+question: The game of cricket is popular in India, Pakistan, Jamaica and Australia. What do these places have in common?
+right: They were ruled by Great Britain
+wrong: They have the same climate all year
+wrong: They share a border with England
+wrong: They speak only one language each
+why: Colonialism spread sports as well as languages and laws.
+
+topic: 3.5
+question: Which statement about creole languages is true?
+right: They are full languages that people learn from birth
+wrong: They are secret codes that only merchants can use
+wrong: They are ancient languages with no living speakers
+wrong: They are dialects spoken only in European cities
+why: A creole starts from contact between languages and becomes a native language for later generations.
+
+# 3.6 Contemporary Causes of Diffusion
+
+topic: 3.6
+question: How has the internet affected the spread of culture?
+right: Trends can spread around the world very quickly
+wrong: Trends can spread only between nearby places
+wrong: Languages can no longer change
+wrong: People have stopped sharing local customs
+why: Communication technology lowers the effect of distance.
+
+topic: 3.6
+question: Teenagers in Seoul, Lagos and Denver listen to the same songs and wear similar shoes. What does this show?
+right: Cultural convergence
+wrong: Cultural divergence
+wrong: Environmental determinism
+wrong: Transhumance
+why: Cultural convergence is when cultures become more alike.
+
+topic: 3.6
+question: Many Indigenous languages have few young speakers left. Which is a major cause today?
+right: Pressure to use a widely spoken language
+wrong: A lack of words for modern tools
+wrong: A shortage of English teachers
+wrong: The spread of mountain ranges
+why: Media, schools and jobs often favor large languages such as English.
+
+topic: 3.6
+question: A community limits outside media to protect its traditions, so its culture stays different from others. What does this show?
+right: Cultural divergence
+wrong: Cultural convergence
+wrong: Hierarchical diffusion
+wrong: Time-space compression
+why: Cultural divergence is when cultures stay or become more different.
+
+topic: 3.6
+question: How does moving to large cities often change culture?
+right: People meet new ideas and mix with other groups
+wrong: People lose all contact with other groups
+wrong: People stop using any kind of technology
+wrong: People return to farming the way their ancestors did
+why: Urbanization brings different people together, which speeds up cultural change.
+
+topic: 3.6
+question: How does time-space convergence affect culture?
+right: Faster travel and communication speed up its spread
+wrong: Slower travel and communication speed up its spread
+wrong: Greater distances between cities keep it from changing
+wrong: Smaller populations keep it from reaching new places
+why: Places seem closer when people can connect quickly.
+
+topic: 3.6
+question: Why do many young people around the world learn English?
+right: It is widely used in business, science and media
+wrong: It is the first language of most of the world’s people
+wrong: It is the oldest language that is still in use
+wrong: It is an official language in every country
+why: Learning English can open jobs and information, although it can also weaken local languages.
+
+topic: 3.6
+question: A Maori school in New Zealand teaches children only in the Maori language. What is its main purpose?
+right: To keep an Indigenous language alive
+wrong: To prepare students to move overseas
+wrong: To replace English across the country
+wrong: To teach tourists about local history
+why: Language revival programs try to raise new speakers.
+
+topic: 3.6
+question: Which is an example of cultural divergence?
+right: A group avoids outside media to protect its customs
+wrong: A group replaces its own music with global pop
+wrong: A group opens the same stores as other countries
+wrong: A group switches to a widely spoken language
+why: Divergence means cultures stay or become more different.
+
+topic: 3.6
+question: Korean dramas and pop music have fans on every continent. What helped them spread most quickly?
+right: Streaming and social media
+wrong: Missionaries and traders
+wrong: Colonial schools and laws
+wrong: Migration along the Silk Road
+why: Digital media can reach millions of people at once.
+
+topic: 3.6
+question: Fast-food chains now look much the same in Tokyo, Paris and Denver. What might a critic of globalization say?
+right: Places are losing what makes them unique
+wrong: Places are becoming too different to visit
+wrong: Local foods are spreading too quickly
+wrong: Cities are cutting ties with each other
+why: Critics worry about placelessness, when one place looks like any other.
+
+topic: 3.6
+question: A government limits foreign movies and pays for films made at home. What is it trying to do?
+right: Protect its culture from outside influence
+wrong: Speed up the spread of foreign culture
+wrong: Lower the number of movies made at home
+wrong: Help its people learn foreign languages
+why: France and Canada, for example, require a share of local content on TV or radio.
+
+topic: 3.6
+question: Which force would most likely make cultures in one region more alike?
+right: Growing cities where groups live and work together
+wrong: High mountains that make travel slow and dangerous
+wrong: Laws that keep people from moving to other areas
+wrong: Weak phone and internet service in rural towns
+why: Contact between groups spreads ideas and practices.
+
+# 3.7 Diffusion of Religion and Language
+
+topic: 3.7
+question: Which religion is usually classified as a universalizing religion?
+right: Islam
+wrong: Hinduism
+wrong: Judaism
+wrong: Shinto
+why: Universalizing religions, such as Christianity, Islam and Buddhism, seek followers from all groups. Ethnic religions are tied to one people or place.
+
+topic: 3.7
+question: Why are ethnic religions usually more clustered than universalizing religions?
+right: They are tied to one group or place and rarely seek converts
+wrong: They have existed for a much shorter time than the others have
+wrong: They are not allowed to build places of worship
+wrong: They spread mostly through television and the internet
+why: Ethnic religions spread mainly when their followers move.
+
+topic: 3.7
+question: English, Spanish, Hindi and Russian all belong to the same language family. Which one?
+right: Indo-European
+wrong: Sino-Tibetan
+wrong: Afro-Asiatic
+wrong: Niger-Congo
+why: Languages in a family share a common ancestor. Indo-European has the most native speakers of any family.
+
+topic: 3.7
+question: What is a cultural hearth?
+right: A place where a culture trait begins
+wrong: A place where a language dies out
+wrong: A museum of local history
+wrong: A border between two religions
+why: Ideas, religions and languages spread outward from their hearths.
+
+topic: 3.7
+question: Buddhism began in India but now has many more followers in East and Southeast Asia. What helped it spread?
+right: Missionaries and trade routes
+wrong: A rule limiting it to one ethnic group
+wrong: The invention of the airplane
+wrong: The drawing of colonial borders
+why: Traders and missionaries carried Buddhism along land and sea routes.
+
+topic: 3.7
+question: Where did Christianity, Islam and Judaism begin?
+right: Southwest Asia
+wrong: South Asia
+wrong: East Asia
+wrong: North Africa
+why: All three trace their roots to the area that is now called the Middle East.
+
+topic: 3.7
+question: Where did Hinduism, Buddhism and Sikhism begin?
+right: South Asia
+wrong: East Asia
+wrong: Southwest Asia
+wrong: Southeast Asia
+why: All three began in the area that is now India, Pakistan and Nepal.
+
+topic: 3.7
+question: Why did Christianity spread so widely in the Roman Empire in the 300s?
+right: Emperors supported it, and roads helped it travel
+wrong: Emperors banned it, and few people heard about it
+wrong: Its followers were not allowed to talk to others
+wrong: Its followers all moved to one city and stayed there
+why: Support from the top is hierarchical diffusion. Contact along roads and in cities is contagious diffusion.
+
+topic: 3.7
+question: Hindus live in Trinidad, Fiji and Great Britain, far from India. How did the religion mainly reach these places?
+right: Hindus moved there and brought it with them
+wrong: Hindu armies took over each of the islands
+wrong: Hindu missionaries converted most of the people
+wrong: Hindu leaders spread it through television
+why: Ethnic religions usually spread through relocation diffusion. The British Empire moved many Indian workers.
+
+topic: 3.7
+question: French, Spanish and Italian all come from Latin. What does this make them?
+right: A branch of one language family
+wrong: Three separate language families
+wrong: Dialects of the same modern language
+wrong: A lingua franca for all of Europe
+why: They form the Romance branch of the Indo-European family.
+
+topic: 3.7
+question: People in Boston say “soda,” and many people in Minnesota say “pop.” What is this an example of?
+right: A difference in dialect
+wrong: A difference in language family
+wrong: A difference in official language
+wrong: A difference in religion
+why: Dialects are regional forms of one language, with their own words and accents.
+
+topic: 3.7
+question: Many places in the Southwest are named San or Santa, such as San Antonio and Santa Fe. What does this show?
+right: Spanish Catholics settled the area
+wrong: Spanish is the only language used there
+wrong: French fur traders built the first towns
+wrong: The names were chosen by a computer
+why: Toponyms hold clues about who lived in a place. San and Santa mean “saint.”
+
+topic: 3.7
+question: A theory says Indo-European languages spread when farmers slowly moved from Anatolia, in what is now Turkey. What does another major theory say?
+right: Herders from the grasslands north of the Black Sea spread them
+wrong: Sailors from the islands of the Pacific Ocean spread them
+wrong: Miners from the mountains of southern Africa spread them
+wrong: Traders from the coast of South America spread them
+why: This is often called the Kurgan or steppe theory. Evidence from ancient DNA gives it strong support.
+
+topic: 3.7
+question: Each year, more than a million Muslims travel to Mecca. What is this type of trip called?
+right: A pilgrimage
+wrong: A migration
+wrong: A colony
+wrong: A hearth
+why: The hajj is a religious journey that Muslims who are able should make once in their lives.
+
+# 3.8 Effects of Diffusion
+
+topic: 3.8
+question: An immigrant learns the new country’s language and holidays but keeps many traditions from home. What is this called?
+right: Acculturation
+wrong: Assimilation
+wrong: Ethnocentrism
+wrong: Sequent occupance
+why: In acculturation, people adopt some traits of a new culture and keep parts of their own.
+
+topic: 3.8
+question: Over several generations, a group loses nearly all of its original language and customs and blends into the main culture. What is this called?
+right: Assimilation
+wrong: Multiculturalism
+wrong: Syncretism
+wrong: Cultural relativism
+why: Assimilation happens when a group’s original culture is almost completely replaced.
+
+topic: 3.8
+question: Day of the Dead blends Indigenous Mexican traditions with Catholic ones. What is this blending called?
+right: Syncretism
+wrong: Assimilation
+wrong: Ethnocentrism
+wrong: Distance decay
+why: Syncretism is the mixing of traits from different cultures to make something new.
+
+topic: 3.8
+question: A city has many cultural groups that keep their own traditions while living side by side. What is this called?
+right: Multiculturalism
+wrong: Assimilation
+wrong: Ethnocentrism
+wrong: Isolation
+why: In a multicultural society, different cultures exist together.
+
+topic: 3.8
+question: Which is the best example of syncretism?
+right: A dish that combines Korean and Mexican cooking
+wrong: A family that speaks only the language of its new country
+wrong: A country with a single religion for 1,000 years
+wrong: A map that shows where each language is spoken
+why: Syncretism creates something new by blending traits.
+
+topic: 3.8
+question: How is acculturation different from assimilation?
+right: People keep parts of their first culture
+wrong: People lose all of their first culture
+wrong: People refuse to learn a new language
+wrong: People move back to their first home
+why: In acculturation, a person adds new traits. In assimilation, the old culture nearly disappears.
+
+topic: 3.8
+question: US boarding schools once cut Native children’s hair and banned their languages. What was the goal?
+right: Forced assimilation
+wrong: Multiculturalism
+wrong: Cultural relativism
+wrong: Stimulus diffusion
+why: The schools tried to erase Native cultures. Many nations are now working to restore their languages.
+
+topic: 3.8
+question: In the Caribbean, Santería blends Yoruba beliefs from West Africa with Catholic saints. Which term fits?
+right: Syncretism
+wrong: Assimilation
+wrong: Ethnocentrism
+wrong: Divergence
+why: Two traditions joined to form something new.
+
+topic: 3.8
+question: Toronto prints voting guides in many languages and funds festivals for many groups. Which idea does this support?
+right: Multiculturalism
+wrong: Assimilation
+wrong: Ethnocentrism
+wrong: Isolation
+why: The city supports many cultures living side by side.
+
+topic: 3.8
+question: A family from Vietnam runs a restaurant in Texas that serves brisket in noodle soup. What does the dish show?
+right: Syncretism
+wrong: Taboo
+wrong: Relict culture
+wrong: Centrifugal force
+why: The dish blends Texas barbecue with Vietnamese pho.
+
+topic: 3.8
+question: Which change to the landscape is most likely after many immigrants from India arrive in a suburb?
+right: A new Hindu temple and Indian grocery stores
+wrong: A new mountain and a wider river valley
+wrong: A return of farms and small wooden cabins
+wrong: A loss of all of the older houses and roads
+why: Diffusion leaves visible marks on the cultural landscape.
+
+topic: 3.8
+question: The grandchildren of immigrants often speak only the language of the new country. What does this show?
+right: Assimilation can happen over generations
+wrong: Languages are inherited through genes
+wrong: Immigrants never learn a second language
+wrong: Acculturation happens in a single day
+why: Each generation may use the first language less at home.
+
+# 3.1 Introduction to Culture
+
+topic: 3.1
+picture: traditional-homes.svg
+describe: Drawings of three traditional homes. A: hot, dry land. A flat-roofed home with thick mud walls and tiny windows. B: cold, snowy land. A home with a steep wood roof covered in snow. C: rainy river land. A home raised on posts above the water, with a ladder.
+credit: Drawing made for this site.
+question: What do these homes show about culture?
+right: It is shaped by climate and local resources
+wrong: It is the same in every part of the world
+wrong: It is passed down through people’s genes
+wrong: It is decided by the national government
+why: Thick mud walls keep heat out, steep roofs shed snow, and posts keep a home above floods.
+
+topic: 3.1
+quote: For if one were to offer men to choose out of all the customs in the world such as seemed to them the best, they would examine the whole number, and end by preferring their own.
+credit: Herodotus, The Histories, about 430 BCE (translated by George Rawlinson, 1858)
+question: Which idea does this writer describe?
+right: Ethnocentrism
+wrong: Cultural relativism
+wrong: Syncretism
+wrong: Assimilation
+why: Herodotus noticed that people everywhere believe their own customs are best.
+
+topic: 3.1
+picture: taos-pueblo-1941.jpg
+describe: Black and white photo of a village in New Mexico in 1941. Flat-roofed homes made of sun-dried mud are stacked in steps up to five stories high. Bare mountains rise behind them.
+credit: Ansel Adams, Taos Pueblo, New Mexico, 1941. US National Archives, public domain.
+question: What does this photo show about how the environment shapes culture?
+right: People built with materials found nearby
+wrong: People built steep roofs to shed heavy rain
+wrong: People brought steel from distant factories
+wrong: People could not adapt to a dry climate
+why: Adobe is made from local earth and straw. Thick walls keep homes cool by day and warm at night.
+
+# 3.2 Cultural Landscapes
+
+topic: 3.2
+picture: traditional-homes.svg
+describe: Drawings of three traditional homes. A: hot, dry land. A flat-roofed home with thick mud walls and tiny windows. B: cold, snowy land. A home with a steep wood roof covered in snow. C: rainy river land. A home raised on posts above the water, with a ladder.
+credit: Drawing made for this site.
+question: Which term describes all three homes?
+right: Traditional architecture
+wrong: Postmodern architecture
+wrong: Sequent occupance
+wrong: Placelessness
+why: Each uses local materials and a long-used style that fits its place.
+
+topic: 3.2
+picture: city-square-layers.svg
+describe: Drawing titled One city square, built by three groups. On the left is a stepped stone temple from about 1400. In the middle is a Catholic church from 1609. On the right is a tall glass office building from 1972.
+credit: Drawing made for this site.
+question: Which idea does this square show?
+right: Sequent occupance
+wrong: Distance decay
+wrong: Stimulus diffusion
+wrong: Cultural relativism
+why: Each group that held the city left its own layer on the landscape.
+
+topic: 3.2
+picture: street-signs.svg
+describe: Drawing of a street in a US city. Three shops have signs in Spanish: Panadería, Farmacia and Música Latina. A stop sign at the corner says STOP in English.
+credit: Drawing made for this site.
+question: Which statement is best supported by the signs?
+right: Many people who shop here read Spanish
+wrong: English is not allowed in this neighborhood
+wrong: The city is run by another country
+wrong: The shops here serve only tourists
+why: Business signs show the languages of a shop’s customers. The stop sign shows that English is used too.
+
+topic: 3.2
+picture: women-in-labor-force.svg
+describe: Column chart of US women aged 16 and older who work or are looking for work. 1950: 34 percent. 1975: 46 percent. 2000: 60 percent. 2023: 57 percent.
+credit: Chart made for this site. Data: US Bureau of Labor Statistics, public domain.
+question: What change on the cultural landscape would this trend most likely cause?
+right: More day care centers near offices
+wrong: Fewer restaurants in city centers
+wrong: Fewer cars on roads in the morning
+wrong: More one-room schools in rural areas
+why: When more parents work outside the home, more families need child care and prepared food.
+
+# 3.3 Cultural Patterns
+
+topic: 3.3
+picture: street-signs.svg
+describe: Drawing of a street in a US city. Three shops have signs in Spanish: Panadería, Farmacia and Música Latina. A stop sign at the corner says STOP in English.
+credit: Drawing made for this site.
+question: What does this street most likely belong to?
+right: An ethnic enclave
+wrong: A cultural hearth
+wrong: A failed state
+wrong: A sacred space
+why: Many shops with signs in one language show that an ethnic group is concentrated here.
+
+topic: 3.3
+picture: french-in-canada.svg
+describe: Bar chart of people whose first official language is French, by province, in 2021. Quebec: 82 percent. New Brunswick: 30. Ontario: 3. Alberta: 2. British Columbia: 1.
+credit: Chart made for this site. Data: Statistics Canada.
+question: Quebec has held two votes on leaving Canada. How does the chart help explain this?
+right: A different language can act as a centrifugal force
+wrong: A shared language can act as a centripetal force
+wrong: A large population always wants to form a country
+wrong: A cold climate makes people want independence
+why: Most people in Quebec speak French in a mostly English-speaking country. Both votes failed, in 1980 and 1995.
+
+# 3.4 Types of Diffusion
+
+topic: 3.4
+picture: diffusion-types.svg
+describe: Four diagrams of how an idea spreads. A: from one dot to the dots next to it, then outward in every direction. B: from one large dot at the top to two medium dots, then to six small dots. C: an arrow leads from one area, where no one uses the idea now, to another area, where people use it. D: a circle becomes a square and then a triangle as it moves.
+credit: Diagram made for this site.
+question: Which diagram shows hierarchical diffusion?
+right: B
+wrong: A
+wrong: C
+wrong: D
+why: The idea moves down through levels, such as from large cities to small towns.
+
+topic: 3.4
+picture: diffusion-types.svg
+describe: Four diagrams of how an idea spreads. A: from one dot to the dots next to it, then outward in every direction. B: from one large dot at the top to two medium dots, then to six small dots. C: an arrow leads from one area, where no one uses the idea now, to another area, where people use it. D: a circle becomes a square and then a triangle as it moves.
+credit: Diagram made for this site.
+question: A US pizza chain sells squid pizza in Japan. Which diagram fits best?
+right: D
+wrong: A
+wrong: B
+wrong: C
+why: The main idea spread but changed on the way. This is stimulus diffusion.
+
+topic: 3.4
+picture: diffusion-types.svg
+describe: Four diagrams of how an idea spreads. A: from one dot to the dots next to it, then outward in every direction. B: from one large dot at the top to two medium dots, then to six small dots. C: an arrow leads from one area, where no one uses the idea now, to another area, where people use it. D: a circle becomes a square and then a triangle as it moves.
+credit: Diagram made for this site.
+question: Which diagram shows a trait that people carry with them when they move?
+right: C
+wrong: A
+wrong: B
+wrong: D
+why: C shows relocation diffusion. The other three are types of expansion diffusion.
+
+# 3.5 Historical Causes of Diffusion
+
+topic: 3.5
+picture: taos-church-1941.jpg
+describe: Black and white photo of a church in New Mexico in 1941. Its walls and gate are thick, rounded and made of mud, like the homes of the Pueblo people. A white Christian cross stands on top of the gate and another on the roof.
+credit: Ansel Adams, Church, Taos Pueblo, New Mexico, 1941. US National Archives, public domain.
+question: What brought this religion to New Mexico?
+right: Spanish colonialism
+wrong: Trade on the Silk Road
+wrong: The spread of the internet
+wrong: A move by British settlers
+why: Spanish missionaries arrived in the late 1500s and 1600s.
+
+topic: 3.5
+picture: french-in-canada.svg
+describe: Bar chart of people whose first official language is French, by province, in 2021. Quebec: 82 percent. New Brunswick: 30. Ontario: 3. Alberta: 2. British Columbia: 1.
+credit: Chart made for this site. Data: Statistics Canada.
+question: What best explains the pattern in the chart?
+right: France colonized the east of Canada first
+wrong: French speakers were sent west by the British
+wrong: English settlers never reached western Canada
+wrong: French is easier to learn in cold climates
+why: French settlers founded Quebec City in 1608. Western provinces were settled later, mostly by English speakers and other immigrants.
+
+topic: 3.5
+picture: colonial-languages.svg
+describe: World map of the main European language used by each government in 2022. Spanish: Spain, Mexico, and most of Central and South America. Portuguese: Portugal, Brazil, Angola and Mozambique. French: France and many countries in West and Central Africa. English: Great Britain, the United States, Canada, Australia, India, Pakistan, and many countries in eastern and southern Africa.
+credit: Map made for this site. Data: official languages by country, 2022. Borders: Natural Earth, public domain.
+question: What best explains the pattern on this map?
+right: European countries once ruled many of these places
+wrong: People in these places all came from Europe
+wrong: Each language began in the place where it is shown
+wrong: These languages are the easiest ones to learn
+why: The map follows the old Spanish, Portuguese, French and British empires.
+
+topic: 3.5
+picture: colonial-languages.svg
+describe: World map of the main European language used by each government in 2022. Spanish: Spain, Mexico, and most of Central and South America. Portuguese: Portugal, Brazil, Angola and Mozambique. French: France and many countries in West and Central Africa. English: Great Britain, the United States, Canada, Australia, India, Pakistan, and many countries in eastern and southern Africa.
+credit: Map made for this site. Data: official languages by country, 2022. Borders: Natural Earth, public domain.
+question: People in Nigeria speak more than 500 languages. Why might its government still use English?
+right: It is a lingua franca that favors no single group
+wrong: It is the first language of nearly everyone there
+wrong: It is the only language that has a written form
+wrong: It is required by the government of Great Britain
+why: Choosing one local language could upset speakers of the others.
+
+topic: 3.5
+quote: We must at present do our best to form a class who may be interpreters between us and the millions whom we govern; a class of persons, Indian in blood and colour, but English in taste, in opinions, in morals, and in intellect.
+credit: Thomas Macaulay, a British official in India, 1835
+question: What did the writer hope would happen in India?
+right: Some Indians would take on British culture
+wrong: All British people in India would learn Hindi
+wrong: India would become free of British rule
+wrong: British and Indian cultures would stay apart
+why: Colonial schools spread English and British ideas. English is still widely used in India.
+
+# 3.6 Contemporary Causes of Diffusion
+
+topic: 3.6
+picture: internet-users-world.svg
+describe: Column chart of people in the world who use the internet, as a percent of the population. 2005: 16. 2010: 29. 2015: 40. 2020: 60. 2023: 70.
+credit: Chart made for this site. Data: World Bank.
+question: Which effect on culture does this trend most likely have?
+right: Ideas and trends spread faster than before
+wrong: Distance has a stronger effect than before
+wrong: Fewer people come into contact with new ideas
+wrong: Small languages gain many new speakers
+why: More connected people means faster diffusion. It can also put pressure on small languages.
+
+topic: 3.6
+picture: welsh-speakers.svg
+describe: Column chart of people in Wales aged 3 and older who can speak Welsh. 1901: 50 percent. 1931: 37. 1961: 26. 1981: 19. 2021: 18.
+credit: Chart made for this site. Data: censuses of Wales.
+question: What is the most likely cause of the change from 1901 to 1981?
+right: English was used more in schools, jobs and media
+wrong: Welsh was made the only language of the schools
+wrong: Most Welsh speakers moved to the United States
+wrong: The number of people in Wales dropped to zero
+why: A widely spoken language often pushes out a smaller one.
+
+topic: 3.6
+picture: welsh-speakers.svg
+describe: Column chart of people in Wales aged 3 and older who can speak Welsh. 1901: 50 percent. 1931: 37. 1961: 26. 1981: 19. 2021: 18.
+credit: Chart made for this site. Data: censuses of Wales.
+question: Wales now requires Welsh lessons in schools and puts Welsh on road signs. What is the goal?
+right: Language revival
+wrong: Forced assimilation
+wrong: Relocation diffusion
+wrong: Environmental determinism
+why: The drop slowed after 1981. The government hopes to have one million speakers by 2050.
+
+# 3.7 Diffusion of Religion and Language
+
+topic: 3.7
+picture: europe-languages.svg
+describe: Map of Europe by main language. Romance: Portugal, Spain, France, Italy, Romania and Moldova. Germanic: Great Britain, Ireland, Germany, Austria, the Netherlands, Belgium, Denmark, Norway and Sweden. Slavic: Russia, Ukraine, Belarus, Poland, the Czech Republic, Bulgaria and most of the former Yugoslavia. Other Indo-European: Greece, Albania, Lithuania and Latvia. Not Indo-European: Finland, Estonia, Hungary and Turkey.
+credit: Map made for this site. Borders: Natural Earth, public domain.
+question: What do the languages of Spain, Germany and Russia have in common?
+right: They belong to the same language family
+wrong: They belong to the same language branch
+wrong: They can all be understood by one speaker
+wrong: They all began in the city of Rome
+why: All three are Indo-European. Spanish is Romance, German is Germanic and Russian is Slavic.
+
+topic: 3.7
+picture: europe-languages.svg
+describe: Map of Europe by main language. Romance: Portugal, Spain, France, Italy, Romania and Moldova. Germanic: Great Britain, Ireland, Germany, Austria, the Netherlands, Belgium, Denmark, Norway and Sweden. Slavic: Russia, Ukraine, Belarus, Poland, the Czech Republic, Bulgaria and most of the former Yugoslavia. Other Indo-European: Greece, Albania, Lithuania and Latvia. Not Indo-European: Finland, Estonia, Hungary and Turkey.
+credit: Map made for this site. Borders: Natural Earth, public domain.
+question: Which best explains why people in Portugal, France, Italy and Romania speak related languages?
+right: The Roman Empire spread Latin to these places
+wrong: The British Empire spread English to these places
+wrong: These countries share a border with one another
+wrong: These countries changed languages after 1945
+why: Romance languages grew from Latin. An empire is one way that languages diffuse.
+
+topic: 3.7
+picture: buddhism-spread.svg
+describe: Map titled How Buddhism spread, about 500 BCE to 600 CE. Arrows start at a point in northern India. One goes south to Sri Lanka. One goes southeast to Thailand. One goes northwest into Central Asia and then east to China, Korea and Japan.
+credit: Map made for this site. Routes are simplified. Borders: Natural Earth, public domain.
+question: What does the orange dot show?
+right: The hearth of Buddhism
+wrong: The end of the Silk Road
+wrong: The largest Buddhist city today
+wrong: The center of an empire that banned Buddhism
+why: A hearth is where a trait begins. Buddhism began near the border of India and Nepal.
+
+topic: 3.7
+picture: buddhism-spread.svg
+describe: Map titled How Buddhism spread, about 500 BCE to 600 CE. Arrows start at a point in northern India. One goes south to Sri Lanka. One goes southeast to Thailand. One goes northwest into Central Asia and then east to China, Korea and Japan.
+credit: Map made for this site. Routes are simplified. Borders: Natural Earth, public domain.
+question: Why did the religion travel through Central Asia to reach China?
+right: It followed the trade routes of the Silk Road
+wrong: It followed a railroad built by the Mongols
+wrong: It was carried by settlers from Japan
+wrong: It was spread by sailors on the Pacific
+why: Merchants and monks carried Buddhism along trade routes that went around the Himalayas.
+
+topic: 3.7
+picture: religion-countries.svg
+describe: Column chart of the fewest countries that are home to half of each religious group in 2020. Hindus: 1. Jews: 2. Buddhists: 3. Muslims: 6. Christians: 12.
+credit: Chart made for this site. Data: Pew Research Center, 2025.
+question: Which statement does the chart best support?
+right: Ethnic religions are more clustered than others
+wrong: Universalizing religions stay near their hearths
+wrong: Hindus are spread evenly among many countries
+wrong: Christians live mainly in one or two countries
+why: Hinduism and Judaism are ethnic religions. Half or more of their followers live in only one or two countries.
+
+topic: 3.7
+picture: city-names.svg
+describe: Map of US cities by the language of their names. Spanish names: San Francisco, Los Angeles, Santa Fe, El Paso and San Antonio, all in the Southwest and California. French names: Detroit, Des Moines, St. Louis and Baton Rouge, all in the middle of the country. English names: Boston, New York and Richmond, all near the East Coast.
+credit: Map made for this site. Borders: Natural Earth, public domain.
+question: What do the names on this map show?
+right: Which Europeans explored or settled each area
+wrong: Which language most people in each area speak
+wrong: Which cities have the most people living there
+wrong: Which country governs each of the cities now
+why: Toponyms are clues to the past. French traders used the rivers in the middle of the continent.
+
+# 3.8 Effects of Diffusion
+
+topic: 3.8
+picture: taos-church-1941.jpg
+describe: Black and white photo of a church in New Mexico in 1941. Its walls and gate are thick, rounded and made of mud, like the homes of the Pueblo people. A white Christian cross stands on top of the gate and another on the roof.
+credit: Ansel Adams, Church, Taos Pueblo, New Mexico, 1941. US National Archives, public domain.
+question: Which term best describes this building?
+right: Syncretism
+wrong: Ethnocentrism
+wrong: Divergence
+wrong: Placelessness
+why: It joins the Pueblo way of building with a religion brought by the Spanish.
+
+topic: 3.8
+picture: family-language.svg
+describe: Column chart titled One immigrant group in a new country. Percent who speak their first language at home. Grandparents: 94. Parents: 58. Children: 21. Grandchildren: 4.
+credit: Chart made for this site. The numbers are an example.
+question: Which process does this chart show?
+right: Assimilation
+wrong: Syncretism
+wrong: Multiculturalism
+wrong: Cultural relativism
+why: By the fourth generation, the group’s first language has almost disappeared.
+
+topic: 3.8
+picture: other-languages-at-home.svg
+describe: Column chart of people in the US aged 5 and older who speak a language other than English at home. 1980: 11 percent. 1990: 14. 2000: 18. 2019: 22.
+credit: Chart made for this site. Data: US Census Bureau, public domain.
+question: What does this chart suggest about US culture?
+right: It has become more multicultural
+wrong: It has become more isolated
+wrong: It has stopped receiving immigrants
+wrong: It has only one language left
+why: Most of these people also speak English, so many are bilingual.
+
+topic: 3.8
+quote: The instruction of the Indians in the vernacular is not only of no use to them, but is detrimental to the cause of their education and civilization.
+credit: J. D. C. Atkins, US Commissioner of Indian Affairs, 1887. “Vernacular” means a people’s own language.
+question: What kind of policy does this writer support?
+right: Forced assimilation
+wrong: Multiculturalism
+wrong: Language revival
+wrong: Cultural relativism
+why: Government schools made Native children speak only English. The goal was to replace their cultures.
+
+=== TERMS ===
+
+# 3.1 Introduction to Culture
+
+topic: 3.1
+term: Ethnocentrism
+meaning: Judging another culture by the standards of your own
+
+topic: 3.1
+term: Cultural relativism
+meaning: Understanding a practice from the viewpoint of the people who practice it
+
+topic: 3.1
+term: Material culture
+meaning: Objects a group makes and uses, such as tools and clothing
+
+topic: 3.1
+term: Culture trait
+meaning: A single practice or feature of a group, such as a food or greeting
+
+topic: 3.1
+term: Folk culture
+meaning: Traditions of a small, local group that change slowly
+
+topic: 3.1
+term: Popular culture
+meaning: Trends shared by large numbers of people that change quickly
+
+topic: 3.1
+term: Taboo
+meaning: A strong rule against doing or eating something
+
+topic: 3.1
+term: Nonmaterial culture
+meaning: A group’s beliefs, values and customs
+
+topic: 3.1
+term: Custom
+meaning: Something a group does often, such as a way of greeting
+
+topic: 3.1
+term: Social norm
+meaning: A rule about behavior that most people in a group follow
+
+# 3.2 Cultural Landscapes
+
+topic: 3.2
+term: Cultural landscape
+meaning: The visible marks that people leave on the land
+
+topic: 3.2
+term: Sequent occupance
+meaning: The layers left on a place by one group after another
+
+topic: 3.2
+term: Traditional architecture
+meaning: Buildings made in a long-used local style, often with local materials
+
+topic: 3.2
+term: Postmodern architecture
+meaning: Building style that mixes playful shapes, colors and pieces of the past
+
+topic: 3.2
+term: Sacred space
+meaning: A location with special religious meaning
+
+topic: 3.2
+term: Adobe
+meaning: Bricks of sun-dried clay and straw used in dry places
+
+topic: 3.2
+term: Minaret
+meaning: A tall tower on a mosque
+
+topic: 3.2
+term: Indigenous people
+meaning: The first known inhabitants of a place and their descendants
+
+topic: 3.2
+term: Gendered space
+meaning: An area seen as mostly for men or mostly for women
+
+# 3.3 Cultural Patterns
+
+topic: 3.3
+term: Ethnic enclave
+meaning: An area where one group is concentrated inside a larger place
+
+topic: 3.3
+term: Sense of place
+meaning: The feelings and meaning people attach to a location
+
+topic: 3.3
+term: Placemaking
+meaning: Shaping shared spaces so that people feel connected to them
+
+topic: 3.3
+term: Ethnicity
+meaning: Identity based on shared ancestry, traditions and often language
+
+topic: 3.3
+term: Centripetal force
+meaning: Something that unites the people of a country
+
+topic: 3.3
+term: Centrifugal force
+meaning: Something that divides the people of a country
+
+topic: 3.3
+term: Cultural region
+meaning: An area where many people share a language, religion or way of life
+
+topic: 3.3
+term: Bible Belt
+meaning: Part of the US South where many people attend Protestant churches
+
+topic: 3.3
+term: Nationality
+meaning: Legal or emotional ties to a particular country
+
+# 3.4 Types of Diffusion
+
+topic: 3.4
+term: Relocation diffusion
+meaning: The spread of a trait by people who move
+
+topic: 3.4
+term: Contagious diffusion
+meaning: The spread of a trait from person to person in all directions
+
+topic: 3.4
+term: Hierarchical diffusion
+meaning: The spread of a trait from important people or places down to others
+
+topic: 3.4
+term: Stimulus diffusion
+meaning: The spread of an idea that changes to fit a new place
+
+topic: 3.4
+term: Diffusion
+meaning: The spread of an idea or practice from one place to others
+
+topic: 3.4
+term: Expansion diffusion
+meaning: Spread of a trait that stays strong where it began
+
+topic: 3.4
+term: Cultural barrier
+meaning: A belief or practice that keeps a new idea from spreading
+
+topic: 3.4
+term: Innovation
+meaning: A new idea, method or invention
+
+# 3.5 Historical Causes of Diffusion
+
+topic: 3.5
+term: Lingua franca
+meaning: A shared tongue used by people whose first languages differ
+
+topic: 3.5
+term: Creolization
+meaning: The mixing of two cultures or languages into a new one
+
+topic: 3.5
+term: Pidgin
+meaning: A simple mix of languages used for trade, with no native speakers
+
+topic: 3.5
+term: Creole language
+meaning: A mixed tongue that children learn from birth
+
+topic: 3.5
+term: Colonialism
+meaning: Rule by one country over another place and its people
+
+topic: 3.5
+term: Imperialism
+meaning: A policy of gaining power over other lands
+
+topic: 3.5
+term: Official language
+meaning: The one a government uses for laws and public business
+
+topic: 3.5
+term: Missionary
+meaning: A person sent to spread a religion
+
+# 3.6 Contemporary Causes of Diffusion
+
+topic: 3.6
+term: Globalization
+meaning: The growing connections between people and economies around the world
+
+topic: 3.6
+term: Cultural convergence
+meaning: The process of ways of life becoming more alike
+
+topic: 3.6
+term: Cultural divergence
+meaning: The process of ways of life becoming more different
+
+topic: 3.6
+term: Endangered language
+meaning: One that few children are learning, so it may die out
+
+topic: 3.6
+term: Extinct language
+meaning: One that no longer has any speakers
+
+topic: 3.6
+term: Social media
+meaning: Apps and sites where people share posts and videos
+
+topic: 3.6
+term: Placelessness
+meaning: When one town looks just like any other
+
+topic: 3.6
+term: Language revival
+meaning: Work to bring a dying tongue back into daily use
+
+topic: 3.6
+term: Cultural imperialism
+meaning: When a powerful society’s way of life pushes out others
+
+# 3.7 Diffusion of Religion and Language
+
+topic: 3.7
+term: Cultural hearth
+meaning: The place where a trait or idea begins
+
+topic: 3.7
+term: Dialect
+meaning: A regional form of a language with its own words and accent
+
+topic: 3.7
+term: Toponym
+meaning: The name of a place
+
+topic: 3.7
+term: Universalizing religion
+meaning: A faith that seeks followers from all groups of people
+
+topic: 3.7
+term: Ethnic religion
+meaning: A faith closely tied to one group of people or one place
+
+topic: 3.7
+term: Language family
+meaning: A group of tongues that share a distant ancestor
+
+topic: 3.7
+term: Indo-European
+meaning: The group of related tongues that includes English, Spanish and Hindi
+
+topic: 3.7
+term: Isogloss
+meaning: A boundary line between areas that use different words
+
+topic: 3.7
+term: Pilgrimage
+meaning: A journey to a holy place
+
+topic: 3.7
+term: Sikhism
+meaning: Faith founded in Punjab around 1500 that is open to all people
+
+topic: 3.7
+term: Hinduism
+meaning: Ancient faith of India that is closely tied to its people and places
+
+topic: 3.7
+term: Buddhism
+meaning: Faith based on the teachings of Siddhartha Gautama
+
+topic: 3.7
+term: Monotheism
+meaning: Belief in one god
+
+topic: 3.7
+term: Polytheism
+meaning: Belief in many gods
+
+topic: 3.7
+term: Diaspora
+meaning: A people scattered far from their homeland
+
+# 3.8 Effects of Diffusion
+
+topic: 3.8
+term: Acculturation
+meaning: Adopting parts of a new culture while keeping parts of your own
+
+topic: 3.8
+term: Assimilation
+meaning: Losing an original culture and blending into the main one
+
+topic: 3.8
+term: Syncretism
+meaning: The blending of traits from different cultures into something new
+
+topic: 3.8
+term: Multiculturalism
+meaning: Many groups living side by side while keeping their traditions
+
+topic: 3.8
+term: Cultural appropriation
+meaning: Taking from another group without respect or permission
+
+topic: 3.8
+term: Nativism
+meaning: Favoring people born in a country over immigrants
+
+topic: 3.8
+term: Bilingual
+meaning: Able to speak two languages well
+
+=== SORTS (for Sorting Office) ===
+
+topic: 3.1
+sort: Is each one material or nonmaterial culture?
+group: Material (things)
+item: A wool blanket with a traditional pattern
+why: You can touch it.
+item: A wooden drum
+why: You can touch it.
+item: A brick temple
+why: You can touch it.
+item: A bowl made for tea
+why: You can touch it.
+group: Nonmaterial (ideas)
+item: A belief about what happens after death
+why: A belief is an idea.
+item: Respect for older people
+why: Respect is a value.
+item: A bedtime story told from memory
+why: A spoken story is not a physical object.
+item: Rules for greeting a guest
+why: Rules of behavior are ideas.
+
+topic: 3.1
+sort: Is each one folk culture or popular culture?
+group: Folk culture
+item: A quilt pattern passed down in one mountain town
+why: It is local and traditional.
+item: A song taught by grandparents in one village
+why: It passes from one generation to the next.
+item: A home built from mud and straw found nearby
+why: It uses local materials and methods.
+group: Popular culture
+item: Sneakers sold in malls on six continents
+why: They are sold to a mass market.
+item: A hit song that streams in 90 countries
+why: It spreads quickly through media.
+item: A burger chain with the same menu everywhere
+why: It looks alike in many places.
+item: A video game with millions of players online
+why: It reaches people all over the world.
+
+topic: 3.2
+sort: Is each one part of the physical landscape or the cultural landscape?
+group: Physical (natural)
+item: A volcano
+why: Nature formed it.
+item: A river delta
+why: A river built it from mud and sand.
+item: A natural desert
+why: Climate created it.
+group: Cultural (made by people)
+item: Rice terraces on a hillside
+why: Farmers shaped the hill.
+item: A cemetery
+why: People built it, often with religious symbols.
+item: A street sign in two languages
+why: It shows who lives there.
+item: A street of row houses
+why: People built them.
+
+topic: 3.3
+sort: Would each one unite a country or divide it?
+group: Centripetal (unites)
+item: Everyone cheers for the national soccer team
+why: A shared team builds unity.
+item: Most people share one language
+why: It is easier to work together.
+item: The whole country honors a holiday
+why: A shared tradition builds unity.
+group: Centrifugal (divides)
+item: One region wants to use only its own language
+why: It pulls the region away from the rest.
+item: Two religious groups fight over a holy site
+why: Conflict weakens unity.
+item: One ethnic group is kept out of government
+why: People who are left out may want to break away.
+item: A province votes on becoming independent
+why: It could split the country.
+
+topic: 3.4
+sort: Which type of diffusion does each one show?
+group: Relocation
+item: Settlers bring their language to a new continent
+why: The language moves with the people.
+item: An immigrant family opens a restaurant with food from home
+why: The food moves with the family.
+item: Migrants build a temple in their new city
+why: The religion moves with its followers.
+group: Contagious
+item: A joke spreads from student to student
+why: It passes directly between people who are in contact.
+item: A video is passed from friend to friend
+why: It spreads from person to person.
+group: Hierarchical
+item: A celebrity wears a style, and then fans copy it
+why: It moves from an influential person to others.
+item: A trend starts in the largest cities and later reaches small towns
+why: It moves down through levels of cities.
+item: A king converts, and then his people follow
+why: It moves from a powerful person to others.
+
+topic: 3.5
+sort: What helped spread each trait?
+group: Colonialism
+item: Spanish becomes the main language of Peru
+why: Spain ruled Peru for almost 300 years.
+item: Many people in the Philippines become Catholic
+why: Spain ruled the islands from the 1500s.
+item: Schools in Senegal teach in French
+why: France ruled Senegal.
+item: Kenya’s courts use English law
+why: Britain ruled Kenya.
+group: Trade
+item: Buddhism moves along the Silk Road
+why: Merchants and monks traveled together.
+item: Islam reaches port cities in Indonesia
+why: Muslim merchants traded there.
+item: Swahili picks up many Arabic words
+why: Traders met along the East African coast.
+
+topic: 3.6
+sort: Does each one show cultures growing more alike or staying different?
+group: Convergence
+item: The same coffee chain opens in 80 countries
+why: Places begin to look alike.
+item: Teens on five continents learn the same dance
+why: They share one trend.
+item: Business leaders everywhere wear similar suits
+why: Clothing becomes more alike.
+group: Divergence
+item: An Amish community does without TV and cars
+why: It limits outside influence.
+item: A town teaches its children an old local language
+why: It keeps its own culture.
+item: A country blocks foreign websites
+why: It limits contact with other cultures.
+
+topic: 3.7
+sort: Is each religion universalizing or ethnic?
+group: Universalizing
+item: Christianity
+why: It seeks followers from all groups.
+item: Islam
+why: It seeks followers from all groups.
+item: Buddhism
+why: It spread from India to people across Asia and beyond.
+item: Sikhism
+why: It is open to all people, although most followers are Punjabi.
+group: Ethnic
+item: Hinduism
+why: It is closely tied to the people and places of India.
+item: Judaism
+why: It is closely tied to the Jewish people.
+item: Shinto
+why: It is closely tied to Japan.
+
+topic: 3.7
+sort: Where is the hearth of each religion?
+group: South Asia
+item: Hinduism
+why: It began in the Indus River area.
+item: Buddhism
+why: It began near the border of India and Nepal.
+item: Sikhism
+why: It began in Punjab around 1500.
+item: Jainism
+why: It began in India.
+group: Southwest Asia
+item: Judaism
+why: It began in what is now Israel and nearby lands.
+item: Christianity
+why: It began in what is now Israel and the West Bank.
+item: Islam
+why: It began in Mecca, in what is now Saudi Arabia.
+
+topic: 3.8
+sort: Which effect of diffusion does each one show?
+group: Acculturation
+item: A teen speaks English at school and Spanish at home
+why: The teen adopts a new trait and keeps an old one.
+item: A family celebrates both Thanksgiving and Lunar New Year
+why: It adds a new holiday and keeps its own.
+group: Assimilation
+item: A group’s grandchildren no longer know its language or customs
+why: The original culture has been lost.
+item: Newcomers drop their traditions and blend in completely
+why: Their original culture is replaced.
+group: Syncretism
+item: Haitian Vodou mixes West African beliefs with Catholic ones
+why: Two traditions form something new.
+item: A band mixes hip-hop with traditional folk music
+why: Two styles form something new.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 3.7
+year: 313
+event: Constantine makes Christianity legal in the Roman Empire
+why: Support from an emperor is an example of hierarchical diffusion.
+
+topic: 3.7
+year: 552
+event: Buddhism reaches Japan from Korea
+why: It blended with Shinto beliefs in many places.
+
+topic: 3.7
+year: 622
+event: Muhammad and his followers move from Mecca to Medina
+why: The Islamic calendar starts with this event.
+
+topic: 3.7
+year: 1324
+event: Mansa Musa of Mali makes a pilgrimage to Mecca
+why: Trade across the Sahara had already spread Islam to West Africa.
+
+topic: 3.7
+year: 1492
+event: Spain orders its Jews to convert or leave
+why: Many moved to North Africa and the Ottoman Empire, an example of relocation diffusion.
+
+topic: 3.7
+year: 1517
+event: Martin Luther’s protest starts the Protestant Reformation
+why: The printing press helped his ideas spread quickly.
+
+topic: 3.5
+year: 1521
+event: Spain conquers the Aztec capital, Tenochtitlan
+why: Spanish and Catholicism spread across Mexico.
+
+topic: 3.5
+year: 1608
+event: French settlers found Quebec City
+why: Most people in Quebec still speak French.
+
+topic: 3.5
+year: 1804
+event: Haiti wins independence from France
+why: Haitian Creole, a mix of French and African languages, is spoken by nearly everyone there.
+
+topic: 3.5
+year: 1835
+event: Britain decides to fund schools in India that teach in English
+why: English is still used across India in business and law.
+
+topic: 3.3
+year: 1847
+event: Latter-day Saints reach the Salt Lake Valley
+why: Their settlement still shapes the culture of Utah.
+
+topic: 3.8
+year: 1879
+event: The Carlisle Indian School opens in Pennsylvania
+why: It tried to force Native children to assimilate.
+
+topic: 3.3
+year: 1948
+event: Israel is founded as a homeland for the Jewish people
+why: Hebrew was revived as a spoken language there.
+
+topic: 3.8
+year: 1971
+event: Canada becomes the first country to adopt multiculturalism as a policy
+why: The policy supports many cultures within one country.
+
+topic: 3.8
+year: 1978
+event: A US law protects Native Americans’ right to practice their religions
+why: Many ceremonies had been restricted before then.
+
+topic: 3.6
+year: 1987
+event: New Zealand makes Maori an official language
+why: It was part of an effort to revive the language.
+
+topic: 3.6
+year: 1993
+event: The World Wide Web becomes free for anyone to use
+why: It sped up the spread of ideas around the world.
+
+topic: 3.4
+year: 1996
+event: McDonald’s opens in India with no beef on the menu
+why: Changing the menu to fit local customs is stimulus diffusion.
+
+topic: 3.6
+year: 2005
+event: YouTube goes online
+why: Videos can now spread worldwide in hours.
+
+topic: 3.6
+year: 2012
+event: “Gangnam Style” becomes the first video with a billion views on YouTube
+why: It helped Korean pop music spread around the world.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 3.4, 3.7, 3.8
+group: Indo-European languages
+words: English, Spanish, Hindi, Russian
+why: These languages share a distant common ancestor.
+group: Universalizing religions
+words: Christianity, Islam, Buddhism, Sikhism
+why: These religions are open to people of any background.
+group: Types of diffusion
+words: Relocation, Contagious, Hierarchical, Stimulus
+why: Each word describes a way that culture spreads.
+group: Effects of diffusion
+words: Acculturation, Assimilation, Syncretism, Multiculturalism
+why: Each one can happen when cultures meet.
+
+topic: 3.1, 3.2
+group: Material culture
+words: Pottery, Clothing, Tools, Houses
+why: You can touch each one.
+group: Nonmaterial culture
+words: Values, Beliefs, Manners, Folktales
+why: These are ideas and practices.
+group: Places of worship
+words: Mosque, Synagogue, Temple, Cathedral
+why: Each shows religion on the landscape.
+group: Local building materials
+words: Adobe, Bamboo, Thatch, Stone
+why: Traditional homes use what is nearby.
+
+topic: 3.4, 3.6
+group: Ways trends spread today
+words: Streaming, Texting, Podcasts, Video calls
+why: Digital media speeds up diffusion.
+group: Old ways ideas spread
+words: Caravans, Sailing ships, Monks, Merchants
+why: Trade and travel carried culture.
+group: Barriers to diffusion
+words: Mountains, Censorship, Distance, Taboos
+why: Each slows the spread of ideas.
+group: Global popular culture
+words: Blue jeans, Hip-hop, K-pop, Fast food
+why: These are found around the world.
+
+topic: 3.5, 3.7
+group: Romance languages
+words: Spanish, French, Italian, Romanian
+why: They grew from Latin.
+group: Germanic languages
+words: English, German, Dutch, Swedish
+why: They share a branch of the Indo-European family.
+group: Slavic languages
+words: Russian, Polish, Ukrainian, Czech
+why: They share a branch of the Indo-European family.
+group: Not Indo-European
+words: Arabic, Mandarin, Japanese, Hungarian
+why: They belong to other language families.
+
+topic: 3.7
+group: Holy cities
+words: Mecca, Jerusalem, Varanasi, Amritsar
+why: Pilgrims travel to each one.
+group: Founders of religions
+words: Muhammad, Siddhartha, Guru Nanak, Jesus
+why: A faith grew from each one’s teachings.
+group: Sacred texts
+words: Torah, Quran, Bible, Vedas
+why: Each one guides a faith.
+group: Branches of religions
+words: Sunni, Shia, Catholic, Protestant
+why: Large religions divide into branches.
+
+topic: 3.3, 3.8
+group: Ethnic neighborhoods
+words: Chinatown, Little Italy, Little Havana, Koreatown
+why: Each is an ethnic enclave in a US city.
+group: Can unite a country
+words: Flag, Anthem, Shared history, National team
+why: These act as centripetal forces.
+group: Blended traditions
+words: Tex-Mex food, Vodou, Santería, Day of the Dead
+why: Each one mixes two cultures.
+group: Used in forced assimilation
+words: Boarding school, Name change, Language ban, Haircut
+why: US schools did these things to Native children.
+
+topic: 3.5, 3.6
+group: Where Spanish is official
+words: Mexico, Peru, Cuba, Chile
+why: Spain once ruled each one.
+group: Where Portuguese is official
+words: Brazil, Angola, Mozambique, Cape Verde
+why: Portugal once ruled each one.
+group: Lingua francas
+words: Swahili, Latin, Arabic, Hausa
+why: Each has linked people with different first languages.
+group: Languages with revival efforts
+words: Hawaiian, Welsh, Maori, Navajo
+why: Schools and families are teaching new speakers.
+
+topic: 3.2, 3.7
+group: Spanish place names
+words: Santa Fe, San Diego, Los Angeles, El Paso
+why: Spanish settlers named them.
+group: French place names
+words: Baton Rouge, Des Moines, Detroit, New Orleans
+why: French explorers and settlers named them.
+group: Native place names
+words: Chicago, Miami, Seattle, Milwaukee
+why: Each comes from a Native word or name.
+group: English place names
+words: Boston, Plymouth, New York, Richmond
+why: English settlers named them after places or people at home.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 3.4
+text: An American burger chain opens restaurants in India. Many people there don’t eat beef for religious reasons, so the menu has chicken burgers and a spicy potato burger in place of beef. The first restaurants open in the largest cities. Later, the chain opens in smaller cities and then in towns.
+credit: Example written for this site, based on real restaurant chains
+question: Changing the menu to fit local beliefs is an example of what?
+right: Stimulus diffusion
+wrong: Relocation diffusion
+wrong: Contagious diffusion
+wrong: Cultural relativism
+why: In stimulus diffusion, the main idea spreads but changes to fit the new culture. Here fast food spread, but without the beef.
+question: Which type of diffusion is shown by the order in which the restaurants opened?
+right: Hierarchical
+wrong: Contagious
+wrong: Relocation
+wrong: Reverse hierarchical
+why: The chain spread from the largest cities down to smaller ones, which is hierarchical diffusion.
+question: What would someone worried about cultural homogenization say about this chain?
+right: It could make places around the world more alike
+wrong: It could keep people from moving to large cities
+wrong: It could cause local languages to spread faster
+wrong: It could make people eat only traditional foods
+why: Homogenization means that cultures become more similar, often as global brands replace local ones.
+write: Explain ONE way that people try to protect a local culture from global popular culture.
+earns: Describes a specific action, such as language laws, festivals or limits on foreign media
+earns: Explains how it helps keep the local culture alive
+example: The province of Quebec requires businesses to use French on their signs. The law keeps French part of daily life, so it is less likely to be replaced by the English used in most of North America.
+
+topic: 3.7
+text: On plantations in colonial Haiti, enslaved people from many parts of West Africa had no language in common. They began to mix French words with grammar and sounds from African languages. Their children grew up speaking this mixture as a first language. Today Haitian Creole is an official language of Haiti, and most Haitians speak it at home.
+credit: Summary written for this site
+question: What makes Haitian Creole a creole rather than a pidgin?
+right: Children learned it as their first language
+wrong: It is used only for trade between groups
+wrong: It has fewer words than French does
+wrong: It is written with the same letters as French
+why: A pidgin is a simple mixed language that no one speaks as a first language. It becomes a creole when children grow up with it.
+question: Which historical process brought these languages together?
+right: Colonialism and the slave trade
+wrong: The spread of the Silk Road
+wrong: The Neolithic Revolution
+wrong: The building of the European Union
+why: European colonizers forced Africans from many language groups to work on the same plantations.
+question: Which term describes the blending of cultures to create something new?
+right: Syncretism
+wrong: Assimilation
+wrong: Ethnocentrism
+wrong: Segregation
+why: Syncretism blends parts of different cultures. In assimilation, one group gives up its culture and takes on another.
+write: Explain ONE way that colonialism still affects the languages people speak today.
+earns: Gives a specific example, such as French in West Africa or Spanish in Latin America
+earns: Explains how colonial rule led to the use of that language
+example: Many countries in West Africa use French as an official language. France ran the schools and government there during colonial rule, and after independence leaders kept French as a language that different ethnic groups could share.
+
+topic: 3.2
+text: A student walks down one street in a large US city. The street signs are in English and Vietnamese. A bakery sells sandwiches on French bread with pickled vegetables. A brick church built by Irish families in 1890 now holds services in Vietnamese. Next door, an old shoe factory has become apartments.
+credit: Description written for this site
+question: Which term describes the layers that different groups have left on this street?
+right: Sequent occupance
+wrong: Placelessness
+wrong: Cultural relativism
+wrong: Time-distance decay
+why: Sequent occupance is the idea that each group that lives in a place leaves its mark on the landscape.
+question: Which feature best shows an ethnic neighborhood?
+right: Street signs in two languages
+wrong: Apartments in an old factory
+wrong: Buildings made out of brick
+wrong: A street with several businesses
+why: Signs, shops and places of worship show that a group has made the area its own.
+question: French bread in a Vietnamese sandwich is evidence of which earlier process?
+right: French colonial rule in Vietnam
+wrong: Vietnamese settlement in France
+wrong: Trade between Ireland and Vietnam
+wrong: The growth of factories in US cities
+why: France controlled Vietnam from the 1800s until 1954 and brought French bread with it. Migrants later carried the sandwich to the United States.
+write: Explain ONE way that a cultural landscape can show what a group of people values.
+earns: Describes a specific feature, such as a place of worship, a monument or street names
+earns: Explains what that feature shows about the group’s beliefs or identity
+example: Many towns in Italy have a large church facing the main square. Its size and central place show that the Catholic religion was important to the people who built the town and that the church brought the community together.

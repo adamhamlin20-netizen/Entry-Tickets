@@ -1,0 +1,2572 @@
+# US History, Period 9: 1980–Present
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 9.1 Contextualizing Period 9
+
+topic: 9.1
+question: Which movement gained strength in American politics around 1980?
+right: Conservatism
+wrong: Populism
+wrong: Progressivism
+wrong: Abolitionism
+why: Voters worried about inflation, taxes and social change helped elect Ronald Reagan.
+
+topic: 9.1
+question: What major world change took place between 1989 and 1991?
+right: Communist rule collapsed in Eastern Europe
+wrong: The United States and Canada became one country
+wrong: China became a democracy with free elections
+wrong: Germany was divided into two countries
+why: The US had to rethink its foreign policy.
+
+topic: 9.1
+question: Which change most affected how Americans lived and worked after 1980?
+right: The spread of digital technology
+wrong: The return of small family farms
+wrong: The growth of steel towns in the Midwest
+wrong: A sharp drop in foreign trade
+why: Computers, the internet and mobile phones reshaped daily life.
+
+topic: 9.1
+question: Which problem of the 1970s helped conservatives win support by 1980?
+right: High inflation and slow growth
+wrong: A surplus of cheap gasoline
+wrong: A sharp fall in the federal income tax
+wrong: A quick victory in Vietnam
+why: Stagflation, gas shortages and the Iran hostage crisis left many voters ready for change.
+
+topic: 9.1
+question: What did many conservatives want in the 1980s?
+right: Lower taxes and traditional social values
+wrong: More federal programs to fight city poverty
+wrong: A smaller army and fewer weapons
+wrong: Stronger labor unions and higher wages
+why: These ideas shaped American politics for decades after 1980.
+
+topic: 9.1
+question: How did the American population change after 1980?
+right: It became more diverse through immigration
+wrong: It became much younger as birth rates doubled
+wrong: It shifted from cities back to farms
+wrong: It shrank as people moved overseas
+why: Many newcomers came from Latin America and Asia.
+
+topic: 9.1
+question: What new question did US leaders face once the Cold War ended?
+right: What the nation’s role in the world should be
+wrong: How to win back control of Eastern Europe
+wrong: Whether it was time to join the League of Nations
+wrong: How to pay for the Marshall Plan
+why: For over 40 years, foreign policy had centered on the Soviet Union.
+
+topic: 9.1
+question: Which kinds of jobs grew most quickly after 1980?
+right: Service jobs, such as health care and sales
+wrong: Factory jobs, such as steel and auto work
+wrong: Farm jobs, such as planting and picking
+wrong: Mining jobs, such as digging coal
+why: Manufacturing employed a shrinking share of workers.
+
+topic: 9.1
+question: What did Americans continue to debate after 1980?
+right: How large a role government should have
+wrong: Whether the states could leave the Union
+wrong: Whether to bring back Prohibition
+wrong: How to divide up colonies in Africa
+why: Taxes, health care, social issues and security all raised this question.
+
+topic: 9.1
+question: Which event of 1979 and 1980 made many Americans feel that the US looked weak?
+right: The Iran hostage crisis
+wrong: The Cuban Missile Crisis
+wrong: The Berlin Airlift
+wrong: The Tet Offensive
+why: Iranian students held 52 Americans for 444 days.
+
+# 9.2 Reagan and Conservatism
+
+topic: 9.2
+question: What did Ronald Reagan argue about the federal government?
+right: It was too large and should tax and regulate less
+wrong: It should take over the major industries
+wrong: It should expand Lyndon Johnson’s Great Society programs
+wrong: It should pay for college for everyone
+why: He said in 1981 that government was not the solution to the nation’s problem at that time.
+
+topic: 9.2
+question: What is the idea behind “supply-side” economics?
+right: Tax cuts will encourage growth
+wrong: Higher tariffs will protect farms
+wrong: Government jobs will end unemployment
+wrong: Printing money will reduce debt
+why: Critics said the benefits went mainly to the wealthy.
+
+topic: 9.2
+question: Which group became an important part of the conservative movement by the 1980s?
+right: Evangelical Christians
+wrong: Members of the Beat movement
+wrong: Former New Deal officials
+wrong: Leaders of industrial unions
+why: Groups such as the Moral Majority encouraged religious conservatives to vote.
+
+topic: 9.2
+question: What remained difficult for conservatives to cut, even as they criticized big government?
+right: Social Security and Medicare
+wrong: The Peace Corps
+wrong: The Works Progress Administration
+wrong: Public housing in cities
+why: Many voters supported these programs, so they stayed in place.
+
+topic: 9.2
+question: What did the Supreme Court decide in Obergefell v. Hodges (2015)?
+right: Same-sex couples have a right to marry
+wrong: Public schools may not segregate by race
+wrong: Women have a right to vote
+wrong: Voters must show a photo ID
+why: The ruling applied in all 50 states.
+
+topic: 9.2
+question: What did the “Contract with America” of 1994 help Republicans do?
+right: Win control of both houses of Congress
+wrong: End the Social Security program completely
+wrong: Elect Newt Gingrich as president of the United States
+wrong: Pass a constitutional amendment on voting
+why: It promised tax cuts, welfare reform and a balanced budget.
+
+topic: 9.2
+question: Which groups came together to elect Ronald Reagan in 1980?
+right: Business leaders, evangelicals and some former Democrats
+wrong: Labor unions, environmental groups and antiwar students
+wrong: New Deal liberals, socialists and civil rights lawyers
+wrong: Populist farmers, Progressives and former abolitionists
+why: Working-class voters who switched parties were called Reagan Democrats.
+
+topic: 9.2
+question: What happened to top income tax rates during Reagan’s presidency?
+right: They were cut sharply
+wrong: They were raised sharply
+wrong: They were ended for everyone
+wrong: They were set by the states
+why: The top rate fell from 70 percent to 28 percent by 1988.
+
+topic: 9.2
+question: What happened to the national debt during the 1980s?
+right: It nearly tripled
+wrong: It was paid off
+wrong: It fell by half
+wrong: It stayed the same
+why: Taxes were cut while military spending rose.
+
+topic: 9.2
+question: How did Reagan respond when air traffic controllers went on strike in 1981?
+right: He fired more than 11,000 of them
+wrong: He raised their pay and cut their hours
+wrong: He asked the Supreme Court to decide
+wrong: He closed the nation’s airports for a year
+why: The strike was illegal because they were federal workers. The firings weakened unions.
+
+topic: 9.2
+question: What does deregulation mean?
+right: Removing government rules on business
+wrong: Moving factories to other countries
+wrong: Raising taxes on imported goods
+wrong: Placing industries under federal control
+why: It began under President Carter with airlines and trucking and grew under Reagan.
+
+topic: 9.2
+question: What made Sandra Day O’Connor’s 1981 appointment historic?
+right: She was the first woman on the Supreme Court
+wrong: She was the first woman elected to the Senate
+wrong: She was the first woman to run for president
+wrong: She was the first woman to lead the army
+why: President Reagan kept a campaign promise when he chose her.
+
+topic: 9.2
+question: Why did conservatives care so much about choosing federal judges?
+right: Judges shape the law on social issues for decades
+wrong: Judges decide how the federal budget is spent each year
+wrong: Judges choose the members of Congress
+wrong: Judges command the military in wartime
+why: Federal judges serve for life, so a president’s choices last long after the term ends.
+
+topic: 9.2
+question: Which law did President Clinton sign in 1996 with support from Republicans?
+right: A law that limited how long people could get welfare
+wrong: A law that created Medicare and Medicaid
+wrong: A law that brought back the draft for men and women
+wrong: A law that ended the federal income tax
+why: The law added work rules and time limits.
+
+topic: 9.2
+question: Why was President Clinton impeached by the House in 1998?
+right: He was accused of lying under oath and obstruction
+wrong: He was accused of selling weapons to Iran in secret
+wrong: He was accused of planning a break-in at a hotel
+wrong: He was accused of starting a war without Congress
+why: The Senate voted not to remove him in 1999.
+
+topic: 9.2
+question: How was the presidential election of 2000 finally settled?
+right: A Supreme Court ruling ended a recount in Florida
+wrong: The House of Representatives chose the winner
+wrong: The two candidates agreed to hold a second election
+wrong: The Senate counted the ballots a second time
+why: George W. Bush became president after the ruling in Bush v. Gore.
+
+topic: 9.2
+question: What did conservative talk radio and cable news change after the 1980s?
+right: They helped people follow news that matched their views
+wrong: They ended the use of campaign ads on television
+wrong: They made newspapers the main source of news once again
+wrong: They were run by the federal government
+why: Many historians connect these outlets to sharper divides between the parties.
+
+topic: 9.2
+question: What did the Tea Party movement, which began in 2009, call for?
+right: Lower taxes and less government spending
+wrong: Stronger unions and a higher minimum wage
+wrong: A new alliance with the British government
+wrong: Free college and health care for all
+why: It took its name from the Boston Tea Party of 1773.
+
+topic: 9.2
+question: What did the Affordable Care Act of 2010 aim to do?
+right: Help more Americans get health insurance
+wrong: End the Medicare program for older people
+wrong: Lower the cost of college for veterans
+wrong: Give free medicine to every country
+why: Supporters and opponents of the law argued over the proper role of government.
+
+topic: 9.2
+question: How did the culture debates of the 1980s and 1990s divide Americans?
+right: They disagreed over abortion, religion and gay rights
+wrong: They disagreed over whether the US should join a world war
+wrong: They disagreed over the gold and silver standard
+wrong: They disagreed over building the first railroads
+why: People on both sides saw these as questions about basic values.
+
+topic: 9.2
+question: Which statement best describes Social Security and Medicare after 1980?
+right: They stayed popular and kept growing
+wrong: They were ended by Congress in 1981
+wrong: They were taken over by the states
+wrong: They were limited to former soldiers
+why: Voters in both parties depended on them, which made cuts risky for politicians.
+
+topic: 9.2
+question: Which older belief did Reagan’s supporters often point to?
+right: Trust in free markets and individual effort
+wrong: Faith in a planned economy run by experts
+wrong: Support for high tariffs and few exports
+wrong: Approval of strong unions in every industry
+why: Reagan said that government rules held back business and workers.
+
+topic: 9.2
+question: Which president took office after winning the 2008 election?
+right: Barack Obama, the first Black president
+wrong: Bill Clinton, the first president born after 1945
+wrong: George H. W. Bush, a former vice president
+wrong: Jimmy Carter, a former governor of Georgia
+why: The election took place in the middle of a financial crisis.
+
+# 9.3 The End of the Cold War
+
+topic: 9.3
+question: How did Reagan’s approach to the Soviet Union change over the 1980s?
+right: From an arms buildup to arms control talks
+wrong: From close friendship to open conflict in Europe
+wrong: From free trade to a full naval blockade
+wrong: From support for communism to neutrality
+why: Reagan and Mikhail Gorbachev signed the INF Treaty in 1987.
+
+topic: 9.3
+question: What event in November 1989 became a symbol of the end of the Cold War?
+right: The opening of the Berlin Wall
+wrong: The launch of Sputnik
+wrong: The fall of Saigon
+wrong: The signing of the NATO treaty
+why: The Soviet Union itself broke apart in 1991.
+
+topic: 9.3
+question: Which was one cause of the end of the Cold War?
+right: Economic problems in the Soviet Union
+wrong: A US invasion of Eastern Europe
+wrong: A communist revolution in western China
+wrong: A quick Soviet victory in Afghanistan
+why: US military spending, diplomacy and protests in Eastern Europe also played a part.
+
+topic: 9.3
+question: What did Ronald Reagan call the Soviet Union in 1983?
+right: An “evil empire”
+wrong: A “good neighbor”
+wrong: A “partner in peace”
+wrong: A “paper tiger”
+why: His strong language matched his early military buildup.
+
+topic: 9.3
+question: What did the US lead a group of nations to do in the 1991 Gulf War?
+right: Force Iraq out of Kuwait
+wrong: Remove the Taliban from Afghanistan
+wrong: Defend South Korea from an invasion
+wrong: Overthrow the government of Iran
+why: It showed the US role as the leading power as the Cold War ended.
+
+topic: 9.3
+question: What was the Strategic Defense Initiative, announced in 1983?
+right: A plan to shoot down missiles from space
+wrong: A plan to share weapons with the Soviets
+wrong: A treaty to ban all nuclear tests
+wrong: A program to send aid to Eastern Europe
+why: Critics called the plan “Star Wars” and doubted that it would work.
+
+topic: 9.3
+question: What did Reagan mean by “peace through strength”?
+right: A strong military would keep enemies from attacking
+wrong: A weaker army would calm the nation’s enemies
+wrong: Peace required the US to conquer the Soviet Union
+wrong: Trade alone would bring peace between nations
+why: His first term brought the largest peacetime military buildup in US history.
+
+topic: 9.3
+question: What was the Iran-Contra affair?
+right: Officials secretly sold weapons and sent the money to rebels
+wrong: Officials helped American students escape from Iran
+wrong: Officials broke into the offices of the Democratic Party
+wrong: Officials hid the cost of a war in the Persian Gulf
+why: Congress had banned aid to the Contras, who were fighting Nicaragua’s government.
+
+topic: 9.3
+question: Why did the Reagan administration support the Contras in Nicaragua?
+right: They were fighting a leftist government
+wrong: They had won a free national election
+wrong: They controlled a canal through the country
+wrong: They had asked to join the United States
+why: The policy followed the Cold War goal of stopping communism in Latin America.
+
+topic: 9.3
+question: What did Mikhail Gorbachev hope to do with glasnost and perestroika?
+right: Open up and reform the Soviet system
+wrong: Take control of the nations of Western Europe
+wrong: Return Russia to rule by a tsar
+wrong: Speed up the nuclear arms race
+why: Glasnost means openness, and perestroika means restructuring.
+
+topic: 9.3
+question: What did the INF Treaty of 1987 do?
+right: It removed a whole class of nuclear missiles
+wrong: It ended the war between Iran and Iraq
+wrong: It united East Germany and West Germany
+wrong: It banned all of the weapons in outer space
+why: Reagan and Gorbachev signed it after several meetings.
+
+topic: 9.3
+question: How did the Soviet war in Afghanistan affect the Soviet Union?
+right: It drained money and lives and hurt morale
+wrong: It gave the Soviets a new source of oil
+wrong: It made the Soviet government more popular
+wrong: It led to an alliance with the United States
+why: The US sent weapons to the Afghan fighters. Soviet troops left in 1989.
+
+topic: 9.3
+question: Which peaceful movement challenged communist rule in Poland in the 1980s?
+right: Solidarity, a union led by Lech Walesa
+wrong: The Contras, led by former soldiers
+wrong: The Taliban, led by religious students
+wrong: The Viet Cong, led by farmers
+why: Solidarity won elections in 1989.
+
+topic: 9.3
+question: What happened to the Soviet Union in December 1991?
+right: It broke apart into 15 countries
+wrong: It joined the European Union
+wrong: It invaded West Germany
+wrong: It signed a treaty to join the NATO alliance
+why: Russia was the largest of the new countries.
+
+topic: 9.3
+question: Why did the US send troops to Somalia and the Balkans in the 1990s?
+right: To support peacekeeping during conflicts
+wrong: To stop the spread of Soviet communism
+wrong: To take control of new colonies
+wrong: To protect oil pipelines to Europe
+why: Leaders debated when the US should step into conflicts that did not threaten it directly.
+
+topic: 9.3
+question: What did some Americans hope to gain from a “peace dividend” in the 1990s?
+right: Money saved on defense for use at home
+wrong: Payments from the former Soviet Union
+wrong: Free oil from the nations of the Persian Gulf
+wrong: Land for new military bases in Asia
+why: Defense spending fell for several years after the Cold War.
+
+topic: 9.3
+question: Which was a goal of the US-led coalition in the 1991 Gulf War?
+right: To protect oil supplies and undo an invasion
+wrong: To remove Saddam Hussein from office for good
+wrong: To end a civil war in Afghanistan
+wrong: To stop Iran from closing its borders
+why: President George H. W. Bush stopped the war after Kuwait was freed. Saddam Hussein stayed in power.
+
+topic: 9.3
+question: How do historians explain the end of the Cold War?
+right: Several causes, such as reform, protest and US pressure
+wrong: A single battle between US and Soviet armies in Germany
+wrong: A vote by the United Nations to end the conflict
+wrong: A secret deal that gave the US control of Russia
+why: They disagree over how much credit to give Reagan, Gorbachev and people in Eastern Europe.
+
+# 9.4 A Changing Economy
+
+topic: 9.4
+question: How did computers and the internet affect the economy after 1980?
+right: They made many workers more productive
+wrong: They ended trade with other countries
+wrong: They brought most factory jobs back to the US
+wrong: They lowered the need for college degrees
+why: Digital technology also changed how people communicate and find information.
+
+topic: 9.4
+question: What happened to manufacturing jobs in the late 1900s?
+right: They declined while service jobs grew
+wrong: They grew faster than any other kind of work
+wrong: They moved mostly from cities to farms
+wrong: They stayed the same because of federal law
+why: Union membership also fell as manufacturing shrank.
+
+topic: 9.4
+question: What did the North American Free Trade Agreement do in 1994?
+right: It cut trade barriers among the US, Canada and Mexico
+wrong: It created one shared currency for all of North America
+wrong: It ended most trade between the US and Europe
+wrong: It united the armies of three countries
+why: Supporters pointed to growth. Critics pointed to lost factory jobs.
+
+topic: 9.4
+question: What happened to wages for many working- and middle-class Americans from the 1980s on?
+right: They grew slowly while inequality increased
+wrong: They doubled every ten years
+wrong: They rose faster than the incomes of the rich
+wrong: They were set by the federal government
+why: Incomes at the top grew much faster.
+
+topic: 9.4
+question: What helped set off the financial crisis of 2008?
+right: Risky home loans and falling house prices
+wrong: A drought that ruined crops across the Midwest
+wrong: A sudden ban on trade with China
+wrong: A sharp rise in factory wages
+why: Many homeowners could not repay their mortgages, and major banks were threatened.
+
+topic: 9.4
+question: How did mobile phones and the internet change social life?
+right: People built online networks
+wrong: People had less access to news
+wrong: People spent less time looking at screens
+wrong: People stopped sharing photographs
+why: They also raised new concerns about privacy and false information.
+
+topic: 9.4
+question: What does globalization mean?
+right: Growing ties among the world’s economies and cultures
+wrong: A plan to create one government for the whole world
+wrong: A rule that goods be made where they are sold
+wrong: The movement of people from cities to the country
+why: Trade, travel and the internet all sped it up.
+
+topic: 9.4
+question: Why did many US companies move factories to other countries?
+right: Workers there were paid less
+wrong: Federal law required them to
+wrong: Shipping goods cost more each year
+wrong: Americans stopped buying goods
+why: Cheaper goods helped shoppers, but many factory towns lost jobs.
+
+topic: 9.4
+question: What happened to labor union membership after 1980?
+right: It fell as factory jobs disappeared
+wrong: It rose as the number of service jobs grew
+wrong: It doubled in the southern states
+wrong: It became required for all workers
+why: In 1983 about one worker in five belonged to a union. By 2024 it was about one in ten.
+
+topic: 9.4
+question: Why did California’s Silicon Valley become important?
+right: It was a center for computer and software companies
+wrong: It produced most of the nation’s steel and cars
+wrong: It was the first place to pump oil by machine
+wrong: It held the nation’s largest naval base
+why: Companies such as Apple and Intel grew there.
+
+topic: 9.4
+question: What was the “dot-com bubble” of the late 1990s?
+right: Investors paid too much for internet companies
+wrong: The government gave away free computers
+wrong: Phone companies refused to offer the internet
+wrong: Banks made too many loans to farmers
+why: Many of the companies failed when stock prices fell in 2000 and 2001.
+
+topic: 9.4
+question: What did the federal government do in 2008 to stop the financial crisis?
+right: It lent money to large banks to keep them open
+wrong: It closed the stock market for a full year
+wrong: It sold the national parks to raise money
+wrong: It let every large bank and car company fail
+why: Critics said the bailout helped Wall Street more than homeowners.
+
+topic: 9.4
+question: What did the 2009 stimulus law try to do?
+right: Create jobs with spending and tax cuts
+wrong: Balance the federal budget within one year
+wrong: End trade with China and Mexico
+wrong: Lower the price of new homes
+why: It was the government’s response to the Great Recession.
+
+topic: 9.4
+question: What was the main complaint of the Occupy Wall Street protests in 2011?
+right: The richest one percent had too much power
+wrong: The government spent too much on schools
+wrong: Taxes on banks and large companies were too high
+wrong: Banks were not making enough risky loans
+why: Protesters used the slogan “We are the 99 percent.”
+
+topic: 9.4
+question: How did technology change office work after 1980?
+right: Personal computers and email became standard tools
+wrong: Typewriters replaced most of the computers in use
+wrong: Most workers no longer needed to read or write
+wrong: Offices closed because of federal safety rules
+why: Workers could produce more and share information quickly.
+
+topic: 9.4
+question: Who was most likely to oppose NAFTA in 1993?
+right: A labor union leader in Michigan
+wrong: A company that exported corn
+wrong: A bank with offices in Mexico
+wrong: A president who favored free trade
+why: Unions feared that companies would move factories to Mexico.
+
+topic: 9.4
+question: How did a college degree affect earnings after 1980?
+right: The gap grew between workers with and without one
+wrong: Workers without one began to earn more than graduates
+wrong: Pay became the same for all workers
+wrong: Fewer jobs asked for a degree each decade
+why: Technology raised demand for skilled workers.
+
+topic: 9.4
+question: Which was a result of the 2008 housing collapse?
+right: Millions of families lost their homes
+wrong: Banks stopped charging interest
+wrong: Home prices doubled in less than one year
+wrong: Factories hired millions of builders
+why: Unemployment reached 10 percent in October 2009.
+
+topic: 9.4
+question: Which invention let people use the internet almost anywhere after 2007?
+right: The smartphone
+wrong: The transistor radio
+wrong: The fax machine
+wrong: The microwave oven
+why: Social media and apps grew quickly as a result.
+
+# 9.5 Migration and Immigration in the 1990s and 2000s
+
+topic: 9.5
+question: Where did most immigrants to the US come from in the late 1900s?
+right: Latin America and Asia
+wrong: Western and northern Europe
+wrong: Australia and Canada
+wrong: Russia and Scandinavia
+why: The 1965 immigration law helped bring about this change.
+
+topic: 9.5
+question: Which regions of the US grew most in population after 1980?
+right: The South and West
+wrong: The Northeast and Midwest
+wrong: New England and the Great Lakes
+wrong: The Great Plains and Appalachia
+why: This growth increased the political influence of those regions.
+
+topic: 9.5
+question: How have immigrants supported the US economy since 1980?
+right: They have been an important source of labor
+wrong: They have worked only in government jobs
+wrong: They have ended the need for foreign trade
+wrong: They have moved mostly to states that were losing jobs
+why: Immigrants work in fields from farming and construction to medicine and technology.
+
+topic: 9.5
+question: What did the Immigration Reform and Control Act of 1986 do?
+right: It offered legal status to many undocumented immigrants
+wrong: It ended all immigration from Mexico and Canada
+wrong: It brought back the national origins quotas of the 1920s
+wrong: It gave each state control of its own borders
+why: It also set penalties for employers who knowingly hired undocumented workers.
+
+topic: 9.5
+question: How did the growth of the South and West affect politics after 1980?
+right: Those regions gained seats in the House
+wrong: Those regions lost most of their electoral votes
+wrong: The Senate gave extra seats to large states
+wrong: The Northeast gained more members of Congress
+why: House seats are divided by population after each census.
+
+topic: 9.5
+question: Which earlier law helps explain the immigration patterns of the late 1900s?
+right: The Immigration and Nationality Act of 1965
+wrong: The Chinese Exclusion Act of 1882
+wrong: The National Origins Act passed by Congress in 1924
+wrong: The Homestead Act of 1862
+why: It ended quotas that had favored northern and western Europe.
+
+topic: 9.5
+question: Why did many people move from the Northeast and Midwest to the South and West?
+right: Jobs, lower costs and warmer weather
+wrong: Free farmland offered by the federal government
+wrong: A shortage of housing in the South
+wrong: New factories making steel and coal
+why: This long movement is often called the growth of the Sun Belt.
+
+topic: 9.5
+question: What problem does the term “Rust Belt” describe?
+right: The loss of factory jobs in the Northeast and Midwest
+wrong: The lack of clean water in the desert Southwest
+wrong: The spread of plant disease on southern farms
+wrong: The damage done by hurricanes along the Gulf Coast
+why: Cities such as Detroit, Flint and Youngstown lost many people.
+
+topic: 9.5
+question: Which reason has drawn many immigrants to the US since 1980?
+right: Better jobs and joining family
+wrong: Free farmland in the Midwest
+wrong: A promise of government housing
+wrong: A shortage of people in Europe
+why: Others came as refugees from war or persecution.
+
+topic: 9.5
+question: Why did many Vietnamese, Cambodian and Laotian people come to the US after 1975?
+right: They were fleeing after communist victories
+wrong: They were hired to build railroads in the West
+wrong: They were brought by the 1924 quota law
+wrong: They were sent to study at US colleges
+why: Many settled in California, Texas and Minnesota.
+
+topic: 9.5
+question: What have supporters of strict immigration limits often argued?
+right: Laws must be enforced and jobs protected
+wrong: Immigrants should be paid more than citizens
+wrong: The border should be open to everyone
+wrong: Quotas should favor Asia over Europe
+why: Opponents of strict limits point to the work, taxes and new businesses that immigrants add.
+
+topic: 9.5
+question: What did the DACA program, begun in 2012, do?
+right: It protected some people brought here as children
+wrong: It ended the need for a passport to enter
+wrong: It moved the border patrol out of Arizona
+wrong: It gave citizenship to everyone who entered the US
+why: President Obama created it by executive action after Congress did not pass a law.
+
+topic: 9.5
+question: How did immigration affect American culture after 1980?
+right: It spread new foods, languages and music
+wrong: It ended the use of English in schools
+wrong: It made most cities less diverse
+wrong: It reduced the number of religions
+why: Spanish became more common on television, radio and store signs.
+
+topic: 9.5
+question: Where did immigrants in the 1990s and 2000s begin to settle in larger numbers?
+right: In southern states such as Georgia and North Carolina
+wrong: Only in New York City and Boston
+wrong: Only in small towns in New England
+wrong: In Alaska and Hawaii more than in any other states
+why: Jobs in construction, food processing and services drew people to new places.
+
+topic: 9.5
+question: How did the changing population affect elections after 1980?
+right: Latino and Asian American voters gained influence
+wrong: Only people born in the US could vote
+wrong: Rural states gained nearly all of the new House seats
+wrong: Voter turnout reached nearly 100 percent
+why: Both parties worked harder to win their support.
+
+topic: 9.5
+question: How was immigration in the late 1900s like immigration in the late 1800s?
+right: Many came for work, and some Americans objected
+wrong: Most arrived from China and Japan by steamship
+wrong: Almost all of them settled on western farms
+wrong: None of them kept their language or religion
+why: In both periods, newcomers filled jobs and faced calls for limits.
+
+# 9.6 Challenges of the 21st Century
+
+topic: 9.6
+question: What did the US do shortly after the attacks of September 11, 2001?
+right: It invaded Afghanistan
+wrong: It left the United Nations
+wrong: It declared war on Iran
+wrong: It ended its alliance with Britain
+why: The Taliban government had sheltered al-Qaeda, the group behind the attacks.
+
+topic: 9.6
+question: What debate grew out of the USA PATRIOT Act of 2001?
+right: How to balance security with civil liberties
+wrong: How to pay for the space program
+wrong: Whether to bring back the draft for young men
+wrong: How to reduce the national debt
+why: The law widened the government’s powers to watch and gather information on people.
+
+topic: 9.6
+question: What reason did the Bush administration give for invading Iraq in 2003?
+right: It claimed Iraq had weapons of mass destruction
+wrong: It said that Iraq had invaded Kuwait again
+wrong: It wanted to protect Israel from Iranian attack
+wrong: It said that Iraq had closed the Suez Canal
+why: No such stockpiles were found, and the long war became controversial.
+
+topic: 9.6
+question: Which issue has led to debate over the use of fossil fuels?
+right: Climate change
+wrong: The decline of labor unions
+wrong: Free trade with Mexico
+wrong: The end of the space shuttle program
+why: Conflicts in the Middle East added to worries about depending on oil.
+
+topic: 9.6
+question: What role did the US hold in the world in the early 2000s?
+right: It was the leading superpower
+wrong: It had withdrawn from world affairs
+wrong: It was ruled by an international council
+wrong: It had the smallest military of any large nation
+why: It kept this role despite economic and foreign policy challenges.
+
+topic: 9.6
+question: Which group carried out the attacks of September 11, 2001?
+right: Al Qaeda
+wrong: The Taliban
+wrong: The Contras
+wrong: The Baath Party
+why: Osama bin Laden led the group from Afghanistan.
+
+topic: 9.6
+question: Why did the US attack the Taliban government of Afghanistan in 2001?
+right: It had sheltered the group behind the attacks
+wrong: It had invaded the neighboring country of Kuwait
+wrong: It had tested a nuclear weapon
+wrong: It had refused to sell oil to the US
+why: The war became the longest in US history and ended in 2021.
+
+topic: 9.6
+question: What was the Department of Homeland Security created to do?
+right: Combine agencies that protect the country
+wrong: Build houses for returning soldiers
+wrong: Plan and direct the war in Afghanistan
+wrong: Manage the national parks
+why: It began work in 2003 and includes airport security and the border patrol.
+
+topic: 9.6
+question: What did US forces fail to find in Iraq after the 2003 invasion?
+right: Stockpiles of weapons of mass destruction
+wrong: Oil fields in the southern desert
+wrong: Members of Saddam Hussein’s government
+wrong: Cities with more than a million people
+why: This led many Americans to question the reasons given for the war.
+
+topic: 9.6
+question: What followed the fall of Saddam Hussein’s government in Iraq?
+right: Years of violence between rival groups
+wrong: A quick peace and withdrawal within weeks
+wrong: A return to rule by the Ottoman Empire
+wrong: A merger of Iraq and Kuwait
+why: Most US troops left in 2011, and some returned in 2014 to fight ISIS.
+
+topic: 9.6
+question: Why did the prison at Guantanamo Bay cause debate?
+right: People were held there for years without trial
+wrong: It cost less than any other prison
+wrong: It was used to hold Americans who refused to vote
+wrong: It was run by the government of Cuba
+why: Critics said it broke American ideals. Supporters said it kept the country safe.
+
+topic: 9.6
+question: What did Edward Snowden reveal in 2013?
+right: The government was collecting phone and internet records
+wrong: The government had hidden the cost of the space program
+wrong: The military had lost track of its nuclear weapons
+wrong: The Post Office was reading every letter
+why: His leak renewed the debate over privacy and security.
+
+topic: 9.6
+question: Why did many Americans criticize the response to Hurricane Katrina in 2005?
+right: Help was slow to reach people in New Orleans
+wrong: The storm was not reported on television
+wrong: Too many troops arrived before the storm
+wrong: The government refused to rebuild any roads
+why: Poor and Black residents were hit especially hard.
+
+topic: 9.6
+question: Why have leaders wanted the US to depend less on imported oil?
+right: To avoid being drawn into conflicts overseas
+wrong: To raise the price of gasoline for American drivers
+wrong: To help other nations sell more oil
+wrong: To end the use of electric power
+why: Wars in the Middle East and climate change both shaped this debate.
+
+topic: 9.6
+question: What do most climate scientists say about recent global warming?
+right: Burning fossil fuels is the main cause
+wrong: It is caused mostly by active volcanoes
+wrong: It ended around the year 2000
+wrong: It affects only the Arctic
+why: People still debate what the government should do about it.
+
+topic: 9.6
+question: What was the goal of the Paris Agreement, reached in 2015?
+right: To limit the rise in global temperatures
+wrong: To end the war in Afghanistan
+wrong: To lower taxes on trade between nations
+wrong: To share the cost of space travel
+why: Nearly every nation joined. US presidents have disagreed about taking part.
+
+topic: 9.6
+question: How did airport travel change after September 2001?
+right: Federal workers screened every passenger and bag
+wrong: Passengers no longer had to show identification
+wrong: Airlines were taken over by the army
+wrong: International flights to the US were banned
+why: Congress created the Transportation Security Administration.
+
+topic: 9.6
+question: Which argument have critics of long wars in the Middle East made?
+right: They cost too many lives and too much money
+wrong: They were over too quickly to matter
+wrong: They were fought without any US troops
+wrong: They were paid for by the United Nations
+why: The wars in Afghanistan and Iraq cost thousands of American lives and trillions of dollars.
+
+topic: 9.6
+question: How did the war on terror differ from most earlier American wars?
+right: The main enemy was a network, not a nation
+wrong: It was fought only in Europe
+wrong: Congress banned the use of new technology
+wrong: It ended with a peace treaty in Paris
+why: This made it hard to say when the war would be over.
+
+# 9.7 Causation in Period 9
+
+topic: 9.7
+question: How did the end of the Cold War affect US foreign policy?
+right: Leaders debated new goals and new threats
+wrong: The US closed all of its bases in Europe and Asia
+wrong: The US ended its membership in NATO
+wrong: Congress banned the use of force abroad
+why: Later debates centered on peacekeeping, terrorism and the use of force.
+
+topic: 9.7
+question: Which was an effect of new technology on the economy after 1980?
+right: Fewer factory jobs and more service jobs
+wrong: More factory jobs and fewer office jobs
+wrong: Higher union membership in most states
+wrong: Less trade with other countries
+why: Automation and global competition both reduced manufacturing jobs.
+
+topic: 9.7
+question: Which cause best explains the growth of the conservative movement by 1980?
+right: Frustration with taxes, inflation and social change
+wrong: Anger that Congress had put an end to Social Security
+wrong: Support for a larger federal welfare system
+wrong: The collapse of the Soviet Union
+why: Religious groups, business leaders and suburban voters all played a part.
+
+topic: 9.7
+question: How did the attacks of September 11, 2001 change US foreign policy?
+right: Fighting terrorism became its main goal
+wrong: Spreading free trade was abandoned
+wrong: Containing the Soviet Union returned
+wrong: Isolation from world affairs began
+why: The change led to wars in Afghanistan and Iraq.
+
+topic: 9.7
+question: Which effect of globalization did critics point out?
+right: Lost factory jobs in many American towns
+wrong: Higher prices for almost all imported goods
+wrong: Fewer kinds of products in American stores
+wrong: Less contact between people in different countries
+why: Supporters pointed to lower prices and new markets.
+
+topic: 9.7
+question: Which was a long-term cause of growing diversity in the US?
+right: The 1965 change in immigration law
+wrong: The end of the Cold War in 1991
+wrong: The passage of the Patriot Act in 2001
+wrong: The tax cuts of the 1980s
+why: The law opened the door to more people from Asia, Africa and Latin America.
+
+topic: 9.7
+question: Which change since 1980 did the most to speed up the others?
+right: Digital technology linked people and markets worldwide
+wrong: Railroads joined the East and West coasts
+wrong: Canals lowered the cost of shipping grain
+wrong: Electric lights let factories run at night
+why: The others belong to earlier periods of US history.
+
+topic: 9.7
+question: How were the 1920s and the years after 1980 alike?
+right: New technology, economic growth and debates over values
+wrong: A military draft, rationing and a world war
+wrong: The end of slavery and the rebuilding of the South
+wrong: A ban on trade with every European country
+why: Historians compare periods to see patterns of change.
+
+topic: 9.7
+question: Which result followed from a larger population in the South and West?
+right: More political power for those regions
+wrong: More factory jobs in the Northeast
+wrong: Fewer electoral votes for Texas
+wrong: An end to migration from other states
+why: Seats in the House are divided by population every ten years.
+
+# 9.1 Contextualizing Period 9
+
+topic: 9.1
+quote: In this present crisis, government is not the solution to our problem; government is the problem.
+credit: Ronald Reagan, first inaugural address, January 20, 1981
+question: Which movement’s main idea does this statement express?
+right: Conservatism
+wrong: The New Left
+wrong: Progressivism
+wrong: The Great Society
+why: Ronald Reagan argued that taxes, rules and spending were holding back the economy.
+
+# 9.2 Reagan and Conservatism
+
+topic: 9.2
+quote: In this present crisis, government is not the solution to our problem; government is the problem.
+credit: Ronald Reagan, first inaugural address, January 20, 1981
+question: Which policy would the speaker most likely support?
+right: Cutting taxes and business rules
+wrong: Creating a new Works Progress Administration
+wrong: Raising taxes to pay for new programs
+wrong: Expanding the War on Poverty
+why: His first major acts included a large tax cut.
+
+topic: 9.2
+quote: That historic change would be the end of government that is too big, too intrusive, and too easy with the public’s money.
+credit: Republican “Contract with America,” 1994
+question: What did the authors of this statement want?
+right: A smaller federal government
+wrong: A larger federal workforce
+wrong: A stronger union movement
+wrong: A new set of Great Society programs
+why: House Republicans signed the “Contract with America” before the 1994 election, which gave them control of Congress.
+
+topic: 9.2
+quote: The era of big government is over.
+credit: Bill Clinton, State of the Union address, January 23, 1996
+question: What does this statement by a Democratic president suggest?
+right: Conservative ideas had influenced both parties
+wrong: Democrats had given up on Social Security
+wrong: The Cold War was still shaping the budget
+wrong: Congress had voted to end all federal programs
+why: He went on to say the nation could not go back to leaving citizens to fend for themselves.
+
+topic: 9.2
+quote: They ask for equal dignity in the eyes of the law. The Constitution grants them that right.
+credit: Justice Anthony Kennedy, US Supreme Court, 2015
+question: Why did many conservatives disagree with this ruling?
+right: They favored a traditional definition of marriage
+wrong: They wanted the Supreme Court to have more power
+wrong: They believed the 14th Amendment had expired
+wrong: They thought the ruling did not go far enough
+why: Obergefell v. Hodges shows how debates over social values continued after 2000.
+
+# 9.3 The End of the Cold War
+
+topic: 9.3
+picture: us-defense-1980s.svg
+describe: Column chart titled US spending on defense and veterans, in billions of dollars. 1976: 108. 1980: 155. 1984: 253. 1988: 320.
+credit: Chart made for this site. Data: Statistical Abstract of the United States, 1997. Not adjusted for inflation.
+question: Which goal best explains the change from 1980 to 1988?
+right: Putting pressure on the Soviet Union
+wrong: Paying for the Vietnam War
+wrong: Preparing to fight the Gulf War in Iraq
+wrong: Sending troops to Afghanistan
+why: President Reagan said that a stronger military would bring the Soviets to the bargaining table.
+
+topic: 9.3
+quote: … to ignore the facts of history and the aggressive impulses of an evil empire, to simply call the arms race a giant misunderstanding …
+credit: Ronald Reagan, speech to the National Association of Evangelicals, March 8, 1983
+question: Which country was the speaker describing?
+right: The Soviet Union
+wrong: The Republic of Iraq
+wrong: China
+wrong: Iran
+why: Ronald Reagan used strong language early in his presidency. Later he worked with Mikhail Gorbachev on arms control.
+
+topic: 9.3
+quote: Mr. Gorbachev, open this gate! Mr. Gorbachev, tear down this wall!
+credit: Ronald Reagan, speech in West Berlin, June 12, 1987
+question: What did the wall in this speech stand for?
+right: The division between communist and free Europe
+wrong: The border between France and West Germany
+wrong: The limits on trade between the US and Canada
+wrong: The defense line built during World War I
+why: The Berlin Wall opened in November 1989, about two years later.
+
+topic: 9.3
+picture: reagan-berlin-1987.jpg
+describe: Photograph of Ronald Reagan speaking on an outdoor stage lined with US and West German flags. Behind the stage is a concrete wall with graffiti. Beyond the wall is a huge stone gate with tall columns and a statue on top.
+credit: White House photograph, June 12, 1987. National Archives. Public domain.
+question: Why did the president choose this place to speak?
+right: The Berlin Wall was the best-known symbol of the Cold War
+wrong: The gate was the headquarters of the United Nations
+wrong: The Soviet Union had just agreed to leave Germany
+wrong: The city was the capital of a united Germany
+why: The Brandenburg Gate stood just behind the wall, in communist East Berlin.
+
+topic: 9.3
+picture: nato-growth.svg
+describe: Map of Europe titled Countries that joined NATO after 1991. Highlighted: Poland, the Czech Republic, Hungary, Slovakia, Romania, Bulgaria, Estonia, Latvia, Lithuania, Slovenia, Croatia, Albania, Montenegro, North Macedonia, Finland and Sweden.
+credit: Map made for this site with borders from Natural Earth. Data: NATO.
+question: What does this map show about Europe after the Cold War?
+right: A US-led alliance grew to include former rivals
+wrong: The Soviet Union took back Eastern Europe
+wrong: Western Europe left its alliance with the US
+wrong: New countries refused to join any alliance
+why: Poland, Hungary and the Czech Republic joined NATO in 1999. Russia objected to its growth.
+
+# 9.4 A Changing Economy
+
+topic: 9.4
+picture: us-union-members.svg
+describe: Column chart titled Workers who belong to a union, as a percent of all workers. 1983: 20.1. 1990: 16.0. 2000: 13.4. 2010: 11.9. 2024: 9.9.
+credit: Chart made for this site. Data: US Bureau of Labor Statistics.
+question: Which change helps explain this trend?
+right: Factory jobs moved overseas or were done by machines
+wrong: Congress made it illegal to join a union
+wrong: Most workers became employees of the federal government
+wrong: Farming became the largest source of jobs
+why: Manufacturing had been a center of union strength.
+
+topic: 9.4
+picture: us-internet-homes.svg
+describe: Column chart titled American homes with internet, as a percent of all homes. 1997: 18. 2000: 42. 2003: 55. 2007: 62. 2011: 72.
+credit: Chart made for this site. Data: US Census Bureau.
+question: Which effect did this change have on the economy?
+right: More buying, selling and working online
+wrong: Less trade with other countries
+wrong: A return to jobs in heavy industry
+wrong: Fewer jobs that required computer skills
+why: Digital technology also changed how people met, learned and got their news.
+
+topic: 9.4
+quote: First of all, because NAFTA means jobs, American jobs and good-paying American jobs.
+credit: Bill Clinton, on a trade agreement with Canada and Mexico, September 14, 1993
+question: Which group would most likely disagree with this claim?
+right: Factory workers in the Midwest
+wrong: Companies that sold goods to Mexico
+wrong: Supporters of free trade
+wrong: Farmers who exported corn
+why: Many workers feared that companies would move plants to Mexico, where pay was lower.
+
+topic: 9.4
+quote: Our economy is badly weakened, a consequence of greed and irresponsibility on the part of some … Homes have been lost; jobs shed; businesses shuttered.
+credit: Barack Obama, first inaugural address, January 20, 2009
+question: Which event was the speaker describing?
+right: The financial crisis that began in 2008
+wrong: The stock market crash of 1929
+wrong: The gas shortages of the 1970s
+wrong: The end of the dot-com bubble in 2001
+why: Barack Obama took office during the deepest downturn since the Great Depression.
+
+# 9.5 Migration and Immigration in the 1990s and 2000s
+
+topic: 9.5
+picture: us-foreign-born-regions.svg
+describe: Column chart titled Where US immigrants were born. Percent of all people living in the US who were born in another country. Europe: 1960, 75; 1980, 39; 2000, 16; 2010, 12. Latin America and Asia: 1960, 15; 1980, 52; 2000, 78; 2010, 81.
+credit: Chart made for this site. Data: US Census Bureau.
+question: Which law did the most to cause the change in this chart?
+right: The Immigration and Nationality Act of 1965
+wrong: The National Origins Act passed by Congress in 1924
+wrong: The North American Free Trade Agreement of 1994
+wrong: The Chinese Exclusion Act
+why: It ended quotas that favored Europeans and gave preference to relatives and skilled workers.
+
+topic: 9.5
+picture: us-foreign-born-share.svg
+describe: Column chart titled People in the US who were born in another country, as a percent of the population. 1960: 5.4. 1970: 4.7. 1980: 6.2. 1990: 7.9. 2000: 11.1. 2010: 12.9.
+credit: Chart made for this site. Data: US Census Bureau.
+question: Which debate grew stronger as a result of the change after 1980?
+right: How to enforce and reform immigration laws
+wrong: How to attract more workers to the US
+wrong: Whether to close the port of New York
+wrong: Whether to bring back indentured labor
+why: Congress passed a major law in 1986, but later efforts at reform often failed.
+
+topic: 9.5
+quote: … who now must hide in the shadows, without access to many of the benefits of a free and open society.
+credit: Ronald Reagan, on immigrants without legal status, November 6, 1986
+question: What was the speaker’s main argument for part of this law?
+right: Giving legal status would help people who lived in fear
+wrong: Closing the border would raise wages for farmworkers
+wrong: Bringing back quotas would keep families together
+wrong: Hiring more judges would speed up all trials
+why: The 1986 law offered legal status to nearly three million people. It also set penalties for employers who broke the rules.
+
+topic: 9.5
+picture: us-house-seats.svg
+describe: Column chart titled Seats in the House of Representatives. Two columns for each state: after the 1980 census, and after the 2020 census. Texas: 27, then 38. Florida: 19, then 28. New York: 34, then 26. Ohio: 21, then 15.
+credit: Chart made for this site. Data: US Census Bureau.
+question: Which movement of people does this chart reflect?
+right: Growth of the South and West
+wrong: The Great Migration to northern cities
+wrong: A return to rural areas in the Midwest
+wrong: Settlement of the Great Plains
+why: House seats follow population, so the Sun Belt gained political power.
+
+# 9.6 Challenges of the 21st Century
+
+topic: 9.6
+quote: Our war on terror begins with al Qaeda, but it does not end there.
+credit: George W. Bush, speech to Congress, September 20, 2001
+question: How did the US act on the idea in this speech?
+right: It sent troops to Afghanistan, then Iraq
+wrong: It pulled its troops out of the Middle East
+wrong: It asked NATO to disband
+wrong: It placed a blockade around Cuba
+why: The speech came nine days after the attacks of September 11, 2001.
+
+topic: 9.6
+quote: Of course, there is no doubt that if we lived in a police state, it would be easier to catch terrorists. But that probably would not be a country in which we would want to live.
+credit: Senator Russ Feingold, October 25, 2001
+question: What was the speaker worried about?
+right: Security laws could take away basic freedoms
+wrong: The police did not have enough power
+wrong: The war on terror was moving too slowly
+wrong: Congress was spending too little on the army
+why: Russ Feingold was the only senator to vote against the USA PATRIOT Act.
+
+topic: 9.6
+quote: By seeking weapons of mass destruction, these regimes pose a grave and growing danger.
+credit: George W. Bush, State of the Union address, January 29, 2002
+question: Which decision did claims like this one help support?
+right: The invasion of Iraq in 2003
+wrong: The Gulf War of 1991
+wrong: The breakup of the Soviet Union
+wrong: The Camp David Accords
+why: The president named Iraq, Iran and North Korea in this speech. No stockpiles of such weapons were found in Iraq.
+
+topic: 9.6
+picture: carbon-dioxide.svg
+describe: Column chart titled Carbon dioxide in the air, in parts per million. 1960: 317. 1980: 339. 2000: 370. 2010: 390. 2024: 425.
+credit: Chart made for this site. Data: National Oceanic and Atmospheric Administration.
+question: How do supporters of action on climate change use data like this?
+right: To argue for using less coal, oil and gas
+wrong: To argue for cutting down more forests
+wrong: To show that the climate no longer changes
+wrong: To show that clean air laws have ended smog
+why: Carbon dioxide from burning fossil fuels traps heat. Critics of new rules often point to their cost.
+
+topic: 9.6
+quote: Holding the increase in the global average temperature to well below 2°C above pre-industrial levels …
+credit: Paris Agreement, 2015
+question: What was one goal of this agreement?
+right: Slowing climate change
+wrong: Ending trade in oil
+wrong: Rebuilding Europe after a war
+wrong: Limiting nuclear weapons
+why: The US joined, left and rejoined the Paris Agreement as presidents changed.
+
+# 9.7 Causation in Period 9
+
+topic: 9.7
+picture: us-house-seats.svg
+describe: Column chart titled Seats in the House of Representatives. Two columns for each state: after the 1980 census, and after the 2020 census. Texas: 27, then 38. Florida: 19, then 28. New York: 34, then 26. Ohio: 21, then 15.
+credit: Chart made for this site. Data: US Census Bureau.
+question: Which cause and effect does the chart show best?
+right: People moved south and west, so power shifted there
+wrong: Congress grew, so every state gained seats
+wrong: Factories opened in Ohio, so its power increased
+wrong: New York passed new laws, so Texas lost seats
+why: The House has 435 seats, so one state’s gain is another’s loss.
+
+topic: 9.7
+picture: us-internet-homes.svg
+describe: Column chart titled American homes with internet, as a percent of all homes. 1997: 18. 2000: 42. 2003: 55. 2007: 62. 2011: 72.
+credit: Chart made for this site. Data: US Census Bureau.
+question: Which was one cause of the change shown in this chart?
+right: Computers became cheaper and easier to use
+wrong: The government gave a computer to every family
+wrong: Television stations stopped broadcasting
+wrong: Most people began to work for the military
+why: The spread of the internet then changed work, news and social life.
+
+topic: 9.7
+picture: us-foreign-born-share.svg
+describe: Column chart titled People in the US who were born in another country, as a percent of the population. 1960: 5.4. 1970: 4.7. 1980: 6.2. 1990: 7.9. 2000: 11.1. 2010: 12.9.
+credit: Chart made for this site. Data: US Census Bureau.
+question: Compare 1970 with 2010. Which cause best explains the difference?
+right: New immigration laws and jobs drew more people
+wrong: The US took control of new territories overseas
+wrong: Birth rates in the US reached a record high
+wrong: Border checks between the states came to an end
+why: The share of people born abroad had fallen for decades before 1970.
+
+=== TERMS ===
+
+# 9.1 Contextualizing Period 9
+
+topic: 9.1
+term: Conservatism
+meaning: Political view favoring limited government and traditional values
+
+topic: 9.1
+term: Digital technology
+meaning: Computers and other devices that store and send information as numbers
+
+topic: 9.1
+term: New Right
+meaning: Conservative movement that brought together religious, business and anti-tax groups
+
+topic: 9.1
+term: Hostage crisis
+meaning: Event in which 52 Americans were held in Iran for 444 days
+
+topic: 9.1
+term: Diversity
+meaning: A mix of people with different backgrounds
+
+# 9.2 Reagan and Conservatism
+
+topic: 9.2
+term: Reaganomics
+meaning: Economic plan of tax cuts and less regulation in the 1980s
+
+topic: 9.2
+term: Deregulation
+meaning: Removing government rules on business
+
+topic: 9.2
+term: Moral Majority
+meaning: Religious group that supported conservative candidates in the 1980s
+
+topic: 9.2
+term: Supply-side economics
+meaning: Theory that tax cuts will encourage businesses to grow
+
+topic: 9.2
+term: Safety net
+meaning: Government programs that protect people from poverty
+
+topic: 9.2
+term: Reagan Democrats
+meaning: Working-class voters who left their usual party to back a Republican in 1980
+
+topic: 9.2
+term: Tax cut
+meaning: A law that lowers how much people pay to the government
+
+topic: 9.2
+term: National debt
+meaning: The total amount of money the federal government owes
+
+topic: 9.2
+term: Budget deficit
+meaning: The gap when the government spends more than it takes in during a year
+
+topic: 9.2
+term: Balanced budget
+meaning: When government spending is no more than the money it takes in
+
+topic: 9.2
+term: Contract with America
+meaning: Republican campaign promises that helped the party win Congress in 1994
+
+topic: 9.2
+term: Welfare reform
+meaning: 1996 change that added work rules and time limits to aid for poor families
+
+topic: 9.2
+term: Tea Party
+meaning: Movement that began in 2009 to demand lower taxes and spending
+
+topic: 9.2
+term: Evangelical
+meaning: A Protestant who stresses personal conversion and the authority of the Bible
+
+topic: 9.2
+term: Affordable Care Act
+meaning: 2010 law meant to help more people get health insurance
+
+topic: 9.2
+term: Partisanship
+meaning: Strong loyalty to one political party over the other
+
+topic: 9.2
+term: Culture wars
+meaning: Fights over values such as religion, family and education
+
+# 9.3 The End of the Cold War
+
+topic: 9.3
+term: Glasnost
+meaning: Soviet policy of greater openness under Gorbachev
+
+topic: 9.3
+term: Perestroika
+meaning: Gorbachev’s program to restructure the Soviet economy
+
+topic: 9.3
+term: Berlin Wall
+meaning: Barrier that divided a German city until 1989
+
+topic: 9.3
+term: Gulf War
+meaning: Conflict in 1991 that forced Iraq out of Kuwait
+
+topic: 9.3
+term: Evil empire
+meaning: Ronald Reagan’s harsh name for the Soviet Union in 1983
+
+topic: 9.3
+term: Star Wars
+meaning: Critics’ nickname for Reagan’s plan to stop missiles from space
+
+topic: 9.3
+term: Iran-Contra affair
+meaning: Scandal over secret weapons sales that paid for rebels in Nicaragua
+
+topic: 9.3
+term: Contras
+meaning: Rebels in Nicaragua who had US support in the 1980s
+
+topic: 9.3
+term: Solidarity
+meaning: Polish labor union that challenged communist rule
+
+topic: 9.3
+term: INF Treaty
+meaning: 1987 agreement to destroy a whole class of nuclear missiles
+
+topic: 9.3
+term: Arms control
+meaning: Agreements that limit the number or type of weapons
+
+topic: 9.3
+term: Coalition
+meaning: A group of nations or parties that work together for a goal
+
+topic: 9.3
+term: Intervention
+meaning: Getting involved in another country’s affairs, sometimes with force
+
+topic: 9.3
+term: Peacekeeping
+meaning: Using troops to stop fighting and protect people in a conflict
+
+# 9.4 A Changing Economy
+
+topic: 9.4
+term: Globalization
+meaning: Growing connections among the world’s economies and cultures
+
+topic: 9.4
+term: Service sector
+meaning: Part of the economy that provides work for others instead of making goods
+
+topic: 9.4
+term: Outsourcing
+meaning: Paying workers in another place or company to do a job
+
+topic: 9.4
+term: Free trade
+meaning: Buying and selling between countries without tariffs or other barriers
+
+topic: 9.4
+term: NAFTA
+meaning: 1994 deal that cut trade barriers among the US, Canada and Mexico
+
+topic: 9.4
+term: Silicon Valley
+meaning: California region known for computer and internet companies
+
+topic: 9.4
+term: Great Recession
+meaning: Deep economic slump that began in late 2007
+
+topic: 9.4
+term: Bailout
+meaning: Government money used to rescue failing banks or companies
+
+topic: 9.4
+term: Subprime mortgage
+meaning: A risky home loan made to a person with weak credit
+
+topic: 9.4
+term: Foreclosure
+meaning: When a lender takes a home because the owner cannot make the payments
+
+topic: 9.4
+term: Income inequality
+meaning: A wide gap between what the rich and the poor earn
+
+topic: 9.4
+term: Internet
+meaning: Worldwide network that links computers and phones
+
+topic: 9.4
+term: Social media
+meaning: Websites and apps where people share posts with others
+
+topic: 9.4
+term: Productivity
+meaning: How much workers produce in a given amount of time
+
+topic: 9.4
+term: Automation
+meaning: Using machines or computers to do jobs that people once did
+
+topic: 9.4
+term: Trade deficit
+meaning: When a country buys more from other countries than it sells to them
+
+topic: 9.4
+term: Startup
+meaning: A small new company, often built around technology
+
+# 9.5 Migration and Immigration in the 1990s and 2000s
+
+topic: 9.5
+term: Demographics
+meaning: Facts about a population, such as age, race and location
+
+topic: 9.5
+term: Undocumented
+meaning: Living in a country without legal permission
+
+topic: 9.5
+term: Refugee
+meaning: A person who flees a country to escape war or persecution
+
+topic: 9.5
+term: Rust Belt
+meaning: Region of the Northeast and Midwest that lost many factory jobs
+
+topic: 9.5
+term: Amnesty
+meaning: Forgiveness for people who broke a law, such as an immigration law
+
+topic: 9.5
+term: Border Patrol
+meaning: Federal officers who guard the edges of the country between entry points
+
+topic: 9.5
+term: Census
+meaning: A count of all the people in the country, taken every ten years
+
+topic: 9.5
+term: Reapportionment
+meaning: Dividing House seats among the states again after each national count
+
+topic: 9.5
+term: Naturalization
+meaning: The process of becoming a citizen of a new country
+
+topic: 9.5
+term: Asylum
+meaning: Protection given to a person who flees danger in another country
+
+topic: 9.5
+term: Bilingual
+meaning: Able to speak two languages
+
+# 9.6 Challenges of the 21st Century
+
+topic: 9.6
+term: Terrorism
+meaning: Violence against civilians to spread fear for political goals
+
+topic: 9.6
+term: Patriot Act
+meaning: Law of 2001 that widened the government’s surveillance powers
+
+topic: 9.6
+term: Climate change
+meaning: Long-term shift in temperatures and weather patterns
+
+topic: 9.6
+term: Civil liberties
+meaning: Basic freedoms the government may not take away, such as free speech
+
+topic: 9.6
+term: Al Qaeda
+meaning: Terrorist group led by Osama bin Laden
+
+topic: 9.6
+term: Taliban
+meaning: Group that ruled Afghanistan and sheltered Osama bin Laden
+
+topic: 9.6
+term: Homeland Security
+meaning: Federal department created after 2001 to protect the country
+
+topic: 9.6
+term: Guantanamo Bay
+meaning: US base in Cuba where terrorism suspects were held
+
+topic: 9.6
+term: Surveillance
+meaning: Watching or listening to people to gather information
+
+topic: 9.6
+term: Preemptive war
+meaning: Attacking an enemy first because an attack is expected
+
+topic: 9.6
+term: Insurgency
+meaning: An armed uprising against a government or an occupying army
+
+topic: 9.6
+term: Fossil fuel
+meaning: Coal, oil or natural gas
+
+topic: 9.6
+term: Renewable energy
+meaning: Power from sources that do not run out, such as wind and sun
+
+topic: 9.6
+term: Hurricane Katrina
+meaning: 2005 storm that flooded much of New Orleans
+
+=== SORTS (for Sorting Office) ===
+
+topic: 9.1
+sort: Was each more typical of the US in 1980 or in 2010?
+group: 1980
+item: About one worker in five belonged to a union
+why: The share was about one in eight by 2010.
+item: The Soviet Union was the main rival
+why: It broke apart in 1991.
+item: Most phone calls used wires in a home or office
+why: Cell phones were not yet sold to the public.
+item: New York had more House seats than Texas
+why: Texas passed New York after the 2000 census.
+group: 2010
+item: Most homes had internet service
+why: About seven in ten homes had it.
+item: Fighting terrorism was a main goal overseas
+why: This followed the attacks of 2001.
+item: Most immigrants were from Latin America or Asia
+why: About eight in ten were.
+item: Social media shaped campaigns
+why: Candidates used it to reach voters.
+
+topic: 9.2
+sort: Would a Reagan conservative of the 1980s most likely support or oppose each?
+group: Support
+item: Lower income taxes
+why: Tax cuts were at the center of Reagan’s plan.
+item: Fewer rules for businesses
+why: Deregulation was meant to help growth.
+item: More military spending
+why: Reagan wanted strength against the Soviet Union.
+item: A larger role for traditional values
+why: Religious conservatives were key supporters.
+group: Oppose
+item: New federal welfare programs
+why: They argued such programs did not reduce poverty.
+item: Stronger federal rules on industry
+why: They saw rules as a cost to business.
+item: Giving up containment of communism
+why: Opposing communism was a main goal.
+
+topic: 9.2
+sort: Did each expand or shrink the federal government’s role?
+group: Expand
+item: The Affordable Care Act
+why: It set new rules for health insurance.
+item: Medicare drug coverage in 2003
+why: It added a new benefit for older people.
+item: No Child Left Behind
+why: It tied federal school money to testing.
+group: Shrink
+item: Ending price rules for airlines
+why: Airlines could set their own fares.
+item: Welfare reform in 1996
+why: It limited how long families could get aid.
+item: The 1981 tax cut
+why: It lowered income tax rates.
+item: Fewer rules for savings banks in the 1980s
+why: Many of these banks later failed.
+
+topic: 9.3
+sort: Did each add to Cold War tension or help to ease it in the 1980s?
+group: Added tension
+item: The “evil empire” speech
+why: Reagan gave it in 1983.
+item: The Strategic Defense Initiative
+why: The Soviets feared a new kind of arms race.
+item: The Soviet war in Afghanistan
+why: The US sent arms to the other side.
+item: US aid to the Contras
+why: They fought a government that had Soviet support.
+group: Eased tension
+item: The INF Treaty
+why: It removed a class of nuclear missiles.
+item: Glasnost
+why: It gave Soviet citizens more freedom to speak.
+item: Meetings between Reagan and Gorbachev
+why: They met five times.
+item: The opening of the Berlin Wall
+why: People crossed freely for the first time since 1961.
+
+topic: 9.3
+sort: Did each take place before or after the Soviet Union broke apart?
+group: Before
+item: The Iran-Contra affair
+why: It became public in 1986.
+item: Solidarity’s victory in Poland’s elections
+why: It took place in 1989.
+item: The Gulf War over Kuwait
+why: It ended in early 1991, months before the breakup.
+group: After
+item: NATO air strikes over Kosovo
+why: They took place in 1999.
+item: Poland joins NATO
+why: It joined in 1999.
+item: US troops in Somalia
+why: They arrived in December 1992.
+item: The invasion of Iraq to remove Saddam Hussein
+why: It began in 2003.
+
+topic: 9.4
+sort: Did each grow or decline in the US from 1980 to the early 2000s?
+group: Grew
+item: Jobs in health care and other services
+why: Service work became a larger share of jobs.
+item: Internet use
+why: It became part of daily life.
+item: Trade with other countries
+why: Trade agreements and shipping made it easier.
+item: The gap between high and low incomes
+why: Top incomes rose the fastest.
+group: Declined
+item: Share of workers in unions
+why: Membership fell as factories closed.
+item: Manufacturing jobs
+why: Automation and foreign competition reduced them.
+
+topic: 9.4
+sort: Would each most likely support or oppose NAFTA in 1993?
+group: Support
+item: A company that sells parts in Canada
+why: It wanted lower tariffs.
+item: A farmer who exports corn to Mexico
+why: The deal opened new markets.
+item: President Clinton
+why: He signed the law.
+item: An economist who favors free trade
+why: Many economists expected growth.
+group: Oppose
+item: An auto workers’ union
+why: It feared that plants would move.
+item: The owner of a small clothing factory
+why: It could not match lower prices.
+item: Ross Perot
+why: He warned of a “giant sucking sound” of jobs leaving.
+item: A town that depends on one factory
+why: A closed plant would cost most of its jobs.
+
+topic: 9.4
+sort: Was each a cause or an effect of the 2008 financial crisis?
+group: Cause
+item: Home loans to people who could not repay
+why: Many buyers had weak credit.
+item: Banks buying risky bundles of mortgages
+why: Losses spread through the system.
+item: A bubble in home prices
+why: Prices rose faster than incomes.
+group: Effect
+item: Unemployment near 10 percent
+why: It peaked in October 2009.
+item: Millions of foreclosures
+why: Families lost their homes.
+item: A federal bailout of banks
+why: Congress approved it in October 2008.
+item: New rules for banks in 2010
+why: Congress passed the Dodd-Frank Act.
+
+topic: 9.5
+sort: Did each region gain or lose political weight after 1980?
+group: Gained House seats
+item: Texas
+why: It went from 27 seats to 38.
+item: Florida
+why: It went from 19 seats to 28.
+item: Arizona
+why: It went from 5 seats to 9.
+group: Lost House seats
+item: New York
+why: It went from 34 seats to 26.
+item: Ohio
+why: It went from 21 seats to 15.
+item: Michigan
+why: It went from 18 seats to 13.
+item: Pennsylvania
+why: It went from 23 seats to 17.
+
+topic: 9.5
+sort: Did each push people out of their home country or pull them to the US?
+group: Push
+item: Civil war in El Salvador
+why: Many people fled in the 1980s.
+item: Few jobs and low pay in rural Mexico
+why: Families looked for work elsewhere.
+item: Communist rule in Vietnam and Cuba
+why: Many people left as refugees.
+group: Pull
+item: Relatives already living in the US
+why: The 1965 law favored family members.
+item: Jobs in construction and food processing
+why: Employers needed workers.
+item: Technology jobs in California
+why: Companies hired skilled workers from around the world.
+item: American universities
+why: Many students stayed to work.
+
+topic: 9.6
+sort: Was each part of the response to the 2001 attacks at home or overseas?
+group: At home
+item: Creating the Department of Homeland Security
+why: It combined many federal agencies.
+item: The USA PATRIOT Act
+why: It widened surveillance powers.
+item: New airport screening rules
+why: The TSA was created in 2001.
+group: Overseas
+item: The invasion of Afghanistan
+why: The US sought to destroy al-Qaeda.
+item: Holding prisoners at Guantanamo Bay
+why: The base is in Cuba.
+item: The raid that killed Osama bin Laden
+why: It took place in Pakistan in 2011.
+
+topic: 9.6
+sort: Would each most likely be used to argue for security or for civil liberties?
+group: Security
+item: Police need to act before an attack happens
+why: Supporters of the Patriot Act said this.
+item: Phone records can help find terrorists
+why: Officials defended the program this way.
+item: Suspects at Guantanamo are too dangerous to release
+why: Supporters of the prison said this.
+group: Civil liberties
+item: Everyone has a right to a trial
+why: Critics said this about Guantanamo.
+item: The government should need a warrant
+why: The Fourth Amendment limits searches.
+item: People should be able to speak without being watched
+why: Critics of surveillance said this.
+item: Muslim Americans should not be singled out
+why: Many faced unfair suspicion after 2001.
+
+topic: 9.7
+sort: Was each mainly a cause or an effect of the spread of digital technology?
+group: Cause
+item: Cheaper and smaller computer chips
+why: They made home computers possible.
+item: Government research on computer networks
+why: The internet grew out of a defense project.
+item: New companies such as Apple and Microsoft
+why: They made computers easier to use.
+group: Effect
+item: Online shopping
+why: Stores had to compete with websites.
+item: Working from home
+why: People could send work over the internet.
+item: News spreading in seconds
+why: Social media sped it up.
+item: Fewer jobs for typists and bank tellers
+why: Machines did much of the work.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 9.2
+year: 1980
+event: Ronald Reagan is elected president
+why: His victory was a turning point for the conservative movement.
+
+topic: 9.2
+year: 1981
+event: Sandra Day O’Connor joins the Supreme Court
+why: She was the first woman to serve on the Court.
+
+topic: 9.3
+year: 1983
+event: Reagan calls the Soviet Union an “evil empire”
+why: He announced his missile defense plan the same month.
+
+topic: 9.3
+year: 1985
+event: Mikhail Gorbachev becomes leader of the Soviet Union
+why: His reforms helped bring the Cold War to an end.
+
+topic: 9.5
+year: 1986
+event: A new law offers legal status to many undocumented immigrants
+why: It also set penalties for employers who hired people without papers.
+
+topic: 9.3
+year: 1987
+event: Reagan and Gorbachev sign a treaty to remove a whole class of nuclear missiles
+why: The INF Treaty showed how much relations had improved.
+
+topic: 9.3
+year: 1989
+event: The Berlin Wall opens
+why: It became a symbol of the end of the Cold War.
+
+topic: 9.3
+year: 1991
+event: The Soviet Union breaks apart
+why: Fifteen independent countries took its place.
+
+topic: 9.4
+year: 1994
+event: NAFTA takes effect
+why: It lowered trade barriers among the US, Canada and Mexico.
+
+topic: 9.4
+year: 1995
+event: Amazon and eBay open for business online
+why: The World Wide Web was still new to most Americans.
+
+topic: 9.2
+year: 1996
+event: President Clinton signs welfare reform
+why: It added work rules and time limits.
+
+topic: 9.2
+year: 1998
+event: The House impeaches President Clinton
+why: The Senate voted not to remove him early the next year.
+
+topic: 9.2
+year: 2000
+event: The Supreme Court ends a recount in Florida
+why: The ruling made George W. Bush president.
+
+topic: 9.6
+year: 2001
+event: Terrorists attack the World Trade Center and the Pentagon
+why: The US responded by invading Afghanistan.
+
+topic: 9.6
+year: 2003
+event: The United States invades Iraq
+why: The claim that Iraq had weapons of mass destruction proved false.
+
+topic: 9.6
+year: 2005
+event: Hurricane Katrina floods New Orleans
+why: The slow response caused wide anger.
+
+topic: 9.4
+year: 2007
+event: Apple sells the first iPhone
+why: Smartphones changed how people use the internet.
+
+topic: 9.4
+year: 2008
+event: A housing collapse sets off a financial crisis
+why: It led to the deepest recession since the 1930s.
+
+topic: 9.2
+year: 2010
+event: The Affordable Care Act becomes law
+why: It aimed to help more people get health insurance.
+
+topic: 9.6
+year: 2011
+event: US forces kill Osama bin Laden
+why: He had led the group behind the attacks of 2001.
+
+topic: 9.5
+year: 2012
+event: DACA protects some immigrants brought to the US as children
+why: President Obama created the program by executive action.
+
+topic: 9.2
+year: 2015
+event: The Supreme Court rules that same-sex couples can marry nationwide
+why: The case was Obergefell v. Hodges.
+
+topic: 9.6
+year: 2021
+event: The last US troops leave Afghanistan
+why: The war had lasted almost 20 years.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 9.2, 9.3, 9.4, 9.6
+group: Presidents since 1980
+words: Reagan, Clinton, Bush, Obama
+why: Two presidents named Bush served in this period.
+group: Digital life
+words: Internet, Smartphones, Social media, Email
+why: Digital technology changed work and daily life.
+group: End of the Cold War
+words: Gorbachev, Glasnost, Berlin Wall, INF Treaty
+why: Reform, protest and diplomacy all played a part.
+group: US response to September 11, 2001
+words: Patriot Act, Airport screening, Afghanistan war, Homeland Security
+why: The US acted both at home and overseas.
+
+topic: 9.1, 9.2
+group: Goals of 1980s conservatives
+words: Lower taxes, Fewer rules, Strong military, Traditional values
+why: They helped Ronald Reagan win two elections.
+group: Programs conservatives found hard to cut
+words: Social Security, Medicare, Medicaid, Food stamps
+why: Millions of people relied on them.
+group: Troubles of the late 1970s
+words: Inflation, Hostages in Iran, Gas lines, High interest rates
+why: Voters wanted a change by 1980.
+group: Leaders of the conservative movement
+words: Reagan, Falwell, Schlafly, Gingrich
+why: They worked in politics, churches and the media.
+
+topic: 9.3
+group: Leaders at the end of the Cold War
+words: Reagan, Gorbachev, Thatcher, Walesa
+why: They led the US, the Soviet Union, Britain and Poland’s Solidarity.
+group: Countries that left the Soviet bloc
+words: Hungary, Romania, Bulgaria, East Germany
+why: Communist rule there ended in 1989 and 1990.
+group: Reagan’s Cold War moves
+words: Star Wars, Defense buildup, Evil empire speech, INF Treaty
+why: He moved from confrontation to talks.
+group: Places of US action after the Cold War
+words: Kuwait, Somalia, Bosnia, Kosovo
+why: The US joined conflicts that were not about communism.
+
+topic: 9.4
+group: Technology companies
+words: Apple, Google, Microsoft, Amazon
+why: They grew into some of the world’s largest firms.
+group: Signs of the Great Recession
+words: Foreclosures, Bank bailouts, Layoffs, Falling home prices
+why: The crisis began in the housing market.
+group: Growing kinds of service work
+words: Nursing, Sales, Teaching, Food service
+why: Service jobs replaced many factory jobs.
+group: Reasons factory jobs declined
+words: Automation, Outsourcing, Foreign competition, Cheaper labor abroad
+why: Machines and trade both changed manufacturing.
+
+topic: 9.5
+group: Sun Belt states that gained House seats
+words: Texas, Florida, Arizona, Georgia
+why: Population moved south and west.
+group: Rust Belt cities that lost people
+words: Detroit, Cleveland, Buffalo, Flint
+why: Factory jobs disappeared.
+group: Top birthplaces of recent immigrants
+words: Mexico, India, China, Philippines
+why: Most newcomers now arrive from Latin America and Asia.
+group: Topics in the immigration debate
+words: Border security, Legal status, DACA, Work visas
+why: The parties have often disagreed on reform.
+
+topic: 9.6
+group: Targets or groups in the war on terror
+words: Al Qaeda, Taliban, ISIS, Bin Laden
+why: The US fought networks as well as governments.
+group: Ideas for slowing climate change
+words: Wind power, Solar power, Electric cars, Paris Agreement
+why: They aim to cut the use of fossil fuels.
+group: New security steps after 2001
+words: Patriot Act, TSA screening, Homeland Security, Phone surveillance
+why: Some raised questions about civil liberties.
+group: Places tied to the Iraq War
+words: Baghdad, Fallujah, Mosul, Basra
+why: US and allied troops fought in all of these cities.
+
+topic: 9.2, 9.6
+group: Presidents from 1989 to 2017
+words: Clinton, Obama, George H. W. Bush, George W. Bush
+why: Two of them were father and son.
+group: Major laws
+words: Welfare reform, Patriot Act, Affordable Care Act, No Child Left Behind
+why: Each led to debates over the role of government.
+group: Groups or movements in politics
+words: Tea Party, Moral Majority, Occupy Wall Street, Black Lives Matter
+why: People organized on both the left and the right.
+group: Sudden shocks
+words: September 11, Hurricane Katrina, 2008 crash, COVID-19
+why: Each one tested the federal government.
+
+topic: 9.3, 9.4, 9.7
+group: Words from the Cold War’s last years
+words: Glasnost, Perestroika, Solidarity, Arms control
+why: They describe reform, protest and talks.
+group: Words about world trade
+words: NAFTA, Free trade, Imports, Outsourcing
+why: Economies became more connected.
+group: Things that spread in the digital age
+words: Email, Smartphones, Search engines, Online shopping
+why: They changed work and social life.
+group: Long-term effects of change since 1980
+words: Income gap, Union decline, Political division, Population shift
+why: Historians trace each one to several causes.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 9.2
+quote: In this present crisis, government is not the solution to our problem, government is the problem. … It is my intention to curb the size and influence of the Federal establishment and to demand recognition of the distinction between the powers granted to the Federal Government and those reserved to the States or to the people.
+credit: President Ronald Reagan, inaugural address, January 1981
+question: Which goal does Reagan state in this passage?
+right: Shrinking the role of the federal government
+wrong: Expanding the programs of the Great Society
+wrong: Giving Congress more power over the states
+wrong: Ending the use of tax cuts to help business
+why: He plans to “curb the size and influence” of the federal government.
+question: Which policy did Reagan use to act on these ideas?
+right: Lower taxes and fewer rules for business
+wrong: New price controls on food and gasoline
+wrong: National health insurance for all workers
+wrong: Large cuts to the military budget
+why: Reagan cut income tax rates and loosened many rules on business. Military spending went up.
+question: Which program’s ideas was Reagan most directly rejecting?
+right: The New Deal
+wrong: Containment
+wrong: The Monroe Doctrine
+wrong: Manifest Destiny
+why: Since the New Deal of the 1930s, the federal government had taken a larger role in solving economic problems.
+write: Briefly explain ONE reason that support for conservative ideas grew between 1964 and 1980.
+earns: Names a specific cause, such as inflation, religious groups or distrust of government
+earns: Explains how it led more people to support conservative leaders
+example: In the 1970s, prices rose quickly while the economy barely grew. Many voters blamed high taxes and government spending, so they were ready to support Reagan’s promise of a smaller government.
+
+topic: 9.5
+picture: ap-us-foreign-born.svg
+describe: Column chart of the percent of people in the United States who were born in another country. 1960: 5.4. 1970: 4.7. 1980: 6.2. 1990: 7.9. 2000: 11.1. 2010: 12.9.
+credit: Chart made for this site. Data: US Census Bureau.
+question: What does the chart show about the years after 1970?
+right: The share of immigrants rose in every decade
+wrong: The share of immigrants fell until 1990
+wrong: Most people in the US were born in other countries
+wrong: The number of immigrants stayed about the same
+why: The share went from 4.7 percent in 1970 to 12.9 percent in 2010.
+question: Which law best explains the change after 1970?
+right: The Immigration and Nationality Act of 1965
+wrong: The Immigration Act of 1924
+wrong: The Chinese Exclusion Act of 1882
+wrong: The Civil Rights Act of 1964
+why: The 1965 law ended the old quotas by national origin and gave places to family members and skilled workers.
+question: Where did most of the immigrants of this period come from?
+right: Latin America and Asia
+wrong: Ireland and Germany
+wrong: Italy and Russia
+wrong: Canada and Great Britain
+why: After 1965, most immigrants came from Mexico, other parts of Latin America and Asia, not Europe.
+write: Briefly explain ONE way that immigration since 1980 has affected US politics, culture or the economy.
+earns: Names a specific effect, such as growth in the South and West or debates over border policy
+earns: Explains how immigration caused it
+example: Immigrants filled many jobs in farming, building and technology. This helped states in the South and West grow quickly, which gave them more seats in the House of Representatives.
+
+topic: 9.4
+picture: ap-us-union-members.svg
+describe: Column chart of the percent of US workers who belong to a union. 1983: 20.1. 2000: 13.5. 2010: 11.9. 2023: 10.
+credit: Chart made for this site. Data: US Bureau of Labor Statistics.
+question: Which change in the economy best explains the trend in the chart?
+right: Manufacturing jobs were lost while service jobs grew
+wrong: Farming became the largest source of new jobs
+wrong: The government made joining a union illegal
+wrong: Most workers moved from service jobs to factories
+why: Unions were strongest in factories. Those jobs moved overseas or were replaced by machines, and few service workers were in unions.
+question: Which event of the 1980s weakened unions?
+right: Reagan’s firing of striking air traffic controllers
+wrong: The Supreme Court’s approval of the Wagner Act
+wrong: The founding of the Congress of Industrial Organizations
+wrong: The start of the Pullman Strike in Chicago
+why: In 1981 Reagan fired more than 11,000 controllers who refused to end a strike. It made other unions more careful about striking.
+question: Which other trend happened over the same years?
+right: A growing gap between high and low incomes
+wrong: A steady rise in the number of family farms
+wrong: A return to high tariffs on most imports
+wrong: A fall in the number of women with jobs
+why: Since 1980, incomes at the top have grown much faster than the wages of working-class and middle-class Americans.
+write: Briefly explain ONE way that new technology changed work in the United States after 1980.
+earns: Names a specific technology, such as personal computers, the internet or robots
+earns: Explains how it changed what jobs people did or where they did them
+example: The internet let companies share work across the world in seconds. Many firms moved customer service and programming jobs to countries with lower wages, and new jobs opened for people with computer skills.
+
+=== CHARTS (for Skyline) ===
+
+topic: 9.2
+chart: Top federal income tax rate
+number: #%
+unit: on the highest incomes
+credit: Tax Policy Center, Historical Highest Marginal Income Tax Rates
+think: Reagan took office in 1981 and believed that lower taxes would make the economy grow. Later presidents moved the rate both ways to fight deficits or to cut taxes.
+bar: 1980
+amount: 70
+why: This was the rate just before Reagan took office.
+bar: 1982
+amount: 50
+why: Reagan’s first big tax cut passed in 1981.
+bar: 1988
+amount: 28
+why: The Tax Reform Act of 1986 cut rates again and closed some loopholes.
+bar: 1991
+amount: 31
+why: The first President Bush agreed to an increase to shrink the deficit, after promising “no new taxes.”
+bar: 1993
+amount: 39.6
+why: Clinton raised the rate on high incomes to shrink the deficit.
+bar: 2003
+amount: 35
+why: The second President Bush cut taxes.
+bar: 2018
+amount: 37
+why: A tax law signed by President Trump lowered it from 39.6%.
+question: What did supporters of Reagan’s tax cuts argue?
+right: People and businesses would invest more, so the economy would grow
+wrong: The government would be able to add more social programs
+wrong: Tax cuts for the rich would make incomes more equal
+wrong: Lower taxes would end the need for an army
+why: This was called supply-side economics. Critics said it mostly helped the wealthy, and deficits grew during the 1980s.
+
+topic: 9.3
+chart: Nuclear warheads the Soviet Union or Russia had
+unit: warheads
+credit: Estimates listed on Wikipedia, Historical nuclear weapons stockpiles. Russia took over the weapons after 1991
+think: Gorbachev came to power in 1985. The two sides signed treaties in 1987 and 1991, and the Soviet Union broke apart at the end of 1991.
+bar: 1970
+amount: 11643
+why: The Soviets were still catching up to the United States.
+bar: 1980
+amount: 30062
+why: By now the Soviets had more warheads than the United States.
+bar: 1985
+amount: 39197
+why: This was near the peak, the year Gorbachev took power.
+bar: 1990
+amount: 37000
+why: The INF Treaty of 1987 had begun to cut some missiles.
+bar: 1995
+amount: 27000
+why: The Cold War was over, and Russia couldn’t afford so many weapons.
+bar: 2005
+amount: 17000
+why: Treaties kept bringing the number down.
+bar: 2020
+amount: 6375
+why: It was far lower than the peak, but still one of the two largest supplies in the world.
+question: What helped end the Cold War in the late 1980s?
+right: Gorbachev’s reforms and talks with Reagan
+wrong: A nuclear war between the two sides
+wrong: The United States leaving NATO
+wrong: A Soviet victory in Afghanistan
+why: The Soviet economy was failing, and Gorbachev allowed more openness. He and Reagan agreed to cut missiles, and Eastern Europe broke away in 1989.
+
+topic: 9.4
+chart: Workers who belong to a union
+number: #%
+unit: of workers
+credit: US Bureau of Labor Statistics
+think: Factory jobs were the heart of union membership. After 1980, factories closed or moved to other countries, and service jobs grew.
+bar: 1983
+amount: 20.1
+why: One worker in five was in a union. Two years earlier, Reagan had fired striking air traffic controllers.
+bar: 1990
+amount: 16
+why: Factories were closing in the Midwest and Northeast.
+bar: 2000
+amount: 13.4
+why: Trade deals such as NAFTA made it easier to move factory work to other countries.
+bar: 2010
+amount: 11.9
+why: Millions of factory jobs had been lost since 2000.
+bar: 2024
+amount: 9.9
+why: It’s about half of what it was in 1983.
+question: Which change best explains the drop in union membership?
+right: Jobs moved from factories to services
+wrong: Congress made unions illegal
+wrong: Farm work replaced office work
+wrong: Pay rose fastest for factory workers
+why: Union membership was strongest in manufacturing. Automation, trade and new companies in the South and West all cut into it.
+
+topic: 9.4
+chart: Homes with internet
+number: #%
+unit: of homes
+credit: US Census Bureau
+think: The World Wide Web opened to the public in the early 1990s. At first people dialed in over a phone line. Fast connections came later.
+bar: 1997
+amount: 18
+why: Most people who went online used a slow dial-up line.
+bar: 2000
+amount: 42
+why: It more than doubled in three years, during the dot-com boom.
+bar: 2003
+amount: 55
+why: More than half of homes were now online.
+bar: 2007
+amount: 62
+why: The first iPhone came out that year.
+bar: 2011
+amount: 72
+why: Lower-income and rural homes were still less likely to be connected.
+question: How did digital technology change the American economy after 1980?
+right: It raised productivity and connected world markets
+wrong: It brought most factory jobs back to cities
+wrong: It made trade with other countries harder
+wrong: It closed the pay gap between rich and poor
+why: Computers and the internet let companies work faster and across borders. The gains went mostly to people with the skills to use them.
+
+topic: 9.5
+chart: People in the US who were born abroad
+number: #%
+unit: of the population
+credit: US Census Bureau
+think: The quotas of the 1920s kept immigration low for decades. The Immigration and Nationality Act of 1965 ended them, and its effects built up over time.
+bar: 1960
+amount: 5.4
+why: The old quotas were still in place.
+bar: 1970
+amount: 4.7
+why: This was the low point. The 1965 law had only just taken effect.
+bar: 1980
+amount: 6.2
+why: More people were arriving from Latin America and Asia.
+bar: 1990
+amount: 7.9
+why: Immigration kept rising through the 1980s.
+bar: 2000
+amount: 11.1
+why: The 1990s brought one of the largest waves of immigration in American history.
+bar: 2010
+amount: 12.9
+why: The share was close to what it had been around 1900.
+question: Where did most immigrants come from after 1980?
+right: Latin America and Asia
+wrong: Northern and western Europe
+wrong: Canada and Australia
+wrong: Russia and Eastern Europe
+why: The 1965 law ended the quotas that had favored Europe. By 2010 about eight in ten immigrants came from Latin America or Asia.
+
+topic: 9.5
+chart: Seats in the House of Representatives
+unit: seats
+when: after the 2020 census
+credit: US Census Bureau, 2020 apportionment
+think: The 435 seats are split up by population. Since 1980, people have moved from the Northeast and Midwest to the South and West.
+bar: California
+amount: 52
+why: It’s still the largest, but it lost a seat for the first time ever.
+bar: Texas
+amount: 38
+why: It had 27 after the 1980 census. Jobs, cheaper housing and immigration brought people in.
+bar: Florida
+amount: 28
+why: It had 19 after the 1980 census. Retirees and immigrants helped it grow.
+bar: New York
+amount: 26
+why: It had 34 after the 1980 census, more than Texas or Florida at the time.
+bar: Ohio
+amount: 15
+why: It had 21 after the 1980 census, before many factories closed.
+bar: Colorado
+amount: 8
+why: It gained a seat after the 2020 census.
+bar: Wyoming
+amount: 1
+why: Every state gets at least one, and it has the fewest people.
+question: What was one political result of people moving to the Sun Belt?
+right: The South and West gained power in Congress
+wrong: The Midwest gained the most electoral votes
+wrong: Every state ended up with the same number of seats
+wrong: The Senate gave more seats to large states
+why: House seats and electoral votes follow population. States such as Texas and Florida now matter more in elections for president.
+
+=== PEOPLE (for Mystery Portrait) ===
+
+# 9.2 Reagan and Conservatism
+
+topic: 9.2
+person: Ronald Reagan
+lived: 1911–2004
+picture: ronald-reagan.webp
+clue: Worked as a lifeguard and a radio sports announcer
+clue: Led a union for Hollywood actors
+clue: Was governor of California from 1967 to 1975
+clue: Fired more than 11,000 air traffic controllers who went on strike
+clue: Cut taxes as president and told the Soviets, “Tear down this wall!”
+why: Reagan’s election in 1980 was a turning point for conservatives, who wanted lower taxes and a smaller government.
+
+topic: 9.2
+person: Jerry Falwell
+lived: 1933–2007
+picture: jerry-falwell.webp
+clue: Started a church in an old soda bottling plant in 1956
+clue: Preached on a program called the Old-Time Gospel Hour
+clue: Founded Liberty University in Lynchburg, Virginia
+clue: Urged conservative Christians to register and vote
+clue: Started the Moral Majority in 1979
+why: Falwell helped make evangelical Christians a powerful group of voters in the Republican Party.
+
+topic: 9.2
+person: Sandra Day O’Connor
+lived: 1930–2023
+picture: sandra-day-oconnor.webp
+clue: Grew up on a cattle ranch in Arizona
+clue: Finished law school at Stanford, but had trouble finding a law firm that hired women
+clue: Was majority leader of the Arizona Senate
+clue: Was chosen by Ronald Reagan in 1981
+clue: Was the first woman on the Supreme Court
+why: O’Connor was often the deciding vote in close cases, including one that kept most of Roe v. Wade in 1992.
+
+topic: 9.2
+person: Geraldine Ferraro
+lived: 1935–2011
+picture: geraldine-ferraro.webp
+clue: Taught school in Queens, New York, while going to law school at night
+clue: Worked as a prosecutor on cases of child abuse and violence at home
+clue: Served three terms in the House of Representatives
+clue: Debated George H. W. Bush in 1984
+clue: Was the first woman to run for vice president for a major party
+why: Ferraro and Walter Mondale lost to Reagan in 49 states, which showed how popular Reagan was in 1984.
+
+topic: 9.2
+person: Jesse Jackson
+lived: 1941–2026
+picture: jesse-jackson.webp
+clue: Went to college in North Carolina and became a student leader in sit-ins
+clue: Worked with Martin Luther King Jr. in Chicago
+clue: Won the release of a captured US Navy flier from Syria
+clue: Told the 1988 Democratic convention to “keep hope alive”
+clue: Ran for president in 1984 and 1988 and led the Rainbow Coalition
+why: Jackson’s campaigns signed up many new voters and spoke for people who opposed Reagan’s cuts to social programs.
+
+topic: 9.2
+person: Clarence Thomas
+lived: born 1948
+picture: clarence-thomas.webp
+clue: Grew up in Georgia, partly in a community that spoke Gullah
+clue: Studied to become a priest before going to law school at Yale
+clue: Led the Equal Employment Opportunity Commission in the 1980s
+clue: Faced televised hearings in 1991 after Anita Hill testified
+clue: Took Thurgood Marshall’s seat on the Supreme Court
+why: The 1991 hearings started a national discussion of harassment at work. The new justice made the Court more conservative.
+
+topic: 9.2
+person: Newt Gingrich
+lived: born 1943
+picture: newt-gingrich.webp
+clue: Taught history at a college in Georgia
+clue: Won a seat in the House of Representatives in 1978, on the third try
+clue: Clashed with President Clinton over the budget, which led to government shutdowns
+clue: Promoted a list of promises called the “Contract with America”
+clue: Became speaker of the House after Republicans won Congress in 1994
+why: In 1994 Republicans won control of the House for the first time in 40 years.
+
+# 9.3 The End of the Cold War
+
+topic: 9.3
+person: Mikhail Gorbachev
+lived: 1931–2022
+picture: mikhail-gorbachev.webp
+clue: Drove farm machines as a teenager
+clue: Won the Nobel Peace Prize in 1990
+clue: Signed a treaty with the US in 1987 that got rid of a whole type of missile
+clue: Started reforms known as glasnost and perestroika
+clue: Was the last leader of the Soviet Union
+why: Gorbachev’s reforms, and the choice not to use force in Eastern Europe, helped end the Cold War.
+
+topic: 9.3
+person: Margaret Thatcher
+lived: 1925–2013
+picture: margaret-thatcher.webp
+clue: Grew up above a family grocery store and studied chemistry at Oxford
+clue: Won a war over the Falkland Islands in 1982
+clue: Sold off companies that the government had owned
+clue: Was called the “Iron Lady”
+clue: Was the first woman to be prime minister of Britain
+why: Thatcher was a close ally of Reagan. Both wanted lower taxes, weaker unions and a hard line on the Soviet Union.
+
+topic: 9.3
+person: George H. W. Bush
+lived: 1924–2018
+picture: george-h-w-bush.webp
+clue: Was shot down over the Pacific as a navy pilot in World War II
+clue: Directed the CIA in the 1970s
+clue: Signed the Americans with Disabilities Act
+clue: Promised “no new taxes” and later agreed to raise them
+clue: Was president when the Berlin Wall fell and during the Persian Gulf War
+why: This president led the US as the Cold War ended and built a wide coalition to push Iraq out of Kuwait.
+
+topic: 9.3
+person: Norman Schwarzkopf
+lived: 1934–2012
+picture: norman-schwarzkopf.webp
+clue: Lived in Iran for a time as a boy
+clue: Graduated from West Point and served two tours in Vietnam
+clue: Had a nickname that began with the word “Stormin’”
+clue: Used a surprise move through the desert to get around the enemy
+clue: Commanded the forces that drove Iraq out of Kuwait in 1991
+why: The quick victory in the Persian Gulf War showed US military power after the Cold War.
+
+topic: 9.3
+person: Madeleine Albright
+lived: 1937–2022
+picture: madeleine-albright.webp
+clue: Was born in Prague and came to the US as a refugee in 1948
+clue: Often wore pins that sent a message to other diplomats
+clue: Was the US ambassador to the United Nations
+clue: Supported using NATO forces to stop attacks in Kosovo
+clue: Was the first woman to be secretary of state
+why: Albright argued that the US should use its power to protect people in other countries after the Cold War.
+
+# 9.4 A Changing Economy
+
+topic: 9.4
+person: Bill Clinton
+lived: born 1946
+picture: bill-clinton.webp
+clue: Shook President Kennedy’s hand as a teenager
+clue: Played the saxophone on a late-night television show
+clue: Signed the bill that put NAFTA into effect
+clue: Balanced the federal budget, but was impeached by the House in 1998
+clue: Was the governor of Arkansas who was elected president in 1992
+why: The economy grew quickly in the 1990s, helped by computers, the internet and more trade.
+
+topic: 9.4
+person: Alan Greenspan
+lived: 1926–2026
+picture: alan-greenspan.webp
+clue: Studied music at Juilliard and played in a jazz band
+clue: Was friends with the writer Ayn Rand
+clue: Faced a stock market crash two months after taking a new job in 1987
+clue: Warned of “irrational exuberance” in the stock market in 1996
+clue: Led the Federal Reserve for more than 18 years
+why: The Federal Reserve sets interest rates. Critics later said it kept rates too low before the 2008 crisis.
+
+topic: 9.4
+person: Al Gore
+lived: born 1948
+picture: al-gore.webp
+clue: Served in Vietnam as an army journalist
+clue: Wrote a 1991 law that helped the internet grow
+clue: Shared the 2007 Nobel Peace Prize for work on climate change
+clue: Was vice president for eight years under Bill Clinton
+clue: Lost the 2000 election after the Supreme Court stopped a recount in Florida
+why: The 1991 law paid for faster computer networks. The 2000 election turned on 537 votes in Florida.
+
+topic: 9.4
+person: Sally Ride
+lived: 1951–2012
+picture: sally-ride.webp
+clue: Was good enough at tennis to think about playing professionally
+clue: Studied physics at Stanford and saw in the student newspaper that NASA wanted women
+clue: Helped investigate both space shuttle disasters
+clue: Started a company to interest girls in science
+clue: Was the first American woman in space
+why: NASA chose its first six women astronauts in 1978. More women were entering science and technology jobs.
+
+# 9.6 Challenges of the 21st Century
+
+topic: 9.6
+person: George W. Bush
+lived: born 1946
+picture: george-w-bush.webp
+clue: Was part owner of the Texas Rangers baseball team
+clue: Signed the No Child Left Behind Act
+clue: Won the presidency in 2000 with fewer total votes than the other candidate
+clue: Spoke through a bullhorn to rescue workers in New York
+clue: Was president during the attacks of September 11, 2001
+why: After the attacks, the US invaded Afghanistan and then Iraq, and Congress passed the Patriot Act.
+
+topic: 9.6
+person: Dick Cheney
+lived: 1941–2025
+picture: dick-cheney.webp
+clue: Was White House chief of staff at age 34
+clue: Represented Wyoming in the House of Representatives
+clue: Ran an oil services company called Halliburton
+clue: Was secretary of defense during the Persian Gulf War
+clue: Was George W. Bush’s vice president
+why: Cheney had an unusually strong role as vice president and pushed for the war in Iraq.
+
+topic: 9.6
+person: Colin Powell
+lived: 1937–2021
+picture: colin-powell.webp
+clue: Was born in Harlem to parents from Jamaica
+clue: Joined the ROTC at City College of New York
+clue: Was the first Black chairman of the Joint Chiefs of Staff
+clue: Told the United Nations in 2003 that Iraq had weapons of mass destruction
+clue: Was the first Black secretary of state
+why: No stockpiles of those weapons were found in Iraq, and Powell later called the speech a blot on the record.
+
+topic: 9.6
+person: Condoleezza Rice
+lived: born 1954
+picture: condoleezza-rice.webp
+clue: Grew up in Birmingham, Alabama, and knew a girl killed in the 1963 church bombing
+clue: Planned to be a concert pianist until college
+clue: Became an expert on the Soviet Union and taught at Stanford
+clue: Was the first woman to be national security adviser
+clue: Was the first Black woman to be secretary of state
+why: Rice helped plan the US response to the attacks of September 11, 2001.
+
+topic: 9.6
+person: Saddam Hussein
+lived: 1937–2006
+picture: saddam-hussein.webp
+clue: Was born near the city of Tikrit
+clue: Fought an eight-year war against Iran in the 1980s
+clue: Sent an army to take over oil-rich Kuwait in 1990
+clue: Was found by US soldiers in a hole in the ground in 2003
+clue: Ruled Iraq as a dictator until the US invaded
+why: The US fought two wars against this ruler’s army. The second led to years of fighting in Iraq.
+
+topic: 9.6
+person: Hillary Clinton
+lived: born 1947
+picture: hillary-clinton.webp
+clue: Gave a speech at college graduation that Life magazine covered in 1969
+clue: Led a plan to change health care in 1993 that did not pass
+clue: Was a senator from New York
+clue: Was secretary of state under Barack Obama
+clue: Was the first woman nominated for president by a major party
+why: The 2016 nomination came 96 years after the Nineteenth Amendment gave women the right to vote.
+
+topic: 9.6
+person: Barack Obama
+lived: born 1961
+picture: barack-obama.webp
+clue: Lived in Indonesia for part of childhood
+clue: Worked as a community organizer in Chicago
+clue: Gave a speech at the 2004 Democratic convention that made national news
+clue: Signed the Affordable Care Act
+clue: Was the first Black president
+why: Obama took office during the Great Recession, the worst economic crisis since the Great Depression.
+
+# 9.7 Causation in Period 9
+
+topic: 9.7
+person: Ruth Bader Ginsburg
+lived: 1933–2020
+picture: ruth-bader-ginsburg.webp
+clue: Was one of nine women in a law school class of about 500 at Harvard
+clue: Argued six cases about sex discrimination before the Supreme Court
+clue: Wrote the 1996 opinion that opened the Virginia Military Institute to women
+clue: Was chosen by Bill Clinton in 1993
+clue: Was the second woman on the Supreme Court and had the nickname “Notorious RBG”
+why: Ginsburg’s cases in the 1970s led the Supreme Court to apply the Fourteenth Amendment to sex discrimination.

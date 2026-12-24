@@ -1,0 +1,1565 @@
+# Personal Finance, Unit 9: Taxes
+# How to edit this file: content/README.md
+#
+# Update each year: the standard deduction and tax brackets are for tax year 2027 (IRS news release IR-2026-133). The brackets are in tools/draw-documents.py too. In the charts: federal spending and income (CBO), state rates (Tax Foundation). Tax owed uses 2027 brackets and a $16,600 standard deduction.
+
+=== QUESTIONS ===
+
+# 9.1 Taxes and Your Paystub
+
+topic: 9.1
+question: Your pay stub shows gross pay of $400 and deductions of $70. What is your net pay?
+right: $330
+wrong: $470
+wrong: $400
+wrong: $70
+why: Net pay is gross pay minus deductions: $400 - $70 = $330.
+
+topic: 9.1
+question: What does FICA on a pay stub pay for?
+right: Social Security and Medicare
+wrong: Public schools and roads
+wrong: The Army and the Navy
+wrong: National parks and trails
+why: Workers and employers each pay FICA taxes.
+
+topic: 9.1
+question: An employee pays 7.65% in FICA taxes. About how much comes out of a $200 paycheck?
+right: $15.30
+wrong: $7.65
+wrong: $1.53
+wrong: $76.50
+why: 7.65% is 6.2% for Social Security plus 1.45% for Medicare, and 7.65% of $200 is $15.30.
+
+topic: 9.1
+question: Which paycheck tax depends on the state where you live and work?
+right: State income tax
+wrong: Social Security tax
+wrong: Medicare tax
+wrong: FICA tax
+why: Some states have no tax on wages.
+
+topic: 9.1
+question: What does “YTD” on a pay stub show?
+right: Your totals since the start of the year
+wrong: Your tax rate for the current pay period
+wrong: The number of days until your next payday
+wrong: The yearly total you’ll owe in state tax
+why: YTD stands for year to date.
+
+topic: 9.1
+question: You work 20 hours at $15 an hour, and $42 is taken out for taxes. What is your take-home pay?
+right: $258
+wrong: $300
+wrong: $342
+wrong: $273
+why: 20 x $15 = $300, and $300 - $42 = $258.
+
+topic: 9.1
+question: Who pays FICA taxes on an employee’s wages?
+right: The worker and the employer each pay half
+wrong: The worker pays all of it, once each year
+wrong: The employer pays all of it out of its profits
+wrong: The state pays it from the sales tax it collects
+why: The worker pays 7.65%, and the employer pays another 7.65%.
+
+topic: 9.1
+question: Two workers earn the same pay. One puts 5% into a traditional 401(k). Whose federal income tax withholding is lower?
+right: The one who saves in the 401(k)
+wrong: The one who doesn’t save at all
+wrong: Neither, because their pay is equal
+wrong: Neither, until they both retire
+why: Traditional 401(k) money comes out before income tax, so less pay is taxed now. It’s taxed later, when you take it out.
+
+topic: 9.1
+question: What is a “pre-tax” deduction?
+right: Money taken out before income tax is figured
+wrong: Money that you owe from last year’s taxes
+wrong: Money your employer returns to you in April
+wrong: Money taken out after your pay has been taxed
+why: Many health premiums and 401(k) savings are pre-tax, which lowers the pay that is taxed.
+
+topic: 9.1
+question: You are paid every two weeks. How many paychecks do you usually get in a year?
+right: 26
+wrong: 24
+wrong: 12
+wrong: 52
+why: There are 52 weeks in a year, and 52 / 2 = 26. Workers paid twice a month get 24.
+
+topic: 9.1
+question: Your pay is $600. Social Security tax is 6.2%. How much is taken out for it?
+right: $37.20
+wrong: $6.20
+wrong: $62.00
+wrong: $8.70
+why: 6.2% of $600 is $37.20.
+
+topic: 9.1
+question: Your pay stub lists 18 hours, but you worked 22 at $14 an hour. How much gross pay is missing?
+right: $56
+wrong: $14
+wrong: $252
+wrong: $308
+why: 22 - 18 = 4 hours, and 4 x $14 = $56. Keep your own record of your hours.
+
+topic: 9.1
+question: Why should you check your pay stub even if you use direct deposit?
+right: To catch mistakes in your hours, pay or taxes
+wrong: To prove to your bank that you have a job
+wrong: To find out which day you’ll be paid next month
+wrong: To get your Social Security tax refunded to you
+why: Payroll mistakes are easier to fix when you report them early.
+
+topic: 9.1
+question: Which deduction is optional for most workers?
+right: 401(k) savings
+wrong: Social Security tax
+wrong: Medicare tax
+wrong: Federal income tax
+why: You can usually choose how much to save, and an employer match makes it worth more.
+
+topic: 9.1
+question: Your gross pay is $1,000 and your net pay is $790. What percent of your pay was taken out?
+right: 21%
+wrong: 79%
+wrong: 27%
+wrong: 12%
+why: $1,000 - $790 = $210, and $210 / $1,000 = 21%.
+
+topic: 9.1
+question: You get a raise from $15 to $16 an hour and work 30 hours a week. Why does your check grow by less than $30?
+right: Taxes are taken from the extra pay too
+wrong: Your employer keeps part of every raise
+wrong: Your raise doesn’t start until next year
+wrong: Your hours are cut when your pay goes up
+why: Your gross pay goes up by $30, and your net pay goes up by a bit less.
+
+topic: 9.1
+picture: pay-stub.svg
+describe: A weekly pay stub for Lena Ortiz from Bluebird Cafe. Hours: 25 at $16.00. Gross pay $400.00. Federal income tax $9.00. Social Security $24.80. Medicare $5.80. State income tax $11.00. Net pay $349.40. Gross pay so far this year: $2,800.00.
+credit: Sample pay stub made for this site. The person and the cafe are made up.
+question: How much was taken out of this paycheck for FICA taxes?
+right: $30.60
+wrong: $24.80
+wrong: $50.60
+wrong: $39.60
+why: FICA is Social Security plus Medicare: $24.80 + $5.80 = $30.60.
+
+topic: 9.1
+picture: pay-stub.svg
+describe: A weekly pay stub for Lena Ortiz from Bluebird Cafe. Hours: 25 at $16.00. Gross pay $400.00. Federal income tax $9.00. Social Security $24.80. Medicare $5.80. State income tax $11.00. Net pay $349.40. Gross pay so far this year: $2,800.00.
+credit: Sample pay stub made for this site. The person and the cafe are made up.
+question: Lena is paid the same amount every week. How many paychecks has she had this year, counting this one?
+right: 7
+wrong: 25
+wrong: 16
+wrong: 28
+why: $2,800 so far this year / $400 a week = 7.
+
+topic: 9.1
+picture: pay-stub.svg
+describe: A weekly pay stub for Lena Ortiz from Bluebird Cafe. Hours: 25 at $16.00. Gross pay $400.00. Federal income tax $9.00. Social Security $24.80. Medicare $5.80. State income tax $11.00. Net pay $349.40. Gross pay so far this year: $2,800.00.
+credit: Sample pay stub made for this site. The person and the cafe are made up.
+question: What percent of her gross pay does Lena take home, to the nearest whole number?
+right: 87%
+wrong: 13%
+wrong: 92%
+wrong: 79%
+why: $349.40 / $400 is about 0.87. The other 13% went to taxes.
+
+# 9.2 How Your Taxes Are Spent
+
+topic: 9.2
+question: What is one of the largest categories of federal government spending?
+right: Social Security
+wrong: Foreign aid
+wrong: National parks
+wrong: Space exploration
+why: Social Security, health programs, defense and interest on the debt make up most of the budget.
+
+topic: 9.2
+question: Which service is usually paid for mostly by state and local taxes?
+right: Public schools
+wrong: The Navy
+wrong: Medicare
+wrong: The Postal Service
+why: Property and sales taxes help pay for schools, police and roads.
+
+topic: 9.2
+question: What is a progressive tax?
+right: People with higher incomes pay a higher rate
+wrong: People with lower incomes pay a higher rate
+wrong: People at every income pay the same rate
+wrong: People pay a rate that rises every year
+why: The federal income tax is progressive.
+
+topic: 9.2
+question: Which tax do you usually pay when you buy a pair of jeans?
+right: Sales tax
+wrong: Property tax
+wrong: Income tax
+wrong: Estate tax
+why: Most states charge sales tax, though a few don’t, and some leave out clothing.
+
+topic: 9.2
+question: Who usually pays property tax directly?
+right: People who own homes or land
+wrong: People who shop at a store
+wrong: People who get a paycheck
+wrong: People who use a library
+why: Renters help pay it indirectly through their rent.
+
+topic: 9.2
+question: Which of these helps pay for highways each time you fill up your car?
+right: Gas tax
+wrong: Property tax
+wrong: Income tax
+wrong: Medicare tax
+why: Federal and state gas taxes are included in the price at the pump.
+
+topic: 9.2
+question: What is an excise tax?
+right: A tax on certain products, such as gas or cigarettes
+wrong: A tax on homes and land, paid to a city or a county
+wrong: A tax on the money that a person leaves when they die
+wrong: A tax on every paycheck that pays for retirement
+why: It is often built into the price, so you may not notice it.
+
+topic: 9.2
+question: What is a budget deficit for the government?
+right: It spends more in a year than it takes in
+wrong: It takes in more in a year than it spends
+wrong: It owes no money to anyone in that year
+wrong: It collects taxes a few months behind schedule
+why: The government borrows to cover the gap, and that adds to the national debt.
+
+topic: 9.2
+question: Why can a sales tax take a bigger share of income from people who earn less?
+right: They spend more of their income on taxed goods
+wrong: They pay a higher rate at the register
+wrong: They have to pay the tax twice in most states
+wrong: They aren’t allowed to shop online
+why: This is called a regressive tax. The rate is the same, but the share of income is larger.
+
+topic: 9.2
+question: The sales tax is 8%. What is the total for a $45 pair of shoes?
+right: $48.60
+wrong: $45.08
+wrong: $53.00
+wrong: $41.40
+why: 8% of $45 is $3.60, and $45 + $3.60 = $48.60.
+
+topic: 9.2
+question: Your taxes help pay for schools even if you don’t have children. What is a main reason?
+right: Everyone gains from an educated community
+wrong: Every taxpayer has to take classes there
+wrong: The money comes back to you as a refund
+wrong: The schools would otherwise pay your taxes
+why: Public goods, such as schools and roads, are shared by the whole community.
+
+topic: 9.2
+question: A home is worth $300,000, and the property tax is 1% of its value each year. What is the yearly tax?
+right: $3,000
+wrong: $300
+wrong: $30,000
+wrong: $1,000
+why: 1% of $300,000 is $3,000. In most areas, much of it goes to local schools.
+
+topic: 9.2
+question: Which program is paid for mainly by a tax on workers’ paychecks?
+right: Social Security
+wrong: National parks
+wrong: The US Army
+wrong: Space research
+why: Today’s workers pay for today’s retirees through FICA.
+
+topic: 9.2
+question: Who has to approve the federal government’s yearly spending?
+right: Congress and the president
+wrong: The Supreme Court alone
+wrong: The governors of all 50 states
+wrong: The Internal Revenue Service
+why: Congress passes spending bills, and the president signs or vetoes them. The IRS only collects the taxes.
+
+topic: 9.2
+question: What happens to the interest that the government owes when the national debt grows?
+right: It usually takes up more of the budget
+wrong: It is paid by other countries each year
+wrong: It is canceled at the end of each year
+wrong: It usually takes up less of the budget
+why: Money that goes to interest can’t be spent on other programs.
+
+topic: 9.2
+question: A flat tax charges everyone 5%. What does a person who earns $80,000 pay?
+right: $4,000
+wrong: $400
+wrong: $5,000
+wrong: $8,000
+why: 5% of $80,000 is $4,000. Someone who earns $40,000 would pay $2,000, the same share of income.
+
+topic: 9.2
+question: Which government mainly collects the tax that pays for your local fire department?
+right: Your city or county
+wrong: The federal government
+wrong: The government of another state
+wrong: The United Nations
+why: Local property and sales taxes usually pay for fire, police and library services.
+
+# 9.3 The Tax Cycle and Job Paperwork
+
+topic: 9.3
+question: What does Form W-2 show?
+right: What you earned and the taxes taken out last year
+wrong: What you’ll earn and how many hours you’ll work
+wrong: What you have in the bank and what you owe
+wrong: What your employer paid for your training
+why: Your employer sends it by early in the new year, and you use it to file.
+
+topic: 9.3
+question: What does a W-4 do?
+right: Tells your employer how much income tax to withhold
+wrong: Tells the IRS how much you earned last year
+wrong: Tells your state that you’ve moved to a new home
+wrong: Tells your bank where to send your next paycheck
+why: You fill it out when you start a job, and you can update it later.
+
+topic: 9.3
+question: What does a tax refund mean?
+right: You paid more during the year than you owed
+wrong: You paid less during the year than you owed
+wrong: You paid no federal tax at any point in the year
+wrong: You won a prize for filing your return early
+why: A refund is your own money coming back.
+
+topic: 9.3
+question: When are federal income tax returns usually due?
+right: Around April 15
+wrong: Around January 1
+wrong: Around July 4
+wrong: Around October 31
+why: The date shifts a little when April 15 falls on a weekend or holiday.
+
+topic: 9.3
+question: You want a bigger paycheck and a smaller refund. What could you change?
+right: Your W-4
+wrong: Your W-2
+wrong: Your I-9
+wrong: Your 1040
+why: Lower withholding means more in each check. Too little withholding can mean owing tax in April.
+
+topic: 9.3
+question: What is the usual order of the tax cycle?
+right: Fill out a W-4, work, get a W-2, file a return
+wrong: Get a W-2, fill out a W-4, file a return, work
+wrong: File a return, work, get a W-2, fill out a W-4
+wrong: Work, file a return, get a W-2, fill out a W-4
+why: The W-4 starts it, the W-2 sums up the year, and the return settles what you owe.
+
+topic: 9.3
+question: When should an employer send you your W-2?
+right: By about the end of January
+wrong: By the end of the summer
+wrong: On the first day of the job
+wrong: On the day your return is due
+why: If it hasn’t come by mid-February, ask your employer and then the IRS.
+
+topic: 9.3
+question: You worked at two different jobs last year. How many W-2s should you get?
+right: Two, one from each employer
+wrong: One, from the job that paid more
+wrong: One, from the job you have now
+wrong: None, if both were part time
+why: Wait for both before you file.
+
+topic: 9.3
+question: Which document could you use for Form I-9?
+right: A US passport
+wrong: A school report card
+wrong: A library card
+wrong: A birthday card
+why: A passport shows both who you are and that you can work. Other choices are an ID plus a birth certificate or Social Security card.
+
+topic: 9.3
+question: You choose “exempt” on your W-4 but earn enough to owe tax. What could happen?
+right: You could owe a large bill when you file
+wrong: You could get a much larger refund in April
+wrong: You could lose your place in college
+wrong: You could be paid twice for the same work
+why: Nothing was withheld during the year, so all of it is due at once. There may be a penalty too.
+
+topic: 9.3
+question: You got a $2,400 refund and are paid twice a month. How much bigger could each check have been with better withholding?
+right: $100
+wrong: $200
+wrong: $2,400
+wrong: $24
+why: There are 24 paychecks, and $2,400 / 24 = $100.
+
+topic: 9.3
+question: Which event is a good reason to fill out a new W-4?
+right: You take a second job
+wrong: You buy a new phone
+wrong: You get a new manager
+wrong: You turn 17 in May
+why: A second job, marriage or a new child can change how much tax you should have withheld.
+
+topic: 9.3
+question: What does Form 1099-NEC usually report?
+right: Pay for work you did as an independent contractor
+wrong: The interest that you paid on your student loans
+wrong: Your grades and credits from your last semester
+wrong: The hours that you worked at a job in a store
+why: No tax was withheld from this pay, so you may owe some when you file.
+
+topic: 9.3
+question: Why do employers send a copy of your W-2 to the government?
+right: So the IRS can match it with what you report
+wrong: So the IRS can choose your next employer
+wrong: So your state can set your hourly wage
+wrong: So your bank can raise your credit limit
+why: If the numbers don’t match, expect a letter.
+
+topic: 9.3
+question: What is a drawback of getting a very large tax refund?
+right: You gave the government an interest-free loan
+wrong: You have to pay it back during the next year
+wrong: You will be charged a higher rate next year
+wrong: You can’t file your taxes online anymore
+why: That money could have been in your savings or paying down debt all year.
+
+topic: 9.3
+question: You move after leaving a job in October. What should you do so that you get your W-2?
+right: Give your old employer your new address
+wrong: Wait for your new employer to send it
+wrong: File your taxes without that income
+wrong: Ask your new landlord to print a copy
+why: Your old employer still has to send you one for the months you worked there.
+
+topic: 9.3
+question: Which form do you fill out once at a new job and never send to the IRS yourself?
+right: Form I-9
+wrong: Form 1040
+wrong: Form 1040-X
+wrong: Schedule C
+why: Your employer keeps the I-9 on file.
+
+topic: 9.3
+picture: w2-summary.svg
+describe: A wage statement for Lena Ortiz for the year 2027. Wages $9,600.00. Federal income tax withheld $310.00. Social Security tax withheld $595.20. Medicare tax withheld $139.20. State income tax withheld $260.00.
+credit: Sample made for this site, simplified from a real Form W-2. The person is made up.
+question: What does Lena use this form for?
+right: To fill in her tax return
+wrong: To apply for the job
+wrong: To change her withholding
+wrong: To prove she can work in the US
+why: The IRS gets a copy as well, so the numbers on her return have to match.
+
+topic: 9.3
+picture: w2-summary.svg
+describe: A wage statement for Lena Ortiz for the year 2027. Wages $9,600.00. Federal income tax withheld $310.00. Social Security tax withheld $595.20. Medicare tax withheld $139.20. State income tax withheld $260.00.
+credit: Sample made for this site, simplified from a real Form W-2. The person is made up.
+question: Lena’s employer also pays Social Security and Medicare taxes that match hers. How much did her employer pay?
+right: $734.40
+wrong: $595.20
+wrong: $310.00
+wrong: $1,304.40
+why: $595.20 + $139.20 = $734.40. The employer’s half doesn’t show on the form.
+
+# 9.4 Teens and Taxes
+
+topic: 9.4
+question: Jordan is 16 and had federal income tax withheld, but earned less than the filing requirement. Why might Jordan still file?
+right: To get the withheld money back
+wrong: To avoid paying for school
+wrong: To raise their credit score
+wrong: Because everyone under 18 must file
+why: Filing a return is how you claim a refund.
+
+topic: 9.4
+question: You drive for a delivery app as an independent contractor. What is different about your taxes?
+right: No tax is withheld, so you must set money aside
+wrong: No tax is owed, because it’s only a side job
+wrong: The app withholds tax, just as an employer would
+wrong: Your tax is paid by each of your customers
+why: Self-employed workers also pay both halves of Social Security and Medicare tax.
+
+topic: 9.4
+question: You earn $60 in tips on a shift. What should you do at tax time?
+right: Report them as income
+wrong: Ignore them, because tips are gifts
+wrong: Report only half of them
+wrong: Report them only if they were in cash
+why: Tips are income and have to be reported, even if a tax deduction lowers what you owe on them.
+
+topic: 9.4
+question: Mia, 17, is claimed as a dependent by her parents and has a part-time job. Who reports her wages?
+right: Mia, on her own tax return if she files one
+wrong: Her parents, on their own tax return
+wrong: Her employer, on the parents’ tax return
+wrong: No one, because she is under age 18
+why: Being a dependent doesn’t move a teen’s wages onto a parent’s return.
+
+topic: 9.4
+question: A teen earns $500 mowing lawns for neighbors, paid in cash. Is it taxable income?
+right: Yes, cash counts just like a paycheck
+wrong: No, cash is never counted as income
+wrong: No, unless each neighbor sends a form
+wrong: Yes, but only if a bank reports it
+why: People with $400 or more in net self-employment earnings generally have to file.
+
+topic: 9.4
+question: Which pay usually comes with no tax withheld?
+right: Cash for babysitting
+wrong: A paycheck from a store
+wrong: Wages from a movie theater
+wrong: A summer job with the city
+why: You’re responsible for reporting it yourself.
+
+topic: 9.4
+question: A teen earns $1,200 designing logos and spends $200 on software for the work. What is the profit?
+right: $1,000
+wrong: $1,200
+wrong: $1,400
+wrong: $200
+why: Self-employed people pay tax on profit, which is income minus business costs.
+
+topic: 9.4
+question: Self-employment tax is about 15.3%, and an employee’s FICA tax is 7.65%. Why the difference?
+right: Self-employed people pay the employer’s half too
+wrong: Self-employed people have to pay a late penalty
+wrong: Self-employed people pay no other kind of tax
+wrong: Self-employed people earn more than others do
+why: There’s no boss to pay the other half.
+
+topic: 9.4
+question: Eli, 16, earned $3,000 at a movie theater, his only income, and had $45 of federal income tax withheld. How much can he likely get back by filing?
+right: $45
+wrong: $0
+wrong: $3,000
+wrong: $450
+why: He earned less than the standard deduction, so he owes no federal income tax.
+
+topic: 9.4
+question: What can’t a teen get back by filing a tax return, even with low earnings?
+right: Social Security and Medicare tax
+wrong: Federal income tax withheld
+wrong: State income tax withheld
+wrong: Any tax that an employer took by mistake
+why: FICA applies from the first dollar for most workers. It counts toward your future benefits.
+
+topic: 9.4
+question: Ivy’s parents claim her as a dependent. What does she need to do on her own tax return?
+right: Check the box saying someone can claim her
+wrong: Leave out the wages from her part-time job
+wrong: Pay the tax that her parents owe this year
+wrong: Sign the return with a parent’s name
+why: If her return and her parents’ return don’t agree, the IRS may reject one of them.
+
+topic: 9.4
+question: Grandma gives Theo $500 for graduation. Does Theo owe income tax on it?
+right: No, a gift isn’t income for the person who gets it
+wrong: Yes, because it is more than $100
+wrong: Yes, but only half of it is taxed
+wrong: No, unless Theo is over 18
+why: Money you earn is different from money you are given.
+
+topic: 9.4
+question: A lifeguard has $900 in a savings account that paid $12 in interest. What is taxable?
+right: The $12 of interest
+wrong: The $900 in the account
+wrong: The full $912
+wrong: Nothing, because it’s savings
+why: Interest is income, even a small amount. The money you put in was income when you earned it, not now.
+
+topic: 9.4
+question: What is a smart habit for a teen who mows lawns for money?
+right: Write down each payment and each cost
+wrong: Ask to be paid only on weekends
+wrong: Tell customers not to mention the work
+wrong: Wait for customers to send a W-2
+why: Good records make it easy to figure your profit.
+
+topic: 9.4
+question: You make $800 from a side job with no withholding and want to set aside 20% for taxes. How much is that?
+right: $160
+wrong: $80
+wrong: $20
+wrong: $640
+why: 20% of $800 is $160. Putting it in savings right away keeps you from spending it.
+
+topic: 9.4
+question: Someone offers to pay you “under the table” for a regular restaurant job. What do you give up?
+right: Protections such as proof of income and unemployment pay
+wrong: Your chance to earn any kind of tips from the customers
+wrong: Your legal right to look for another job at the same time
+wrong: Nothing, because it’s the same as being paid by check
+why: The job also adds nothing to your Social Security record, and the income is still taxable.
+
+topic: 9.4
+question: Maya, a server, gets $35 in cash tips on Friday. When should she tell her employer?
+right: When her employer asks for a tip report, at least monthly
+wrong: Only when the tips are added to a customer’s card payment
+wrong: Never, because cash tips belong to the customer
+wrong: Only if she plans to keep working there next year
+why: Workers who get $20 or more in tips in a month must report them to their employer.
+
+topic: 9.4
+picture: w2-summary.svg
+describe: A wage statement for Lena Ortiz for the year 2027. Wages $9,600.00. Federal income tax withheld $310.00. Social Security tax withheld $595.20. Medicare tax withheld $139.20. State income tax withheld $260.00.
+credit: Sample made for this site, simplified from a real Form W-2. The person is made up.
+question: Lena is a student who owes no federal income tax for the year. How much federal refund can she get?
+right: $310.00
+wrong: $1,044.40
+wrong: $595.20
+wrong: $904.40
+why: She gets back the federal income tax that was withheld. Social Security and Medicare taxes aren’t refunded.
+
+# 9.5 How to File Your Taxes
+
+topic: 9.5
+question: What does the standard deduction do?
+right: Lowers the income you pay tax on
+wrong: Raises the rate that you pay
+wrong: Adds money to your paycheck
+wrong: Pays the tax you owe to a state
+why: You subtract it from your income before working out the tax.
+
+topic: 9.5
+question: For tax year 2027, the standard deduction for a single filer is $16,600. A single adult earns $40,000 in wages and has no other adjustments. What is their taxable income?
+right: $23,400
+wrong: $56,600
+wrong: $40,000
+wrong: $16,600
+why: $40,000 - $16,600 = $23,400.
+
+topic: 9.5
+question: You move into a higher federal tax bracket. What is taxed at the higher rate?
+right: Only the income above the bracket’s starting point
+wrong: All of the income you earned this year
+wrong: Only the money that you put in savings
+wrong: Nothing until the start of the next year
+why: Each rate applies only to the income inside its bracket, so a raise doesn’t cut your take-home pay by itself.
+
+topic: 9.5
+question: Which is worth more to someone who owes $3,000 in tax and is in the 12% bracket?
+right: A $1,000 tax credit
+wrong: A $1,000 tax deduction
+wrong: They are worth the same
+wrong: Neither has any value
+why: The credit cuts the tax by $1,000. The deduction saves only about $120.
+
+topic: 9.5
+question: Which is a free way for many people to file a federal tax return?
+right: A volunteer tax help site, such as VITA
+wrong: A company that takes a share of your refund
+wrong: A caller who says they work for the IRS
+wrong: A stranger online who asks for your W-2
+why: The IRS lists its free filing choices at IRS.gov.
+
+topic: 9.5
+question: What is the difference between a tax credit and a tax deduction?
+right: A credit cuts your tax, and a deduction cuts taxed income
+wrong: A credit cuts taxed income, and a deduction cuts your tax
+wrong: A credit is for businesses, and a deduction is for workers
+wrong: A credit is paid monthly, and a deduction is paid yearly
+why: $100 of credit saves you $100. $100 of deduction saves you only your tax rate times $100.
+
+topic: 9.5
+question: You’re in the 12% bracket and take a $500 deduction. About how much tax does it save?
+right: $60
+wrong: $500
+wrong: $12
+wrong: $440
+why: 12% of $500 is $60.
+
+topic: 9.5
+question: What does “refundable” mean for a tax credit?
+right: You can get it even if it’s more than the tax you owe
+wrong: You have to give it back if you find a better job
+wrong: You can trade it for cash at a bank before you file
+wrong: You get it only if you’ve kept all of your receipts
+why: The Earned Income Tax Credit is one example. It helps many workers with low or moderate pay.
+
+topic: 9.5
+question: When would someone itemize instead of taking the standard deduction?
+right: When their listed deductions add up to more
+wrong: When they have only one job and no children
+wrong: When they want to skip filing a return
+wrong: When they file early in the year
+why: Most people take the standard deduction because it’s larger and simpler.
+
+topic: 9.5
+question: What is your filing status based on?
+right: Mainly whether you’re married and who you support
+wrong: Mainly how much money you have in your bank account
+wrong: Mainly which state you were born in
+wrong: Mainly how many jobs you’ve had
+why: Your status decides your standard deduction and your brackets.
+
+topic: 9.5
+question: Which is a tax benefit that can help with college costs?
+right: The American Opportunity Tax Credit
+wrong: The gas tax
+wrong: The Medicare tax
+wrong: The property tax assessment
+why: It can cut a family’s tax by up to $2,500 per eligible student each year.
+
+topic: 9.5
+question: What is the best way to choose a paid tax preparer?
+right: Ask about fees first, and check that they sign the return
+wrong: Pick one who charges a share of your refund as the fee
+wrong: Pick one who promises a bigger refund than anyone else
+wrong: Let them put your refund into their own bank account
+why: Paid preparers must sign and include an ID number. You’re still responsible for what the return says.
+
+topic: 9.5
+question: A single filer earned $30,000 in wages in 2027 and takes the $16,600 standard deduction. All of the taxable income is taxed at 10% or 12%. What is the taxable income?
+right: $13,400
+wrong: $46,600
+wrong: $30,000
+wrong: $16,600
+why: $30,000 - $16,600 = $13,400.
+
+topic: 9.5
+question: A couple with children gets a $2,000 tax credit. Their tax before credits is $5,500. What do they owe after it?
+right: $3,500
+wrong: $7,500
+wrong: $5,260
+wrong: $2,000
+why: $5,500 - $2,000 = $3,500. A credit comes straight off the tax.
+
+topic: 9.5
+question: What do you need to file a tax return for the first time?
+right: Your Social Security number and your income forms
+wrong: Your high school diploma and a letter from a teacher
+wrong: Your credit report and your last three bank loans
+wrong: Your driver’s license and proof of car insurance
+why: Have your bank details ready too, so that a refund can go straight to your account.
+
+topic: 9.5
+question: Someone’s taxable income is $13,800. The first $12,800 is taxed at 10% and the rest at 12%. What is the tax?
+right: $1,400
+wrong: $1,656
+wrong: $1,380
+wrong: $1,280
+why: 10% of $12,800 is $1,280, and 12% of $1,000 is $120, for a total of $1,400.
+
+topic: 9.5
+picture: tax-brackets-2027.svg
+describe: Federal income tax rates for a single person in 2027. Taxable income from $0 to $12,800 is taxed at 10%. From $12,800 to $52,025: 12%. From $52,025 to $109,125: 22%. From $109,125 to $208,325: 24%. Higher rates apply above that.
+credit: Drawn for this site from Internal Revenue Service figures for tax year 2027.
+question: A single person has $60,000 of taxable income. How much of it is taxed at 22%?
+right: $7,975
+wrong: $60,000
+wrong: $52,025
+wrong: $49,125
+why: Only the part above $52,025 is taxed at 22%, and $60,000 - $52,025 = $7,975.
+
+topic: 9.5
+picture: tax-brackets-2027.svg
+describe: Federal income tax rates for a single person in 2027. Taxable income from $0 to $12,800 is taxed at 10%. From $12,800 to $52,025: 12%. From $52,025 to $109,125: 22%. From $109,125 to $208,325: 24%. Higher rates apply above that.
+credit: Drawn for this site from Internal Revenue Service figures for tax year 2027.
+question: What is the tax on $20,000 of taxable income?
+right: $2,144
+wrong: $2,400
+wrong: $2,000
+wrong: $1,280
+why: 10% of $12,800 is $1,280. 12% of the other $7,200 is $864. Together that’s $2,144.
+
+topic: 9.5
+picture: tax-brackets-2027.svg
+describe: Federal income tax rates for a single person in 2027. Taxable income from $0 to $12,800 is taxed at 10%. From $12,800 to $52,025: 12%. From $52,025 to $109,125: 22%. From $109,125 to $208,325: 24%. Higher rates apply above that.
+credit: Drawn for this site from Internal Revenue Service figures for tax year 2027.
+question: A raise moves someone’s taxable income from $52,000 to $53,000. What happens?
+right: Only $975 is taxed at 22%, so they still come out ahead
+wrong: All $53,000 is taxed at 22%, so they lose money
+wrong: The full $1,000 raise is taken away as tax
+wrong: Nothing, since brackets change only at $109,125
+why: The rest of their income is taxed just as it was before.
+
+# 9.6 Time to File
+
+topic: 9.6
+question: You’re ready to file. Which document do you need from your employer?
+right: Form W-2
+wrong: Form W-4
+wrong: Your job application
+wrong: Your work schedule
+why: The W-2 shows your wages and the taxes already taken out.
+
+topic: 9.6
+question: Your tax is $900 and $1,250 was withheld. What happens?
+right: You get a $350 refund
+wrong: You owe another $350
+wrong: You get a $1,250 refund
+wrong: You owe another $900
+why: $1,250 - $900 = $350 back to you.
+
+topic: 9.6
+question: Your tax is $1,400 and $1,100 was withheld. What happens?
+right: You owe $300
+wrong: You get $300 back
+wrong: You owe $1,400
+wrong: You get $1,100 back
+why: $1,400 - $1,100 = $300 still to pay.
+
+topic: 9.6
+question: What is usually the fastest way to get a refund?
+right: File online and choose direct deposit
+wrong: Mail a paper form and wait for a check
+wrong: File online and ask for a paper check
+wrong: Call the IRS every day after you file
+why: Filing electronically with direct deposit avoids mail delays.
+
+topic: 9.6
+question: You find a mistake after you’ve filed your return. What should you do?
+right: File an amended return to correct it
+wrong: Ignore it and hope no one sees it
+wrong: Send the same return a second time
+wrong: Ask your employer to fix it for you
+why: You use Form 1040-X to correct a federal return.
+
+topic: 9.6
+question: You can’t pay all the tax you owe by the due date. What is the best choice?
+right: File on time and ask about a payment plan
+wrong: Skip filing until you have all of the money
+wrong: File with a lower income so that you owe less
+wrong: Wait for the IRS to forget about the bill
+why: The penalty for not filing is usually bigger than the one for paying late.
+
+topic: 9.6
+question: What does a tax extension give you?
+right: More time to file, but not more time to pay
+wrong: More time to pay, but not more time to file
+wrong: A lower tax rate for the current year
+wrong: A second refund later in the year
+why: Estimate what you owe and pay it by the April deadline to avoid extra charges.
+
+topic: 9.6
+question: How does the IRS usually contact people first about a problem?
+right: By letter in the mail
+wrong: By a text with a link
+wrong: By a call asking for gift cards
+wrong: By a message on social media
+why: Anyone who demands payment right away by phone or text is likely a scammer.
+
+topic: 9.6
+question: How long should you generally keep copies of your tax returns and records?
+right: At least three years
+wrong: Until you mail the return
+wrong: About two weeks
+wrong: Until your refund comes
+why: The IRS usually has three years to check a return, and longer in some cases.
+
+topic: 9.6
+question: You e-filed two weeks ago. How can you check on your refund?
+right: Use “Where’s My Refund?” on IRS.gov
+wrong: File the same return a second time
+wrong: Ask your employer to call the IRS
+wrong: Click a refund link in a text message
+why: Most refunds from e-filed returns arrive within about three weeks.
+
+topic: 9.6
+question: A tax app says filing is “free” but asks for $60 on the last screen. What can you do?
+right: Leave and look at the free choices on IRS.gov
+wrong: Pay it, since you’ve already typed everything in
+wrong: File on paper without your W-2 to save time
+wrong: Skip filing, since the IRS will do it for you
+why: Many people can use IRS Free File or a VITA site at no cost.
+
+topic: 9.6
+question: What is a “refund advance” from a tax company?
+right: A loan against your refund that may have costs
+wrong: A bonus from the IRS for filing before March
+wrong: A way to get your refund without filing a return
+wrong: A tax credit that is given to first-time filers
+why: With e-filing and direct deposit, your real refund may come in a few weeks anyway.
+
+topic: 9.6
+question: What should you do with your signature on an e-filed return?
+right: Sign with a PIN after you’ve checked everything
+wrong: Leave it blank, because computers can’t sign
+wrong: Have a friend sign, so you have a witness
+wrong: Mail a photo of your signature to the IRS
+why: Signing says that the return is true. Review it first.
+
+topic: 9.6
+question: Why is it helpful to file early?
+right: A thief has less time to file in your name
+wrong: Your tax rate goes down in January
+wrong: The IRS gives a bonus to early filers
+wrong: You can leave out jobs you had in the fall
+why: You also get any refund sooner. Just wait until you have all your forms.
+
+topic: 9.6
+question: You owe $200 and miss the deadline without filing. What will likely happen?
+right: Penalties and interest will be added to the bill
+wrong: The bill will be dropped after 30 days have gone by
+wrong: Your employer will be asked to pay the bill
+wrong: Your next refund will be doubled to make up for it
+why: File as soon as you can, because the charges keep growing.
+
+topic: 9.6
+question: Your refund is $680. You put half in savings and use 25% to pay down a card. How much is left to spend?
+right: $170
+wrong: $340
+wrong: $510
+wrong: $85
+why: Half is $340 and 25% is $170, so $680 - $340 - $170 = $170.
+
+topic: 9.6
+question: Which step should come right before you hit “submit” on your return?
+right: Check names, numbers and bank details
+wrong: Close the program without saving
+wrong: Throw away your W-2 and other forms
+wrong: Guess at any numbers you don’t know
+why: One wrong digit in an account number can delay a refund or send it to someone else.
+
+=== TERMS ===
+
+# 9.1 Taxes and Your Paystub
+
+topic: 9.1
+term: Gross pay
+meaning: What you earn before anything is taken out
+
+topic: 9.1
+term: Net pay
+meaning: What you take home after deductions
+
+topic: 9.1
+term: Withholding
+meaning: Tax your employer takes from each paycheck
+
+topic: 9.1
+term: Payroll tax
+meaning: Money taken from wages for Social Security and Medicare
+
+topic: 9.1
+term: Pay stub
+meaning: The record that shows your hours, earnings and deductions
+
+topic: 9.1
+term: Pay period
+meaning: The days covered by one check, such as two weeks
+
+topic: 9.1
+term: Year to date
+meaning: Your totals since January 1
+
+topic: 9.1
+term: Pre-tax deduction
+meaning: Money taken out before income is taxed, such as 401(k) savings
+
+topic: 9.1
+term: State income tax
+meaning: A charge on wages that some places, such as Texas, don’t have
+
+topic: 9.1
+term: Medicare tax
+meaning: 1.45% of your wages, which pays for older adults’ health care
+
+# 9.2 How Your Taxes Are Spent
+
+topic: 9.2
+term: Progressive tax
+meaning: A system where higher incomes pay higher rates
+
+topic: 9.2
+term: Sales tax
+meaning: A charge added when you buy something
+
+topic: 9.2
+term: Property tax
+meaning: What homeowners pay each year based on what their home is worth
+
+topic: 9.2
+term: Social Security
+meaning: A program that pays retired and disabled workers
+
+topic: 9.2
+term: National debt
+meaning: The total the federal government owes
+
+topic: 9.2
+term: Excise tax
+meaning: A charge on certain products, such as gas or cigarettes
+
+topic: 9.2
+term: Regressive tax
+meaning: One that takes a bigger share of income from people who earn less
+
+topic: 9.2
+term: Flat tax
+meaning: A system where everyone pays the same percentage
+
+topic: 9.2
+term: Budget deficit
+meaning: When the government spends more in a year than it collects
+
+topic: 9.2
+term: Public goods
+meaning: Things that everyone can use, such as roads and parks
+
+topic: 9.2
+term: Government revenue
+meaning: The money that comes in from taxes and fees
+
+# 9.3 The Tax Cycle and Job Paperwork
+
+topic: 9.3
+term: Refund
+meaning: Money returned when you paid too much tax
+
+topic: 9.3
+term: Exempt
+meaning: Not having federal income tax taken out because you expect to owe none
+
+topic: 9.3
+term: Tax season
+meaning: The months early in the year when people file
+
+topic: 9.3
+term: Wage statement
+meaning: The yearly record of pay and withholding from your employer
+
+topic: 9.3
+term: Withholding estimator
+meaning: An IRS online tool that helps you decide what to put on your W-4
+
+topic: 9.3
+term: Independent contractor
+meaning: A worker who gets a 1099 instead of a W-2
+
+topic: 9.3
+term: Employment eligibility
+meaning: What an I-9 proves about you
+
+topic: 9.3
+term: Internal Revenue Service
+meaning: The agency that collects federal taxes
+
+# 9.4 Teens and Taxes
+
+topic: 9.4
+term: Dependent
+meaning: A person, such as a child, someone else supports and claims on a tax return
+
+topic: 9.4
+term: Filing requirement
+meaning: The income level at which you have to send in a return
+
+topic: 9.4
+term: Tip income
+meaning: Money customers give workers that must be reported
+
+topic: 9.4
+term: Self-employed
+meaning: Working for yourself instead of for a boss
+
+topic: 9.4
+term: Earned income
+meaning: Money you get by working, such as wages and tips
+
+topic: 9.4
+term: Unearned income
+meaning: Money such as bank interest that you get without working for it
+
+topic: 9.4
+term: Under the table
+meaning: Paid in cash and kept off the records
+
+topic: 9.4
+term: Net profit
+meaning: What is left from a side business after its costs
+
+# 9.5 How to File Your Taxes
+
+topic: 9.5
+term: Tax bracket
+meaning: A range of income taxed at a certain rate
+
+topic: 9.5
+term: Tax credit
+meaning: An amount that directly cuts the tax you owe
+
+topic: 9.5
+term: Standard deduction
+meaning: A set amount of income you don’t pay tax on
+
+topic: 9.5
+term: Tax return
+meaning: The form you file each year to report your income
+
+topic: 9.5
+term: Taxable income
+meaning: What is left to be taxed after deductions
+
+topic: 9.5
+term: Filing status
+meaning: Single or married, for example
+
+topic: 9.5
+term: Itemize
+meaning: To list each deduction instead of taking the standard amount
+
+topic: 9.5
+term: Refundable credit
+meaning: A tax break you can receive even if you owe nothing
+
+topic: 9.5
+term: Marginal rate
+meaning: The percentage charged on your last dollar of income
+
+topic: 9.5
+term: Tax preparer
+meaning: A person who is paid to fill out returns for others
+
+# 9.6 Time to File
+
+topic: 9.6
+term: Direct deposit
+meaning: The fastest way to receive a refund
+
+topic: 9.6
+term: Tax deadline
+meaning: Around April 15 in most years
+
+topic: 9.6
+term: Amended return
+meaning: A corrected version of a form you already sent
+
+topic: 9.6
+term: E-file
+meaning: Sending your return over the internet
+
+topic: 9.6
+term: Audit
+meaning: When the IRS checks a return more closely
+
+topic: 9.6
+term: Extension
+meaning: Extra time to file, but not to pay
+
+topic: 9.6
+term: Penalty
+meaning: An extra charge for filing or paying late
+
+topic: 9.6
+term: Refund advance
+meaning: A loan based on the money you expect back from the IRS
+
+=== SORTS (for Sorting Office) ===
+
+topic: 9.1
+sort: Is this usually required, or is it your choice?
+group: Required
+item: Social Security tax
+why: Most workers must pay it.
+item: Medicare tax
+why: Most workers must pay it.
+item: Federal income tax withholding
+why: It’s based on your pay and W-4. A few workers are exempt.
+group: Your choice
+item: 401(k) contribution
+why: You decide whether and how much to save, though some plans sign you up until you opt out.
+item: Dental insurance
+why: You choose to enroll.
+item: Charity donation from your pay
+why: Giving is optional.
+
+topic: 9.2
+sort: Which level of government mainly runs or pays for this?
+group: Federal
+item: The military
+why: National defense is a federal job.
+item: Social Security
+why: It’s a federal program.
+item: National parks
+why: The National Park Service is federal.
+group: State or local
+item: Public high schools
+why: Most of the money comes from states and local areas.
+item: City police
+why: Cities pay for their own police.
+item: Trash pickup
+why: It’s usually a local service.
+
+topic: 9.2
+sort: Which kind of tax is each of these?
+group: Tax on earning
+item: Federal tax taken from a paycheck
+why: It’s based on what you earn.
+item: Social Security tax
+why: It’s a percentage of wages.
+group: Tax on buying
+item: 8% added to the price of a shirt
+why: That is a sales tax.
+item: Extra tax in the price of a gallon of gas
+why: That is an excise tax.
+group: Tax on owning
+item: A yearly bill based on what a house is worth
+why: That is a property tax.
+item: A yearly county tax on the value of a boat
+why: Some places tax valuable things you own.
+
+topic: 9.3
+sort: When do you use this form: when you start a job, or when you file taxes?
+group: Starting a job
+item: Form W-4
+why: It sets your withholding.
+item: Form I-9
+why: It shows you can work in the US.
+item: Direct deposit form
+why: It tells your employer where to send your pay.
+group: Filing taxes
+item: Form W-2
+why: It shows what you earned and paid.
+item: Form 1040
+why: This is the federal income tax return.
+item: Form 1099 from freelance work
+why: It reports income from work you did for yourself.
+
+topic: 9.3
+sort: You need each of these. When do you use it?
+group: Before your first payday
+item: Your bank’s routing number, for direct deposit
+why: It lets your employer pay you.
+item: A passport or other ID, for your I-9
+why: It proves who you are.
+item: Your choices on a W-4
+why: They set your withholding.
+group: After the year ends
+item: Your W-2 from each job
+why: It comes by about the end of January.
+item: Interest statements from your bank
+why: Interest is income too.
+item: A copy of last year’s tax return
+why: Tax software often asks for it.
+
+topic: 9.4
+sort: Is this taxable income for a teen?
+group: Taxable
+item: Wages from a summer job
+why: Wages are income.
+item: Tips from waiting tables
+why: Tips have to be reported.
+item: Pay for tutoring neighbors
+why: Self-employment counts as income.
+group: Not taxable
+item: Birthday money from a grandparent
+why: The person who gets a gift doesn’t pay income tax on it.
+item: A loan from a friend
+why: You have to pay it back, so it isn’t income.
+item: Allowance from a parent
+why: It’s generally treated as a gift.
+
+topic: 9.5
+sort: Is this a tax credit or a tax deduction?
+group: Credit
+item: Takes $500 straight off the tax you owe
+why: Credits reduce the tax itself.
+item: Child tax credit
+why: Its name tells you: it cuts the tax a family owes.
+item: Is worth the same dollar amount in any bracket, if you owe enough tax
+why: It comes off the tax, not the income.
+group: Deduction
+item: Lowers the income you’re taxed on
+why: Deductions work on income.
+item: Standard deduction
+why: Most filers use it to lower taxable income.
+item: Saves you more if you’re in a higher bracket
+why: Each dollar deducted would have been taxed at a higher rate.
+
+topic: 9.6
+sort: Is this a smart step or a mistake when you file?
+group: Smart step
+item: Checking that your name matches your Social Security card
+why: A mismatch can delay your return.
+item: Waiting until all your W-2s arrive
+why: You need every job’s income.
+item: Keeping a copy of your return
+why: You may need it later.
+group: Mistake
+item: Leaving out income from a second job
+why: The IRS gets a copy of your W-2.
+item: Letting someone file without showing you the return
+why: You’re responsible for what it says.
+item: Clicking a “claim your refund” link in a text
+why: The IRS doesn’t text you links to claim refunds.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 9.1
+group: Taken from most paychecks
+words: Social Security tax, Medicare tax, Federal income tax, State income tax
+why: A few states don’t tax wages.
+group: Deductions you can choose
+words: 401(k) savings, Dental plan, Charity gift, Health savings account
+why: You sign up for these, and you can change them.
+group: Shown at the top of a pay stub
+words: Employee name, Pay period, Hours worked, Hourly rate
+why: Check these first, because a mistake here changes everything below.
+group: How often people are paid
+words: Weekly, Every two weeks, Twice a month, Monthly
+why: Every two weeks means 26 checks a year. Twice a month means 24.
+
+topic: 9.2
+group: Kinds of taxes
+words: Sales, Property, Income, Excise
+why: Each one is charged on something different.
+group: Paid for mostly by the federal government
+words: Military, Social Security, Medicare, Space program
+why: Social Security, health care, defense and interest take up most of the budget.
+group: Usually paid for by states or cities
+words: Public schools, Fire department, Trash pickup, Local library
+why: Property and sales taxes help pay for these.
+group: Words about government money
+words: Deficit, National debt, Revenue, Surplus
+why: A deficit in one year adds to the national debt.
+
+topic: 9.3, 9.4
+group: Tax and job forms
+words: W-2, W-4, I-9, 1040
+why: The W-4 and I-9 come first. The W-2 and 1040 come after the year ends.
+group: Income a teen has to count
+words: Wages, Tips, Babysitting money, Bank interest
+why: All of these are taxable income, even in cash.
+group: Money that isn’t taxed for you
+words: Birthday gift, Weekly allowance, Loan from a friend, Sale of an old bike
+why: Selling something for less than you paid isn’t income.
+group: Good reasons to update a W-4
+words: Second job, Marriage, New baby, Huge refund last year
+why: Each one changes how much tax should be withheld.
+
+topic: 9.5, 9.6
+group: Ways to file for free or cheap
+words: VITA site, IRS Free File, Free tax software, Paper form
+why: IRS.gov lists the choices you can use.
+group: Filing statuses
+words: Single; Married, joint; Married, separate; Head of household
+why: Your status sets your standard deduction.
+group: Signs of a tax scam
+words: Gift card demand, Threat of arrest, Text about a refund, Caller wants payment now
+why: The IRS usually starts with a letter.
+group: Things to double-check
+words: Bank account number, Name spelling, Social Security number, Math
+why: Small mistakes are a common cause of delays.
+
+=== CHARTS (for Skyline) ===
+
+topic: 9.1
+chart: Taken out of a $1,000 paycheck
+number: $#
+unit: this week
+when: 2027
+credit: Worked out for a single worker in Colorado paid $1,000 a week, with 2027 federal tax rates and a 4.4% state rate, to the nearest dollar
+think: Gross pay is what you earn. Net pay is what you take home. Social Security takes 6.2% and Medicare takes 1.45%. Income tax skips the first part of your pay, because of the standard deduction.
+bar: Federal income tax
+short: Federal income
+amount: 77
+why: It’s about 8% of the check, since the standard deduction isn’t taxed.
+bar: Social Security
+amount: 62
+why: It’s 6.2% of every dollar, and your company pays the same amount again.
+bar: Roth retirement savings, at 5%
+short: Retirement, 5%
+amount: 50
+why: This one is your choice, and it’s still your money.
+bar: Colorado income tax
+short: Colorado tax
+amount: 30
+why: The state taxes what’s left after the standard deduction, at one flat rate.
+bar: Medicare
+amount: 15
+why: It’s 1.45% of your pay, or $14.50, and it helps pay for health care for older adults.
+question: What is FICA on your pay stub?
+right: Social Security and Medicare taxes
+wrong: State and city income taxes
+wrong: Your health insurance payment
+wrong: A fee your bank charges for direct deposit
+why: FICA takes 7.65% of your pay. Unlike income tax, it starts with the first dollar you earn.
+
+topic: 9.1
+chart: Top state income tax rate
+number: #%
+unit: on the highest incomes
+when: 2026
+credit: Tax Foundation, 2026 State Income Tax Rates. Georgia’s rate is from a law signed in May 2026
+think: Each state decides whether to tax income. Some charge everyone one flat rate. Others charge higher rates on higher incomes, so most people there pay less than the top rate.
+bar: California
+amount: 13.3
+why: The top rate is only for income above $1 million.
+bar: Hawaii
+amount: 11
+why: The top rate starts at $325,000 for a single person.
+bar: Oregon
+amount: 9.9
+why: The state has no sales tax, so it relies on income tax.
+bar: Massachusetts
+short: Massa­chusetts
+amount: 9
+why: It charges an extra 4% on income above about $1 million.
+bar: Georgia
+amount: 4.99
+why: It has one flat rate, which the state lowered in 2026.
+bar: Colorado
+amount: 4.4
+why: It’s one flat rate for everyone.
+bar: Pennsylvania
+short: Pennsyl­vania
+amount: 3.07
+why: It has one of the lowest flat rates.
+bar: Texas
+amount: 0
+why: It has no income tax, but it has high property taxes and a sales tax.
+question: What is a progressive tax?
+right: The rate goes up as income goes up
+wrong: Everyone pays the same percent
+wrong: Everyone pays the same number of dollars
+wrong: The rate goes down as income goes up
+why: Federal income tax is progressive. Only the dollars inside each bracket are taxed at that bracket’s rate.
+
+topic: 9.2
+chart: What the federal government spent
+number: $#
+unit: billion
+when: fiscal year 2026
+credit: Congressional Budget Office, Monthly Budget Review: Summary for Fiscal Year 2026
+think: The government spent about $7.4 trillion, which is $7,400 billion. Programs for older adults are the largest part. It also has to pay interest on money it borrowed.
+bar: Social Security
+amount: 1654
+why: It pays retired and disabled workers, and it’s the largest program.
+bar: Interest on the debt
+short: Interest
+amount: 1142
+why: The government borrows most years, and it now pays more in interest than for the military.
+bar: Military
+amount: 917
+why: This pays for troops, bases, ships and weapons.
+bar: Medicaid
+amount: 723
+why: It covers people with low incomes, including many children. States pay part of it too.
+bar: Veterans
+amount: 416
+why: This pays for hospitals, benefits and college for people who served.
+bar: Food programs
+amount: 137
+why: This includes SNAP and school lunches.
+bar: Department of Education
+short: Education
+amount: 75
+why: Most money for public schools comes from states and towns.
+question: What does it mean that much of this spending is mandatory?
+right: Laws already on the books require it each year
+wrong: Congress has to vote on it every month
+wrong: The president decides the amount alone
+wrong: It is paid for by state taxes
+why: Social Security, Medicare and Medicaid go to everyone who qualifies. Congress votes each year on the rest, such as the military and schools.
+
+topic: 9.2
+chart: Where the federal government’s money came from
+number: $#
+unit: billion
+when: fiscal year 2026
+credit: Congressional Budget Office, Monthly Budget Review: Summary for Fiscal Year 2026
+think: Look at your own paycheck for a clue. The government also spent more than it took in, so part of the money was borrowed.
+bar: Income taxes from people
+short: Income tax
+amount: 2846
+why: This is the largest source, and most of it comes out of paychecks.
+bar: Borrowing
+amount: 1992
+why: This is the deficit. It’s the gap between what the government spent and what it took in.
+bar: Payroll taxes
+amount: 1812
+why: These are the Social Security and Medicare taxes that workers and companies pay.
+bar: Income taxes from corporations
+short: Corporate tax
+amount: 381
+why: Companies pay tax on their profits.
+bar: Tariffs
+amount: 173
+why: These are taxes on goods that come from other countries.
+question: What is the difference between the deficit and the debt?
+right: The deficit is one year’s gap, and the debt is the total owed
+wrong: The deficit is owed to states, and the debt is owed to banks
+wrong: The debt is one year’s gap, and the deficit is the total owed
+wrong: They are two names for the same thing
+why: Each year’s deficit gets added to the debt, and the government pays interest on all of it.
+
+topic: 9.4
+chart: Federal income tax owed for the year
+number: $#
+unit: in federal income tax
+when: 2027
+credit: Worked out with 2027 tax rates and the standard deduction, before any credits
+think: Subtract the standard deduction first. It’s $16,600 for a single person and twice that for a married couple. Only what’s left gets taxed, starting at 10%.
+bar: Single adult who earned $90,000
+short: Single, $90,000
+amount: 10690
+why: Some of the income falls in the 22% bracket, but the whole bill is only about 12% of the pay.
+bar: Single adult who earned $60,000
+short: Single, $60,000
+amount: 4952
+why: The taxable part is $43,400, taxed at 10% and then 12%.
+bar: Single adult who earned $40,000
+short: Single, $40,000
+amount: 2552
+why: The taxable part is $23,400.
+bar: Married couple who earned $50,000
+short: Couple, $50,000
+amount: 1680
+why: Their standard deduction is $33,200, so they owe less than a single person who earned $40,000.
+bar: Single adult who earned $25,000
+short: Single, $25,000
+amount: 840
+why: Only $8,400 gets taxed, all of it at 10%.
+bar: Teen who earned $14,000 at a job
+short: Teen, $14,000
+amount: 0
+why: The pay is less than the standard deduction. Social Security and Medicare still came out of each check.
+question: A teen earned $4,000 last summer and had $150 in federal income tax taken out. Why should they file a tax return?
+right: To get the $150 back
+wrong: To avoid paying Social Security
+wrong: To pay the other $600 they owe
+wrong: To raise their credit score
+why: They owe no federal income tax, but the government sends the money back only if they file.
+
+topic: 9.5
+chart: Tax refund
+number: $#
+unit: back
+credit: Made-up workers. Worked out as tax taken out minus tax owed
+think: A refund is your own money coming back. You get one when more was taken out of your checks than you owed. A big paycheck doesn’t mean a big refund.
+bar: $4,100 taken out, $1,950 owed
+short: $4,100, owed $1,950
+amount: 2150
+why: That’s about $180 a month that could have been in each paycheck.
+bar: $1,500 taken out, $300 owed
+short: $1,500, owed $300
+amount: 1200
+why: Only a little was owed, so most of it comes back.
+bar: $900 taken out, $0 owed
+short: $900, owed $0
+amount: 900
+why: This worker earned less than the standard deduction and gets all of it back.
+bar: $5,600 taken out, $4,952 owed
+short: $5,600, owed $4,952
+amount: 648
+why: This worker had the most taken out, but owed most of it.
+bar: $3,000 taken out, $2,552 owed
+short: $3,000, owed $2,552
+amount: 448
+why: The amount taken out was close to the amount owed.
+bar: $2,000 taken out, $1,680 owed
+short: $2,000, owed $1,680
+amount: 320
+why: This is close to even, so the money was in the paychecks all year.
+question: Which form tells your company how much tax to take out of each check?
+right: The W-4
+wrong: The W-2
+wrong: The 1040
+wrong: The I-9
+why: You fill out a W-4 when you start a job. The W-2 comes in January and shows what you earned, and the 1040 is the tax return.

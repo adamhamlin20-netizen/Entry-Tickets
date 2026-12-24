@@ -1,30 +1,27 @@
-// Finds the unit in the page address and loads its questions. How to use it: content/README.md
+// Finds the unit in the page address and loads its questions. How to use it: games/README.md
 {
-  const LISTS = ["questions", "terms", "sorts", "events", "puzzles", "sets", "figures", "people"],
-    root = new URL("..", document.currentScript.src).href,
+  const root = new URL("..", document.currentScript.src).href,
     cache = {};
-  const files = {};
-  {
+  function script(file) {
     const s = document.createElement("script");
-    s.src = root + "shared/easy-font.js";
-    document.head.append(s);
-  } // the dyslexia friendly font and its button
-  window.addUnit = (course, unit, data) => {
-    files[course + "-" + unit] = data;
-  };
-  window.addSets = (course, unit, sets) => {
-    files["ap/" + course + "-" + unit] = { sets };
-  }; // AP practice sets have files of their own, in content/ap
-  window.addFigures = (course, unit, figures) => {
-    files["figures/" + course + "-" + unit] = { figures };
-  }; // so do the figures for Skyline, in content/figures
-  window.addPeople = (course, unit, people) => {
-    files["people/" + course + "-" + unit] = { people };
-  }; // and the people for Mystery Portrait, in content/people
-  const shuffle = a => {
+    s.src = root + "shared/" + file;
+    return new Promise((done, fail) => {
+      s.onload = done;
+      s.onerror = () => fail(new Error(file + " did not load"));
+      document.head.append(s);
+    });
+  }
+  const optional = file => script(file).catch(() => {}); // the page works without it
+  optional("easy-font.js"); // the dyslexia friendly font and its button
+  const bank = script("bank.js"); // reads the question files
+  bank.catch(() => {}); // whoever needs it handles this
+  // Text made safe to put in HTML
+  const esc = t => String(t).replace(/[&<>"']/g, c => "&#" + c.charCodeAt() + ";");
+  // A copy of a list in random order. Pass unit.random for an order that is the same for everyone on a daily ticket
+  const mix = (a, random = Math.random) => {
     a = [...a];
     for (let i = a.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
+      const j = Math.floor(random() * (i + 1));
       [a[i], a[j]] = [a[j], a[i]];
     }
     return a;
@@ -84,38 +81,29 @@
   }
   const query = (key, topics, review = true) =>
     "?unit=" + key + (topics && topics.length ? "&topics=" + topics.join(",") : "") + (review ? "" : "&review=off");
+  // A unit's file from the question bank: all its lists, or { failed: true } when it did not download
   function data(key) {
-    return (cache[key] ||= new Promise(done => {
-      const s = document.createElement("script");
-      s.src = root + "content/" + key + ".js";
-      s.onload = () => done(files[key] || {});
-      s.onerror = () => {
+    return (cache[key] ||= (async () => {
+      try {
+        const { course, unit } = find(key),
+          file = `content/${course.id}/unit-${unit.id}.txt`,
+          [r] = await Promise.all([fetch(root + file, { cache: "no-cache" }), bank]);
+        if (!r.ok) throw new Error(file + ": " + r.status);
+        const d = Bank.parse(await r.text(), Object.keys(unit.topics));
+        for (const p of d.problems) console.warn(`${file}, line ${p.line}: ${p.text}`);
+        return d;
+      } catch (e) {
+        console.error(e);
         delete cache[key];
-        s.remove();
-        done({ failed: true });
-      };
-      document.head.append(s);
-    }));
+        return { failed: true };
+      }
+    })());
   }
   async function content(key, topics) {
-    const at = find(key),
-      extra = (list, folder) => (at?.course[list]?.includes(at.unit.id) ? data(folder + "/" + key) : {}),
-      [d, ap, fig, who] = await Promise.all([
-        data(key),
-        extra("sets", "ap"),
-        extra("figures", "figures"),
-        extra("people", "people"),
-      ]);
-    const out = {
-      failed: !!d.failed,
-      setsFailed: !!ap.failed,
-      figuresFailed: !!fig.failed,
-      peopleFailed: !!who.failed,
-    }; // failed: the file did not download
-    for (const k of LISTS)
-      out[k] = (({ sets: ap, figures: fig, people: who }[k] || d)[k] || []).filter(
-        x => !topics || !topics.length || (x.topics || [x.topic]).every(t => topics.includes(t)),
-      );
+    const d = await data(key),
+      out = { failed: !!d.failed };
+    for (const k of KINDS)
+      out[k] = (d[k] || []).filter(x => !topics?.length || (x.topics || [x.topic]).every(t => topics.includes(t)));
     // Questions built on a quote or picture are kept apart, so a game that can't show the source never gets one
     out.sources = out.questions.filter(q => q.source);
     out.questions = out.questions.filter(q => !q.source);
@@ -123,20 +111,15 @@
   }
   // The unit each class is on now, from content/current-units.txt. A line that can't be read gives undefined.
   async function currentUnits() {
-    const r = await fetch(root + "content/current-units.txt", { cache: "no-cache" });
+    const [r] = await Promise.all([fetch(root + "content/current-units.txt", { cache: "no-cache" }), bank]);
     if (!r.ok) throw new Error("current-units.txt: " + r.status);
-    const text = await r.text(),
-      out = {};
-    for (const c of COURSES) {
-      const m = new RegExp(c.name + "[^\\d\\n]*(\\d+)", "i").exec(text);
-      out[c.id] = m ? c.units.find(u => u.id === +m[1]) : undefined;
-    }
-    return out;
+    return Bank.currentUnits(await r.text(), COURSES);
   }
 
   // The daily ticket's numbered sets. The list is put in one fixed mixed order, spread across topics, and each set takes
   // the next stretch of it, starting over at the end. A set holds a little more than a game uses, so neighbors' games differ.
-  const SET = { questions: 14, sources: 3, terms: 11, sorts: 2, events: 7, puzzles: 1, sets: 1, figures: 2, people: 6 };
+  const SET = { questions: 14, sources: 3, terms: 11, sorts: 2, events: 7, puzzles: 1, sets: 1, figures: 2, people: 6 },
+    KINDS = Object.keys(SET).filter(k => k !== "sources"); // the lists in a unit's file
   function slice(list, kind, set, seed, size = SET[kind]) {
     if (list.length <= size) return list;
     const rnd = randomFrom(seed + kind);
@@ -193,7 +176,7 @@
       older = done.slice(0, -1);
     const from = [
       ...done.slice(-1),
-      ...(set === null ? shuffle(older) : older.map((_, i) => older[(2 * set + i) % older.length])).slice(0, 2),
+      ...(set === null ? mix(older) : older.map((_, i) => older[(2 * set + i) % older.length])).slice(0, 2),
     ];
     from.forEach(u => data(at.course.id + "-" + u.id));
     return from;
@@ -227,12 +210,12 @@
   // Up to n items in random order, taking turns between topics (or past units) so none is left out
   function pick(list, n) {
     const by = {};
-    for (const x of shuffle(list)) (by[x.review || x.topic || x.topics[0]] ||= []).push(x);
-    const piles = shuffle(Object.values(by)),
+    for (const x of mix(list)) (by[x.review || x.topic || x.topics[0]] ||= []).push(x);
+    const piles = mix(Object.values(by)),
       out = [];
     while (out.length < n && piles.some(p => p.length))
       for (const p of piles) if (p.length && out.length < n) out.push(p.pop());
-    return shuffle(out);
+    return mix(out);
   }
   function screen(title, text, links) {
     const box = document.createElement("div");
@@ -297,13 +280,10 @@
       return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
     };
   }
-  const readAloud = () => {
-    const voice = document.createElement("script");
-    voice.src = root + "shared/read-aloud.js";
-    document.body.append(voice);
-    const sound = document.createElement("script");
-    sound.src = root + "shared/sound.js";
-    document.body.append(sound);
+  // The read aloud and sound buttons
+  const buttons = () => {
+    optional("read-aloud.js");
+    optional("sound.js");
   };
   // Skills games don't follow the unit, so they load no questions. The address says class=us-history, or a unit as usual.
   async function loadSkill(courses) {
@@ -332,7 +312,8 @@
       a.href = home;
       a.hidden = set !== null;
     });
-    readAloud();
+    buttons();
+    paint(course);
     return {
       course: course.id,
       courseName: course.name,
@@ -342,6 +323,8 @@
       random: randomFrom(set === null ? null : course.id + set),
     };
   }
+  // For styles that use the color of the class
+  const paint = course => document.documentElement.style.setProperty("--course", course.color);
   function loadUnit({ needs = {}, sources = false, courses } = {}) {
     return new Promise(async done => {
       if (courses) {
@@ -371,13 +354,7 @@
       const set = setNumber(),
         from = pastUnits(at, set),
         c = await content(at.key, at.topics);
-      if (
-        c.failed ||
-        (needs.sets && c.setsFailed) ||
-        (needs.figures && c.figuresFailed) ||
-        (needs.people && c.peopleFailed)
-      )
-        return retry();
+      if (c.failed) return retry();
       if (!enough(c, needs)) {
         screen(
           "This game isn’t ready for your unit yet",
@@ -390,12 +367,13 @@
       const review = await past(at, c, set, from),
         names = Object.assign({}, ...at.course.units.map(u => u.topics));
       if (set !== null) {
-        for (const k of [...LISTS, "sources"]) c[k] = slice(c[k], k, set, at.key);
+        for (const k in SET) c[k] = slice(c[k], k, set, at.key);
         document.querySelectorAll("a[data-home]").forEach(a => {
           a.hidden = true;
         });
       }
-      readAloud(); // adds the read aloud button
+      buttons();
+      paint(at.course);
       done({
         ...c,
         review,
@@ -412,7 +390,7 @@
           const old = review[kind] || [],
             r = share(Math.min(n, c[kind].length + 1), old),
             s = kind === "questions" ? pickSources(c.sources, n) : [];
-          return shuffle([...s, ...pick(c[kind], n - r - s.length), ...pick(old, r)]);
+          return mix([...s, ...pick(c[kind], n - r - s.length), ...pick(old, r)]);
         },
         pickSources: n => pickSources(c.sources, n),
         reviewShare: share,
@@ -436,7 +414,7 @@
   }
 
   // Keeps a game's place, so a page that reloads carries on where it was. It is saved only in this browser tab, and never the student's name.
-  // It also counts how many times this device has started the same game today. How a game uses it: content/README.md, "Keeping a student's place"
+  // It also counts how many times this device has started the same game today. How a game uses it: games/README.md, "Keeping a student's place"
   const nav = performance.getEntriesByType?.("navigation")[0]?.type,
     reloaded = nav === "reload" || nav === "back_forward" || !!document.wasDiscarded;
   const PLACE = "entry ticket " + location.pathname + location.search,
@@ -484,11 +462,13 @@
   };
   window.EntryTicket = Object.assign(window.EntryTicket || {}, {
     loadUnit,
+    esc,
+    mix,
     played,
     readings,
     keep,
     site: {
-      LISTS,
+      bank, // done when Bank is ready to use
       find,
       choice,
       query,

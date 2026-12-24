@@ -1,0 +1,2444 @@
+# Human Geography, Unit 4: Political Patterns and Processes
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 4.1 Introduction to Political Geography
+
+topic: 4.1
+question: Which phrase best describes a state in political geography?
+right: A place with borders, a permanent population and its own government
+wrong: A group of people who share a language, a history and a set of traditions
+wrong: Any region where most people follow one religion
+wrong: A city that controls the farmland around it
+why: A state is a political unit with territory, people, a government and sovereignty. A nation is a group of people.
+
+topic: 4.1
+question: The Kurds share a culture and identity but live across Turkey, Iraq, Iran and Syria without a country of their own. What are they?
+right: A stateless nation
+wrong: A nation-state
+wrong: A multinational state
+wrong: A supranational organization
+why: A stateless nation is a people with a shared identity who do not have an independent state.
+
+topic: 4.1
+question: Which country is the closest to a true nation-state?
+right: Japan
+wrong: Nigeria
+wrong: Canada
+wrong: Belgium
+why: Most people in Japan share one national identity, so nation and state nearly match. The others contain several large national or ethnic groups.
+
+topic: 4.1
+question: The Navajo Nation runs its own government inside the United States. Which term fits it best?
+right: Semiautonomous region
+wrong: Multistate nation
+wrong: Nation-state
+wrong: Shatterbelt
+why: A semiautonomous region has some power to govern itself but is still part of a larger state.
+
+topic: 4.1
+question: Large Hungarian communities live in Hungary and also in Romania and Slovakia. What does this make the Hungarians?
+right: A multistate nation
+wrong: A stateless nation
+wrong: A multinational state
+wrong: An autonomous region
+why: A multistate nation has a state of its own but also stretches across the borders of other states.
+
+topic: 4.1
+question: Which country is the best example of a multinational state?
+right: Russia, which has more than 100 ethnic groups
+wrong: Iceland, where most people share one ancestry
+wrong: Japan, where nearly everyone is Japanese
+wrong: Denmark, where most people speak Danish
+why: A multinational state has two or more nations inside its borders.
+
+topic: 4.1
+question: How is a nation different from a state?
+right: A nation is a people, and a state is a country
+wrong: A nation has borders, and a state does not
+wrong: A nation has an army, and a state has a culture
+wrong: A nation is always larger than a state is
+why: A nation shares culture, history and identity. A state has land, a government and sovereignty.
+
+topic: 4.1
+question: Greenland elects its own parliament, but Denmark handles its defense. Which term fits Greenland best?
+right: Autonomous region
+wrong: Nation-state
+wrong: Stateless nation
+wrong: Failed state
+why: Greenland runs most of its own affairs but is still part of the Kingdom of Denmark.
+
+topic: 4.1
+question: Which of these is NOT needed for a place to be a state?
+right: A single shared language
+wrong: A permanent population
+wrong: A working government
+wrong: A defined territory
+why: Many states, such as Switzerland and India, have several languages.
+
+topic: 4.1
+question: Hong Kong has its own money and courts but belongs to China. In recent years China has tightened its control. What has happened to Hong Kong?
+right: It has lost some of its autonomy
+wrong: It has gained full sovereignty
+wrong: It has become a nation-state
+wrong: It has become a stateless nation
+why: Autonomy is the power to run local affairs. A larger state can expand it or take it away.
+
+# 4.2 Political Processes
+
+topic: 4.2
+question: What is sovereignty?
+right: A state’s right to govern itself without outside control
+wrong: The feeling of loyalty that people have toward their nation
+wrong: The transfer of power to regional governments
+wrong: A treaty that joins several countries together
+why: A sovereign state has the final say over its own land and people.
+
+topic: 4.2
+question: After World War I, many ethnic groups argued they should be free to choose their own government. Which idea were they using?
+right: Self-determination
+wrong: Neocolonialism
+wrong: Territoriality
+wrong: Supranationalism
+why: Self-determination is the idea that a people should be able to choose their own political status.
+
+topic: 4.2
+question: Many African countries became independent between the 1950s and 1970s. What earlier process drew most of their borders?
+right: European colonialism
+wrong: Local elections
+wrong: Devolution within African states
+wrong: United Nations votes
+why: European powers drew most of these borders while they ruled the continent, and new states usually kept them.
+
+topic: 4.2
+question: Which process turned British India into the separate states of India and Pakistan in 1947?
+right: Independence and partition
+wrong: Supranational agreement
+wrong: Neocolonialism
+wrong: Redistricting
+why: When British rule ended, the land was divided mostly along religious lines, and millions of people moved.
+
+topic: 4.2
+question: How did the breakup of empires change the world political map in the 1900s?
+right: It created many new independent states
+wrong: It joined most countries into one state
+wrong: It settled most disputes over borders
+wrong: It gave most colonies back to older empires
+why: Independence movements in Africa, Asia and elsewhere added dozens of new states.
+
+topic: 4.2
+question: Why did the number of independent states in Africa grow so quickly around 1960?
+right: Colonies won independence from European powers
+wrong: European powers divided Africa for the first time
+wrong: African empires joined to form larger countries
+wrong: The Soviet Union broke into many new countries
+why: Independence movements ended most European rule in Africa between the 1950s and 1970s.
+
+topic: 4.2
+question: The new borders of the Middle East after World War I were drawn mostly by Britain and France. What problem did this cause?
+right: The borders ignored where ethnic and religious groups lived
+wrong: The borders were moved each year to follow the rivers there
+wrong: The borders gave every ethnic group a country of its own
+wrong: The borders joined all of the lands into one large country
+why: Groups such as the Kurds were split among several states.
+
+topic: 4.2
+question: What is the main difference between colonialism and imperialism?
+right: Colonialism involves settling or directly ruling a territory
+wrong: Colonialism happens only between countries that are neighbors
+wrong: Imperialism ends when a colony writes its own constitution
+wrong: Imperialism means that a country gives land to a stateless nation
+why: Imperialism is the wider policy of extending power over others. Colonialism is one way to do it.
+
+topic: 4.2
+question: Czechoslovakia peacefully split into two countries in 1993. Which idea best explains the split?
+right: Self-determination
+wrong: Neocolonialism
+wrong: Imperialism
+wrong: Gerrymandering
+why: Leaders of the Czechs and Slovaks agreed to form separate states.
+
+topic: 4.2
+question: A country invades its neighbor and takes over its government. Which principle has it broken?
+right: Sovereignty
+wrong: Federalism
+wrong: Redistricting
+wrong: Devolution
+why: Sovereignty means that a state governs itself without outside control.
+
+# 4.3 Political Power and Territoriality
+
+topic: 4.3
+question: The Strait of Malacca is narrow, and a large share of the world’s trade passes through it by ship. What is it an example of?
+right: A choke point
+wrong: A shatterbelt
+wrong: A relict boundary
+wrong: A buffer state
+why: A choke point is a narrow passage. Whoever controls or blocks it has power over trade.
+
+topic: 4.3
+question: A powerful country no longer rules a former colony, but its companies and loans still shape that country’s economy. What is this called?
+right: Neocolonialism
+wrong: Irredentism
+wrong: Devolution
+wrong: Self-determination
+why: Neocolonialism is control through economic or political pressure instead of direct rule.
+
+topic: 4.3
+question: During the Cold War, Eastern Europe was caught between two rival powers and faced repeated instability. Which term fits the region?
+right: Shatterbelt
+wrong: Choke point
+wrong: Nation-state
+wrong: Exclusive economic zone
+why: A shatterbelt is a region under stress because stronger outside powers compete over it.
+
+topic: 4.3
+question: A community defends its homeland because its culture and way of making a living are tied to that land. Which concept does this show?
+right: Territoriality
+wrong: Gerrymandering
+wrong: Delimitation
+wrong: Time-space compression
+why: Territoriality is the connection of people, their culture and their economic systems to the land.
+
+topic: 4.3
+question: Egypt controls the Suez Canal. How does this give Egypt political power?
+right: It can affect ships moving between Europe and Asia
+wrong: It can set the laws of every country whose ships use it
+wrong: It can claim the oceans at both ends
+wrong: It can vote twice in the United Nations
+why: The canal is a choke point, so control of it brings income and influence.
+
+topic: 4.3
+question: A foreign company owns most of the mines in a poor country and sets the prices for its exports. What might a critic call this?
+right: Neocolonialism
+wrong: Self-determination
+wrong: Supranationalism
+wrong: Devolution
+why: The country is independent, but outsiders still have power over its economy.
+
+topic: 4.3
+question: In 2026, a war involving Iran sharply cut shipping through the Strait of Hormuz. Why did this matter to countries far away?
+right: Much of the world’s oil had passed through it
+wrong: It is the only route from Asia to America
+wrong: It holds the world’s largest fishing fleet
+wrong: It is the border between two large deserts
+why: Before the war, about a fifth of the oil the world uses was shipped through this narrow passage.
+
+topic: 4.3
+question: What do gang graffiti, fences and “No Trespassing” signs have in common?
+right: They show territoriality
+wrong: They show devolution
+wrong: They are supranational
+wrong: They are relict boundaries
+why: Each one tells others that a person or group controls the space.
+
+topic: 4.3
+question: Which description fits a shatterbelt?
+right: A region caught between stronger rival powers
+wrong: A region where all states share one government
+wrong: A region that has no natural resources to sell
+wrong: A region that has never had a war or a conflict
+why: Outside powers support different sides, which can keep conflicts going.
+
+topic: 4.3
+question: China lends money to other countries to build ports and railroads. Why do some critics compare this to neocolonialism?
+right: Debt may give China influence over the borrowers
+wrong: China sends settlers to form new colonies there
+wrong: The borrowers must adopt the Chinese language
+wrong: The projects are built only inside of China
+why: A country that owes a great deal may feel pressure to follow the lender’s wishes. Others see the loans as useful aid.
+
+# 4.4 Defining Political Boundaries
+
+topic: 4.4
+question: The border between North and South Korea was imposed by outside powers after World War II and split one cultural group. Which type of boundary is it?
+right: Superimposed
+wrong: Antecedent
+wrong: Relict
+wrong: Consequent
+why: A superimposed boundary is placed on an area by outsiders who ignore the cultural patterns already there.
+
+topic: 4.4
+question: The Berlin Wall no longer divides Germany, but its path can still be seen in the city. Which type of boundary is it now?
+right: Relict
+wrong: Subsequent
+wrong: Geometric
+wrong: Antecedent
+why: A relict boundary no longer works as a border but still leaves a mark on the landscape.
+
+topic: 4.4
+question: Much of the border between the United States and Canada follows the 49th parallel. Which type of boundary is this?
+right: Geometric
+wrong: Relict
+wrong: Consequent
+wrong: Subsequent
+why: A geometric boundary follows a straight line or arc, such as a line of latitude.
+
+topic: 4.4
+question: A boundary was drawn before many people had settled in the area. Which type is it?
+right: Antecedent
+wrong: Subsequent
+wrong: Superimposed
+wrong: Relict
+why: Antecedent means “coming before”. The boundary existed before most of the settlement did.
+
+topic: 4.4
+question: A border is drawn to separate two groups that already speak different languages. Which type of boundary is this?
+right: Consequent
+wrong: Antecedent
+wrong: Geometric
+wrong: Relict
+why: A consequent boundary is drawn to match an existing cultural division, such as language or religion.
+
+topic: 4.4
+question: A border between two villages slowly shifted as people settled and their cultures developed. Which type of boundary is this?
+right: Subsequent
+wrong: Antecedent
+wrong: Relict
+wrong: Superimposed
+why: A subsequent boundary forms or changes while an area is being settled and its cultures are developing.
+
+topic: 4.4
+question: Mountains separate Chile from Argentina, and their border mostly follows the peaks. What kind of feature is the border based on?
+right: A physical feature
+wrong: A line of latitude
+wrong: A religious divide
+wrong: A voting district
+why: Borders often follow mountains, rivers or deserts.
+
+topic: 4.4
+question: Why might a river make a poor boundary?
+right: Its course can shift over time
+wrong: It can be seen from both sides
+wrong: It is too easy to find on a map
+wrong: It keeps people from trading
+why: When the Rio Grande moved, the US and Mexico argued for a century over which country owned some of the land.
+
+topic: 4.4
+question: Hadrian’s Wall once marked the edge of Roman Britain. Today it is a tourist site. What is it?
+right: A relict boundary
+wrong: An antecedent boundary
+wrong: A geometric boundary
+wrong: A subsequent boundary
+why: It no longer works as a border, but it can still be seen on the landscape.
+
+topic: 4.4
+question: The border between Haiti and the Dominican Republic roughly divides French Creole speakers from Spanish speakers. Which two words describe it best?
+right: Consequent and cultural
+wrong: Geometric and relict
+wrong: Antecedent and physical
+wrong: Superimposed and maritime
+why: A consequent boundary follows a cultural divide, such as language or religion.
+
+topic: 4.4
+question: Which boundary would be easiest to draw using only latitude and longitude?
+right: Geometric
+wrong: Consequent
+wrong: Subsequent
+wrong: Relict
+why: Geometric boundaries are straight lines or arcs that ignore physical and cultural features.
+
+topic: 4.4
+question: The US and Britain made the 49th parallel a border through lands where Native peoples already lived. To those peoples, which type of boundary was it?
+right: Superimposed
+wrong: Antecedent
+wrong: Subsequent
+wrong: Consequent
+why: Outsiders drew the line across lands that Native nations already used. The same boundary can be classified in different ways.
+
+# 4.5 The Function of Political Boundaries
+
+topic: 4.5
+question: Two countries put up fences, signs and checkpoints along their shared border. Which step in making a boundary is this?
+right: Demarcating
+wrong: Defining
+wrong: Delimiting
+wrong: Redistricting
+why: Defining puts the border in words, delimiting draws it on a map, and demarcating marks it on the ground.
+
+topic: 4.5
+question: Under the UN Convention on the Law of the Sea, how far from its coast can a country’s exclusive economic zone reach?
+right: 200 nautical miles
+wrong: 3 nautical miles
+wrong: 12 nautical miles
+wrong: 1,000 nautical miles
+why: A country controls resources such as fish and oil up to 200 nautical miles out. Its territorial sea reaches only 12.
+
+topic: 4.5
+question: At the Berlin Conference of 1884 to 1885, European powers set rules for claiming land in Africa. What was one lasting effect?
+right: Borders that split some ethnic groups and combined others
+wrong: Borders that closely matched the languages people spoke
+wrong: An immediate end to European rule in Africa
+wrong: One government that ruled most of the continent together
+why: The borders followed European interests, not African cultures, and that has added to later conflicts.
+
+topic: 4.5
+question: Several countries claim the same islands in the South China Sea. Why does owning small islands matter so much?
+right: They can support claims to fish, oil and shipping routes
+wrong: They are home to most of the people who live in the region
+wrong: They hold the capital cities and main airports of the region
+wrong: They mark the line between two continents
+why: Land can be the basis for maritime claims, so ownership of islands can affect who uses the sea around them.
+
+topic: 4.5
+question: What is the main purpose of the demilitarized zone (DMZ) between North and South Korea?
+right: To keep the two armies apart
+wrong: To let people cross freely for work
+wrong: To serve as a shared capital city
+wrong: To mark where two languages meet
+why: A demilitarized zone is a strip of land where military activity is limited to lower the risk of fighting.
+
+topic: 4.5
+question: In what order are boundaries usually made?
+right: Define, delimit, demarcate, administer
+wrong: Administer, demarcate, define, delimit
+wrong: Demarcate, define, administer, delimit
+wrong: Delimit, administer, demarcate, define
+why: First comes the agreement in words, then the line on a map, then markers on the ground and then day-to-day control.
+
+topic: 4.5
+question: Two countries agree on where their border is, but argue over how to handle migrants who cross it. Which kind of dispute is this?
+right: Operational
+wrong: Locational
+wrong: Definitional
+wrong: Allocational
+why: An operational dispute is about how a border should work.
+
+topic: 4.5
+question: An oil field lies under the border of two countries, and each says the other is taking too much. Which kind of dispute is this?
+right: Allocational
+wrong: Definitional
+wrong: Locational
+wrong: Operational
+why: Allocational disputes are about how to divide resources along a border.
+
+topic: 4.5
+question: Within how many nautical miles of its coast can a country enforce nearly all of its own laws?
+right: 12
+wrong: 24
+wrong: 200
+wrong: 350
+why: This is the territorial sea. Ships from other countries may still pass through peacefully.
+
+topic: 4.5
+question: China built islands on top of reefs in the South China Sea and put runways on them. What is the most likely reason?
+right: To strengthen its claims to the sea around them
+wrong: To protect the reefs from ships that catch fish
+wrong: To give the islands to countries nearby
+wrong: To move its capital city closer to the ocean
+why: An international court ruled in 2016 that China’s broad claims had no legal basis. China rejected the ruling.
+
+topic: 4.5
+question: How do open borders inside much of Europe affect daily life?
+right: People can work in one country and live in another
+wrong: People must show a passport each time they shop
+wrong: People may not leave their own country to work
+wrong: People in each country must speak one language
+why: The Schengen Area lets people cross most borders without a passport check.
+
+# 4.6 Internal Boundaries
+
+topic: 4.6
+question: A party in power draws oddly shaped voting districts so that it will win more seats. What is this called?
+right: Gerrymandering
+wrong: Reapportionment
+wrong: Devolution
+wrong: Delimitation
+why: Gerrymandering means drawing voting districts to give one party or group an advantage.
+
+topic: 4.6
+question: Why do US states usually redraw congressional districts every ten years?
+right: The census shows how the population has changed
+wrong: The Constitution changes the number of senators per state
+wrong: Each new president draws a new map
+wrong: International treaties require it
+why: New census counts change how many House seats each state gets and where people live within it.
+
+topic: 4.6
+question: Mapmakers spread one party’s voters thinly over many districts so they rarely win any of them. What is this strategy called?
+right: Cracking
+wrong: Packing
+wrong: Annexing
+wrong: Zoning
+why: Cracking spreads voters out. Packing does the opposite and crowds them into a few districts.
+
+topic: 4.6
+question: What does redistricting mean?
+right: Drawing new lines for voting districts
+wrong: Counting every person in the country
+wrong: Moving voters to a different state
+wrong: Adding seats to the Senate
+why: Districts are redrawn so that each one holds about the same number of people.
+
+topic: 4.6
+question: A mapmaker crowds most of one party’s voters into a single district. What is this strategy called?
+right: Packing
+wrong: Cracking
+wrong: Partition
+wrong: Annexation
+why: The party wins that one district easily but has fewer voters left to compete in the others.
+
+topic: 4.6
+question: A state’s population does not grow as fast as the rest of the country’s. What might happen after the census?
+right: It could lose seats in the House of Representatives
+wrong: It could lose both of its seats in the US Senate
+wrong: It could be joined to another state that is growing
+wrong: It could be divided into two states with new capitals
+why: The 435 House seats are divided by population. Each state always has two senators.
+
+topic: 4.6
+question: Several states now use independent commissions to draw voting districts. What are they trying to prevent?
+right: Gerrymandering
+wrong: Reapportionment
+wrong: The census
+wrong: Early voting
+why: The goal is to keep politicians from choosing their own voters. Colorado has used commissions since 2021.
+
+topic: 4.6
+question: In 2019, the US Supreme Court ruled that federal courts can’t decide cases about gerrymandering that favors a political party. Who can still limit it?
+right: State courts, voters and lawmakers
+wrong: The United Nations and NATO
+wrong: The president acting alone
+wrong: The US Census Bureau
+why: In Rucho v. Common Cause, the court left the issue to states and Congress. Racial gerrymandering can still be challenged in federal court.
+
+topic: 4.6
+question: One party wins 55 percent of a state’s votes but only 3 of its 10 seats. What should a geographer look at first?
+right: How the district lines are drawn
+wrong: How large the state’s cities are
+wrong: How many people moved out
+wrong: How long the voting day lasted
+why: Lines can waste one party’s votes through packing and cracking.
+
+topic: 4.6
+question: How are reapportionment and redistricting different?
+right: One divides seats among states, and the other redraws the lines
+wrong: One redraws the lines, and the other counts the people who live there
+wrong: One is done by voters each year, and the other is done by judges
+wrong: One chooses the president, and the other chooses each governor
+why: Reapportionment happens first, after each census. Then states redraw their district lines.
+
+# 4.7 Forms of Governance
+
+topic: 4.7
+question: Which feature best describes a unitary state?
+right: Most power is held by the central government
+wrong: Power is shared with strong regional governments that set laws
+wrong: Several countries share one government
+wrong: Each city makes its own foreign policy
+why: Unitary states are centralized and top-down. France is a common example.
+
+topic: 4.7
+question: Why might a large country with many ethnic groups choose a federal system?
+right: Regions can make some decisions that fit local needs
+wrong: The national government can make every decision quickly
+wrong: It removes the need for internal boundaries
+wrong: It makes all regions share one language
+why: Federal states spread power out, which can help different regions feel represented.
+
+topic: 4.7
+question: Which two countries are both federal states?
+right: United States and Germany
+wrong: France and Japan
+wrong: France and Germany
+wrong: Japan and the United States
+why: The United States and Germany divide power between national and state governments. France and Japan are unitary.
+
+topic: 4.7
+question: Which statement about federal states is accurate?
+right: Regional governments have their own powers
+wrong: The capital city makes every local decision
+wrong: They are always larger than unitary states
+wrong: They have no national government
+why: In a federal state, both national and regional governments have powers of their own.
+
+topic: 4.7
+question: A national government sets one school plan that every town must follow. Which form of government does this fit best?
+right: Unitary
+wrong: Federal
+wrong: Stateless
+wrong: Supranational
+why: A top-down decision for the whole country is typical of a unitary state.
+
+topic: 4.7
+question: Which system would most likely let regions choose their own official languages?
+right: Federal
+wrong: Unitary
+wrong: Colonial
+wrong: Centralized
+why: Federal states share power with regions. In India, for example, states choose their official languages.
+
+topic: 4.7
+question: What is one advantage of a unitary state?
+right: Laws can be put in place quickly across the country
+wrong: Each region can write its own laws and constitution
+wrong: Local leaders can ignore the national government
+wrong: Many different ethnic groups can rule themselves
+why: One central government makes most decisions, so services tend to be alike everywhere.
+
+topic: 4.7
+question: In a unitary state, where are new roads, jobs and museums most likely to be concentrated?
+right: Around the capital city
+wrong: In the smallest villages
+wrong: Evenly in every region
+wrong: Along the farthest border
+why: When power is centered in one city, investment often follows. Paris is a common example.
+
+topic: 4.7
+question: Why does a small country with one main ethnic group often choose a unitary system?
+right: It has less need to share power among regions
+wrong: It has no need for any kind of local services
+wrong: It has too many languages for a federal system
+wrong: It has to follow the laws of its larger neighbors
+why: Many small and less diverse states are unitary, though there are exceptions.
+
+topic: 4.7
+question: Marijuana is legal in Colorado but not in some nearby states. What does this show about the US?
+right: Power is shared between national and state governments
+wrong: Power is held almost fully by the national government
+wrong: States have the same laws on every subject
+wrong: States are independent countries with open borders
+why: In a federal system, laws can differ from place to place.
+
+# 4.8 Defining Devolutionary Factors
+
+topic: 4.8
+question: Which situation is the best example of irredentism?
+right: A state claims land next door because people of its ethnic group live there
+wrong: A state joins a trade agreement so that its companies can sell to its neighbors
+wrong: A state gives a region its own parliament
+wrong: A state moves its capital to a new city
+why: Irredentism is a claim to territory in another state based on shared ethnicity or history.
+
+topic: 4.8
+question: Mountains and islands can make it harder to hold a country together. Why?
+right: They separate groups, which can build strong regional identities
+wrong: They always make a country wealthier than its neighbors
+wrong: They stop neighboring countries from trading or sharing river water
+wrong: They force all people to live in one city
+why: Physical barriers can limit contact between groups, and distinct regions may then ask for more self-rule.
+
+topic: 4.8
+question: Many people in Catalonia want independence from Spain. They point to their own language and strong regional economy. Which factor is this?
+right: Ethnic separatism
+wrong: Ethnic cleansing
+wrong: Supranationalism
+wrong: Neocolonialism
+why: Ethnic separatism is a push by a group with a distinct identity to gain self-rule or leave the state.
+
+topic: 4.8
+question: A government uses violence to drive a minority group out of a region. What is this called?
+right: Ethnic cleansing
+wrong: Ethnic enclave
+wrong: Self-determination
+wrong: Devolution
+why: Ethnic cleansing took place in Bosnia in the 1990s. It can break a state apart and create refugees.
+
+topic: 4.8
+question: A wealthy region complains that its taxes support poorer regions, and it asks for more self-rule. Which kind of devolutionary factor is this?
+right: Economic
+wrong: Physical geography
+wrong: Terrorism
+wrong: Irredentism
+why: Economic differences between regions can lead people to want more local control.
+
+topic: 4.8
+question: Russia took Crimea from Ukraine in 2014 and said it was protecting Russian speakers. Which idea did it use to justify this?
+right: Irredentism
+wrong: Supranationalism
+wrong: Economies of scale
+wrong: Redistricting
+why: Irredentism is a claim to land in another state based on shared ethnicity or history. Most countries still see Crimea as part of Ukraine.
+
+topic: 4.8
+question: In the 1990s, Serb forces drove Bosnian Muslims from their homes to create all-Serb areas. What was this?
+right: Ethnic cleansing
+wrong: Irrigation reform
+wrong: Chain migration
+wrong: Cultural convergence
+why: The violence included a genocide at Srebrenica in 1995.
+
+topic: 4.8
+question: How can terrorism lead a government to give up some control over a region?
+right: Leaders may offer self-rule in return for peace
+wrong: Leaders may build a better road to the region
+wrong: Leaders may end all elections in the capital
+wrong: Leaders may join a trade agreement with it
+why: In Northern Ireland, for example, a 1998 peace deal created a shared local government.
+
+topic: 4.8
+question: Which factor best explains why Alaska or Hawaii might feel far from the rest of the US?
+right: Physical geography
+wrong: Ethnic cleansing
+wrong: Irredentism
+wrong: Terrorism
+why: Distance, water and mountains can separate a region from the rest of a country.
+
+topic: 4.8
+question: A region with its own language lost factories and jobs while the capital grew rich. Which pair of factors might lead it to ask for self-rule?
+right: Economic problems and ethnic separatism
+wrong: Good harvests and a shared religion
+wrong: National pride and equal public services
+wrong: Free trade and a common military
+why: Devolution often has more than one cause.
+
+# 4.9 Challenges to Sovereignty
+
+topic: 4.9
+question: The United Kingdom gave Scotland its own parliament with power over some local matters. What is this an example of?
+right: Devolution
+wrong: Annexation
+wrong: Colonialism
+wrong: Supranationalism
+why: Devolution moves some power from the central government to a regional one.
+
+topic: 4.9
+question: Which is the best example of a supranational organization?
+right: European Union
+wrong: French Republic
+wrong: United States of America
+wrong: Province of Quebec
+why: A supranational organization is made up of several countries that work together toward shared goals.
+
+topic: 4.9
+question: How can joining the European Union limit a country’s sovereignty?
+right: The country must follow some shared rules and laws
+wrong: The country must give up its own official language
+wrong: The country can no longer hold elections
+wrong: The country must close its borders to members
+why: Members gain benefits such as easier trade, but they agree to follow some decisions made together.
+
+topic: 4.9
+question: In 1991 one large state broke apart into 15 independent countries. Which state was it?
+right: Soviet Union
+wrong: Yugoslavia
+wrong: Sudan
+wrong: Nigeria
+why: The breakup of the Soviet Union created 15 countries, including Russia, Ukraine and Kazakhstan.
+
+topic: 4.9
+question: What is the main purpose of NATO?
+right: Shared military defense
+wrong: Lower prices for oil
+wrong: Protection of Arctic wildlife
+wrong: A shared currency for members
+why: NATO is a military alliance. Its members agree that an attack on one is treated as an attack on all.
+
+topic: 4.9
+question: Eight countries with land in the far north discuss environmental issues together. Which organization is this?
+right: Arctic Council
+wrong: African Union
+wrong: ASEAN
+wrong: NATO
+why: Protecting the environment often takes cooperation across borders, which is one reason supranational groups form.
+
+topic: 4.9
+question: How have social media and cell phones affected states?
+right: They help people organize movements for change
+wrong: They keep people from hearing news from abroad
+wrong: They make borders stronger than ever before
+wrong: They have ended the need for governments
+why: Better communication has helped spread democracy movements, separatist movements and international cooperation.
+
+topic: 4.9
+question: Why did the United Kingdom vote to leave the European Union in 2016?
+right: Many voters wanted more control over laws and immigration
+wrong: Many voters wanted to start using the euro as money
+wrong: Many voters wanted to create a larger European army
+wrong: Many voters wanted Scotland to become independent
+why: Supporters of leaving argued that EU membership limited the country’s sovereignty.
+
+topic: 4.9
+question: Which problem is most likely to push countries to work together in a supranational organization?
+right: Climate change
+wrong: A city’s school lunches
+wrong: A state’s speed limits
+wrong: A town’s water bills
+why: Some problems cross borders, and no one country can solve them alone.
+
+topic: 4.9
+question: Spain lets the Basque Country collect its own taxes and run its own police. What is this an example of?
+right: Devolution
+wrong: Supranationalism
+wrong: Imperialism
+wrong: Irredentism
+why: A central government moved some of its power to a region.
+
+topic: 4.9
+question: Finland and Sweden stayed out of military alliances for decades but joined NATO in 2023 and 2024. What was the main reason?
+right: Russia’s invasion of Ukraine
+wrong: The end of the Cold War
+wrong: A drop in the price of oil
+wrong: A vote to leave the EU
+why: The invasion made both countries worry about their own security.
+
+topic: 4.9
+question: How do countries in ASEAN or the EU gain economies of scale?
+right: They trade in one large market and share costs
+wrong: They keep companies small and close to home
+wrong: They tax goods that come from other members
+wrong: They make every product inside each country
+why: Larger markets let companies produce more at a lower cost for each item.
+
+# 4.10 Consequences of Centrifugal and Centripetal Forces
+
+topic: 4.10
+question: Which of these is most likely to act as a centripetal force in a country?
+right: A national holiday that most people celebrate
+wrong: A civil war between two regions
+wrong: A large income gap between north and south
+wrong: A strong movement for one region to break away
+why: Centripetal forces pull people together. Centrifugal forces push them apart.
+
+topic: 4.10
+question: Which of these is most likely to act as a centrifugal force in a country?
+right: Fighting between ethnic groups over control of government
+wrong: A highway and rail system that links every region of the country
+wrong: A national team that wins the World Cup
+wrong: A school system that teaches a shared history
+why: Centrifugal forces divide a country and can weaken the state.
+
+topic: 4.10
+question: A government can no longer provide security or basic services, and armed groups control much of the land. What is this called?
+right: A failed state
+wrong: A federal state
+wrong: A nation-state
+wrong: A unitary state
+why: Strong centrifugal forces can lead to a failed state, where the government has lost real control.
+
+topic: 4.10
+question: A government builds rail lines and hospitals in regions that were ignored before. What is the most likely effect?
+right: People there feel more connected to the state
+wrong: The regions lose contact with the capital
+wrong: The state becomes a stateless nation
+wrong: The national borders move outward
+why: Fairer infrastructure is linked to centripetal forces, which bring a country together.
+
+topic: 4.10
+question: One country’s people are split between two religions. When could religion act as a centrifugal force?
+right: When the two groups fight for political power
+wrong: When both groups celebrate national holidays
+wrong: When leaders from both groups form a government together
+wrong: When laws protect both groups equally
+why: The same trait can unite or divide a country. It divides when it turns groups against each other.
+
+topic: 4.10
+question: Which policy would best act as a centripetal force in a divided country?
+right: Sharing oil money fairly among all regions
+wrong: Teaching only the history of the largest group
+wrong: Building new roads only near the capital
+wrong: Banning the languages of small groups
+why: Fair treatment makes people in every region feel that they belong.
+
+topic: 4.10
+question: What is ethnonationalism?
+right: Loyalty to a nation that is based on shared ancestry
+wrong: Loyalty to a group of countries that share a market
+wrong: A plan to divide power evenly among the regions
+wrong: A law that gives citizenship to every person born there
+why: It can unite one ethnic group, but it can also leave out others.
+
+topic: 4.10
+question: Somalia had no working central government from 1991 to 2012. Which term describes it in those years?
+right: Failed state
+wrong: Nation-state
+wrong: Federal state
+wrong: Autonomous region
+why: Armed groups controlled much of the land, and basic services broke down.
+
+topic: 4.10
+question: The same force can unite one group and divide a country. Which example shows this?
+right: A strong regional language in one province
+wrong: A national highway that links every city
+wrong: A national team that wins the World Cup
+wrong: A constitution that protects everyone
+why: A regional language can bring the people of the region together and set them apart from the rest of the country.
+
+topic: 4.10
+question: A country’s wealthy south and poor north grow further apart. What is this gap called?
+right: Uneven development
+wrong: Cultural cohesion
+wrong: Redistricting
+wrong: Self-determination
+why: Large gaps between regions can act as a centrifugal force.
+
+topic: 4.10
+question: After the 1994 genocide, Rwanda removed ethnic labels from identity cards. What was the goal?
+right: To build a shared national identity
+wrong: To divide the country into two states
+wrong: To prepare for rule by another country
+wrong: To make one ethnic group more powerful
+why: Leaders hoped that seeing everyone as Rwandan would act as a centripetal force.
+
+# 4.1 Introduction to Political Geography
+
+topic: 4.1
+picture: largest-ethnic-group.svg
+describe: Bar chart of the share of people in each country’s largest ethnic group. Japan: 98.1 percent, counted by nationality. Poland: 96.9 percent. Kazakhstan: 68 percent. Bosnia and Herzegovina: 50.1 percent. Nigeria: 30 percent.
+credit: Chart made for this site. Data: CIA World Factbook, 2020, public domain.
+question: Based only on the chart, which country comes closest to being a nation-state?
+right: Japan
+wrong: Nigeria
+wrong: Kazakhstan
+wrong: Bosnia and Herzegovina
+why: In a nation-state, the state’s borders closely match one nation. Real countries are rarely a perfect fit, and Japan has minority groups too.
+
+topic: 4.1
+picture: kurdish-area.svg
+describe: Map titled Where many Kurds live. A shaded area crosses the borders of southeastern Turkey, northern Syria, northern Iraq and western Iran. No country has the shape of the shaded area.
+credit: Map made for this site. Borders: Natural Earth, public domain. The area is approximate.
+question: Which term best describes the people shown on this map?
+right: A stateless nation
+wrong: A nation-state
+wrong: A multinational state
+wrong: A supranational group
+why: About 30 million or more Kurds share a culture but have no country of their own.
+
+# 4.2 Political Processes
+
+topic: 4.2
+picture: un-members.svg
+describe: Column chart of the number of member countries in the United Nations. 1945: 51. 1960: 99. 1980: 154. 1990: 159. 2000: 189. 2011: 193.
+credit: Chart made for this site. Data: United Nations.
+question: What best explains most of the growth between 1945 and 1980?
+right: Colonies in Africa and Asia became independent
+wrong: European countries split into smaller states
+wrong: Many countries joined the European Union
+wrong: Large countries merged with their neighbors
+why: Decolonization created dozens of new states, and most of them joined the United Nations soon after independence.
+
+topic: 4.2
+picture: un-members.svg
+describe: Column chart of the number of member countries in the United Nations. 1945: 51. 1960: 99. 1980: 154. 1990: 159. 2000: 189. 2011: 193.
+credit: Chart made for this site. Data: United Nations.
+question: Which events best explain the jump between 1990 and 2000?
+right: The breakup of the Soviet Union and Yugoslavia
+wrong: The end of the First World War
+wrong: The independence of India and Pakistan
+wrong: The creation of the African Union
+why: New states formed as these countries broke apart in the 1990s, and many of them joined the United Nations.
+
+topic: 4.2
+quote: The peoples of Austria-Hungary, whose place among the nations we wish to see safeguarded and assured, should be accorded the freest opportunity to autonomous development.
+credit: US President Woodrow Wilson, speech to Congress, January 1918
+question: Which idea does this passage support?
+right: Self-determination
+wrong: Colonialism
+wrong: Gerrymandering
+wrong: Neocolonialism
+why: Self-determination is the idea that a people should be able to choose their own government. Several new states formed from Austria-Hungary after the war.
+
+topic: 4.2
+quote: All Members shall refrain in their international relations from the threat or use of force against the territorial integrity or political independence of any state …
+credit: Charter of the United Nations, Article 2, 1945
+question: Which idea does this passage protect?
+right: State sovereignty
+wrong: Neocolonialism
+wrong: Irredentism
+wrong: Regional devolution
+why: The charter says that no country may use force to take another’s land or control its government.
+
+# 4.3 Political Power and Territoriality
+
+topic: 4.3
+picture: sea-route-asia.svg
+describe: Map of Southeast Asia. A dotted ship route runs from the Indian Ocean to the South China Sea through a narrow passage between Malaysia and the Indonesian island of Sumatra.
+credit: Map made for this site. Borders: Natural Earth, public domain. Route is approximate.
+question: Why does the narrow passage on this route give nearby countries political power?
+right: They could slow or block a large flow of world trade
+wrong: They own every ship that passes through it
+wrong: They can collect income taxes from most of Asia
+wrong: They can stop other countries from building large navies
+why: This is the Strait of Malacca. A narrow passage that much traffic must use is called a choke point.
+
+topic: 4.3
+picture: oil-choke-points.svg
+describe: Bar chart of oil shipped along three sea routes, in millions of barrels each day. Strait of Malacca, in Southeast Asia: 23.7 in 2023 and 23.2 in early 2025. Bab el-Mandeb, into the Red Sea: 8.6 and 4.2. Cape of Good Hope, around Africa: 6.0 and 9.1.
+credit: Chart made for this site. Data: US Energy Information Administration, public domain.
+question: Armed groups began attacking ships near Bab el-Mandeb in late 2023. What did many shippers do?
+right: They took the longer route around Africa
+wrong: They stopped shipping oil to all countries
+wrong: They moved more oil through the Red Sea
+wrong: They sent their ships through Panama
+why: Traffic at the choke point fell by half, while traffic around the Cape of Good Hope rose.
+
+topic: 4.3
+picture: oil-choke-points.svg
+describe: Bar chart of oil shipped along three sea routes, in millions of barrels each day. Strait of Malacca, in Southeast Asia: 23.7 in 2023 and 23.2 in early 2025. Bab el-Mandeb, into the Red Sea: 8.6 and 4.2. Cape of Good Hope, around Africa: 6.0 and 9.1.
+credit: Chart made for this site. Data: US Energy Information Administration, public domain.
+question: What does this chart show about choke points?
+right: Trouble in one small place can change world trade
+wrong: Every choke point carries the same amount of oil
+wrong: Closing a choke point has no effect on shipping
+wrong: Choke points matter only to the nearest countries
+why: Narrow passages give power to whoever can block them. The detour costs time and money.
+
+# 4.4 Defining Political Boundaries
+
+topic: 4.4
+picture: africa-borders.svg
+describe: Map of northern Africa. Long stretches of the borders of Algeria, Libya, Egypt, Mali, Niger, Chad and Sudan are straight lines.
+credit: Map made for this site. Borders: Natural Earth, public domain.
+question: Which type of boundary do the long, straight borders on this map show?
+right: Geometric
+wrong: Relict
+wrong: Consequent
+wrong: Antecedent
+why: Geometric boundaries follow straight lines or lines of latitude and longitude instead of rivers, mountains or cultural groups.
+
+topic: 4.4
+picture: africa-borders.svg
+describe: Map of northern Africa. Long stretches of the borders of Algeria, Libya, Egypt, Mali, Niger, Chad and Sudan are straight lines.
+credit: Map made for this site. Borders: Natural Earth, public domain.
+question: Many of these borders were drawn by European powers. What problem did that often cause?
+right: Ethnic groups were split up or forced together
+wrong: Every country ended up the same size
+wrong: Rivers and mountains changed their courses
+wrong: No country was able to reach the sea
+why: These are superimposed boundaries. They were placed over existing cultural patterns with little regard for the people living there.
+
+topic: 4.4
+picture: korea-border.svg
+describe: Map of the Korean Peninsula. A dashed line marks 38 degrees north, straight across the middle. A thick line, the demilitarized zone since 1953, runs near it at an angle from coast to coast. Pyongyang is north of the line, and Seoul is just south of it.
+credit: Map made for this site. Borders: Natural Earth, public domain. The zone is simplified.
+question: In 1945, the US and the Soviet Union divided Korea at the dashed line. Which two types of boundary was it?
+right: Geometric and superimposed
+wrong: Relict and subsequent
+wrong: Antecedent and consequent
+wrong: Consequent and geometric
+why: It followed a line of latitude, and outside powers forced it on people who shared one culture.
+
+# 4.5 The Function of Political Boundaries
+
+topic: 4.5
+picture: sea-zones.svg
+describe: Diagram of the sea off the coast of Country A. One line is 12 nautical miles from shore and another is 200 nautical miles from shore. Ship X is about 100 nautical miles from shore. The high seas begin past 200.
+credit: Diagram made for this site, based on the UN Convention on the Law of the Sea.
+question: Ship X is from another country. What may it do without asking Country A?
+right: Sail through the area
+wrong: Catch fish to sell
+wrong: Drill for oil in the seabed
+wrong: Claim the water for its own country
+why: Ship X is in Country A’s exclusive economic zone. Country A controls the resources there, but other countries’ ships may pass through.
+
+topic: 4.5
+picture: korea-border.svg
+describe: Map of the Korean Peninsula. A dashed line marks 38 degrees north, straight across the middle. A thick line, the demilitarized zone since 1953, runs near it at an angle from coast to coast. Pyongyang is north of the line, and Seoul is just south of it.
+credit: Map made for this site. Borders: Natural Earth, public domain. The zone is simplified.
+question: How does the thick line affect contact between the two sides?
+right: It cuts off almost all travel and trade
+wrong: It lets workers cross freely each day
+wrong: It joins the two countries in one market
+wrong: It marks a park shared by both countries
+why: The demilitarized zone keeps the armies apart. Few people have been allowed to cross it since 1953.
+
+topic: 4.5
+picture: overlapping-sea-claims.svg
+describe: Diagram of a sea between two coasts, P and Q, that are 300 nautical miles apart. Each country claims 200 nautical miles from its coast. The claims overlap in the middle 100 miles. A natural gas field, marked 1, lies in the overlap.
+credit: Diagram made for this site. The countries are made up.
+question: Why might P and Q argue over the gas field?
+right: Their exclusive economic zones overlap there
+wrong: Their territorial seas overlap there
+wrong: It lies in the high seas, open to everyone
+wrong: It lies on land that both countries rule
+why: Each may claim resources up to 200 nautical miles from its coast, but the sea is only 300 wide.
+
+topic: 4.5
+picture: overlapping-sea-claims.svg
+describe: Diagram of a sea between two coasts, P and Q, that are 300 nautical miles apart. Each country claims 200 nautical miles from its coast. The claims overlap in the middle 100 miles. A natural gas field, marked 1, lies in the overlap.
+credit: Diagram made for this site. The countries are made up.
+question: The countries want to solve this problem fairly. Which plan are they most likely to agree on?
+right: Draw a line halfway between the two coasts
+wrong: Give all of the sea to the larger country
+wrong: Let ships from any country take the gas
+wrong: Move each country’s coast back by 50 miles
+why: A median line is a common answer when two zones overlap. Some countries share the resources instead.
+
+# 4.6 Internal Boundaries
+
+topic: 4.6
+picture: voting-districts.svg
+describe: Diagram of the same 15 voters divided into 3 districts in two ways. 6 voters support the Square Party and 9 support the Circle Party. In Map A, each district has 2 squares and 3 circles, and Circles win all 3 seats. In Map B, two districts have 3 squares and 2 circles, and one district has 5 circles. Squares win 2 seats and Circles win 1.
+credit: Diagram made for this site, using imaginary voters.
+question: The voters are the same in both maps. Why does the Square Party win more seats in Map B?
+right: The district lines were drawn to favor it
+wrong: More people voted for it in Map B
+wrong: Map B has more districts than Map A
+wrong: Some Circle voters moved to another state
+why: Drawing district lines to help one party is called gerrymandering. It can change who wins without changing a single vote.
+
+topic: 4.6
+picture: voting-districts.svg
+describe: Diagram of the same 15 voters divided into 3 districts in two ways. 6 voters support the Square Party and 9 support the Circle Party. In Map A, each district has 2 squares and 3 circles, and Circles win all 3 seats. In Map B, two districts have 3 squares and 2 circles, and one district has 5 circles. Squares win 2 seats and Circles win 1.
+credit: Diagram made for this site, using imaginary voters.
+question: In Map B, one district holds five Circle voters and no Square voters. What is this strategy called?
+right: Packing
+wrong: Cracking
+wrong: Reapportionment
+wrong: Devolution
+why: Packing crowds one party’s voters into a few districts, so they win those by a lot and have fewer voters everywhere else.
+
+topic: 4.6
+picture: massachusetts-district-1812.jpg
+describe: Drawing from an 1812 newspaper. A voting district in Massachusetts winds around in a long, thin curve. The artist has added wings, claws and a head with sharp teeth, so that it looks like a monster. Town names, such as Salem, Andover and Haverhill, are written along its body.
+credit: Elkanah Tisdale, Boston Gazette, March 26, 1812. Public domain.
+question: Why did the artist draw this voting district as a monster?
+right: To mock a shape drawn to help one party win
+wrong: To show that the area had dangerous animals
+wrong: To warn that the coastline was changing
+wrong: To celebrate a new national boundary
+why: Governor Elbridge Gerry signed the law creating the district. His name plus “salamander” gave us the word gerrymander.
+
+topic: 4.6
+picture: district-populations.svg
+describe: Table of three voting districts in one state. In the 2010 census, each district had 710,000 people. In the 2020 census, District 1 had 905,000, District 2 had 698,000 and District 3 had 584,000.
+credit: Table made for this site. The state is made up.
+question: What must the state do after the 2020 census?
+right: Redraw the lines so the districts are equal in size
+wrong: Keep the lines the same so voters aren’t confused
+wrong: Give District 3 more votes than the other districts
+wrong: Ask people in District 1 to move to District 3
+why: Districts must have about the same number of people, so that each vote counts equally.
+
+topic: 4.6
+picture: district-populations.svg
+describe: Table of three voting districts in one state. In the 2010 census, each district had 710,000 people. In the 2020 census, District 1 had 905,000, District 2 had 698,000 and District 3 had 584,000.
+credit: Table made for this site. The state is made up.
+question: Before the lines change, whose votes count the least?
+right: Voters in District 1
+wrong: Voters in District 2
+wrong: Voters in District 3
+wrong: Voters in Districts 2 and 3
+why: District 1 has the most people but still elects just one representative, so each vote there has less weight.
+
+# 4.7 Forms of Governance
+
+topic: 4.7
+quote: The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people.
+credit: Constitution of the United States, Tenth Amendment, 1791
+question: Which form of government does this passage describe?
+right: Federal, with power shared between levels
+wrong: Unitary, with power held by the center
+wrong: A stateless nation without its own borders
+wrong: A supranational union of countries
+why: In a federal state, regional governments keep some powers of their own. The amendment leaves many powers to the states.
+
+topic: 4.7
+picture: largest-ethnic-group.svg
+describe: Bar chart of the share of people in each country’s largest ethnic group. Japan: 98.1 percent, counted by nationality. Poland: 96.9 percent. Kazakhstan: 68 percent. Bosnia and Herzegovina: 50.1 percent. Nigeria: 30 percent.
+credit: Chart made for this site. Data: CIA World Factbook, 2020, public domain.
+question: Why might Nigeria’s pattern help explain its choice of a federal system?
+right: It lets different regions make some of their own decisions
+wrong: It gives the largest group control of every region
+wrong: It removes the need for a national government
+wrong: It makes every region share one language
+why: With no majority group, sharing power with regional governments can help a diverse state hold together.
+
+topic: 4.7
+picture: two-governments.svg
+describe: Diagram of two countries. In Country A, arrows point down from the national capital to three regions, with the label Carries out orders from the capital. In Country B, lines join the national capital to three regions, with the label Makes its own laws on schools and police.
+credit: Diagram made for this site.
+question: Which forms of government do the diagrams show?
+right: A is unitary, and B is federal
+wrong: A is federal, and B is unitary
+wrong: A and B are both unitary
+wrong: A and B are both federal
+why: In A, power flows down from the center. In B, regions have powers of their own.
+
+topic: 4.7
+picture: two-governments.svg
+describe: Diagram of two countries. In Country A, arrows point down from the national capital to three regions, with the label Carries out orders from the capital. In Country B, lines join the national capital to three regions, with the label Makes its own laws on schools and police.
+credit: Diagram made for this site.
+question: Which country would most likely work well with the system in Country B?
+right: A large country with many ethnic groups
+wrong: A small country with one ethnic group
+wrong: A country that is only one city
+wrong: A country with no local leaders
+why: A federal system lets regions make choices that fit their own people.
+
+# 4.8 Defining Devolutionary Factors
+
+topic: 4.8
+picture: indonesia.svg
+describe: Map of Indonesia, a country made up of many separate islands stretched across a wide area of sea. The city of Jakarta is marked on the island of Java, in the west.
+credit: Map made for this site. Borders: Natural Earth, public domain.
+question: How could the geography on this map lead to demands for more self-rule?
+right: Distance and water separate many regions from the capital
+wrong: All of the people live on one small island
+wrong: The country shares no land borders with anyone
+wrong: The capital is about the same distance from every region
+why: Physical geography can be a devolutionary factor. Aceh and Papua are two Indonesian regions that were given special autonomy.
+
+topic: 4.8
+picture: uk-2016-vote.svg
+describe: Bar chart of the share voting Leave in the 2016 vote on leaving the European Union. England: 53.4 percent. Wales: 52.5 percent. Northern Ireland: 44.2 percent. Scotland: 38 percent. The whole United Kingdom: 51.9 percent.
+credit: Chart made for this site. Data: House of Commons Library.
+question: After this vote, why did some Scottish leaders call again for independence?
+right: Most Scottish voters had chosen to stay in the EU
+wrong: Scotland had voted to leave more than England did
+wrong: The UK government had closed Scotland’s parliament
+wrong: Scotland had already joined the EU on its own
+why: Only 38 percent in Scotland voted Leave, but the whole UK left. Different political goals can drive devolution.
+
+topic: 4.8
+picture: catalonia-share.svg
+describe: Bar chart of Catalonia’s share of Spain. People, 2024: 16.5 percent. Economy, 2024: 19 percent. Exports, 2025: 26 percent.
+credit: Chart made for this site. Data: CaixaBank Research.
+question: How could a leader who wants independence use this chart?
+right: To claim that the region gives more than it gets back
+wrong: To claim that the region is too poor to stand alone
+wrong: To claim that the region has more people than the rest
+wrong: To claim that the region has little trade with others
+why: Catalonia produces more than its share of people would suggest. Economic arguments can add to ethnic separatism.
+
+# 4.9 Challenges to Sovereignty
+
+topic: 4.9
+picture: europe-members.svg
+describe: Map of Europe with 27 member countries of one organization shaded, including France, Germany, Spain and Poland. Norway, Switzerland and the United Kingdom are not shaded.
+credit: Map made for this site. Borders: Natural Earth, public domain.
+question: Members of this organization follow some shared laws and trade rules. What is it an example of?
+right: Supranationalism
+wrong: Balkanization
+wrong: Irredentism
+wrong: Colonialism
+why: The map shows the European Union. Members give up some sovereignty in return for benefits such as easier trade and travel.
+
+topic: 4.9
+quote: The Parties agree that an armed attack against one or more of them in Europe or North America shall be considered an attack against them all …
+credit: North Atlantic Treaty, Article 5, 1949
+question: What do countries gain and give up by signing this treaty?
+right: They gain protection but give up some freedom to stay out of conflicts
+wrong: They gain land but give up their own armies
+wrong: They gain a shared currency but give up their elections
+wrong: They gain colonies but give up their borders
+why: NATO is a military alliance. Joining a supranational organization usually trades some independence for shared benefits.
+
+topic: 4.9
+picture: eurasia.svg
+describe: Map of northern Europe and Asia. 15 neighboring countries that used to be one country are shaded, including Russia, Ukraine and Kazakhstan.
+credit: Map made for this site. Borders: Natural Earth, public domain.
+question: Which process does this map show?
+right: The breakup of a large state into smaller ones
+wrong: The growth of a supranational organization
+wrong: The spread of colonies across an ocean
+wrong: The merging of small states into a large one
+why: The shaded countries were all part of the Soviet Union, which broke apart in 1991.
+
+topic: 4.9
+picture: belgium-regions.svg
+describe: Table of the three regions of Belgium. Flanders: 58 percent of the people, official language Dutch. Wallonia: 31 percent, French. Brussels: 11 percent, Dutch and French. A note says that a small area in Wallonia also uses German.
+credit: Table made for this site. Data: Statbel, Belgium, 2025. Shares are rounded.
+question: Belgium gave its regions control over schools, roads and jobs. Why did it do this?
+right: To hold the country together by sharing power
+wrong: To force everyone to learn the same language
+wrong: To prepare for joining a larger neighbor
+wrong: To end the need for a national government
+why: Belgium changed from a unitary state to a federal one. This is devolution.
+
+topic: 4.9
+picture: nato-members.svg
+describe: Map titled Members of a military alliance in Europe, 2026. Most of Europe is shaded, including France, Germany, Poland, Turkey, Finland and Sweden. Russia, Ukraine, Ireland, Switzerland and Austria are not shaded. A note says that the US and Canada also belong.
+credit: Map made for this site. Borders: Natural Earth, public domain.
+question: What does a country on this map give up when it joins?
+right: Some freedom to stay out of other members’ wars
+wrong: All control over its schools and local police
+wrong: The right to choose its own language and flag
+wrong: Its seat and its vote in the United Nations
+why: NATO members promise to treat an attack on one as an attack on all. In return, they gain protection.
+
+# 4.10 Consequences of Centrifugal and Centripetal Forces
+
+topic: 4.10
+picture: uk-2016-vote.svg
+describe: Bar chart of the share voting Leave in the 2016 vote on leaving the European Union. England: 53.4 percent. Wales: 52.5 percent. Northern Ireland: 44.2 percent. Scotland: 38 percent. The whole United Kingdom: 51.9 percent.
+credit: Chart made for this site. Data: House of Commons Library.
+question: What does the vote by country show that the total for the whole UK hides?
+right: The parts of the UK disagreed with each other
+wrong: Nearly the same share voted to leave in every country
+wrong: Scotland and Northern Ireland did not vote
+wrong: Wales had more voters than England
+why: Changing the scale of analysis reveals a split. Political divisions between regions can act as a centrifugal force.
+
+topic: 4.10
+picture: belgium-regions.svg
+describe: Table of the three regions of Belgium. Flanders: 58 percent of the people, official language Dutch. Wallonia: 31 percent, French. Brussels: 11 percent, Dutch and French. A note says that a small area in Wallonia also uses German.
+credit: Table made for this site. Data: Statbel, Belgium, 2025. Shares are rounded.
+question: How could language act as a centrifugal force in Belgium?
+right: Each region may put its own group’s interests first
+wrong: Everyone in the country can speak to one another
+wrong: The regions share the same schools and newspapers
+wrong: The two groups together make up a single nation
+why: Dutch and French speakers have their own parties, media and schools. In 2010 and 2011, the country went 541 days without a full government.
+
+topic: 4.10
+picture: uneven-country.svg
+describe: Table that compares two regions of one country. Homes with power: capital region 96 percent, northern region 22 percent. Roads that are paved: 81 and 9 percent. Doctors per 10,000 people: 24 and 2. Seats in the cabinet: 17 of 20 and 0 of 20.
+credit: Table made for this site. The country is made up.
+question: What is the most likely result if nothing changes?
+right: People in the north may support a separatist group
+wrong: People in the north may feel more loyal to the state
+wrong: People in the capital may move to the north for work
+wrong: People in both regions may grow closer over time
+why: Uneven development and a lack of political power act as centrifugal forces.
+
+topic: 4.10
+picture: uneven-country.svg
+describe: Table that compares two regions of one country. Homes with power: capital region 96 percent, northern region 22 percent. Roads that are paved: 81 and 9 percent. Doctors per 10,000 people: 24 and 2. Seats in the cabinet: 17 of 20 and 0 of 20.
+credit: Table made for this site. The country is made up.
+question: Which step would act as the strongest centripetal force here?
+right: Building clinics and power lines in the north
+wrong: Moving the northern doctors to the capital
+wrong: Adding three more cabinet seats for the capital
+wrong: Paving the last roads in the capital region
+why: Fairer spending on infrastructure helps people in every region feel part of the country.
+
+=== TERMS ===
+
+# 4.1 Introduction to Political Geography
+
+topic: 4.1
+term: State
+meaning: A political unit with land, people, a government and sovereignty
+
+topic: 4.1
+term: Nation
+meaning: A group of people who share a culture, history and identity
+
+topic: 4.1
+term: Stateless nation
+meaning: A people with a shared identity but no country of their own
+
+topic: 4.1
+term: Nation-state
+meaning: A country whose borders closely match the homeland of one people
+
+topic: 4.1
+term: Autonomous region
+meaning: An area inside a country that has some power to govern itself
+
+topic: 4.1
+term: Multinational state
+meaning: A country that contains two or more peoples with their own identities
+
+topic: 4.1
+term: Multistate nation
+meaning: A people spread across the borders of several countries
+
+topic: 4.1
+term: Semiautonomous region
+meaning: An area with partial self-rule, such as a Native American reservation
+
+# 4.2 Political Processes
+
+topic: 4.2
+term: Sovereignty
+meaning: The right of a government to rule its own land without outside control
+
+topic: 4.2
+term: Self-determination
+meaning: The idea that a people should choose their own government
+
+topic: 4.2
+term: Colonialism
+meaning: Taking over and ruling land in another part of the world
+
+topic: 4.2
+term: Imperialism
+meaning: A policy of building an empire by gaining power over other lands
+
+topic: 4.2
+term: Decolonization
+meaning: The process by which colonies become independent
+
+topic: 4.2
+term: Partition
+meaning: Dividing a territory into separate countries
+
+topic: 4.2
+term: Annexation
+meaning: Adding land to a country, often by force
+
+topic: 4.2
+term: Independence movement
+meaning: A push by a people to govern themselves in their own country
+
+# 4.3 Political Power and Territoriality
+
+topic: 4.3
+term: Choke point
+meaning: A narrow passage, such as a strait, that is important for trade or military movement
+
+topic: 4.3
+term: Shatterbelt
+meaning: A region pulled apart by pressure from stronger rival powers
+
+topic: 4.3
+term: Neocolonialism
+meaning: Control of a weaker country through money and politics instead of direct rule
+
+topic: 4.3
+term: Territoriality
+meaning: The connection of people, their culture and their economy to the land
+
+topic: 4.3
+term: Strait
+meaning: A narrow passage of water between two larger bodies of water
+
+topic: 4.3
+term: Buffer state
+meaning: A small, neutral country that lies between two rivals
+
+topic: 4.3
+term: Geopolitics
+meaning: The study of how location and resources affect power among countries
+
+# 4.4 Defining Political Boundaries
+
+topic: 4.4
+term: Relict boundary
+meaning: An old border that no longer works but can still be seen
+
+topic: 4.4
+term: Antecedent boundary
+meaning: A border set before many people settled the area
+
+topic: 4.4
+term: Superimposed boundary
+meaning: A border forced on an area by outsiders who ignored local cultures
+
+topic: 4.4
+term: Geometric boundary
+meaning: A border that follows a straight line or arc
+
+topic: 4.4
+term: Consequent boundary
+meaning: A border drawn to match a cultural division such as language
+
+topic: 4.4
+term: Subsequent boundary
+meaning: A border that develops along with settlement and local cultures
+
+topic: 4.4
+term: Physical boundary
+meaning: A border that follows a natural feature, such as a river
+
+topic: 4.4
+term: Frontier
+meaning: A zone where no country has full control
+
+# 4.5 The Function of Political Boundaries
+
+topic: 4.5
+term: Demarcation
+meaning: Marking a border on the ground with fences, walls or signs
+
+topic: 4.5
+term: Delimitation
+meaning: Drawing the line of a border on a map
+
+topic: 4.5
+term: Exclusive economic zone
+meaning: The sea up to 200 nautical miles out, where a country controls the resources
+
+topic: 4.5
+term: Territorial sea
+meaning: The water up to 12 nautical miles from the coast, where a country’s laws apply
+
+topic: 4.5
+term: Demilitarized zone
+meaning: A strip of land where armies agree not to operate
+
+topic: 4.5
+term: Contested boundary
+meaning: A border that two or more sides disagree about
+
+topic: 4.5
+term: Berlin Conference
+meaning: Meeting in 1884 and 1885 where Europeans set rules for claiming Africa
+
+topic: 4.5
+term: International waters
+meaning: Parts of the ocean that no country controls
+
+topic: 4.5
+term: Median line
+meaning: A border drawn halfway between two coasts
+
+# 4.6 Internal Boundaries
+
+topic: 4.6
+term: Gerrymandering
+meaning: Drawing voting districts to help one party or group win
+
+topic: 4.6
+term: Redistricting
+meaning: Drawing new voting areas, usually after a census
+
+topic: 4.6
+term: Census
+meaning: An official count of a country’s population
+
+topic: 4.6
+term: Packing
+meaning: Crowding one party’s voters into a few voting districts
+
+topic: 4.6
+term: Cracking
+meaning: Splitting one party’s voters among many voting districts
+
+topic: 4.6
+term: Reapportionment
+meaning: Dividing House seats among the states after each census
+
+topic: 4.6
+term: Voting district
+meaning: An area whose residents elect one representative
+
+topic: 4.6
+term: Compactness
+meaning: How closely packed a district’s shape is, not long or winding
+
+# 4.7 Forms of Governance
+
+topic: 4.7
+term: Unitary state
+meaning: A country where the central government holds most of the power
+
+topic: 4.7
+term: Federal state
+meaning: A country that shares power between national and regional governments
+
+topic: 4.7
+term: Centralized
+meaning: Having most power held in one place, such as a national capital
+
+topic: 4.7
+term: Constitution
+meaning: The written plan and highest law of a government
+
+topic: 4.7
+term: Federalism
+meaning: A system that shares power between national and regional governments
+
+topic: 4.7
+term: Decentralized
+meaning: Having power spread among many places
+
+# 4.8 Defining Devolutionary Factors
+
+topic: 4.8
+term: Devolution
+meaning: The movement of power from a central government to regional ones
+
+topic: 4.8
+term: Irredentism
+meaning: Claiming land in another country because people of your ethnic group live there
+
+topic: 4.8
+term: Ethnic separatism
+meaning: A push by a group with its own identity to leave a country or rule itself
+
+topic: 4.8
+term: Ethnic cleansing
+meaning: Forcing a group out of an area through violence or threats
+
+topic: 4.8
+term: Terrorism
+meaning: Violence against civilians to spread fear and gain political goals
+
+topic: 4.8
+term: Separatist
+meaning: A person who wants their region to leave a country
+
+topic: 4.8
+term: Balkanization
+meaning: The breakup of a region into small, hostile states
+
+topic: 4.8
+term: Genocide
+meaning: The killing of a people on purpose because of who they are
+
+# 4.9 Challenges to Sovereignty
+
+topic: 4.9
+term: Supranationalism
+meaning: Countries joining together and giving up some control to reach shared goals
+
+topic: 4.9
+term: Military alliance
+meaning: An agreement between countries to defend one another
+
+topic: 4.9
+term: Democratization
+meaning: The change toward a government chosen by the people
+
+topic: 4.9
+term: European Union
+meaning: A group of European countries that share a market and some laws
+
+topic: 4.9
+term: Economies of scale
+meaning: Savings that come from producing or trading in larger amounts
+
+topic: 4.9
+term: United Nations
+meaning: Global organization of 193 countries that works for peace
+
+topic: 4.9
+term: Arctic Council
+meaning: Group of eight countries with land in the far north
+
+topic: 4.9
+term: Trade agreement
+meaning: A deal between countries that lowers taxes on goods
+
+topic: 4.9
+term: Subnational unit
+meaning: A division inside a country, such as a state or province
+
+# 4.10 Consequences of Centrifugal and Centripetal Forces
+
+topic: 4.10
+term: Centripetal force
+meaning: Something that unites the people of a country
+
+topic: 4.10
+term: Centrifugal force
+meaning: Something that divides the people of a country
+
+topic: 4.10
+term: Failed state
+meaning: A country whose government can no longer provide security or services
+
+topic: 4.10
+term: Ethnonationalism
+meaning: Strong loyalty to a country based on shared ancestry and culture
+
+topic: 4.10
+term: Uneven development
+meaning: Growth that helps some regions much more than others
+
+topic: 4.10
+term: Cultural cohesion
+meaning: A sense of unity that comes from shared traditions and values
+
+topic: 4.10
+term: Civil war
+meaning: Fighting between groups inside the same country
+
+=== SORTS (for Sorting Office) ===
+
+topic: 4.1
+sort: Which type of political entity is each one?
+group: Nation-state
+item: Japan
+why: Most people share one national identity.
+item: Iceland
+why: Most people share one language, history and identity.
+group: Stateless nation
+item: The Kurds
+why: They live across several countries and have no state of their own.
+item: The Rohingya
+why: They are an ethnic group from Myanmar with no state of their own.
+group: Multinational state
+item: Nigeria
+why: It contains hundreds of ethnic groups.
+item: Canada
+why: It includes the Quebecois and many Indigenous nations.
+item: Belgium
+why: It is home to both Flemish and Walloon communities.
+
+topic: 4.2
+sort: Did each event join lands under one power or create new states?
+group: Joined lands under one power
+item: Britain takes control of India
+why: India became part of the British Empire.
+item: European empires claim most of Africa
+why: Colonial rule put African lands under outside control.
+item: France rules Algeria as a colony
+why: Algeria was controlled from Paris.
+group: Created new states
+item: The Soviet Union breaks up
+why: Fifteen independent countries took its place.
+item: South Sudan leaves Sudan
+why: A new country was formed.
+item: Ghana wins independence from Britain
+why: A former colony became a sovereign state.
+item: Yugoslavia falls apart
+why: Several new countries formed, including Croatia and Slovenia.
+
+topic: 4.3
+sort: Which idea of political power does each one show?
+group: Choke point
+item: Strait of Malacca
+why: It is a narrow sea route between the Indian and Pacific Oceans.
+item: Panama Canal
+why: Ships must pass through this narrow route between two oceans.
+group: Neocolonialism
+item: A foreign company controls a former colony’s mines
+why: Outside control continues through business.
+item: A lender sets rules for a poorer country’s economy
+why: Money gives the lender influence without direct rule.
+group: Shatterbelt
+item: Eastern Europe during the Cold War
+why: It was caught between two rival powers.
+item: A region torn by wars that outside powers support
+why: Pressure from stronger powers breaks the region apart.
+
+topic: 4.4
+sort: Which type of boundary does each one describe?
+group: Geometric
+item: A border along a line of latitude
+why: Straight lines and arcs make geometric boundaries.
+item: The 49th parallel between the US and Canada
+why: It follows a line of latitude.
+group: Relict
+item: The path of the old Berlin Wall
+why: It no longer divides Germany, but traces of it remain.
+item: The Great Wall of China today
+why: It no longer marks a border, but it is still on the landscape.
+item: Remains of Hadrian’s Wall in England
+why: It once marked an edge of the Roman Empire, and parts still stand.
+group: Superimposed
+item: A border forced on local people by outside powers
+why: Superimposed boundaries are placed over the people already living there.
+item: A border drawn by outsiders that splits one ethnic group in two
+why: It ignores the cultural pattern that was already on the land.
+
+topic: 4.5
+sort: Under the Law of the Sea, which zone does each one describe?
+group: Territorial sea
+item: Up to 12 nautical miles from the coast
+why: This is the limit of the territorial sea.
+item: The country’s own laws apply almost as they do on land
+why: A state has sovereignty here, though foreign ships may pass through peacefully.
+group: Exclusive economic zone
+item: Up to 200 nautical miles from the coast
+why: This is the limit of the exclusive economic zone.
+item: Only the coastal country may drill for oil, but any ship may sail
+why: The country controls resources, not travel.
+group: International waters
+item: No country has sovereignty here
+why: The high seas are open to all countries.
+item: Beyond every country’s 200-mile zone
+why: These waters are past national control.
+
+topic: 4.6
+sort: Does each one describe packing or cracking?
+group: Packing
+item: One district is 90% voters from a single party
+why: Too many of that party’s voters are in one place.
+item: A party wins one seat by a huge margin and loses the rest
+why: Its voters were crowded into one district.
+item: Most of a city’s voters are squeezed into one district
+why: Their votes count in only one race.
+group: Cracking
+item: A city is split among five mostly rural districts
+why: City voters become a minority in every district.
+item: A group is kept below half of the voters in every district
+why: Its voters are spread too thin to win.
+item: A neighborhood is divided so that it cannot elect its choice
+why: Splitting voters weakens their influence.
+
+topic: 4.7
+sort: Is each country a unitary state or a federal state?
+group: Unitary
+item: France
+why: France runs most policy from its central government in Paris.
+item: Japan
+why: Japan has local governments, but the national government holds the main powers.
+item: Egypt
+why: Egypt has a strongly centralized government.
+group: Federal
+item: United States
+why: The Constitution divides power between the national government and the states.
+item: Germany
+why: Germany divides power with its 16 states.
+item: Canada
+why: Canada’s provinces control areas such as education.
+item: India
+why: India’s constitution divides power between the national government and the states.
+item: Brazil
+why: Brazil divides power with its states.
+
+topic: 4.8
+sort: Which devolutionary factor does each one show?
+group: Physical geography
+item: A mountain range cuts a region off from the capital
+why: A barrier limits contact.
+item: A country is spread over thousands of islands
+why: Water separates the groups who live there.
+group: Ethnic separatism
+item: Many Quebecois have voted to leave Canada
+why: A French-speaking group has sought its own state.
+item: Many Basques want their own country
+why: A group with its own language seeks self-rule.
+group: Economic problems
+item: A wealthy region objects to paying for poorer ones
+why: The dispute is about money.
+item: High unemployment makes a region want to leave
+why: Economic hardship drives the demand.
+
+topic: 4.9
+sort: Is each one an example of devolution or supranationalism?
+group: Devolution
+item: Scotland gets its own parliament
+why: Power moved from the national government to a region.
+item: Catalonia runs its own schools and police
+why: A region of Spain holds some powers.
+item: Canada creates the territory of Nunavut
+why: Inuit gained more control over their homeland.
+group: Supranationalism
+item: Countries share the euro as their currency
+why: Members gave up some control over their own money.
+item: Countries promise to defend one another through NATO
+why: States work together in a military alliance.
+item: African states work together in the African Union
+why: Many states cooperate on shared goals.
+item: Southeast Asian states join ASEAN
+why: States cooperate on trade and security.
+
+topic: 4.10
+sort: Does each one pull a country together or push it apart?
+group: Centripetal (pulls together)
+item: A shared national language
+why: A common language helps people communicate and feel connected.
+item: A national holiday
+why: Celebrating together builds a shared identity.
+item: Roads and railways that link every region
+why: Good links help regions trade and stay in contact.
+item: Trust in fair national elections
+why: People support a government that they see as fair.
+group: Centrifugal (pushes apart)
+item: A region that wants independence
+why: A separatist movement can split the country.
+item: Fighting between ethnic groups
+why: Conflict breaks down trust and unity.
+item: One region much poorer than the rest
+why: Uneven development can make a region feel ignored.
+item: An armed group that controls part of the land
+why: The government loses real control of its territory.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 4.4
+year: 1494
+event: The Treaty of Tordesillas divides lands outside Europe between Spain and Portugal
+why: It drew a line on the map with no regard for the people who lived there.
+
+topic: 4.2
+year: 1648
+event: The Peace of Westphalia ends the Thirty Years’ War in Europe
+why: It is often linked to the growth of the idea of state sovereignty.
+
+topic: 4.6
+year: 1812
+event: A Boston newspaper prints a cartoon that gives gerrymandering its name
+why: It mocked a voting district approved by Governor Elbridge Gerry.
+
+topic: 4.5
+year: 1884
+event: The Berlin Conference opens to set rules for claiming land in Africa
+why: European powers divided the continent with no African leaders at the table.
+
+topic: 4.2
+year: 1916
+event: Britain and France secretly plan to divide Ottoman lands in the Sykes-Picot Agreement
+why: Outside powers helped shape later borders in the Middle East.
+
+topic: 4.2
+year: 1920
+event: Britain and France divide control of former Ottoman lands at San Remo, Italy
+why: They ruled much of the Middle East as mandates.
+
+topic: 4.9
+year: 1945
+event: The United Nations is founded
+why: Countries joined together to keep peace after World War II.
+
+topic: 4.2
+year: 1947
+event: British India is divided into India and Pakistan
+why: The new border was drawn mostly along religious lines.
+
+topic: 4.9
+year: 1949
+event: NATO is formed as a military alliance
+why: Members agreed to defend one another during the Cold War.
+
+topic: 4.5
+year: 1953
+event: An armistice creates the Korean demilitarized zone
+why: The zone still separates North and South Korea.
+
+topic: 4.3
+year: 1956
+event: Egypt takes control of the Suez Canal, and three countries invade
+why: The crisis showed the power that comes with a choke point.
+
+topic: 4.2
+year: 1960
+event: Seventeen African countries gain independence in a single year
+why: It is often called the Year of Africa.
+
+topic: 4.6
+year: 1965
+event: The Voting Rights Act bans racial discrimination in US elections
+why: It has been used to challenge districts that weaken the votes of minority groups.
+
+topic: 4.9
+year: 1967
+event: Five Southeast Asian countries found ASEAN
+why: The group later grew to include most of the region.
+
+topic: 4.5
+year: 1982
+event: The UN Convention on the Law of the Sea is adopted
+why: It set the rules for territorial seas and exclusive economic zones.
+
+topic: 4.4
+year: 1989
+event: The Berlin Wall opens
+why: A working border soon became a relict one.
+
+topic: 4.9
+year: 1991
+event: The Soviet Union breaks into 15 countries
+why: It is a major example of a state coming apart.
+
+topic: 4.9
+year: 1993
+event: The European Union officially begins
+why: Members gave up some control to work more closely together.
+
+topic: 4.8
+year: 1998
+event: The Good Friday Agreement brings peace to Northern Ireland
+why: It gave the region its own shared government.
+
+topic: 4.9
+year: 1999
+event: Scotland’s new parliament meets for the first time
+why: Devolution gave Scotland control of some local matters.
+
+topic: 4.9
+year: 2002
+event: The African Union is launched
+why: It replaced the Organization of African Unity.
+
+topic: 4.9
+year: 2011
+event: South Sudan becomes independent from Sudan
+why: People there voted to form their own country after years of war.
+
+topic: 4.8
+year: 2014
+event: Russia seizes Crimea from Ukraine
+why: Most countries call this an illegal annexation.
+
+topic: 4.9
+year: 2020
+event: The United Kingdom leaves the European Union
+why: Many voters wanted to take back control over laws and borders.
+
+topic: 4.9
+year: 2024
+event: Sweden joins NATO after two centuries of neutrality
+why: It applied after Russia invaded Ukraine.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 4.4, 4.5, 4.6, 4.9
+group: Types of boundaries
+words: Relict, Geometric, Antecedent, Superimposed
+why: Each word describes how a border was made or what is left of it.
+group: Supranational organizations
+words: NATO, ASEAN, European Union, African Union
+why: Countries join these groups to reach shared goals.
+group: Steps in making a boundary
+words: Define, Delimit, Demarcate, Administer
+why: A border is described, mapped, marked and then managed.
+group: Words about voting districts
+words: Packing, Cracking, Census, Gerrymandering
+why: The census leads to new districts, and packing and cracking are ways to gerrymander.
+
+topic: 4.3, 4.7, 4.8, 4.10
+group: Choke points
+words: Suez Canal, Panama Canal, Strait of Hormuz, Strait of Malacca
+why: Ships must pass through these narrow routes.
+group: Federal states
+words: United States, Germany, India, Brazil
+why: Each one shares power between national and regional governments.
+group: Regions with independence movements
+words: Catalonia, Scotland, Quebec, Basque Country
+why: People in each region have pushed for more self-rule or for independence.
+group: Centripetal forces
+words: National anthem, Shared language, Public holidays, Fair elections
+why: Each one can help unite a country.
+
+topic: 4.1
+group: What a state needs
+words: Territory, Government, Permanent population, Sovereignty
+why: A state has land, people and a government that rules without outside control.
+group: Types of political entities
+words: Nation-state, Multinational state, Stateless nation, Autonomous region
+why: These terms describe how nations (peoples) and states (countries) do or do not line up.
+group: Countries close to being nation-states
+words: Japan, Iceland, Denmark, Portugal
+why: In each one, most people share a single national identity.
+group: Peoples without their own country
+words: Kurds, Basques, Rohingya, Catalans
+why: Each has a shared identity but no independent state.
+
+topic: 4.3, 4.4, 4.5
+group: Choke points for world shipping
+words: Suez Canal, Panama Canal, Strait of Hormuz, Strait of Malacca
+why: Much of the world’s trade must squeeze through these narrow passages, so controlling them brings power.
+group: Types of political boundaries
+words: Relict, Antecedent, Superimposed, Geometric
+why: Geographers name boundaries by when and how they were made.
+group: Zones in the Law of the Sea
+words: Territorial sea, Contiguous zone, Exclusive economic zone, High seas
+why: A country’s rights shrink with distance from its coast. The high seas belong to no country.
+group: Steps in making a boundary
+words: Define, Delimit, Demarcate, Administer
+why: Put it in words, draw it on a map, mark it on the ground, then manage it.
+
+topic: 4.2, 4.4, 4.5, 4.6
+group: Relict boundaries
+words: Berlin Wall, Great Wall of China, Hadrian’s Wall, Iron Curtain
+why: They no longer work as borders, but signs of them can still be seen.
+group: Places with disputed control
+words: Kashmir, Crimea, Western Sahara, South China Sea
+why: More than one government claims each of these places.
+group: Ways powerful states control others
+words: Colonialism, Imperialism, Neocolonialism, Annexation
+why: A strong state can rule directly, take land, or use money and pressure.
+group: Terms about voting districts
+words: Gerrymandering, Packing, Cracking, Reapportionment
+why: Seats are shared out after a census, and the way lines are drawn can help one party.
+
+topic: 4.7, 4.9
+group: Supranational organizations
+words: European Union, African Union, NATO, ASEAN
+why: Member countries work together and accept some limits on what they can do alone.
+group: Federal states
+words: Canada, Brazil, Mexico, Australia
+why: Power is shared between the national government and states or provinces.
+group: Unitary states
+words: France, Japan, Egypt, Sweden
+why: The central government holds most of the power.
+group: States that broke apart
+words: Soviet Union, Yugoslavia, Czechoslovakia, Sudan
+why: Each one lost territory when new countries formed, an extreme result of devolution.
+
+topic: 4.8, 4.9, 4.10
+group: Centripetal forces
+words: National anthem, Shared language, Fair elections, National holiday
+why: These bring the people of a country together.
+group: Regions that want more self-rule
+words: Catalonia, Scotland, Quebec, Flanders
+why: Many people in each region feel a separate identity and want more power or independence.
+group: Factors that can lead to devolution
+words: Ethnic separatism, Ethnic cleansing, Terrorism, Irredentism
+why: Each one weakens a government’s hold on its people or land.
+group: Goals of supranationalism
+words: Shared defense, Freer trade, Economies of scale, Climate action
+why: Some goals are easier to reach when countries act together.
+
+topic: 4.1, 4.2, 4.9
+group: Stateless nations
+words: Kurds, Rohingya, Basques, Roma
+why: Each group has no country of its own.
+group: Once part of the Soviet Union
+words: Ukraine, Estonia, Georgia, Uzbekistan
+why: They became independent in 1991.
+group: Former British colonies
+words: India, Kenya, Nigeria, Jamaica
+why: Each won independence in the 1900s.
+group: Once part of Yugoslavia
+words: Serbia, Croatia, Slovenia, Montenegro
+why: The country broke apart beginning in 1991.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 4.8
+picture: uk-2016-vote.svg
+describe: Bar chart of the share voting Leave in the 2016 vote on leaving the European Union. England: 53.4 percent. Wales: 52.5 percent. Northern Ireland: 44.2 percent. Scotland: 38 percent. The whole United Kingdom: 51.9 percent.
+credit: Chart made for this site. Data: House of Commons Library.
+question: What does the chart show when you compare the country as a whole with its parts?
+right: The national result hides differences between regions
+wrong: Every part of the country voted the same way
+wrong: Scotland had the largest number of voters
+wrong: Regional results were closer than the national one
+why: Leave won 51.9 percent nationally, but Scotland and Northern Ireland voted against leaving. The pattern changes with the scale.
+question: Why could this result strengthen calls for Scottish independence?
+right: Scotland had to leave a union most of its voters wanted to stay in
+wrong: Scotland voted to leave by a wider margin than England did
+wrong: Scotland was the only part that was not allowed to vote
+wrong: Scotland already had its own seat in the European Union
+why: Only 38 percent of Scottish voters chose Leave, but the whole country left. That gap is a centrifugal force.
+question: Scotland has had its own parliament since 1999. What is this an example of?
+right: Devolution
+wrong: Colonialism
+wrong: Irredentism
+wrong: Gerrymandering
+why: Devolution is the transfer of power from a central government to regional governments.
+write: Explain ONE way a national government can try to keep a region from breaking away.
+earns: Names a specific action, such as more self-rule, more spending or protecting a language
+earns: Explains why that action would make people in the region want to stay
+example: A government can give a region more self-rule, as Spain has done with Catalonia and the Basque Country. If people can run their own schools and use their own language, they have less reason to want a separate country.
+
+topic: 4.4
+picture: africa-borders.svg
+describe: Map of northern Africa. Long stretches of the borders of Algeria, Libya, Egypt, Mali, Niger, Chad and Sudan are straight lines.
+credit: Map made for this site. Borders: Natural Earth, public domain.
+question: What does the shape of these borders suggest about how they were drawn?
+right: Outsiders drew them, ignoring who lived there
+wrong: They follow rivers and the crests of mountain ranges
+wrong: Local ethnic groups agreed on them over many centuries
+wrong: They divide the land into areas with equal populations
+why: Straight lines across the desert were mostly drawn by European powers. They ignore culture and landforms.
+question: What is the term for a boundary placed on an area by an outside power?
+right: Superimposed
+wrong: Antecedent
+wrong: Relict
+wrong: Consequent
+why: A superimposed boundary is laid over existing cultures by an outside power, as in much of Africa.
+question: What is a common political effect of borders like these?
+right: Ethnic groups are split, or rivals share a state
+wrong: Each state holds one nation and no minorities
+wrong: States lose the right to control their own borders
+wrong: Neighboring states agree to join into one country
+why: When borders ignore culture, one group can end up in several states, and rival groups can end up competing inside one state.
+write: Explain ONE way colonial borders can still cause political conflict inside a country today.
+earns: Describes a specific problem, such as rival groups in one state or a nation split between states
+earns: Explains how that problem leads to conflict, such as a fight over power, land or independence
+example: Colonial borders often put rival ethnic groups in one country. In Sudan, people in the north and south had different religions and ethnic backgrounds, and their fight over power and resources led to civil war and to South Sudan’s independence in 2011.
+
+topic: 4.6
+picture: voting-districts.svg
+describe: Diagram of the same 15 voters divided into 3 districts in two ways. 6 voters support the Square Party and 9 support the Circle Party. In Map A, each district has 2 squares and 3 circles, and Circles win all 3 seats. In Map B, two districts have 3 squares and 2 circles, and one district has 5 circles. Squares win 2 seats and Circles win 1.
+credit: Diagram made for this site, using imaginary voters.
+question: What changes between Map A and Map B?
+right: Only the district lines
+wrong: The number of voters
+wrong: How each person votes
+wrong: The number of seats
+why: Both maps have the same 15 voters and 3 seats. Moving the lines is enough to change who wins.
+question: How does Map B let the smaller party win more seats?
+right: It packs many Circle voters into one district
+wrong: It gives Square voters two votes each
+wrong: It adds a district where only Squares live
+wrong: It gives every district a different population
+why: Five Circle voters are packed into one district, so Squares can win the other two by 3 to 2.
+question: What is it called when a party draws lines like this to help itself?
+right: Gerrymandering
+wrong: Reapportionment
+wrong: Devolution
+wrong: Annexation
+why: Gerrymandering is drawing voting districts to favor one party or group. Reapportionment is dividing up seats after a census.
+write: Explain ONE way that gerrymandering can affect how well a government represents its people.
+earns: Describes a specific effect, such as uncompetitive districts or a party winning extra seats
+earns: Explains how that effect weakens the link between votes and representation
+example: Gerrymandering can create safe districts where one party always wins. Leaders in those districts have little reason to listen to voters from the other party, so many people’s votes have almost no effect on who represents them.
+
+topic: 4.9
+picture: europe-members.svg
+describe: Map of Europe with 27 member countries of one organization shaded, including France, Germany, Spain and Poland. Norway, Switzerland and the United Kingdom are not shaded.
+credit: Map made for this site. Borders: Natural Earth, public domain.
+question: Which organization’s members does this map show?
+right: The European Union
+wrong: The United Nations
+wrong: The Arctic Council
+wrong: The African Union
+why: The European Union has 27 members. The United Kingdom left in 2020, and Norway and Switzerland never joined.
+question: What does a country give up when it joins this organization?
+right: Some control over its laws and trade
+wrong: Its seat in the United Nations
+wrong: Its right to hold national elections
+wrong: All of its land borders with neighbors
+why: Members agree to follow shared rules on trade, travel and more. That limits their sovereignty.
+question: Which is an economic reason to join?
+right: Goods can move between members without tariffs
+wrong: Members must all use the same official language
+wrong: Members stop trading with the rest of the world
+wrong: Each member keeps out workers from other members
+why: The single market lets goods, services, money and workers cross between member countries freely.
+write: Explain ONE reason that voters in a member country might want to leave a supranational organization.
+earns: Gives a specific reason, such as control over laws, migration or money
+earns: Explains how membership limits what the country can decide for itself
+example: Some voters want full control of their borders. European Union rules let citizens of any member country move to another to live and work, so a member can’t set its own limits on that migration unless it leaves.
+
+=== CHARTS (for Skyline) ===
+
+topic: 4.5
+chart: Size of each country’s sea zone
+unit: million square kilometers
+when: 2026
+credit: Areas from Wikipedia, Exclusive economic zone, read December 2026
+think: A country controls the fish, oil and gas in the sea up to 200 nautical miles from its coast. Long coasts and far-off islands add to that zone. Close neighbors cut it short.
+bar: France
+amount: 11.7
+why: Its islands and territories overseas bring sea zones in several oceans.
+bar: United States
+amount: 11.4
+why: Alaska, Hawaii and Pacific islands add to its long coasts.
+bar: Australia
+amount: 8.5
+why: It is surrounded by open ocean and has few close neighbors.
+bar: Indonesia
+amount: 6.2
+why: It is made of thousands of islands, and the waters between them count.
+bar: Japan
+amount: 4.5
+why: It is an island chain that also holds small islands far out in the Pacific.
+bar: Chile
+amount: 3.7
+why: It has a very long coast, plus Easter Island far to the west.
+bar: India
+amount: 2.3
+why: It has long coasts and island groups, but it shares the sea with close neighbors.
+bar: China
+amount: 0.9
+why: Its neighbors’ coasts and islands leave less open sea, which is one reason it argues over the South China Sea.
+bar: Germany
+amount: 0.06
+why: It has a short coast on two crowded seas.
+question: France is much smaller than Australia or the United States. Why is its sea zone so large?
+right: It still holds islands and territories in several oceans
+wrong: Its sea zone reaches farther out than other countries’ zones
+wrong: It bought sea rights from its European neighbors
+wrong: Sea zones are shared out by population
+why: Every coast gets the same 200 nautical miles. France has coasts all over the world because it kept parts of its empire.
+
+topic: 4.6
+chart: Seats in the US House, by state
+unit: seats
+when: after the 2020 census
+credit: US Census Bureau, 2020 apportionment, Table C2
+think: The 435 House seats are shared out by population after each census, and every state gets at least one. So think about how many people live there, not how much land there is.
+bar: California
+amount: 52
+why: It has the most people of any state.
+bar: Texas
+amount: 38
+why: It gained two seats after the 2020 census.
+bar: Florida
+amount: 28
+why: It has grown quickly and passed New York.
+bar: New York
+amount: 26
+why: It had 43 seats in 1950. Other states have grown faster since then.
+bar: Pennsylvania
+short: Pennsyl­vania
+amount: 17
+why: It is still a large state, but it had 36 seats after the 1910 census.
+bar: Georgia
+amount: 14
+why: The Atlanta area holds more than half of its people.
+bar: Colorado
+amount: 8
+why: It gained a seat after the 2020 census.
+bar: Utah
+amount: 4
+why: It is large in area but has far fewer people than the big states.
+bar: Wyoming
+amount: 1
+why: It has the smallest population, and every state gets at least one seat.
+question: A state gains a House seat after a census. What has to happen next?
+right: The state’s voting districts have to be redrawn
+wrong: The state’s outer boundary has to be moved
+wrong: The Senate has to add a seat for that state
+wrong: The state has to hold a second census
+why: More seats means more districts, so the lines inside the state are drawn again. That is redistricting, and it is where gerrymandering can happen.
+
+topic: 4.8
+chart: Share who voted to break away
+number: #%
+unit: of voters
+when: year of each vote is shown
+credit: Official results as listed on Wikipedia’s page for each vote; Nevis from PNG National Research Institute, 2018
+think: These places voted on leaving a larger country. Support runs highest after war or harsh rule. It runs lower where the region already has some self-rule and leaving could cost jobs.
+bar: South Sudan, 2011
+amount: 98.8
+why: The vote followed decades of civil war with the north.
+bar: East Timor, 1999
+amount: 78.5
+why: The vote followed more than 20 years of Indonesian military rule.
+bar: Nevis, 1998
+amount: 62
+why: That was a majority, but the law asked for two thirds, so Nevis stayed with St. Kitts.
+bar: Montenegro, 2006
+amount: 55.5
+why: It needed 55 percent to leave its union with Serbia, and it just made it.
+bar: Quebec, 1995
+amount: 49.4
+why: French-speaking Quebec came within about one point of a majority to leave.
+bar: Scotland, 2014
+amount: 44.7
+why: Scotland already had its own parliament, and many voters worried about the economy.
+question: Scotland got its own parliament in 1999 but stayed in the United Kingdom. What is that called?
+right: Devolution
+wrong: Annexation
+wrong: Irredentism
+wrong: Colonialism
+why: Devolution moves some power from the central government to a region. It can calm a push for independence, or feed it.
+
+topic: 4.4
+chart: Countries that share a land border with it
+unit: neighbors
+when: 2026
+credit: Wikipedia, List of countries and territories by number of land borders
+think: Picture each country on the map. Large countries in the middle of a continent touch many others. Islands and peninsulas touch few or none.
+bar: China
+amount: 14
+why: It ties with Russia for the most in the world.
+bar: Brazil
+amount: 10
+why: It touches every country in South America except Chile and Ecuador.
+bar: Germany
+amount: 9
+why: It sits in the middle of Europe.
+bar: Iran
+amount: 7
+why: It lies where the Middle East, Central Asia and South Asia meet.
+bar: Chad
+amount: 6
+why: It is landlocked in the middle of northern Africa.
+bar: Bolivia
+amount: 5
+why: It has been landlocked since it lost its coast to Chile in the 1880s.
+bar: Egypt
+amount: 4
+why: It borders Libya, Sudan, Israel and the Gaza Strip.
+bar: Chile
+amount: 3
+why: It is long and thin, with the Andes on one side and the Pacific on the other.
+bar: South Korea
+amount: 1
+why: It is on a peninsula, and its only land border is the one with North Korea.
+bar: Australia
+amount: 0
+why: It is an island continent, so all of its borders are at sea.
+question: The border between North and South Korea was set by outside powers and a cease-fire. What kind of boundary is it?
+right: Superimposed
+wrong: Relict
+wrong: Antecedent
+wrong: Physical
+why: A superimposed boundary is placed on people by an outside power. It split one Korean nation into two states.
+
+topic: 4.9
+chart: Number of member countries
+unit: members
+when: 2026
+credit: Member lists from Wikipedia and Orbis, November 2026
+think: Some of these groups are open to nearly every country. Others are for one region, one goal or a few neighbors. The more they ask members to give up, the harder it is to grow.
+bar: United Nations
+amount: 193
+why: Almost every country belongs to it.
+bar: World Trade Organization
+short: WTO
+amount: 166
+why: Most countries want in, because members agree on rules for trade.
+bar: African Union
+amount: 55
+why: It covers the whole continent of Africa.
+bar: NATO
+amount: 32
+why: It is a military alliance, and Finland and Sweden joined after Russia invaded Ukraine in 2022.
+bar: Arab League
+amount: 22
+why: Its members share the Arabic language and a region.
+bar: ASEAN
+amount: 11
+why: It is a group for Southeast Asia, and East Timor joined in 2025.
+bar: USMCA
+amount: 3
+why: It is a trade deal between the United States, Mexico and Canada.
+question: What does a country give up when it joins a supranational organization?
+right: Some control over its own decisions
+wrong: Its seat at the United Nations
+wrong: Its right to have a national government
+wrong: Its borders with nonmembers
+why: Members agree to follow shared rules. They trade a little sovereignty for security, trade or influence.
+
+topic: 4.3
+chart: Oil shipped through each passage
+unit: million barrels a day
+when: 2024
+credit: US Energy Information Administration, World Oil Transit Chokepoints, March 2026
+think: Ships squeeze through a few narrow passages called choke points. Think about which one lies between the oil fields and the places that buy the most oil.
+bar: Strait of Malacca
+amount: 22.5
+why: It is the short way from the Middle East to China, Japan and South Korea.
+bar: Strait of Hormuz
+amount: 20.7
+why: It is the way out by sea for most Persian Gulf oil. A war sharply cut this traffic in 2026.
+bar: Around the Cape of Good Hope
+short: Cape of Good Hope
+amount: 9.3
+why: This is the long way around Africa. More tankers took it in 2024 to stay clear of attacks in the Red Sea.
+bar: Suez Canal and pipeline
+short: Suez Canal
+amount: 4.8
+why: It fell from 8.8 in 2023, when attacks in the Red Sea pushed ships away.
+bar: Danish Straits
+amount: 4.9
+why: They link the Baltic Sea to the North Sea, so Russian oil goes this way.
+bar: Turkish Straits
+amount: 3.6
+why: They are the only way out of the Black Sea for ships.
+bar: Panama Canal
+amount: 2
+why: The largest oil tankers are too big for it.
+question: Why can control of a narrow strait give a country more power than its size suggests?
+right: It can threaten trade that many other countries depend on
+wrong: It owns the oil in every ship that passes through
+wrong: International law lets it tax all ocean trade
+wrong: It gains a vote for each ship at the United Nations
+why: When there is no easy way around, a threat to close the passage affects countries all over the world.
+
+topic: 4.1
+chart: Share of people in the largest ethnic group
+number: #%
+unit: of the population
+when: 2006 to 2019, latest listed
+credit: CIA World Factbook, 2020
+think: In a nation-state, nearly everyone belongs to one nation. A multinational state holds several. Many borders in Africa were drawn by Europeans around many different peoples.
+bar: Egypt
+amount: 99.7
+why: Nearly everyone is listed as Egyptian, and people have lived along the Nile together for thousands of years.
+bar: Japan
+amount: 98.1
+why: It is a common example of a nation-state.
+bar: China
+amount: 91.6
+why: Most people are Han Chinese, but there are 55 recognized minority groups.
+bar: Vietnam
+amount: 85.7
+why: Most people are Kinh. Many minority groups live in the highlands.
+bar: Sri Lanka
+amount: 74.9
+why: The Sinhalese are the majority. A long civil war was fought with Tamil separatists.
+bar: Kazakhstan
+amount: 68
+why: Many Russians moved there under the Russian Empire and the Soviet Union.
+bar: Bosnia and Herzegovina
+short: Bosnia
+amount: 50.1
+why: Bosniaks, Serbs and Croats share the country and its government.
+bar: Nigeria
+amount: 30
+why: It has more than 250 ethnic groups inside borders drawn under British rule.
+bar: Kenya
+amount: 17.1
+why: The Kikuyu are the largest of more than 40 groups.
+question: Which country fits the idea of a multinational state best?
+right: One with several large nations under one government
+wrong: One where nearly everyone shares a language and history
+wrong: One that belongs to several international groups
+wrong: One nation whose people are spread over many countries
+why: A multinational state has more than one nation inside its borders. Leaders there often work hard to hold the country together.

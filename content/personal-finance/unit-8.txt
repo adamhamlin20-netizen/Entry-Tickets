@@ -1,0 +1,1548 @@
+# Personal Finance, Unit 8: Insurance
+# How to edit this file: content/README.md
+#
+# No figures in the questions change by law each year, but check typical premiums and plan amounts now and then. In the charts, update each year: car insurance (MoneyGeek) and people without health insurance (Census).
+
+=== QUESTIONS ===
+
+# 8.1 Intro to Insurance
+
+topic: 8.1
+question: What is an insurance premium?
+right: The amount you pay regularly to have a policy
+wrong: The amount you pay before your insurance helps
+wrong: The amount you get back for having no accidents
+wrong: The most the company will pay for one loss
+why: You owe the premium whether or not you make a claim.
+
+topic: 8.1
+question: What is a deductible?
+right: What you pay for a loss before insurance pays
+wrong: What you pay each month to keep the policy
+wrong: What you save by having good grades
+wrong: What the company earns from each policy
+why: With a $500 deductible, you cover the first $500.
+
+topic: 8.1
+question: You raise your deductible from $250 to $1,000. What usually happens to your premium?
+right: It goes down
+wrong: It goes up
+wrong: It stays the same
+wrong: It doubles
+why: You take on more of the risk, so the policy costs less.
+
+topic: 8.1
+question: How can an insurance company afford to pay for large losses?
+right: Many people pay premiums and only some have losses
+wrong: The government pays for most of the large claims
+wrong: Each person’s premiums cover just their own losses
+wrong: Companies refuse to insure people who might have a loss
+why: This is called pooling risk.
+
+topic: 8.1
+question: What is a claim?
+right: A request for your insurance to pay for a loss
+wrong: A promise that you’ll never have a loss
+wrong: A bill for the next month of coverage
+wrong: A discount for having two policies
+why: You file a claim after something covered by your policy happens.
+
+topic: 8.1
+question: What is the main purpose of insurance?
+right: To protect you from losses you couldn’t afford
+wrong: To earn you a profit on the premiums you pay
+wrong: To stop accidents and illness from happening
+wrong: To replace the need for any savings at all
+why: You trade a small, certain cost for protection from a large, uncertain one.
+
+topic: 8.1
+question: Your policy has a $500 deductible. Your $400 bike is stolen. What will insurance pay?
+right: $0
+wrong: $400
+wrong: $100
+wrong: $500
+why: The loss is smaller than the deductible, so you would cover all of it.
+
+topic: 8.1
+question: Raising your deductible from $500 to $1,000 saves $120 a year. How long must you go without a claim to come out ahead?
+right: A little over 4 years
+wrong: A little over 1 year
+wrong: About 8 years
+wrong: About 6 months
+why: You take on $500 more risk, and $500 / $120 is a little over 4 years.
+
+topic: 8.1
+question: Before you choose a $2,000 deductible, what should you make sure of?
+right: You have $2,000 you could use for a loss
+wrong: You have at least two insurance policies
+wrong: Your home and car are worth under $2,000
+wrong: Your premium will rise by about $2,000
+why: A lower premium doesn’t help if you couldn’t pay the deductible.
+
+topic: 8.1
+question: What is a policy limit?
+right: The most the insurer will pay for a covered loss
+wrong: The least you can pay each month for a policy
+wrong: The number of years that you can keep a policy
+wrong: The number of people who can buy the same policy
+why: If the loss is bigger than the limit, you pay the rest.
+
+topic: 8.1
+question: What does underwriting mean in insurance?
+right: Deciding whether to cover someone and at what price
+wrong: Signing the bottom of a claim form in front of a lawyer
+wrong: Paying part of a customer’s bill before the due date
+wrong: Selling a policy for less than the law allows
+why: The insurer looks at how likely you are to have a loss.
+
+topic: 8.1
+question: What is an exclusion in a policy?
+right: Something the policy says it won’t cover
+wrong: A discount for customers with safe records
+wrong: A person who gets money from the policy
+wrong: An extra item added to make a policy better
+why: Read the exclusions before you buy, not after you have a loss.
+
+topic: 8.1
+question: Which risk makes the most sense to insure?
+right: A house fire that could cost $250,000
+wrong: A lost umbrella that would cost $15
+wrong: A cracked phone case that costs $20
+wrong: A late library book that costs $2
+why: It’s unlikely, but it would be a disaster to pay for yourself.
+
+topic: 8.1
+question: You stop paying your premiums. What usually happens?
+right: Your coverage lapses, and later losses aren’t paid
+wrong: Your coverage goes on, but with a lower limit
+wrong: Your insurer pays the premiums until you can
+wrong: Your deductible drops to zero until you pay
+why: There may be a short grace period. Call the insurer if you’re going to be late.
+
+topic: 8.1
+question: Why might someone lie on an insurance application, and what is the risk?
+right: To get a lower price, but claims can be denied
+wrong: To get a higher limit, but the policy is free
+wrong: To skip the deductible, but only on small claims
+wrong: To get two policies, but both must pay in full
+why: Lying to an insurer is fraud. It can also raise prices for everyone.
+
+topic: 8.1
+question: Two insurers offer the same coverage. One costs $90 a month and the other $1,020 a year. Which is cheaper over a year?
+right: The $1,020 policy, by $60
+wrong: The $90 policy, by $60
+wrong: The $90 policy, by $930
+wrong: The $1,020 policy, by $930
+why: $90 x 12 = $1,080, which is $60 more than $1,020.
+
+topic: 8.1
+question: Which three ways of handling risk are in the right order: avoid, reduce, transfer?
+right: Don’t ski, wear a helmet, buy insurance
+wrong: Buy insurance, don’t ski, wear a helmet
+wrong: Wear a helmet, buy insurance, don’t ski
+wrong: Don’t ski, buy insurance, wear a helmet
+why: Insurance transfers the cost of a loss to a company. You can also just accept small risks.
+
+# 8.2 Auto Insurance
+
+topic: 8.2
+question: You cause a crash that damages another driver’s car. Which coverage pays for their car?
+right: Liability
+wrong: Collision
+wrong: Comprehensive
+wrong: Roadside assistance
+why: Liability pays for harm you cause to others. Most states require it.
+
+topic: 8.2
+question: Hail dents your parked car. Which coverage pays?
+right: Comprehensive
+wrong: Collision
+wrong: Liability
+wrong: Uninsured motorist
+why: Comprehensive covers things other than crashes, such as hail, theft and fire.
+
+topic: 8.2
+question: You have a $500 deductible and $2,300 of covered damage to your car. How much does insurance pay?
+right: $1,800
+wrong: $500
+wrong: $2,300
+wrong: $2,800
+why: $2,300 - $500 = $1,800.
+
+topic: 8.2
+question: Why do teen drivers usually pay more for car insurance?
+right: As a group they have more crashes
+wrong: They drive older cars
+wrong: They aren’t allowed to have liability coverage
+wrong: They pay in cash
+why: Insurers base prices on risk. Good grades and safe driving can lower the cost.
+
+topic: 8.2
+question: Your old car is worth $1,500. Why might you drop collision coverage?
+right: The payout may not be worth the cost of the premium
+wrong: Collision coverage is illegal on cars that are old
+wrong: Old cars can’t be damaged in a crash with another car
+wrong: Liability will pay to replace your own car instead
+why: After the deductible, you’d get little back. You still need liability.
+
+topic: 8.2
+question: What does uninsured motorist coverage do?
+right: Helps you if a driver with no insurance hits you
+wrong: Helps you drive legally without your own policy
+wrong: Helps other drivers who can’t afford a policy
+wrong: Helps you if you hit a driver with no policy
+why: Some drivers skip insurance even though most states require it.
+
+topic: 8.2
+question: You’re in a crash. What should you do first?
+right: Make sure everyone is safe, and call for help
+wrong: Post photos of the damage for your friends
+wrong: Admit that it was your fault to the other driver
+wrong: Drive home and call your insurer the next week
+why: Then trade insurance information, take photos and call your insurer.
+
+topic: 8.2
+question: Your liability limit for property is $25,000. You destroy a $40,000 car. Who pays the other $15,000?
+right: You could have to
+wrong: Your insurer
+wrong: The other driver’s bank
+wrong: The police department
+why: Insurance pays only up to your limit. The minimum the state requires may not be enough.
+
+topic: 8.2
+question: Which change would probably lower a teen’s car insurance the most?
+right: Joining a parent’s policy instead of buying alone
+wrong: Choosing a sports car instead of a used sedan
+wrong: Dropping liability but keeping collision coverage
+wrong: Paying for a paint color that insurers prefer
+why: Good student and driver training discounts can help too.
+
+topic: 8.2
+question: Which car usually costs the least to insure?
+right: A mid-size used sedan with good safety ratings
+wrong: A new sports car with a very powerful engine
+wrong: A luxury car whose parts cost a lot to replace
+wrong: A model that car thieves steal more than others
+why: Insurers look at repair costs, theft and how often drivers of that model crash.
+
+topic: 8.2
+question: How could one speeding ticket affect your car insurance?
+right: Your premium could go up for several years
+wrong: Your deductible is paid by the police
+wrong: Your insurer must cancel the policy at once
+wrong: Your car becomes illegal to insure at all
+why: The ticket itself may cost less than the higher premiums that follow.
+
+topic: 8.2
+question: A crash raises your premium from $140 to $190 a month for three years. What does the increase cost you?
+right: $1,800
+wrong: $600
+wrong: $150
+wrong: $6,840
+why: $50 more a month x 36 months = $1,800.
+
+topic: 8.2
+question: You’re borrowing your friend’s car and cause a crash. Whose insurance usually pays first?
+right: Your friend’s, since it’s their car
+wrong: Yours, since you were the driver
+wrong: Neither, since the car was borrowed
+wrong: The other driver’s, in every state
+why: Coverage usually follows the car. Be careful about lending yours.
+
+topic: 8.2
+question: Why does a bank require collision and comprehensive coverage on a car loan?
+right: The car backs the loan, so the bank wants it protected
+wrong: The bank earns a part of each premium that you pay
+wrong: The law says that all cars must have this coverage
+wrong: The coverage makes your monthly loan payment smaller
+why: Once the loan is paid off, the choice is yours.
+
+topic: 8.2
+question: You owe $18,000 on a car worth $15,000 when it’s totaled. Which coverage would pay the $3,000 difference?
+right: Gap insurance
+wrong: Liability insurance
+wrong: Roadside assistance
+wrong: Rental coverage
+why: Regular coverage pays what the car is worth, not what you owe.
+
+topic: 8.2
+question: What does it mean when a car is “totaled”?
+right: Repairs would cost more than the car is worth
+wrong: Every part of the car was damaged in the crash
+wrong: The car can never be driven or sold by anyone
+wrong: The owner has made the total number of payments
+why: The insurer usually pays you what the car was worth just before the crash, minus your deductible.
+
+topic: 8.2
+question: An app from your insurer tracks how you drive. What are you trading?
+right: Data about your driving for a possible discount
+wrong: Your driver’s license for a lower deductible
+wrong: Your right to file claims for a free policy
+wrong: Your phone’s battery for a guaranteed refund
+why: Hard braking and late-night driving can hurt your score in these programs. In some, your price can go up.
+
+topic: 8.2
+picture: auto-policy.svg
+describe: A car insurance summary for Sam Rivera’s 2018 sedan. Injuries to others: up to $50,000 per person and $100,000 per crash. Damage to others’ property: up to $25,000. Collision: $1,000 deductible. Comprehensive: $250 deductible. Premium for 6 months: $780.
+credit: Sample policy summary made for this site. The person and the company are made up.
+question: Sam causes a crash that does $31,000 of damage to another person’s truck. How much might Sam have to pay for the truck?
+right: $6,000
+wrong: $1,000
+wrong: $25,000
+wrong: $31,000
+why: Property coverage stops at $25,000, and $31,000 - $25,000 = $6,000.
+
+topic: 8.2
+picture: auto-policy.svg
+describe: A car insurance summary for Sam Rivera’s 2018 sedan. Injuries to others: up to $50,000 per person and $100,000 per crash. Damage to others’ property: up to $25,000. Collision: $1,000 deductible. Comprehensive: $250 deductible. Premium for 6 months: $780.
+credit: Sample policy summary made for this site. The person and the company are made up.
+question: Hail does $1,900 of damage to Sam’s car. How much will the policy pay?
+right: $1,650
+wrong: $900
+wrong: $1,900
+wrong: $250
+why: Hail falls under comprehensive, which has a $250 deductible: $1,900 - $250 = $1,650.
+
+topic: 8.2
+picture: auto-policy.svg
+describe: A car insurance summary for Sam Rivera’s 2018 sedan. Injuries to others: up to $50,000 per person and $100,000 per crash. Damage to others’ property: up to $25,000. Collision: $1,000 deductible. Comprehensive: $250 deductible. Premium for 6 months: $780.
+credit: Sample policy summary made for this site. The person and the company are made up.
+question: How much is Sam’s premium per month?
+right: $130
+wrong: $65
+wrong: $780
+wrong: $156
+why: $780 / 6 months = $130.
+
+# 8.3 Renters & Homeowners Insurance
+
+topic: 8.3
+question: A pipe bursts in your apartment and ruins your laptop. Whose insurance would replace the laptop?
+right: Your renters insurance
+wrong: Your landlord’s insurance
+wrong: Your car insurance
+wrong: The FDIC
+why: The landlord’s policy covers the building, not your belongings.
+
+topic: 8.3
+question: Which loss is usually NOT covered by a standard homeowners policy?
+right: Flood
+wrong: Fire
+wrong: Theft
+wrong: Wind damage
+why: Flood coverage is usually a separate policy.
+
+topic: 8.3
+question: Besides your belongings, what does renters insurance usually cover?
+right: Injuries to a guest that you are responsible for
+wrong: Damage to the landlord’s building from old age
+wrong: Everything that your roommate owns and uses
+wrong: The rent you owe if you lose your job
+why: Renters policies usually include liability coverage.
+
+topic: 8.3
+question: You own a $900 laptop and a $600 bike, and other things worth $4,000. How much property coverage do you need?
+right: At least $5,500
+wrong: At least $900
+wrong: At least $1,500
+wrong: At least $4,000
+why: $900 + $600 + $4,000 = $5,500. A home inventory helps you add it up.
+
+topic: 8.3
+question: What is a home inventory?
+right: A list of what you own and what it’s worth
+wrong: A list of repairs that your landlord owes you
+wrong: A record of everyone who has a house key
+wrong: A bill for insuring a house for one year
+why: Photos and receipts make it easier to file a claim after a fire or theft.
+
+topic: 8.3
+question: What does homeowners insurance protect that renters insurance does not?
+right: The building itself
+wrong: Your clothes and furniture
+wrong: Guests who get hurt
+wrong: Your stolen laptop
+why: A renter’s landlord insures the building.
+
+topic: 8.3
+question: Your five-year-old TV cost $800 and is worth $200 today. A policy that pays actual cash value would pay about how much, before the deductible?
+right: $200
+wrong: $800
+wrong: $600
+wrong: $1,000
+why: Actual cash value counts wear and age. Replacement cost coverage would pay for a new, similar TV.
+
+topic: 8.3
+question: Renters insurance costs $15 a month. What is that per year?
+right: $180
+wrong: $150
+wrong: $1,500
+wrong: $27
+why: $15 x 12 = $180, often far less than the cost of replacing your things.
+
+topic: 8.3
+question: Your bike is stolen from outside the library. Will your renters policy usually help?
+right: Yes, it often covers your things away from home
+wrong: No, it covers only things stolen from your home
+wrong: No, the library’s policy has to pay for the bike
+wrong: Yes, but only if the library is next to your home
+why: Check the deductible, since the bike might be worth less than that.
+
+topic: 8.3
+question: What can smoke detectors, deadbolts or an alarm do for your policy?
+right: Earn you a discount
+wrong: Raise your premium
+wrong: Cancel your deductible
+wrong: Replace your coverage
+why: They make a loss less likely, so many insurers charge less.
+
+topic: 8.3
+question: You own a $5,000 ring, but your policy limits jewelry to $1,500. What should you do?
+right: Ask about adding extra coverage for the ring
+wrong: Assume that the full $5,000 is covered
+wrong: Report the ring as a much cheaper item
+wrong: Buy a second policy from the same company
+why: Policies often have low limits for jewelry, cash and collectibles. Added coverage is called a rider.
+
+topic: 8.3
+question: A guest slips on your icy steps and has $4,000 in medical bills. Which part of a homeowners policy could help?
+right: Liability coverage
+wrong: Flood coverage
+wrong: Coverage for belongings
+wrong: Coverage for the roof
+why: It can cover injuries that you’re responsible for, up to the limit.
+
+topic: 8.3
+question: A fire makes your apartment unlivable for a month. What might renters insurance pay for?
+right: The extra cost of staying somewhere else
+wrong: A new building for your landlord to own
+wrong: Your landlord’s lost rent for the month
+wrong: A vacation while the repairs are done
+why: This is called loss of use, or additional living expenses.
+
+topic: 8.3
+question: Two roommates share an apartment, and only one has renters insurance. A fire destroys everything. What is true?
+right: Only the insured roommate’s things are likely covered
+wrong: Both roommates’ things are covered by the one policy
+wrong: The landlord’s policy pays for the uninsured roommate
+wrong: Neither one is covered, because they share the space
+why: Each roommate usually needs their own policy.
+
+topic: 8.3
+question: Which loss usually needs a separate policy or an added one, besides floods?
+right: Earthquakes
+wrong: Lightning
+wrong: Hail
+wrong: Burglary
+why: Standard home policies usually leave out ground movement.
+
+topic: 8.3
+question: Which home would probably cost the most to insure?
+right: A house on a coast with frequent hurricanes
+wrong: A brick house down the street from a fire station
+wrong: A new house in an area with very little crime
+wrong: A small house with a brand-new roof
+why: Location matters, because it changes the chance of a large claim.
+
+# 8.4 How Health Insurance Works
+
+topic: 8.4
+question: You pay $25 each time you see the doctor. What is the $25 called?
+right: Copay
+wrong: Premium
+wrong: Deductible
+wrong: Claim
+why: A copay is a set amount for a visit or prescription.
+
+topic: 8.4
+question: Your plan has 20% coinsurance and you have met your deductible. How much do you pay for a $1,000 covered bill?
+right: $200
+wrong: $20
+wrong: $800
+wrong: $1,000
+why: You pay 20% of $1,000 and the plan pays the rest.
+
+topic: 8.4
+question: What does an out-of-pocket maximum do?
+right: Limits what you pay for covered care in a year
+wrong: Limits how many times you can see a doctor
+wrong: Limits how high your monthly premium can go
+wrong: Limits what a hospital can charge the plan
+why: After you reach it, the plan pays 100% of covered in-network care for the rest of the year.
+
+topic: 8.4
+question: Why does it matter if a doctor is in-network?
+right: You usually pay less
+wrong: The visit is always free
+wrong: You don’t need a policy
+wrong: The doctor has more training
+why: In-network doctors have agreed to set prices with the insurer.
+
+topic: 8.4
+question: You have a $1,000 deductible and haven’t used care this year. You get a $700 covered bill. Who pays?
+right: You pay all $700
+wrong: The plan pays all $700
+wrong: You each pay $350
+wrong: The hospital cancels it
+why: You haven’t reached the $1,000 deductible, so this bill counts toward it. Many plans cover some preventive care at no cost.
+
+topic: 8.4
+question: You have a $1,000 deductible and then 20% coinsurance. Your only covered bill this year is $3,000. What do you pay?
+right: $1,400
+wrong: $1,000
+wrong: $600
+wrong: $1,600
+why: You pay the first $1,000, then 20% of the other $2,000, which is $400.
+
+topic: 8.4
+question: Which visit is usually free on most health plans, even before you meet your deductible?
+right: A yearly checkup with an in-network doctor
+wrong: A trip to the emergency room for a bad cold
+wrong: A visit to a specialist who isn’t in the network
+wrong: A second X-ray that you decided to ask for
+why: Federal law makes most plans cover certain preventive care at no cost.
+
+topic: 8.4
+question: You have a sore throat, but it isn’t an emergency. Where will care usually cost the least?
+right: Your regular doctor or a clinic
+wrong: The hospital emergency room
+wrong: An ambulance ride and a hospital
+wrong: An out-of-network specialist
+why: Save the emergency room for real emergencies, such as chest pain or a serious injury.
+
+topic: 8.4
+question: Your out-of-pocket maximum is $5,000, and you have paid $4,700 this year. A covered bill leaves you owing $900. How much will you pay?
+right: $300
+wrong: $900
+wrong: $5,000
+wrong: $0
+why: You reach $5,000 after $300 more. The plan pays the rest of your covered in-network care.
+
+topic: 8.4
+question: Which cost does NOT count toward your out-of-pocket maximum?
+right: Your monthly premium
+wrong: Your deductible
+wrong: Your copays
+wrong: Your coinsurance
+why: You keep paying the premium even after you reach the maximum.
+
+topic: 8.4
+question: How do high-deductible health plans usually compare with other plans?
+right: Lower premium, but more to pay when you get care
+wrong: Higher premium, but nothing to pay for any care
+wrong: Lower premium, and lower costs for every visit
+wrong: The same premium, but fewer doctors to choose
+why: They can suit healthy people who have savings for a bad year.
+
+topic: 8.4
+question: What is a health savings account (HSA)?
+right: A tax-free way to save for medical costs
+wrong: A bank account that pays for a gym
+wrong: A plan that covers only hospital stays
+wrong: A loan for people with large medical bills
+why: You need a qualifying high-deductible plan to add money to one.
+
+topic: 8.4
+question: Your doctor prescribes a brand-name drug with a $60 copay. What could you ask for?
+right: A generic version, which often costs less
+wrong: A larger bottle, so the copay is dropped
+wrong: A copy of the drug company’s patent
+wrong: A refund for the medicine you’ve used
+why: Generic drugs have the same active ingredients.
+
+topic: 8.4
+question: What does a referral do in some health plans?
+right: Gives you permission to see a specialist
+wrong: Gives you a refund for unused premiums
+wrong: Tells your insurer to cancel your policy
+wrong: Tells your employer that you’re out sick
+why: Without one, some plans won’t pay for the specialist.
+
+topic: 8.4
+question: Your $1,200 medical bill looks wrong. What should you do first?
+right: Ask for an itemized bill and check each charge
+wrong: Pay it at once, since bills are always right
+wrong: Throw it away and wait for a second notice
+wrong: Charge it to a credit card and forget about it
+why: Mistakes happen. You can also ask the hospital about financial help or a payment plan.
+
+topic: 8.4
+question: You break your arm and have a $2,000 bill. Which costs would you already have paid even if you hadn’t been hurt?
+right: Your premiums
+wrong: Your deductible
+wrong: Your coinsurance
+wrong: Your copays
+why: Premiums are due every month. The others apply when you get care.
+
+topic: 8.4
+picture: health-plans.svg
+describe: Two health plans. Plan A: monthly premium $280, yearly deductible $6,000, coinsurance after the deductible 30%, out-of-pocket maximum $9,000. Plan B: monthly premium $430, yearly deductible $1,500, coinsurance after the deductible 20%, out-of-pocket maximum $6,000.
+credit: Sample health plans made for this site.
+question: How much more does Plan B cost in premiums over a year?
+right: $1,800
+wrong: $150
+wrong: $4,500
+wrong: $5,160
+why: $430 - $280 = $150 a month, and $150 x 12 = $1,800.
+
+topic: 8.4
+picture: health-plans.svg
+describe: Two health plans. Plan A: monthly premium $280, yearly deductible $6,000, coinsurance after the deductible 30%, out-of-pocket maximum $9,000. Plan B: monthly premium $430, yearly deductible $1,500, coinsurance after the deductible 20%, out-of-pocket maximum $6,000.
+credit: Sample health plans made for this site.
+question: In a very bad year, you pay all of the premiums and reach the out-of-pocket maximum. Which plan costs less in total?
+right: Plan B, by $1,200
+wrong: Plan A, by $1,800
+wrong: Plan A, by $3,000
+wrong: Plan B, by $3,000
+why: Plan A: $3,360 + $9,000 = $12,360. Plan B: $5,160 + $6,000 = $11,160.
+
+topic: 8.4
+picture: explanation-of-benefits.svg
+describe: An explanation of benefits from Clearwater Health Plan. It says: This is not a bill. Service: X-ray at Mesa Hospital, in-network. Hospital charged $900. Network discount $380. Allowed amount $520. Plan paid 80%: $416. You may owe 20%: $104.
+credit: Sample explanation of benefits made for this site. The plan and the hospital are made up.
+question: What should you do when this arrives in the mail?
+right: Keep it, and compare it with the hospital’s bill
+wrong: Send $104 to the insurance company right away
+wrong: Send $900 to the hospital before the due date
+wrong: Throw it away, because it isn’t a bill
+why: It shows what the plan paid and what the hospital may bill you.
+
+topic: 8.4
+picture: explanation-of-benefits.svg
+describe: An explanation of benefits from Clearwater Health Plan. It says: This is not a bill. Service: X-ray at Mesa Hospital, in-network. Hospital charged $900. Network discount $380. Allowed amount $520. Plan paid 80%: $416. You may owe 20%: $104.
+credit: Sample explanation of benefits made for this site. The plan and the hospital are made up.
+question: How much did using an in-network hospital take off the price before the plan paid anything?
+right: $380
+wrong: $416
+wrong: $520
+wrong: $796
+why: The hospital agreed to a lower price for people in this plan. Out of network, you might not get that discount.
+
+topic: 8.4
+picture: explanation-of-benefits.svg
+describe: An explanation of benefits from Clearwater Health Plan. It says: This is not a bill. Service: X-ray at Mesa Hospital, in-network. Hospital charged $900. Network discount $380. Allowed amount $520. Plan paid 80%: $416. You may owe 20%: $104.
+credit: Sample explanation of benefits made for this site. The plan and the hospital are made up.
+question: The hospital later sends a bill for $484. What should you do?
+right: Call and ask why it doesn’t match the $104
+wrong: Pay it, since hospitals set the final price
+wrong: Pay half of it now and the rest next year
+wrong: Ask your employer to pay the hospital
+why: $484 is $104 plus the $380 discount. An in-network hospital usually can’t bill you for the discount.
+
+# 8.5 How to Access Health Insurance
+
+topic: 8.5
+question: Until what age can young adults usually stay on a parent’s health plan?
+right: 26
+wrong: 18
+wrong: 21
+wrong: 30
+why: Under federal law, plans that cover children must let them stay until they turn 26.
+
+topic: 8.5
+question: Which program covers many people with low incomes?
+right: Medicaid
+wrong: Medicare
+wrong: Social Security
+wrong: COBRA
+why: Medicare is mainly for people 65 and older.
+
+topic: 8.5
+question: How do most working-age adults in the US get health insurance?
+right: Through an employer
+wrong: Through their bank
+wrong: Through a landlord
+wrong: Through a car insurer
+why: Many employers pay part of the premium.
+
+topic: 8.5
+question: You lose your job and your health plan. What can you usually do?
+right: Sign up through the Marketplace during a special period
+wrong: Keep the job’s plan for free for the rest of your life
+wrong: Wait until you turn 65, because no other choice exists
+wrong: Use your car insurance to pay for visits to the doctor
+why: Losing coverage opens a special enrollment period. You may also qualify for Medicaid or COBRA.
+
+topic: 8.5
+question: What is open enrollment?
+right: The yearly period when you can choose or change a plan
+wrong: The first day that a new hospital accepts patients
+wrong: A time when insurance is free for everyone
+wrong: A rule that lets you change plans every single day
+why: Outside that window, you usually need a life event, such as a move or job loss.
+
+topic: 8.5
+question: What is COBRA coverage?
+right: Keeping a former employer’s plan for a time, at your own cost
+wrong: A free health plan for students who are younger than 18
+wrong: A government plan for people who are 65 and older
+wrong: A discount on health insurance for people who never get sick
+why: It can be expensive, because you usually pay the whole premium yourself.
+
+topic: 8.5
+question: Your employer’s plan costs $600 a month, and your employer pays 75% of it. How much do you pay?
+right: $150
+wrong: $450
+wrong: $75
+wrong: $525
+why: 25% of $600 is $150. The employer’s $450 is part of what you earn.
+
+topic: 8.5
+question: You turn 26 in June and lose a parent’s plan. What should you do?
+right: Compare plans early, because you’ll have a limited time to sign up
+wrong: Wait until the next yearly sign-up, because it’s the only chance
+wrong: Stay on the plan, because parents can keep you until you marry
+wrong: Use Medicare, because it starts the month after you turn 26
+why: Losing coverage opens a special enrollment period, usually 60 days on the Marketplace.
+
+topic: 8.5
+question: Can a Marketplace plan turn you down because you have asthma?
+right: No, federal law doesn’t allow it
+wrong: Yes, unless you pay a larger fee
+wrong: Yes, if you’ve had it for a year
+wrong: No, unless you are over age 26
+why: The Affordable Care Act bars this for any condition you already have.
+
+topic: 8.5
+question: What decides whether a person can get help paying for a Marketplace plan?
+right: Mostly income and family size
+wrong: Mostly height and body weight
+wrong: Mostly grades and test scores
+wrong: Mostly the kind of car they drive
+why: The help is a tax credit that lowers the monthly premium. The income rules can change from year to year.
+
+topic: 8.5
+question: Which event usually lets you sign up for a plan outside open enrollment?
+right: Having a baby
+wrong: Getting a cold
+wrong: Buying a new car
+wrong: Changing banks
+why: Marriage, moving and losing other coverage can count too.
+
+topic: 8.5
+question: Sofia is 20 and works part time without benefits. Her mom has a family plan at work. What is likely Sofia’s simplest choice?
+right: Stay on her mom’s plan
+wrong: Apply for Medicare
+wrong: Buy whole life insurance
+wrong: Go without any coverage
+why: She can stay on it until she turns 26, even if she works or lives somewhere else.
+
+topic: 8.5
+question: Marketplace plans come in metal levels. How does a Bronze plan usually differ from a Gold plan?
+right: It has a lower premium but higher costs when you get care
+wrong: It has a higher premium but lower costs when you get care
+wrong: It covers only injuries, while a Gold plan covers illness too
+wrong: It uses doctors who have less training than Gold plan doctors
+why: The levels describe how you and the plan split costs, not how good the care is.
+
+topic: 8.5
+question: What is a risk of going without health insurance while you’re young and healthy?
+right: One accident could leave you with huge bills
+wrong: You’ll be banned from hospitals for a year
+wrong: You can’t ever buy a plan when you’re older
+wrong: Your car insurance will be canceled as well
+why: Even a short hospital stay can cost tens of thousands of dollars.
+
+topic: 8.5
+question: Which program helps cover children in families that earn too much for Medicaid but can’t afford a private plan?
+right: CHIP
+wrong: FAFSA
+wrong: Medicare Part A
+wrong: Social Security
+why: CHIP stands for the Children’s Health Insurance Program.
+
+topic: 8.5
+question: A website offers “full health coverage” for $29 a month and wants payment by gift card. What should you do?
+right: Leave the site and use HealthCare.gov
+wrong: Pay for one month to see if it’s real
+wrong: Buy two plans in case one is canceled
+wrong: Send the site your Social Security number
+why: No real insurer asks for gift cards. HealthCare.gov will send you to your state’s site if it has one.
+
+topic: 8.5
+picture: health-plans.svg
+describe: Two health plans. Plan A: monthly premium $280, yearly deductible $6,000, coinsurance after the deductible 30%, out-of-pocket maximum $9,000. Plan B: monthly premium $430, yearly deductible $1,500, coinsurance after the deductible 20%, out-of-pocket maximum $6,000.
+credit: Sample health plans made for this site.
+question: Who would Plan A suit best?
+right: A healthy person with $9,000 in savings
+wrong: A person who has surgery planned this year
+wrong: A person who sees several doctors a month
+wrong: A person with no money saved for bills
+why: Plan A costs less each month, but you’d need savings to handle a bad year.
+
+# 8.6 Other Types of Insurance
+
+topic: 8.6
+question: Who most needs life insurance?
+right: A parent whose children rely on their income
+wrong: A single adult with no one depending on them
+wrong: A toddler
+wrong: A retired person with no debts or dependents
+why: Life insurance replaces income for people who depend on you.
+
+topic: 8.6
+question: What does disability insurance do?
+right: Replaces part of your income if you can’t work
+wrong: Pays your family an income after you die
+wrong: Covers the cost of repairs to your car
+wrong: Gives you a discount on health insurance
+why: An illness or injury can stop your pay for months.
+
+topic: 8.6
+question: What is the main difference between term and whole life insurance?
+right: Term lasts a set number of years and costs less
+wrong: Term lasts your whole life and builds cash value
+wrong: Whole life lasts one year and has to be renewed
+wrong: Whole life covers your car as well as your life
+why: Term life is usually the cheaper way to protect a family for a certain period.
+
+topic: 8.6
+question: Which purchase of extra insurance is usually the least worthwhile?
+right: A $40 protection plan on a $60 pair of headphones
+wrong: Health insurance for a person with no other coverage
+wrong: Liability coverage for someone who drives each day
+wrong: Renters insurance that costs $15 a month
+why: Insure losses you couldn’t afford. You could replace the headphones yourself.
+
+topic: 8.6
+question: You book a $2,000 trip that can’t be refunded. What could travel insurance do?
+right: Repay you if a covered illness makes you cancel
+wrong: Give you a refund if you just change your mind
+wrong: Pay for the food and gifts you buy on the trip
+wrong: Guarantee good weather while you’re there
+why: Read the policy, because it covers only the reasons it lists.
+
+topic: 8.6
+question: Who is a beneficiary on a life insurance policy?
+right: The person who gets the money when you die
+wrong: The person who sells you the policy
+wrong: The doctor who checks your health
+wrong: The person who pays the premiums
+why: Review your choice after big changes, such as marriage or a new baby.
+
+topic: 8.6
+question: Ana earns $45,000. A rule of thumb says to buy life insurance worth 10 times your income. How much is that?
+right: $450,000
+wrong: $45,000
+wrong: $4,500
+wrong: $90,000
+why: $45,000 x 10 = $450,000. The right amount depends on debts, children and savings.
+
+topic: 8.6
+question: A 25-year-old and a 55-year-old buy the same term life policy. Who pays more?
+right: The 55-year-old, because the risk of death is higher
+wrong: The 25-year-old, because they’ll have it for longer
+wrong: The 25-year-old, because young people earn less
+wrong: Neither, because a term policy has only one price
+why: Health and smoking also change the price.
+
+topic: 8.6
+question: Disability insurance covers 60% of your pay. You earn $3,500 a month. How much would it pay each month?
+right: $2,100
+wrong: $1,400
+wrong: $600
+wrong: $3,500
+why: 60% of $3,500 is $2,100. An emergency fund can help cover the rest.
+
+topic: 8.6
+question: What is umbrella insurance?
+right: Extra liability coverage above your other policies
+wrong: Coverage for damage from heavy rain and flooding
+wrong: A single policy that takes the place of all others
+wrong: Coverage for things that you leave on the bus
+why: It helps if you’re sued for more than your car or home policy will pay.
+
+topic: 8.6
+question: What does long-term care insurance help pay for?
+right: Help with daily living, such as in a nursing home
+wrong: A long hospital stay after a serious car crash
+wrong: Repairs to a house as the building gets older
+wrong: College costs for students who take extra years
+why: Regular health insurance and Medicare cover little of this kind of care.
+
+topic: 8.6
+question: You buy a $900 phone. The store’s protection plan is $12 a month with a $150 deductible. What do you pay in all if you use it once after 24 months?
+right: $438
+wrong: $288
+wrong: $150
+wrong: $900
+why: $12 x 24 = $288, plus the $150 deductible is $438. You could save that amount yourself.
+
+topic: 8.6
+question: Before you pay for rental car insurance at the counter, what should you check?
+right: Whether your car policy or credit card covers it
+wrong: Whether the car has been washed and has gas
+wrong: Whether the rental company takes cash for it
+wrong: Whether the car is the same color as your own
+why: Many drivers already have some coverage and end up paying twice.
+
+topic: 8.6
+question: What is a main reason to buy term life insurance only until your children are grown?
+right: By then, no one may depend on your income
+wrong: By then, your premiums have been refunded
+wrong: By then, life insurance is no longer legal
+wrong: By then, your children must have their own
+why: A 20-year term can cover the years when your family needs your paycheck most.
+
+topic: 8.6
+question: If you’re hurt while doing your job, which insurance usually pays?
+right: Workers’ compensation
+wrong: Your renters policy
+wrong: Your car insurance
+wrong: A term life policy
+why: Most employers must carry it. Report the injury to your boss right away.
+
+topic: 8.6
+question: A pet insurance plan costs $40 a month and pays 80% of vet bills after a $250 deductible. What does it pay on a $2,250 bill?
+right: $1,600
+wrong: $1,800
+wrong: $2,000
+wrong: $450
+why: $2,250 - $250 = $2,000, and 80% of $2,000 is $1,600.
+
+=== TERMS ===
+
+# 8.1 Intro to Insurance
+
+topic: 8.1
+term: Premium
+meaning: The regular amount you pay to keep a policy
+
+topic: 8.1
+term: Deductible
+meaning: What you pay toward a loss before the company helps
+
+topic: 8.1
+term: Claim
+meaning: A request asking the company to pay for a loss
+
+topic: 8.1
+term: Policy
+meaning: The contract between you and a company that covers losses
+
+topic: 8.1
+term: Risk
+meaning: The chance that something bad will happen and cost you money
+
+topic: 8.1
+term: Risk pool
+meaning: A large group whose payments cover the few who have losses
+
+topic: 8.1
+term: Exclusion
+meaning: Something a policy says it will not pay for
+
+topic: 8.1
+term: Policy limit
+meaning: The most a company will pay for one loss
+
+topic: 8.1
+term: Lapse
+meaning: When coverage ends because you stopped paying
+
+topic: 8.1
+term: Underwriting
+meaning: How a company decides whether to cover you and what to charge
+
+# 8.2 Auto Insurance
+
+topic: 8.2
+term: Liability
+meaning: Coverage for harm you cause to other people
+
+topic: 8.2
+term: Collision
+meaning: Coverage for your own car after a crash
+
+topic: 8.2
+term: Comprehensive
+meaning: Coverage for your car after theft, hail or fire
+
+topic: 8.2
+term: No-fault
+meaning: A system where each driver’s own company pays for injuries
+
+topic: 8.2
+term: Uninsured motorist
+meaning: Coverage that helps when a driver without a policy hits you
+
+topic: 8.2
+term: Gap insurance
+meaning: Coverage for the difference between what you owe on a car and its value
+
+topic: 8.2
+term: Totaled
+meaning: Damaged so badly that repairs would cost more than the car is worth
+
+topic: 8.2
+term: Good student discount
+meaning: A lower car premium for teens with high grades
+
+topic: 8.2
+term: Adjuster
+meaning: The person who looks at damage and decides how much to pay
+
+# 8.3 Renters & Homeowners Insurance
+
+topic: 8.3
+term: Renters coverage
+meaning: Protection for your belongings when you don’t own your home
+
+topic: 8.3
+term: Home inventory
+meaning: A list of what you own and what it’s worth
+
+topic: 8.3
+term: Flood coverage
+meaning: Protection for rising water, usually sold separately
+
+topic: 8.3
+term: Actual cash value
+meaning: What an item is worth now, after wear and age
+
+topic: 8.3
+term: Replacement cost
+meaning: What it takes to buy a new, similar item today
+
+topic: 8.3
+term: Loss of use
+meaning: Money for a place to stay while your damaged home is fixed
+
+topic: 8.3
+term: Rider
+meaning: An add-on that covers something extra, such as an expensive ring
+
+topic: 8.3
+term: Landlord's policy
+meaning: Coverage for the building, but not for a tenant’s belongings
+
+topic: 8.3
+term: Dwelling coverage
+meaning: The part of a homeowner’s plan that pays to rebuild the house
+
+# 8.4 How Health Insurance Works
+
+topic: 8.4
+term: Copay
+meaning: A set amount you pay for a doctor visit
+
+topic: 8.4
+term: Coinsurance
+meaning: The percentage of a medical bill you pay after the deductible
+
+topic: 8.4
+term: Network
+meaning: The doctors and hospitals that have agreed to a plan’s prices
+
+topic: 8.4
+term: Out-of-pocket maximum
+meaning: The most you’ll pay for covered care in one year
+
+topic: 8.4
+term: Referral
+meaning: A doctor’s approval to see a specialist
+
+topic: 8.4
+term: Preventive care
+meaning: Checkups and vaccines that keep you from getting sick
+
+topic: 8.4
+term: Generic drug
+meaning: A lower-cost medicine with the same active ingredient as a brand
+
+topic: 8.4
+term: Primary care doctor
+meaning: The one you see for checkups and everyday health problems
+
+topic: 8.4
+term: Health savings account
+meaning: Tax-free money set aside for medical costs with a high-deductible plan
+
+topic: 8.4
+term: Explanation of benefits
+meaning: A notice of what your plan paid that isn’t a bill
+
+# 8.5 How to Access Health Insurance
+
+topic: 8.5
+term: Medicaid
+meaning: Government health coverage for many people with low incomes
+
+topic: 8.5
+term: Medicare
+meaning: Government health coverage mainly for people 65 and older
+
+topic: 8.5
+term: Open enrollment
+meaning: The yearly window for choosing a health plan
+
+topic: 8.5
+term: Marketplace
+meaning: The place set up by law to shop for your own health plan
+
+topic: 8.5
+term: COBRA
+meaning: A law that lets you keep a former employer’s health plan for a while
+
+topic: 8.5
+term: CHIP
+meaning: Low-cost health coverage for children in families above the Medicaid limit
+
+topic: 8.5
+term: Special enrollment
+meaning: A chance to pick a health plan after losing coverage or having a baby
+
+topic: 8.5
+term: Life event
+meaning: A change, such as marriage, that lets you switch health plans early
+
+# 8.6 Other Types of Insurance
+
+topic: 8.6
+term: Beneficiary
+meaning: The person who receives the money from a life policy
+
+topic: 8.6
+term: Term life
+meaning: Coverage that pays your family if you die within a set number of years
+
+topic: 8.6
+term: Whole life
+meaning: Coverage that lasts until you die and builds cash value
+
+topic: 8.6
+term: Disability insurance
+meaning: Coverage that replaces income when you can’t work
+
+topic: 8.6
+term: Umbrella policy
+meaning: Extra liability protection above your home and car coverage
+
+topic: 8.6
+term: Workers' compensation
+meaning: Coverage that pays when you are hurt on the job
+
+topic: 8.6
+term: Long-term care
+meaning: Help with daily living, often for older adults
+
+topic: 8.6
+term: Extended warranty
+meaning: An optional repair plan sold with a phone or an appliance
+
+topic: 8.6
+term: Travel insurance
+meaning: Protection if you have to cancel a trip for a covered reason
+
+=== SORTS (for Sorting Office) ===
+
+topic: 8.1
+sort: Would a higher number here raise or lower your premium?
+group: Raises it
+item: Number of claims you’ve filed
+why: More claims suggest more risk.
+item: Number of speeding tickets
+why: Tickets suggest risky driving.
+item: The most the policy will pay
+why: More protection costs more.
+group: Lowers it
+item: Your deductible
+why: You take on more of the cost yourself.
+item: Years with no accidents
+why: A safe record suggests less risk.
+item: Policies you bundle with one company
+why: Many companies give a discount for this.
+
+topic: 8.1
+sort: Which way of handling risk is this?
+group: Avoid it
+item: Not riding a motorcycle at all
+why: No riding means no risk of a motorcycle crash.
+item: Staying home during an ice storm
+why: You skip the danger completely.
+group: Reduce it
+item: Wearing a seat belt
+why: You still drive, but you’re less likely to be badly hurt.
+item: Putting smoke detectors in your home
+why: They cut the damage a fire can do.
+group: Transfer it
+item: Buying health insurance
+why: The company takes on most of a large cost.
+item: Buying renters insurance
+why: The insurer pays for covered losses after the deductible.
+
+topic: 8.2
+sort: Which coverage pays for this?
+group: Liability
+item: You rear-end another car. Their repairs
+why: You harmed someone else’s property.
+item: You injure someone in a crash you caused. Their hospital bill
+why: Liability covers injuries to others.
+group: Collision
+item: You slide into a pole. Your car’s repairs
+why: Collision covers your car after a crash.
+item: You back into a wall. Your bumper
+why: Hitting an object is a collision.
+group: Comprehensive
+item: Your car is stolen
+why: Theft isn’t a crash.
+item: A tree branch falls on your parked car
+why: Falling objects are covered by comprehensive.
+item: Hail cracks your windshield
+why: Weather is covered by comprehensive.
+
+topic: 8.3
+sort: Would a standard renters policy usually cover this?
+group: Usually covered
+item: Your laptop is stolen
+why: Theft is usually covered, after the deductible.
+item: A kitchen fire ruins your clothes
+why: Fire is usually covered.
+item: A guest trips and is hurt in your home
+why: Liability coverage may pay if you’re responsible.
+group: Usually not covered
+item: A river flood soaks your furniture
+why: Flood coverage is usually separate.
+item: Your car is damaged in the parking lot
+why: That’s a job for auto insurance.
+item: Your roommate’s TV is stolen
+why: They need their own policy unless they’re on yours.
+
+topic: 8.4
+sort: Do you pay this even if you never get sick, or only when you use care?
+group: Always
+item: Monthly premium
+why: It keeps the policy active.
+item: Premium taken from your paycheck
+why: You pay it every pay period.
+group: Only when you use care
+item: Copay
+why: You pay it at a visit.
+item: Deductible
+why: It applies when you have medical bills.
+item: Coinsurance
+why: It is a share of a medical bill.
+item: Cost of an out-of-network visit
+why: You pay it when you go.
+
+topic: 8.4
+sort: Where should you go for this health problem?
+group: Doctor or clinic
+item: A sore throat for two days
+why: A clinic visit costs far less.
+item: A yearly checkup
+why: Most plans cover it at no cost.
+item: A mild rash
+why: It can wait for an appointment.
+group: Emergency room
+item: Sudden chest pain and trouble breathing
+why: This could be life-threatening, so call 911.
+item: A deep cut that won’t stop bleeding
+why: Heavy bleeding needs care right away.
+item: A broken bone poking through the skin
+why: This is a serious injury.
+
+topic: 8.5
+sort: Which kind of health coverage does this describe?
+group: Medicaid
+item: Mainly for people with low incomes
+why: Income decides who can get it.
+item: Run by states under federal rules
+why: So the details differ by state.
+group: Medicare
+item: Mainly for people 65 and older
+why: Age is the main rule.
+item: Paid for partly by a tax on every paycheck
+why: You see it on a pay stub as Medicare tax.
+group: Employer plan
+item: Offered as a job benefit
+why: The company picks which plans to offer.
+item: Premium often comes out of your paycheck
+why: Workers usually pay part of the cost.
+
+topic: 8.6
+sort: Is this insurance most people in this situation need, or can they probably skip it?
+group: Need it
+item: Life insurance for a parent of three
+why: The children depend on that income.
+item: Disability insurance for a worker with no savings
+why: An injury could stop their pay.
+item: Health insurance for a healthy 25-year-old
+why: One accident can cost thousands.
+group: Can probably skip it
+item: Life insurance for a single teen
+why: No one depends on their income.
+item: Protection plan for a $20 toaster
+why: It’s cheap to replace.
+item: Rental car coverage your own policy already includes
+why: You’d pay twice for the same protection.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 8.1
+group: Costs to compare in health plans
+words: Premium, Deductible, Copay, Coinsurance
+why: Compare all four, not just the premium.
+group: Kinds of insurance
+words: Auto, Renters, Health, Life
+why: Each one protects you from a different kind of loss.
+group: Things that cut your risk
+words: Seat belt, Smoke detector, Bike helmet, Deadbolt
+why: Lower risk can also mean lower premiums.
+group: Steps after a loss
+words: Take photos, File a claim, Meet the adjuster, Get repair quotes
+why: Good records help you get paid sooner.
+
+topic: 8.2, 8.3
+group: Car insurance coverages
+words: Collision, Comprehensive, Uninsured motorist, Bodily injury
+why: Bodily injury is part of liability coverage.
+group: Often covered by renters policies
+words: Stolen laptop, Fire damage to clothes, Injured guest, Hotel after a fire
+why: A deductible usually applies to your belongings.
+group: Usually need a separate policy
+words: Flood, Earthquake, Sewer backup, Expensive ring
+why: Ask your insurer about adding coverage for these.
+group: Can raise a driver’s premium
+words: Speeding ticket, At-fault crash, Sports car, Long commute
+why: Insurers charge more when a claim is more likely.
+
+topic: 8.4, 8.5
+group: Ways to get health coverage
+words: Employer plan, Parent’s plan, Marketplace, Medicaid
+why: One of these fits most young adults.
+group: Events that open enrollment
+words: Marriage, New baby, Losing a job’s plan, Moving to a new state
+why: You usually have 60 days to sign up after one of these.
+group: Places to get care
+words: Urgent care, Doctor’s office, Pharmacy clinic, Emergency room
+why: Prices differ a lot, so choose the one that fits the problem.
+group: Metal levels of plans
+words: Bronze, Silver, Gold, Platinum
+why: Bronze has the lowest premiums and Platinum the highest.
+
+topic: 8.6
+group: Reasons to buy life insurance
+words: Young children, Shared mortgage, Spouse who can’t work, Aging parent you support
+why: In each case, someone depends on your income.
+group: Extra coverage you can often skip
+words: Toaster warranty, Headphone plan, Lost luggage plan, Ticket protection
+why: You could cover these small losses yourself.
+group: Policies that replace income
+words: Disability, Term life, Whole life, Workers’ compensation
+why: They pay when a worker can’t work or has died.
+group: People you may deal with
+words: Agent, Adjuster, Policyholder, Beneficiary
+why: The policyholder buys the policy, and the beneficiary receives the money from a life policy.
+
+=== CHARTS (for Skyline) ===
+
+topic: 8.2
+chart: Car insurance by age
+number: $#
+unit: a month
+when: 2026
+credit: MoneyGeek, average for full coverage, November 2026
+think: Insurance companies charge more for drivers who are more likely to crash. Who has the most crashes for each mile they drive?
+bar: Age 16
+amount: 508
+why: New drivers have the most crashes for each mile. Joining a parent’s policy usually costs less.
+bar: Age 20
+amount: 396
+why: A few years without a crash brings the price down.
+bar: Age 25
+amount: 298
+why: Rates keep dropping through your twenties.
+bar: Ages 65 and over
+short: 65 and over
+amount: 155
+why: Rates creep back up as older drivers have more serious crashes.
+bar: Ages 26 to 64
+short: 26 to 64
+amount: 125
+why: Drivers with years of experience cost the least to insure.
+question: What could a teen driver do to lower the cost of insurance?
+right: Join a parent’s policy and ask about a good student discount
+wrong: Drive a new sports car instead of an older sedan
+wrong: Drop the liability coverage that the state requires
+wrong: Pick the lowest deductible on the list
+why: Many companies give discounts for good grades or a driving class. A higher deductible lowers the price too, if you could afford to pay it.
+
+topic: 8.2
+chart: Car insurance at age 16, by state
+number: $#
+unit: a month
+when: 2026
+credit: MoneyGeek, average for full coverage, November 2026
+think: Each state makes its own insurance rules. Crowded roads, storms, theft and lawsuits push prices up.
+bar: Louisiana
+amount: 1013
+why: It has a lot of injury claims, lawsuits and storms.
+bar: Florida
+amount: 909
+why: It has hurricanes, busy roads and many drivers without insurance.
+bar: New Jersey
+amount: 844
+why: It’s the most crowded state, so there are more cars to hit.
+bar: Maryland
+amount: 776
+why: Many people there drive in heavy city traffic around Washington and Baltimore.
+bar: Colorado
+amount: 636
+why: Hail and car theft raise the price here.
+bar: Vermont
+amount: 289
+why: It’s a small, rural state with little traffic.
+bar: Maine
+amount: 256
+why: Roads are quiet, and insurance companies pay out less.
+bar: Hawaii
+amount: 203
+why: The state doesn’t let companies charge more because of your age.
+question: What is insurance, in simple terms?
+right: Many people pay a little, so no one has to pay a huge loss alone
+wrong: A savings account that pays you back with interest
+wrong: A loan you take out after an accident
+wrong: A tax that pays for new roads
+why: This is called sharing risk. Most people pay more than they get back, but no one is ruined by a single bad day.
+
+topic: 8.2
+chart: What you’d owe after a crash you caused
+number: $#
+unit: from your own pocket
+credit: Made-up crashes. Worked out as the damage minus the policy’s liability limit
+think: Liability coverage pays for the harm you cause to other people, up to a limit. Anything past the limit comes from you. A big crash with a big limit can cost you less than a small one with a small limit.
+bar: $75,000 in damage with a $50,000 limit
+short: $75,000, limit $50,000
+amount: 25000
+why: It’s the biggest crash, and even a $50,000 limit isn’t enough.
+bar: $33,000 in damage with a $15,000 limit
+short: $33,000, limit $15,000
+amount: 18000
+why: The limit is so low that it covers less than half.
+bar: $40,000 in damage with a $25,000 limit
+short: $40,000, limit $25,000
+amount: 15000
+why: Hitting one new truck can cost more than a $25,000 limit.
+bar: $60,000 in damage with a $50,000 limit
+short: $60,000, limit $50,000
+amount: 10000
+why: The crash is large, but the limit covers most of it.
+bar: $28,000 in damage with a $25,000 limit
+short: $28,000, limit $25,000
+amount: 3000
+why: You’d still owe the part above the limit.
+bar: $20,000 in damage with a $25,000 limit
+short: $20,000, limit $25,000
+amount: 0
+why: The damage is under the limit, so the insurance pays all of it.
+question: Why might someone buy more liability coverage than the state requires?
+right: One serious crash can cost far more than the minimum
+wrong: It pays to fix their own car after a hailstorm
+wrong: It lowers their deductible to zero
+wrong: It covers their belongings if the car is stolen
+why: If the damage is above your limit, you can be sued for the rest. Raising the limit usually adds only a little to the price.
+
+topic: 8.3
+chart: What renters insurance would pay
+number: $#
+unit: paid to you
+credit: Made-up claims. Worked out as the loss minus the deductible
+think: You pay the deductible first, and the insurance pays the rest of a covered loss. The landlord’s policy covers the building, not your things.
+bar: $12,000 fire with a $1,000 deductible
+short: $12,000 fire
+amount: 11000
+why: This is what insurance is for: a loss you couldn’t cover yourself.
+bar: $8,000 burst pipe with a $250 deductible
+short: $8,000 pipe
+amount: 7750
+why: A burst pipe is usually covered, but a flood from outside usually isn’t.
+bar: $6,000 in smoke damage with a $500 deductible
+short: $6,000 smoke
+amount: 5500
+why: It can cover your things even when the fire was next door.
+bar: $3,000 theft with a $500 deductible
+short: $3,000 theft
+amount: 2500
+why: Photos and receipts help you prove what you owned.
+bar: $900 stolen laptop with a $500 deductible
+short: $900 laptop
+amount: 400
+why: You’d get less than half of it back.
+bar: $400 stolen bike with a $500 deductible
+short: $400 bike
+amount: 0
+why: The loss is smaller than the deductible, so the policy pays nothing.
+question: You have $2,000 in savings. Why might you choose a $1,000 deductible instead of $250?
+right: The policy costs less, and you could cover the $1,000
+wrong: The insurance pays more after each loss
+wrong: You’d never have to pay for a small loss
+wrong: It covers floods and earthquakes too
+why: A higher deductible lowers the premium. It’s a good trade only if you have the money saved.
+
+topic: 8.4
+chart: Your share of the hospital bill
+number: $#
+unit: you pay
+credit: Made-up plan: $2,000 deductible, then 20% of the rest, with a $6,000 yearly limit
+think: You pay the first $2,000 yourself. After that you pay 20% and the plan pays 80%. Once you’ve paid $6,000 in a year, the plan pays everything else.
+bar: A $500 bill
+amount: 500
+why: You haven’t reached the deductible, so you pay all of it.
+bar: A $2,000 bill
+amount: 2000
+why: This uses up your deductible exactly.
+bar: A $5,000 bill
+amount: 2600
+why: You pay $2,000, plus 20% of the other $3,000.
+bar: A $10,000 bill
+amount: 3600
+why: You pay $2,000, plus 20% of the other $8,000.
+bar: A $20,000 bill
+amount: 5600
+why: You pay $2,000, plus 20% of the other $18,000. You’re almost at the yearly limit.
+bar: A $100,000 bill
+amount: 6000
+why: The yearly limit stops it at $6,000. Without it you’d pay $21,600.
+question: What does the out-of-pocket maximum do for you?
+right: It caps what you pay for covered care in a year
+wrong: It’s the most the plan will ever pay
+wrong: It’s the amount you pay each month to have the plan
+wrong: It’s a fee for seeing a new doctor
+why: After you reach it, the plan pays 100% of covered care for the rest of the year. Your monthly premium doesn’t count toward it.
+
+topic: 8.5
+chart: People without health insurance
+number: #%
+unit: of the state
+when: 2025
+credit: US Census Bureau, American Community Survey
+think: Most people get insurance from a job, from Medicare or from Medicaid. Each state decides how many low-income adults can get Medicaid.
+bar: Texas
+amount: 16.5
+why: It’s one of the states that never opened Medicaid to more low-income adults.
+bar: Oklahoma
+amount: 12.6
+why: It opened Medicaid to more adults in 2021, but the share is still high.
+bar: Florida
+amount: 10.5
+why: It didn’t expand Medicaid, but many people buy plans on the Marketplace.
+bar: Colorado
+amount: 8.8
+why: It’s close to the average for the country, which was 8.4%.
+bar: California
+amount: 6.1
+why: The state runs its own marketplace and covers more people through Medicaid.
+bar: New York
+amount: 4.7
+why: It offers a low-cost plan for people who earn a little too much for Medicaid.
+bar: Massachusetts
+short: Massa­chusetts
+amount: 2.7
+why: A state law passed in 2006 requires most adults to have insurance.
+question: You’re 20, and your new job has no health insurance. What is often the cheapest way to get covered?
+right: Stay on a parent’s plan until you turn 26
+wrong: Wait until you’re sick, then sign up
+wrong: Use your car insurance at the doctor
+wrong: Sign up for Medicare
+why: Plans that cover children have to let them stay until 26. If that’s not an option, check Medicaid and the Marketplace.

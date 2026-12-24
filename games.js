@@ -1,7 +1,7 @@
 // THE LIST OF GAMES. The home page and the teacher page are drawn from this list.
 // To add a game: put its page in the games folder, then copy one block below and change it.
 //   needs: what the game can't run without. It shows up only for units that have enough.
-//          Kinds are questions, terms, sorts, events, puzzles, sets, figures and people. See content/README.md.
+//          Kinds are questions, terms, sorts, events, puzzles, sets, figures and people. See games/README.md.
 // A skills game doesn't follow the unit. Leave out needs and give it these instead:
 //   courses: ["us-history"]   the classes it is for. It shows under "Skills practice" for every unit.
 //   daily: false              keeps it out of the daily ticket
@@ -10,6 +10,7 @@
 //     { key: "places", label: "Places", many: true, choices: [...] }                     checkboxes, joined with commas
 //     choices can hold groups: { group: "Africa", items: [["west-africa", "West Africa"]] }
 //     and can differ by class: { "us-history": [...], "human-geography": [...] }
+// The daily ticket uses a new game without any other change. DAILY, at the bottom, says how it takes turns.
 const GAMES = [
   {
     title: "Timeline Express",
@@ -189,3 +190,26 @@ const GAMES = [
     courses: ["personal-finance"],
   },
 ];
+
+// How the daily ticket picks a game
+const DAILY = {
+  // The order games take turns in, so that ones with the same kind of question are apart. Games not listed go last.
+  // Changing the order, or adding a game, changes which game the coming days get.
+  order: [
+    "timeline-express",
+    "quick-check",
+    "crack-the-term",
+    "stepping-stones",
+    "sorting-office",
+    "word-trail",
+    "picnic-patrol",
+    "four-corners",
+    "mystery-portrait",
+    "jump-start",
+    "switchboard",
+    "skyline",
+    "ap-practice",
+  ],
+  // How many of a kind a unit needs before its games come up. With fewer, the same ones would soon come around again.
+  plenty: { puzzles: 3, events: 10, sets: 3, figures: 6, people: 18 },
+};

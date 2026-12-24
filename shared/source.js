@@ -1,4 +1,4 @@
-// Shows the quote or picture that a question is built on. How to use it: content/README.md, "Sources"
+// Shows the quote or picture that a question is built on. How to use it: games/README.md
 {
   const folder = new URL("../content/sources/", document.currentScript.src).href;
   const make = (tag, props = {}, ...kids) => {

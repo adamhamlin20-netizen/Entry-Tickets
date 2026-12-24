@@ -1,0 +1,2277 @@
+# Human Geography, Unit 5: Agriculture and Rural Land-Use Patterns and Processes
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 5.1 Introduction to Agriculture
+
+topic: 5.1
+question: Grapes and olives grow well in places with hot, dry summers and mild, wet winters. Which climate is this?
+right: Mediterranean
+wrong: Tropical wet
+wrong: Polar
+wrong: Humid continental
+why: Climate shapes what farmers can grow. California and southern Europe both have this climate.
+
+topic: 5.1
+question: Which type of farming is intensive?
+right: Market gardening near a city
+wrong: Ranching on open grassland
+wrong: Nomadic herding
+wrong: Shifting cultivation
+why: Intensive farming uses a lot of labor or money on a small area. Extensive farming uses less on a larger area.
+
+topic: 5.1
+question: Which type of farming is extensive?
+right: Ranching
+wrong: Market gardening
+wrong: Plantation farming
+wrong: Mixed crop and livestock farming
+why: Ranching uses large areas of land with little labor for each acre.
+
+topic: 5.1
+question: Which crop is best suited to a hot, wet tropical climate?
+right: Bananas
+wrong: Wheat
+wrong: Olives
+wrong: Barley
+why: Bananas, cacao and sugar cane need warmth and plenty of rain.
+
+topic: 5.1
+question: Farmers clear and burn a small plot, plant it for a few years, then move to a new plot. What is this practice called?
+right: Shifting cultivation
+wrong: Market gardening
+wrong: Long-lot farming
+wrong: Monocropping
+why: Moving on gives the soil time to recover. It is common in some tropical regions.
+
+topic: 5.1
+question: A region gets only about 10 inches of rain a year, too little for most crops. Which type of farming is most likely there?
+right: Nomadic herding
+wrong: Wet rice farming
+wrong: Plantation agriculture
+wrong: Market gardening
+why: Herders move their animals to find grass and water, so they can use land that is too dry for crops.
+
+topic: 5.1
+question: Why is plantation agriculture classified as intensive, even though plantations cover large areas?
+right: It uses a lot of labor and money on each acre
+wrong: It is always located close to a large city
+wrong: It moves to a new plot every few years
+wrong: It feeds mainly the families who work there
+why: Intensive and extensive describe how much labor and money go into each acre, not the size of the farm.
+
+topic: 5.1
+question: Farmers in central Chile and coastal California both grow wine grapes, though they live on different continents. What best explains this?
+right: The two places have a similar climate
+wrong: Both places were settled by the same people
+wrong: Trade laws require both to grow grapes
+wrong: The two places have the same population density
+why: Both have a Mediterranean climate, with dry summers and mild, wet winters.
+
+# 5.2 Settlement Patterns and Survey Methods
+
+topic: 5.2
+question: Homes in a village stand close together with fields around them. Which settlement pattern is this?
+right: Clustered
+wrong: Dispersed
+wrong: Linear
+wrong: Long lot
+why: In a clustered settlement, homes are grouped and farmers travel out to their fields.
+
+topic: 5.2
+question: Much of the American Midwest is divided into a grid of squares. Which survey method made this pattern?
+right: Township and range
+wrong: Metes and bounds
+wrong: Long lots
+wrong: Sequent occupance
+why: The township and range system divided land into six-mile squares, beginning in the late 1700s.
+
+topic: 5.2
+question: French settlers in Quebec divided land into narrow strips that ran back from a river. Why?
+right: Each farm could reach the water
+wrong: Each farm could be a perfect square
+wrong: It kept farms far from transportation
+wrong: It followed the lines of latitude
+why: Long lots gave each family access to the river for water and transportation.
+
+topic: 5.2
+question: Farmhouses are far apart, each surrounded by its own fields. Which settlement pattern is this?
+right: Dispersed
+wrong: Clustered
+wrong: Linear
+wrong: Circular
+why: Dispersed settlements are common where families own large, separate farms.
+
+topic: 5.2
+question: An old deed says a property runs “from the oak tree to the creek, then 200 feet north.” Which survey method is this?
+right: Metes and bounds
+wrong: Township and range
+wrong: Long lot
+wrong: Satellite survey
+why: Metes and bounds uses natural features, directions and distances.
+
+topic: 5.2
+question: Farmhouses line both sides of a road for several miles, with fields behind them. Which settlement pattern is this?
+right: Linear
+wrong: Clustered
+wrong: Dispersed
+wrong: Township and range
+why: A linear settlement follows a road, river or other line. Township and range is a way of surveying land, not a settlement pattern.
+
+topic: 5.2
+question: What is one advantage of a clustered rural settlement over a dispersed one?
+right: Neighbors can easily share tools, wells and protection
+wrong: Each family lives in the middle of its own fields
+wrong: Farmers never have to walk far to reach their own fields
+wrong: Each farm can grow much larger than the others
+why: Living close together makes sharing easier, but farmers may have to travel farther to their fields.
+
+topic: 5.2
+question: From a plane, you see roads that meet at right angles about every mile. What does this suggest about the area?
+right: It was surveyed with township and range
+wrong: It was surveyed with metes and bounds
+wrong: It was divided into long lots by French settlers
+wrong: It was farmed before any survey was done
+why: Roads in much of the Midwest follow the edges of square-mile sections.
+
+# 5.3 Agricultural Origins and Diffusions
+
+topic: 5.3
+question: Which place was an early hearth of agriculture, where wheat and barley were domesticated?
+right: Fertile Crescent
+wrong: Great Britain
+wrong: Australia
+wrong: Scandinavia
+why: People in the Fertile Crescent of Southwest Asia began farming about 11,000 years ago.
+
+topic: 5.3
+question: Potatoes and corn reached Europe, and horses and wheat reached the Americas. What was this movement called?
+right: Columbian Exchange
+wrong: Green Revolution
+wrong: Silk Road
+wrong: Enclosure movement
+why: After 1492, plants, animals, people and diseases moved between the hemispheres.
+
+topic: 5.3
+question: Corn was first domesticated in which region?
+right: Central America and Mexico
+wrong: Northern Europe and Russia
+wrong: The Fertile Crescent
+wrong: Australia
+why: People in what is now Mexico developed corn from a wild grass called teosinte.
+
+topic: 5.3
+question: What was the First Agricultural Revolution?
+right: The change from hunting and gathering to farming
+wrong: The change from simple hand tools to steam engines
+wrong: The use of satellites to manage fields
+wrong: The spread of high-yield seeds in Asia
+why: Once people farmed, they could settle in one place and build larger communities.
+
+topic: 5.3
+question: How did potatoes from South America affect Europe after 1500?
+right: They helped its population grow
+wrong: They ended farming in Europe
+wrong: They made soils too salty to use
+wrong: They replaced all other foods
+why: Potatoes give many calories from a small amount of land.
+
+topic: 5.3
+question: Farming began separately in Southwest Asia, East Asia and Central America. What are these places called?
+right: Hearths of domestication
+wrong: Regions of specialty farming
+wrong: Export commodity zones
+wrong: Centers of the Green Revolution
+why: A hearth is a place where something begins. Farming spread outward from several hearths.
+
+topic: 5.3
+question: Rice farming spread from village to village across East and Southeast Asia over thousands of years. Which type of diffusion is this mostly?
+right: Contagious expansion diffusion
+wrong: Reverse hierarchical diffusion
+wrong: Hierarchical diffusion from cities
+wrong: Maladaptive diffusion
+why: The practice spread from neighbor to neighbor while people in the original area kept using it.
+
+topic: 5.3
+question: Spanish settlers brought cattle and horses with them to the Americas. Which type of diffusion is this?
+right: Relocation diffusion
+wrong: Contagious diffusion
+wrong: Stimulus diffusion
+wrong: Hierarchical diffusion
+why: In relocation diffusion, people carry something with them when they move to a new place.
+
+topic: 5.3
+question: Cassava came from South America. Today it is a basic food for millions of people in Africa. What does this show?
+right: The Columbian Exchange still shapes what people eat
+wrong: Cassava was domesticated twice, once on each continent
+wrong: Africa had no crops of its own before 1492
+wrong: Crops can grow only near the place they came from
+why: Portuguese traders carried cassava to Africa in the 1500s. Africa already had crops such as sorghum, millet and yams.
+
+# 5.4 The Second Agricultural Revolution
+
+topic: 5.4
+question: How did the Second Agricultural Revolution help cities grow?
+right: Farms made more food with fewer workers
+wrong: Farms needed many more workers
+wrong: Farmers stopped using machines
+wrong: Cities began to grow all their own food
+why: New tools and methods raised output, so more people could leave farms and work in factories.
+
+topic: 5.4
+question: Which was part of the Second Agricultural Revolution?
+right: New machines such as the seed drill
+wrong: The first planting of wild wheat
+wrong: Genetically modified corn
+wrong: Drones that check on crops
+why: New tools, crop rotation and better breeding raised output in the 1700s and 1800s.
+
+topic: 5.4
+question: How did the Second Agricultural Revolution affect people’s health?
+right: Better diets helped people live longer
+wrong: Food shortages became much more common
+wrong: People began to eat only meat
+wrong: Life expectancy quickly fell in half
+why: More food led to better diets and longer lives.
+
+topic: 5.4
+question: Which larger change happened at about the same time as the Second Agricultural Revolution and depended on it?
+right: The Industrial Revolution
+wrong: The Columbian Exchange
+wrong: The Green Revolution
+wrong: The fall of the Roman Empire
+why: More food and fewer farm jobs gave factories the workers they needed.
+
+topic: 5.4
+question: What was one result of the enclosure movement in England?
+right: Many small farmers lost access to shared land
+wrong: Every farm family received the same amount of land
+wrong: Farms were moved into the centers of cities
+wrong: Fences were banned across the countryside
+why: Shared fields became private farms, and many families left for the cities.
+
+topic: 5.4
+question: Farmers in the 1700s began planting turnips and clover in fields they used to leave empty for a year. Why did this help?
+right: The plants fed animals and kept the soil healthy
+wrong: The plants killed off the wheat and barley
+wrong: The plants let farmers stop raising any animals at all
+wrong: The plants needed no land or labor to grow
+why: Crop rotation used land every year. Clover adds nitrogen to soil, and more animals meant more manure.
+
+topic: 5.4
+question: Which chain of events best describes the Second Agricultural Revolution?
+right: Better tools, more food, more people moving to cities
+wrong: More people moving to farms, less food, fewer cities
+wrong: Fewer tools, less food, fewer people in factories
+wrong: More herding, less planting, more people on the move
+why: New methods raised output with fewer workers, and people who were no longer needed on farms took factory jobs.
+
+topic: 5.4
+question: How was the Second Agricultural Revolution different from the first?
+right: It improved farming that people already did
+wrong: It was the first time people planted seeds
+wrong: It began with gene editing in laboratories
+wrong: It took place only in Asia and Africa
+why: The first brought the start of farming. The second brought better tools and methods to farms that already existed.
+
+# 5.5 The Green Revolution
+
+topic: 5.5
+question: What was the Green Revolution?
+right: The use of high-yield seeds, chemicals and machines to grow more food
+wrong: A movement to stop farmers from using fertilizer, pesticides and machines
+wrong: A plan to plant trees in large cities
+wrong: The first time that people farmed crops
+why: The Green Revolution spread through parts of Asia and Latin America in the mid-1900s.
+
+topic: 5.5
+question: Which was a negative effect of the Green Revolution?
+right: Heavy chemical use polluted some soil and water
+wrong: Harvests of wheat and rice fell sharply
+wrong: Many farmers went back to hunting and gathering
+wrong: Machines disappeared from farms
+why: Food production rose, but there were environmental costs, and many poor farmers could not afford the new methods.
+
+topic: 5.5
+question: Which scientist’s work on high-yield wheat helped start the Green Revolution?
+right: Norman Borlaug
+wrong: Thomas Malthus
+wrong: Alfred Weber
+wrong: Ernest Burgess
+why: Borlaug developed wheat in Mexico that produced much larger harvests.
+
+topic: 5.5
+question: Which was a positive effect of the Green Revolution?
+right: More food was grown and famine became less likely
+wrong: Farmers no longer needed any water for their crops
+wrong: Every small farm became wealthy at the same time
+wrong: Fields held many more kinds of crops than before
+why: Harvests of wheat and rice rose sharply in countries such as India and Mexico.
+
+topic: 5.5
+question: Why did the Green Revolution have less effect in much of Africa?
+right: It focused on wheat and rice, not on many local crops
+wrong: Farmers in Africa already had the largest harvests in the world
+wrong: There was no farmland anywhere on the continent
+wrong: It took place before farming had reached the region
+why: Crops such as sorghum and millet got less attention, and many areas lacked irrigation and roads.
+
+topic: 5.5
+question: A farmer switches to high-yield rice but cannot afford fertilizer or irrigation. What is the most likely result?
+right: Smaller gains than the farmer hoped for
+wrong: The largest harvest in the whole region
+wrong: A return to the soil’s original condition
+wrong: A crop that needs no water at all
+why: High-yield seeds were designed to be used with fertilizer and steady water. Without them, the seeds do much less.
+
+topic: 5.5
+question: In many villages, large landowners gained more from the Green Revolution than small farmers did. Why?
+right: They could afford the seeds, chemicals and machines
+wrong: They were the only farmers who grew rice or wheat
+wrong: They refused to use any of the new methods
+wrong: They had less land to plant than small farmers
+why: The new methods cost money up front, so farmers with more money or credit could use them sooner.
+
+topic: 5.5
+question: Which change would best lower the environmental cost of the Green Revolution while keeping harvests high?
+right: Using only as much fertilizer and water as crops need
+wrong: Planting a single variety of wheat in every country
+wrong: Pumping more groundwater to every field
+wrong: Returning all farmland to hunting and gathering
+why: Careful use cuts runoff and saves water. Planting one variety everywhere would raise the risk from pests and disease.
+
+# 5.6 Agricultural Production Regions
+
+topic: 5.6
+question: A family grows food mainly to feed itself, not to sell. Which type of farming is this?
+right: Subsistence
+wrong: Commercial
+wrong: Plantation
+wrong: Agribusiness
+why: Subsistence farmers eat most of what they grow. Commercial farmers grow crops to sell.
+
+topic: 5.6
+question: A large farm in a tropical country grows only bananas for export. Which type of farming is this?
+right: Plantation
+wrong: Nomadic herding
+wrong: Subsistence
+wrong: Market gardening
+why: Plantations are large commercial farms that usually grow one crop for export.
+
+topic: 5.6
+question: According to bid-rent theory, how do farmers use expensive land near a city?
+right: Intensively, to earn more from each acre
+wrong: Extensively, with large herds of cattle
+wrong: Only for forests and hunting grounds
+wrong: Not at all, because the soil is poor
+why: High land costs push farmers to get as much value as possible from a small area.
+
+topic: 5.6
+question: What is one risk of growing the same crop on the same land every year?
+right: The soil loses nutrients and pests spread
+wrong: The crop slowly turns into a different plant
+wrong: The land becomes too rich to use for farming
+wrong: The climate of the region becomes colder
+why: Monocropping can be efficient, but it wears out soil and raises the risk from pests.
+
+topic: 5.6
+question: Which is an example of commercial agriculture?
+right: A 5,000-acre wheat farm that sells to food companies
+wrong: A garden that feeds one family for the year
+wrong: A herder whose family lives on milk from its goats
+wrong: A village that shares all the rice it grows
+why: Commercial farms produce crops and animals mainly for sale.
+
+topic: 5.6
+question: As a city grows, a wheat farm on its edge is replaced by greenhouses that grow tomatoes. Which idea best explains the change?
+right: Bid-rent theory
+wrong: Sequent occupance
+wrong: The Columbian Exchange
+wrong: The demographic transition
+why: Land near the city became more expensive, so it went to a use that earns more from each acre.
+
+topic: 5.6
+question: Which farm is the best example of monocropping?
+right: 10,000 acres of corn, planted every year
+wrong: A garden with beans, corn and squash together
+wrong: A farm that raises both hogs and the corn they eat
+wrong: A field that changes from wheat to clover each year
+why: Monocropping means growing one crop on the same land year after year.
+
+topic: 5.6
+question: Why might a subsistence farmer plant several crops instead of only one?
+right: If one crop fails, the family can eat the others
+wrong: One crop would earn too much money to spend
+wrong: Selling several crops overseas is always easier
+wrong: Planting several crops takes no extra work
+why: Variety lowers risk for a family that depends on its own harvest.
+
+topic: 5.6
+question: Wheat farms on the US Great Plains are often very large and use few workers for each acre. How does land cost help explain this?
+right: Land there is cheap, so using a lot of it makes sense
+wrong: Land there is costly, so farms must be crowded together
+wrong: Land there has no owners, so rent does not matter
+wrong: Land there costs the same as land in a large city
+why: Where land is cheap, farmers can earn a living with less income from each acre, so farming tends to be extensive.
+
+# 5.7 Spatial Organization of Agriculture
+
+topic: 5.7
+question: Why can very large farms often sell food at a lower price than small farms?
+right: Economies of scale lower the cost of each item
+wrong: Large farms do not pay any taxes on their land
+wrong: Large farms never use machines
+wrong: Small farms grow only crops for export
+why: When output rises, fixed costs such as machines are spread over more units.
+
+topic: 5.7
+question: What does a commodity chain show?
+right: The steps that take a product from producer to buyer
+wrong: The order in which crops are planted during the year
+wrong: The border between two farming regions
+wrong: The members of a farm family
+why: A chain for coffee might include growing, processing, shipping, roasting and selling.
+
+topic: 5.7
+question: What has happened to many small family farms in the United States?
+right: Large commercial operations have replaced them
+wrong: They have grown much faster than large farms
+wrong: They have moved into apartment buildings
+wrong: They have stopped selling food for money
+why: High costs and low prices make it hard for small farms to compete.
+
+topic: 5.7
+question: What is agribusiness?
+right: The system of large companies that grow, process and sell food
+wrong: A small shop where one farmer sells eggs and vegetables to neighbors
+wrong: A law that limits the size of farms
+wrong: A school where students learn to garden
+why: Agribusiness links farms with seed, equipment, processing and grocery companies.
+
+topic: 5.7
+question: How can technology raise the carrying capacity of farmland?
+right: It lets the same land feed more people
+wrong: It makes farmland take up more space
+wrong: It lowers the amount of food on each acre
+wrong: It moves farms closer to the equator
+why: Better seeds, machines and irrigation raise the harvest from each acre.
+
+topic: 5.7
+question: A company signs contracts with farmers to raise its chickens, then processes, packages and sells the meat. What is this an example of?
+right: Agribusiness
+wrong: Subsistence farming
+wrong: Shifting cultivation
+wrong: Community-supported agriculture
+why: In agribusiness, companies link many steps between the farm and the store.
+
+topic: 5.7
+question: A combine costs $500,000. Why can a 5,000-acre farm afford it more easily than a 100-acre farm?
+right: The cost is spread over many more acres
+wrong: The machine works only on flat land
+wrong: Small farms are not allowed to own machines
+wrong: Large farms pay less for each gallon of fuel
+why: This is an economy of scale. On the large farm the machine costs far less per acre.
+
+topic: 5.7
+question: Coffee growers often receive only a small part of the price of a cup of coffee. What does the commodity chain show about why?
+right: Many other steps add cost before the coffee is sold
+wrong: Growers do the roasting and serving themselves
+wrong: Coffee is sold in the same place where it is grown
+wrong: Coffee needs no processing after it is picked
+why: Processing, shipping, roasting, rent and wages all come between the farm and the customer.
+
+topic: 5.7
+question: A new well and better seeds let a valley feed 5,000 people instead of 2,000. What has increased?
+right: The land’s carrying capacity
+wrong: The valley’s arithmetic density of farms
+wrong: The distance to the nearest market
+wrong: The number of steps in the commodity chain
+why: Carrying capacity is the number of people that an area can support.
+
+# 5.8 Von Thünen Model
+
+topic: 5.8
+question: In the von Thünen model, what is found in the ring closest to the market?
+right: Dairy and market gardening
+wrong: Cattle and sheep ranching on large farms
+wrong: Grain fields
+wrong: Unused wilderness
+why: Milk and fresh vegetables spoil fast and cost more to move, so they are produced near the city.
+
+topic: 5.8
+question: In the von Thünen model, why is ranching far from the market?
+right: It needs a lot of land, and land there is cheap
+wrong: Its products spoil within hours of being made
+wrong: It needs very little land
+wrong: Animals cannot live near people
+why: Land costs less far from the market, and animals could be walked to the city.
+
+topic: 5.8
+question: Which modern change makes the von Thünen model fit less well today?
+right: Refrigerated trucks and ships
+wrong: Higher demand for milk
+wrong: The growth of the first cities
+wrong: The use of horses and carts
+why: Refrigeration lets fresh food travel long distances, so it no longer has to be grown near the market.
+
+topic: 5.8
+question: Which cost matters most in the von Thünen model?
+right: Moving products to market
+wrong: Buying seeds and farm tools
+wrong: Paying for advertising
+wrong: Training farm workers
+why: Heavy or fragile products cost more to move, so they are produced closer to the market.
+
+topic: 5.8
+question: Wine grapes in Napa Valley sell all over the world. Why does this not fit the von Thünen model well?
+right: Climate and soil matter more here than distance to market
+wrong: Grapes spoil so slowly that they are never moved
+wrong: Napa Valley is closer to a market than any other place
+wrong: Wine is too cheap to be worth transporting
+why: Specialty farming regions often depend on special growing conditions.
+
+topic: 5.8
+question: In the von Thünen model, why is the forest ring close to the city?
+right: Wood was heavy and people needed it for fuel
+wrong: Trees grow only in soil that is near a city
+wrong: Forests were kept as parks for city families
+wrong: Wood spoiled faster than milk or vegetables
+why: In the early 1800s people used wood for heating and building, and it was costly to move by cart.
+
+topic: 5.8
+question: What did von Thünen assume about the land around the city in his model?
+right: It was flat, with the same soil and climate everywhere
+wrong: It was crossed by many rivers, canals and railroads
+wrong: It was full of other cities competing for the same goods
+wrong: It was better for farming on one side than on the other
+why: He kept everything else the same so that he could study the effect of distance alone.
+
+topic: 5.8
+question: A highway is built from a farm region straight to the city. How would the rings of the von Thünen model change?
+right: They would stretch out along the highway
+wrong: They would turn into perfect squares
+wrong: They would disappear on all sides of the city
+wrong: They would shrink toward the highway’s far end
+why: Faster, cheaper transportation makes land along the road act as if it were closer to the market.
+
+topic: 5.8
+question: At the scale of the whole United States, dairy farms cluster near large northeastern cities, while ranches are common in the West. What does this suggest?
+right: The model’s ideas can apply at more than one scale
+wrong: The model works only for a single small town
+wrong: Transportation costs no longer matter to any farmer
+wrong: Ranching earns more per acre than dairy farming
+why: Distance from the market can shape land use around one city or across a country, though climate matters too.
+
+# 5.9 The Global System of Agriculture
+
+topic: 5.9
+question: A country earns most of its export income from coffee. What is one risk?
+right: A fall in the world price could hurt the economy
+wrong: Its farmers will no longer need any land
+wrong: It will be unable to buy any goods from other countries
+wrong: Coffee will stop growing in warm climates
+why: Depending on one export crop makes a country open to changes in world prices.
+
+topic: 5.9
+question: What does a global supply chain for food do?
+right: Links farms in some countries with buyers in others
+wrong: Keeps every country’s food inside its own borders
+wrong: Makes sure that all food costs the same everywhere
+wrong: Limits each country to growing one type of crop
+why: Your grocery store may sell grapes from Chile and coffee from Ethiopia.
+
+topic: 5.9
+question: Why can poor roads and ports hurt farmers in some countries?
+right: Crops may spoil or cost too much to ship
+wrong: Crops grow more slowly near bad roads
+wrong: Farmers must grow crops that nobody eats
+wrong: Farmers are not allowed to own any land
+why: Infrastructure affects who can take part in world trade.
+
+topic: 5.9
+question: A war stops ships from leaving a country that exports a lot of wheat. What might happen elsewhere?
+right: Bread prices could rise
+wrong: Wheat prices would fall everywhere
+wrong: Farmers would stop growing wheat
+wrong: People would need less food
+why: Food markets are connected, so a problem in one place can affect prices far away.
+
+topic: 5.9
+question: A government taxes imported sugar to protect its own sugar farmers. Which factor in food trade is this?
+right: Political
+wrong: Climatic
+wrong: Religious
+wrong: Geological
+why: Government choices, such as tariffs and subsidies, shape the world food trade.
+
+topic: 5.9
+question: Wealthy countries pay their cotton farmers large subsidies. How might this hurt cotton farmers in poorer countries?
+right: Extra cotton on the market pushes the world price down
+wrong: Poorer countries are forced to buy no cotton at all
+wrong: Subsidies make cotton grow more slowly in warm places
+wrong: Wealthy countries stop growing any cotton of their own
+why: Subsidies let farmers sell at a low price, and farmers without that support must compete with it.
+
+topic: 5.9
+question: Many former colonies still export crops such as cocoa, tea and sugar that were first grown for European empires. What does this show?
+right: Colonial trade patterns can last long after independence
+wrong: Former colonies are not allowed to switch to other crops now
+wrong: These crops can grow in every climate on Earth
+wrong: Colonies chose these crops to feed their own people
+why: Plantations, ports and railroads built for export crops shaped these economies for a long time.
+
+topic: 5.9
+question: A country spends its best farmland on roses for export. What is one trade-off?
+right: It earns money but may need to import more food
+wrong: It grows more food but earns less from trade
+wrong: It loses its climate but gains more farmland
+wrong: It ends all trade but becomes self-sufficient
+why: Export crops can bring in income and jobs, but they use land and water that could grow food for local people.
+
+# 5.10 Consequences of Agricultural Practices
+
+topic: 5.10
+question: Overgrazing and drought turn dry grassland into desert. What is this called?
+right: Desertification
+wrong: Terracing
+wrong: Salinization
+wrong: Reforestation
+why: When plants are lost, soil dries out and blows away, and the land becomes less useful.
+
+topic: 5.10
+question: Farmers cut flat steps into steep hillsides. What is the main reason?
+right: To grow crops on slopes and slow erosion
+wrong: To block roads between villages
+wrong: To raise the salt level of the hillside soil
+wrong: To keep water from reaching crops
+why: Terraces hold soil and water in place on steep land.
+
+topic: 5.10
+question: Irrigation water evaporates in a dry area and leaves salt in the soil. What is this problem called?
+right: Salinization
+wrong: Deforestation
+wrong: Domestication
+wrong: Double cropping
+why: Salt builds up over time and can make the soil too poor for most crops.
+
+topic: 5.10
+question: What is one effect of cutting down forests for cattle ranches?
+right: Loss of habitat and more carbon in the air
+wrong: Cooler temperatures around the world
+wrong: More kinds of plants growing on the same land
+wrong: Less soil erosion after heavy rain
+why: Trees store carbon and hold soil, so clearing them has wide effects.
+
+topic: 5.10
+question: Fertilizer washes off fields into a river, and fish die. Which environmental effect is this?
+right: Pollution
+wrong: Terracing
+wrong: Conservation
+wrong: Desertification
+why: Runoff can cause algae to grow quickly, which uses up the oxygen fish need.
+
+topic: 5.10
+question: Farmers drain a wetland to plant crops. What is one likely effect on the area?
+right: Floods may get worse and birds may lose habitat
+wrong: The soil will turn into a coral reef over time
+wrong: Rainfall will stop completely in the region
+wrong: The number of wetland plants will increase
+why: Wetlands soak up floodwater, filter water and give many animals a home.
+
+topic: 5.10
+question: Slash-and-burn farming can work for many years when few people use a forest. Why can it cause damage when more people move in?
+right: Plots are farmed again before the soil recovers
+wrong: Ash from the fires makes the soil too rich
+wrong: Having more people in a forest brings more rainfall
+wrong: Farmers no longer need to clear any trees
+why: The method depends on long rest periods. With more people, the land gets less time to regrow.
+
+topic: 5.10
+question: Which action is an example of soil conservation?
+right: Planting cover crops after the harvest
+wrong: Plowing straight up and down a hill
+wrong: Letting cattle graze until no grass is left
+wrong: Removing the trees that block the wind
+why: Cover crops hold the soil in place and add nutrients. The other choices make erosion worse.
+
+topic: 5.10
+question: As incomes rise in many countries, people eat more meat. How does this change land use?
+right: More land goes to pasture and animal feed
+wrong: Less land is needed to feed each person
+wrong: Farms stop growing corn and soybeans
+wrong: Pastures are turned back into forests
+why: Raising animals usually takes more land for each calorie than growing plants for people to eat.
+
+# 5.11 Challenges of Contemporary Agriculture
+
+topic: 5.11
+question: A neighborhood has few places to buy fresh, affordable food. What is it called?
+right: A food desert
+wrong: A dry farm
+wrong: A greenbelt
+wrong: A growth pole
+why: People in food deserts may have to travel far to find healthy food.
+
+topic: 5.11
+question: Shoppers pay a little more for coffee so that growers earn a better price. What is this called?
+right: Fair trade
+wrong: Monocropping
+wrong: Aquaculture
+wrong: Free trade
+why: Fair trade programs aim for better pay and working conditions for producers.
+
+topic: 5.11
+question: What is a genetically modified crop?
+right: A plant whose genes were changed by scientists
+wrong: A plant grown indoors without any soil or water
+wrong: A plant that grows only in the wild
+wrong: A plant sold only at local markets
+why: Supporters point to larger harvests. Critics raise questions about cost, control and biodiversity.
+
+topic: 5.11
+question: Families buy a share of a local farm’s harvest before the season starts. What is this called?
+right: Community-supported agriculture
+wrong: Large-scale plantation agriculture
+wrong: Shifting cultivation
+wrong: Contract herding
+why: In a CSA, members share both the harvest and the risk with the farmer.
+
+topic: 5.11
+question: What is one common argument for buying local food?
+right: It travels a shorter distance
+wrong: It is always cheaper to buy
+wrong: It never needs any water
+wrong: It can be grown in any season
+why: Local food can cut transportation and support nearby farmers.
+
+topic: 5.11
+question: What is one concern that critics raise about genetically modified crops?
+right: Farmers may depend on a few large seed companies
+wrong: The crops always produce smaller harvests
+wrong: The crops can be grown only by scientists in a laboratory
+wrong: Farmers are paid to stop planting anything
+why: A few companies own many of the seeds. Supporters point to larger harvests and less loss to insects.
+
+topic: 5.11
+question: New houses and shopping centers spread onto farmland outside a city. Which challenge to food production is this?
+right: Land lost to suburbanization
+wrong: Loss of land to desertification
+wrong: Poor access to food in a food desert
+wrong: Overfishing caused by aquaculture
+why: Flat land with good soil is easy to build on, so farmland near cities is often lost first.
+
+topic: 5.11
+question: What is one environmental concern about fish farming?
+right: Waste and disease can spread to nearby waters
+wrong: It uses up most of the world’s farmland
+wrong: It stops people from eating other foods
+wrong: It uses all of the oxygen in the world’s oceans
+why: Crowded pens can pollute the water around them. Fish farming can also take pressure off some wild fish.
+
+topic: 5.11
+question: A dairy farmer makes cheese and sells it at a higher price than plain milk. What is the cheese an example of?
+right: A value-added product
+wrong: A subsidized export crop
+wrong: A subsidy
+wrong: A raw commodity
+why: Turning a farm product into something worth more is called adding value.
+
+topic: 5.11
+question: The world grows enough food to feed everyone, yet millions of people go hungry. What best explains this?
+right: Poverty, war and poor transportation limit who gets food
+wrong: Most of the food grown in the world cannot be eaten by people
+wrong: People in most countries choose to skip meals
+wrong: Farms in hungry regions have stopped growing any food
+why: Hunger today is mostly a problem of access and distribution, not of total supply.
+
+# 5.12 Women in Agriculture
+
+topic: 5.12
+question: Which statement about women in agriculture is accurate?
+right: Their roles vary by place and by type of farming
+wrong: They do no farm work in most parts of the world
+wrong: They own most of the world’s farmland
+wrong: Their roles are the same in every country
+why: Women do a large share of farm work in many places, but they often have less access to land and loans.
+
+topic: 5.12
+question: In many countries, women farmers harvest less than men on the same amount of land. What is a main reason?
+right: They have less access to tools, seeds and loans
+wrong: They choose to grow only flowers for decoration
+wrong: They work on farms for only one day each month
+wrong: They are given the best soil in the village
+why: Studies link the gap to unequal access to resources, not to skill.
+
+topic: 5.12
+question: What might happen if more women farmers could own land and borrow money?
+right: Food production could rise
+wrong: Farms would disappear
+wrong: Land would lose its value
+wrong: Harvests would drop by half
+why: With equal access to resources, women could invest in better seeds and tools.
+
+topic: 5.12
+question: In many subsistence farming areas, what work do women often do?
+right: Growing and preparing food for the family
+wrong: Running large agribusiness companies
+wrong: Building most of the world’s farm machinery
+wrong: Setting world prices for grain
+why: In many places women grow, process and cook much of the family’s food.
+
+topic: 5.12
+question: How do women’s farm jobs often differ between commercial and subsistence farming?
+right: They may earn wages in one and feed the family in the other
+wrong: They work only on commercial farms and never grow food at home
+wrong: They do exactly the same tasks in both types
+wrong: They are banned by law from both types of farming
+why: On commercial flower or fruit farms, for example, many women work for pay.
+
+topic: 5.12
+question: In some places, land passes only from fathers to sons. How can this affect women who farm?
+right: Without land to promise, it is hard to get a loan
+wrong: They must sell all of their crops in another country
+wrong: They receive larger farms than their brothers
+wrong: They are no longer able to work in the fields
+why: Banks often ask for land as a guarantee, so farmers who don’t own any have trouble borrowing.
+
+topic: 5.12
+question: A development group wants to raise harvests in a village where women do most of the farm work. What should it do first?
+right: Offer training and tools to the women who farm
+wrong: Train only the men who own the land
+wrong: Replace all food crops with flowers for export
+wrong: Ask the women to stop farming and leave the village
+why: Help works best when it reaches the people who do the work.
+
+topic: 5.12
+question: How does the share of women who work in farming usually change as a country becomes wealthier?
+right: It falls as more women take service jobs
+wrong: It rises until nearly all women farm
+wrong: It stays the same at every income level
+wrong: It falls because men take over all paid work
+why: In wealthier countries machines do more of the farm work, and most jobs are in services.
+
+# 5.1 Introduction to Agriculture
+
+topic: 5.1
+picture: city-climate.svg
+describe: Two charts of one city’s average weather by month. Temperature: about 50 degrees Fahrenheit in January, 61 in April, 83 in July and August, and 53 in December. Rain and snow: about 2 inches in January, 1 inch in April, only 0.2 inches in each of June, July and August, and 2.4 inches in November and December.
+credit: Chart made for this site. Data: averages for 1991–2020.
+question: This city’s climate is best for which crops?
+right: Olives and grapes
+wrong: Bananas and cacao
+wrong: Rice in flooded fields
+wrong: Potatoes and rye
+why: The city is Athens, Greece. Hot, dry summers and mild, wet winters are the signs of a Mediterranean climate. Olives and grapes can live through the dry season.
+
+topic: 5.1
+picture: olive-oil.svg
+describe: Map of southern Europe, North Africa and Southwest Asia. The eight countries that made the most olive oil in 2022 are shaded. All eight are near the same sea: Spain, Portugal, Italy, Greece, Turkey, Syria, Tunisia and Morocco.
+credit: Map made for this site. Data: UN Food and Agriculture Organization, 2022. Borders: Natural Earth, public domain.
+question: Which statement best explains the pattern on this map?
+right: Climate limits where some crops grow well
+wrong: Olive oil can be sold only near the sea
+wrong: These countries have the most farmland
+wrong: These countries share one government
+why: Olive trees do best in the Mediterranean climate, with its dry summers and mild winters.
+
+# 5.2 Settlement Patterns and Survey Methods
+
+topic: 5.2
+picture: settlement-patterns.svg
+describe: Three drawings of houses and fields. A: ten houses are grouped around a crossroads, with fields around them. B: eight houses are spread far apart, each among its own fields. C: twelve houses stand in a row along both sides of a road.
+credit: Diagram made for this site.
+question: Which pattern would make it hardest for families to share a well or walk to a school?
+right: B
+wrong: A
+wrong: C
+wrong: A and C equally
+why: B is a dispersed pattern. Families live near their own fields but far from neighbors and services.
+
+topic: 5.2
+picture: survey-methods.svg
+describe: Three drawings of farmland. A: long, thin strips run side by side, and each one touches a river. B: the land is a grid of equal squares. C: the pieces have uneven shapes, and their edges follow a stream and lines between marker trees.
+credit: Diagram made for this site.
+question: Which survey method was used in A, and why?
+right: Long lot, to give each farm access to the water
+wrong: Metes and bounds, to follow the shape of the land
+wrong: Township and range, to make each farm a square
+wrong: Long lot, to keep each farm away from floods
+why: French settlers used long lots in Quebec and Louisiana. B shows township and range, and C shows metes and bounds.
+
+topic: 5.2
+quote: The surveyors … shall proceed to divide the said territory into townships of six miles square, by lines running due north and south, and others crossing these at right angles …
+credit: Congress of the Confederation, Land Ordinance, 1785
+question: What landscape did this law help create?
+right: A grid of square farms and straight roads
+wrong: Narrow farms that run back from rivers
+wrong: Property lines that follow trees and streams
+wrong: Round villages with shared fields outside
+why: The law set up the township and range system, which still shapes roads and fields in much of the Midwest and West.
+
+topic: 5.2
+picture: kansas-fields.jpg
+describe: Satellite image of farmland in Kansas. Roads and field edges form a regular grid of squares. Inside many of the squares is a round green, tan or brown field.
+credit: NASA, June 24, 2001. Public domain.
+question: The land in this satellite image was divided into squares before the round fields were made. Which survey method was used?
+right: Township and range
+wrong: Metes and bounds
+wrong: Long lot
+wrong: Clustered settlement
+why: The square-mile grid comes from township and range. The circles are made by watering machines that turn around a center point.
+
+# 5.3 Agricultural Origins and Diffusions
+
+topic: 5.3
+picture: farming-hearths.svg
+describe: World map with four numbered places. 1 is in Mexico and Central America. 2 is in Southwest Asia, near the eastern end of the Mediterranean Sea. 3 is in the northwest of South Asia. 4 is in mainland Southeast Asia.
+credit: Map made for this site. Borders: Natural Earth, public domain.
+question: Which hearth is the Fertile Crescent, where wheat was domesticated?
+right: 2
+wrong: 1
+wrong: 3
+wrong: 4
+why: The Fertile Crescent is in Southwest Asia. 1 is Central America, 3 is the Indus River Valley and 4 is Southeast Asia.
+
+topic: 5.3
+picture: crop-exchange.svg
+describe: Map of the Atlantic Ocean after 1492. Arrow 1 goes from the Americas to Europe. Arrow 2 goes from Africa to South America.
+credit: Map made for this site. Borders: Natural Earth, public domain.
+question: Which was a result of the crops that moved along Arrow 1?
+right: Potatoes and corn helped populations grow
+wrong: Wheat and sugar cane replaced local plants
+wrong: Horses changed how people hunted and traveled
+wrong: Rice became the main food of the Caribbean
+why: Potatoes and corn came from the Americas and gave farmers more calories from each acre. Wheat, sugar cane, horses and rice went the other way.
+
+# 5.4 The Second Agricultural Revolution
+
+topic: 5.4
+picture: britain-farm-workers.svg
+describe: Column chart of the percent of workers in Britain whose job was farming. 1522: 58 percent. 1700: 39 percent. 1759: 37 percent. 1801: 32 percent. 1851: 24 percent.
+credit: Chart made for this site. Data: Broadberry, Campbell and van Leeuwen, 2013. The figure for 1522 is for England only.
+question: Which development best explains the change shown in the chart?
+right: Farms grew more food with fewer workers
+wrong: Farms grew less food, so people starved
+wrong: Britain stopped growing its own food
+wrong: Machines were banned from most farms
+why: Better tools and methods freed workers, and many moved to jobs in towns and factories.
+
+topic: 5.4
+quote: If to some common’s fenceless limits strayed, / He drives his flock to pick the scanty blade, / Those fenceless fields the sons of wealth divide, / And even the bare-worn common is denied.
+credit: Oliver Goldsmith, The Deserted Village, 1770. A common was land that a whole village shared.
+question: Which change in the English countryside is the poet criticizing?
+right: Enclosure of shared land by wealthy owners
+wrong: Overgrazing of the land by poor herders
+wrong: The use of machines to plant and harvest
+wrong: The arrival of new crops from the Americas
+why: Enclosure turned shared land into private farms. Output often rose, but many poor families lost their living.
+
+# 5.5 The Green Revolution
+
+topic: 5.5
+picture: wheat-yields.svg
+describe: Column chart of metric tons of wheat grown on each hectare of land. 1961: India 0.9, Mexico 1.7. 1980: India 1.4, Mexico 3.8. 2000: India 2.8, Mexico 4.9. 2014: India 3.1, Mexico 5.2.
+credit: Chart made for this site. Data: UN Food and Agriculture Organization, through Our World in Data.
+question: What best explains the change in both countries?
+right: High-yield seeds, fertilizer and irrigation
+wrong: A return to older, traditional seeds
+wrong: Turning large areas of forest into wheat fields
+wrong: A fall in the number of people to feed
+why: The chart shows wheat per hectare, so adding land can’t explain it. The methods of the Green Revolution raised the harvest from each field.
+
+topic: 5.5
+picture: grain-yield-growth.svg
+describe: Column chart of the percent increase in grain grown on each hectare of land from 1961 to 2014. Mexico: 224 percent. India: 215 percent. Sub-Saharan Africa: 80 percent.
+credit: Chart made for this site. Data: World Bank, through Our World in Data.
+question: What is one reason for the difference between Sub-Saharan Africa and the other two places?
+right: Less research went into crops such as millet and sorghum
+wrong: Farmers there used more fertilizer than farmers in India
+wrong: Farming there began only after the Green Revolution ended
+wrong: Farmers there had no interest in growing any grain
+why: The Green Revolution focused on wheat and rice. Many areas also had less irrigation, fewer roads and less money for fertilizer.
+
+topic: 5.5
+quote: These and other developments in the field of agriculture contain the makings of a new revolution. It is not a violent Red Revolution like that of the Soviets …
+credit: William Gaud, US Agency for International Development, March 8, 1968
+question: What developments was this US official describing?
+right: High-yield wheat and rice spreading in Asia
+wrong: Farm workers going on strike in Europe
+wrong: The first use of fences on English farms
+wrong: Shoppers in the US choosing to buy organic food
+why: In the next lines he named it the Green Revolution. The name also set it against the Cold War idea of a communist revolution.
+
+# 5.6 Agricultural Production Regions
+
+topic: 5.6
+picture: land-rent.svg
+describe: Line graph of the price farmers can pay for land, from a city market out to far from the city. The vegetables line starts highest at the city and drops fastest. The grain line starts lower and drops more slowly. The ranching line starts lowest and is the flattest.
+credit: Diagram made for this site, based on bid-rent theory.
+question: Why does the line for vegetables start highest?
+right: Vegetables earn a lot from each acre near the market
+wrong: Vegetables need more land for each farm than cattle do
+wrong: City governments make vegetable farmers pay more
+wrong: Vegetables can be shipped any distance at no cost
+why: In bid-rent theory, the use that earns the most from an acre near the market can pay the most for it. So that land is farmed intensively.
+
+topic: 5.6
+picture: kansas-fields.jpg
+describe: Satellite image of farmland in Kansas. Roads and field edges form a regular grid of squares. Inside many of the squares is a round green, tan or brown field.
+credit: NASA, June 24, 2001. Public domain.
+question: Many of these round fields grow one crop each, such as corn, for sale. Which type of farming does the image show?
+right: Commercial farming
+wrong: Subsistence farming
+wrong: Shifting cultivation
+wrong: Pastoral nomadism
+why: The fields are half a mile to a mile wide and are watered by large machines. Farms like these grow crops to sell.
+
+# 5.7 Spatial Organization of Agriculture
+
+topic: 5.7
+picture: us-farms.svg
+describe: Two column charts about farms in the United States. Number of farms: 6.8 million in 1935, 2.1 million in 2002 and 1.9 million in 2022. Average size: 155 acres in 1935, 441 acres in 2002 and 463 acres in 2022.
+credit: Chart made for this site. Data: US Department of Agriculture, public domain.
+question: Which conclusion does the chart support?
+right: Fewer, larger farms have replaced many small ones
+wrong: Small farms have split large farms into pieces
+wrong: The number of farms rises when farms get larger
+wrong: The country has stopped farming most of its land
+why: Machines and economies of scale favor large farms, and many small family farms have been sold or combined.
+
+topic: 5.7
+picture: us-farm-workers.svg
+describe: Column chart of the percent of workers in the United States whose job was farming. 1900: 41 percent. 1930: 21.5 percent. 1945: 16 percent. 1970: 4 percent. 2000: 1.9 percent.
+credit: Chart made for this site. Data: US Department of Agriculture, public domain.
+question: The US still grows more than enough food for its people. What does this chart suggest about how?
+right: Technology lets each farmer grow much more
+wrong: Most workers now farm as a second job
+wrong: Farmers work many more hours than in 1900
+wrong: Most food comes from small home gardens
+why: Tractors, better seeds and chemicals raised what one farmer can produce, so far fewer farmers are needed.
+
+# 5.8 Von Thünen Model
+
+topic: 5.8
+picture: farm-rings.svg
+describe: Two drawings of a city market with four numbered rings of farming around it. Ring 1 is closest to the city and ring 4 is farthest. In A, the rings are circles. In B, a river runs through the city, and the rings are stretched out along the river.
+credit: Diagram made for this site, based on Johann Heinrich von Thünen’s model.
+question: In A, which use of land does the von Thünen model place in ring 4?
+right: Ranching
+wrong: Dairy farming
+wrong: Forest for fuel
+wrong: Market gardening
+why: Ranching needs a lot of land, and land is cheapest far from the market. Ring 1 is dairy and market gardening, ring 2 is forest and ring 3 is grain.
+
+topic: 5.8
+picture: farm-rings.svg
+describe: Two drawings of a city market with four numbered rings of farming around it. Ring 1 is closest to the city and ring 4 is farthest. In A, the rings are circles. In B, a river runs through the city, and the rings are stretched out along the river.
+credit: Diagram made for this site, based on Johann Heinrich von Thünen’s model.
+question: Boats can use the river in B. Why do the rings have a different shape than in A?
+right: Moving goods by water costs less
+wrong: The soil is better far from the river
+wrong: Farms can’t be built near moving water
+wrong: The city grew longer along the river
+why: The model depends on transportation cost. Cheap travel by water makes distant land along the river act as if it were closer.
+
+# 5.9 The Global System of Agriculture
+
+topic: 5.9
+picture: wheat-imports.svg
+describe: Bar chart of the share of each country’s imported wheat that came from Russia and Ukraine in 2019. Lebanon: 89 percent. Turkey: 79 percent. Egypt: 72 percent. Kenya: 42 percent. Indonesia: 30 percent.
+credit: Chart made for this site. Data: UN Food and Agriculture Organization, through Our World in Data.
+question: In 2022, a war in Ukraine kept many grain ships from leaving port. Based on the chart, which country was most at risk?
+right: Lebanon
+wrong: Indonesia
+wrong: Kenya
+wrong: Egypt
+why: Lebanon got the largest share of its imported wheat from the two countries. A shock in one region can travel through the global supply chain.
+
+topic: 5.9
+picture: one-product-exports.svg
+describe: Bar chart of the share of all goods exported that came from one type of product, as a 2019 to 2021 average. Guinea-Bissau: fruits and nuts, 89 percent. Vanuatu: fish, 66 percent. Malawi: tobacco, 50 percent.
+credit: Chart made for this site. Data: UN Trade and Development, State of Commodity Dependence, 2023.
+question: What is one risk these countries share?
+right: A drop in one price could hurt the whole economy
+wrong: Other countries will refuse to sell them any goods
+wrong: They will run out of workers to grow their crops
+wrong: Their exports will earn too much for them to spend
+why: This is commodity dependence. When one product earns most of the money, a bad harvest or low price affects everyone.
+
+# 5.10 Consequences of Agricultural Practices
+
+topic: 5.10
+picture: aral-sea.jpg
+describe: Two satellite images of the Aral Sea in Central Asia. In 1989, it is a large body of water. In 2014, most of the water is gone and dry, pale land covers the area.
+credit: NASA images of the Aral Sea, 1989 and 2014. Public domain.
+question: This sea is shown in 1989, left, and 2014, right. What use of its rivers’ water caused most of the change?
+right: Irrigation of cotton and other crops
+wrong: Drinking water for coastal resorts
+wrong: Bottled water for export
+wrong: Cooling for nuclear power plants
+why: Water was sent to cotton fields in the desert. The dry seabed left salt and dust that also harmed nearby farmland.
+
+topic: 5.10
+picture: dust-bowl.jpg
+describe: Black and white photo from South Dakota in 1936. Beside a barn, farm machines and wheels are partly buried in drifts of dry soil.
+credit: US Department of Agriculture, Dallas, South Dakota, May 13, 1936. Public domain.
+question: Which farming practice helped cause the damage in this photo?
+right: Plowing up grass that held the soil in place
+wrong: Planting long rows of trees to block the wind
+wrong: Leaving stalks in the field after harvest
+wrong: Building terraces on the steepest hills
+why: Prairie grass had held the soil down. Once it was plowed and drought came, the wind carried the soil away in the Dust Bowl.
+
+topic: 5.10
+picture: rice-terraces.jpg
+describe: Photo of a hillside in China cut into many narrow, level steps. Each step holds a thin pool of water behind a low bank.
+credit: David Stanley, Yuanyang Rice Terraces, 2019. License: CC BY 2.0. Resized.
+question: How does this practice change the land?
+right: It turns a slope into flat fields that hold water
+wrong: It drains a wetland so that wheat can be planted
+wrong: It clears a forest by burning it every few years
+wrong: It turns a dry plain into fields with sprinklers
+why: Terraces let people farm steep land and slow erosion. Farmers have to keep repairing the walls.
+
+# 5.11 Challenges of Contemporary Agriculture
+
+topic: 5.11
+quote: … an area in the United States with limited access to affordable and nutritious food …
+credit: US Congress, Food, Conservation, and Energy Act, 2008
+question: Which change would most directly help an area like this one?
+right: A grocery store that opens nearby
+wrong: A new fast food restaurant
+wrong: A factory that packages snack foods
+wrong: Higher prices for fresh vegetables
+why: The law is describing a food desert. Residents need a way to buy healthy food that is close and that they can afford.
+
+topic: 5.11
+picture: food-insecurity.svg
+describe: Bar chart of the percent of US households without steady access to enough food in 2024. Large cities: 16 percent. Suburbs: 11.9 percent. Rural areas, meaning outside metropolitan areas: 15.9 percent. All US households: 13.7 percent.
+credit: Chart made for this site. Data: US Department of Agriculture, public domain.
+question: Much of the nation’s food is grown in rural areas. Why might so many rural households still be short of food?
+right: Low incomes and long trips to a grocery store
+wrong: Laws that stop farmers from selling food nearby
+wrong: Smaller harvests than farms in the suburbs have
+wrong: A choice by most rural families to eat less food
+why: Food insecurity is about access and money. Most large farms sell to distant buyers, not to their neighbors.
+
+# 5.12 Women in Agriculture
+
+topic: 5.12
+picture: women-farm-workers.svg
+describe: Bar chart of the percent of employed women who work in farming in 2025. Burundi: 93 percent. Uganda: 71 percent. India: 60 percent. Vietnam: 24 percent. Brazil: 3 percent. United States: 1 percent.
+credit: Chart made for this site. Data: World Bank, International Labour Organization estimates.
+question: What best explains the difference between Burundi and the United States?
+right: Many families in Burundi farm to feed themselves
+wrong: Women in the United States are not allowed to farm
+wrong: Burundi has more farm machines for each worker
+wrong: Farms in the United States grow no food crops
+why: Where subsistence farming is common, much of the work is done by women. In the US, machines do most farm work and most jobs are in services.
+
+topic: 5.12
+picture: womens-land-army.jpg
+describe: World War II poster. Women in work clothes pick tomatoes and other vegetables, milk a cow, feed chickens and drive a tractor. The words say: Pitch in and Help! Join the Women’s Land Army of the U.S. Crop Corps.
+credit: US government poster, 1944. National Archives, public domain.
+question: Why did the US government make posters like this one during World War II?
+right: Many male farm workers had joined the military
+wrong: Women had never worked on farms before the war
+wrong: Farms no longer had any machines to use
+wrong: The country wanted women to own most of its farms
+why: The Women’s Land Army helped bring in the harvest. The work people think of as men’s or women’s can change with the needs of the time.
+
+=== TERMS ===
+
+# 5.1 Introduction to Agriculture
+
+topic: 5.1
+term: Intensive farming
+meaning: Using a lot of labor or money on a small area of land
+
+topic: 5.1
+term: Extensive farming
+meaning: Using little labor or money over a large area of land
+
+topic: 5.1
+term: Shifting cultivation
+meaning: Clearing land, farming it for a few years, then moving to a new plot
+
+topic: 5.1
+term: Market gardening
+meaning: Growing fruits and vegetables on a small area to sell in a nearby city
+
+topic: 5.1
+term: Mediterranean climate
+meaning: Hot, dry summers and mild, wet winters, good for olives and grapes
+
+topic: 5.1
+term: Ranching
+meaning: Raising cattle or sheep on large areas of open land
+
+topic: 5.1
+term: Mixed farming
+meaning: Growing crops and raising animals together on the same farm
+
+# 5.2 Settlement Patterns and Survey Methods
+
+topic: 5.2
+term: Metes and bounds
+meaning: Describing land by natural features and distances
+
+topic: 5.2
+term: Township and range
+meaning: A grid system that divides land into squares
+
+topic: 5.2
+term: Long lot
+meaning: A narrow strip of land that runs back from a river or road
+
+topic: 5.2
+term: Clustered settlement
+meaning: Homes grouped close together, with fields around them
+
+topic: 5.2
+term: Dispersed settlement
+meaning: Homes spread far apart, each near its own fields
+
+topic: 5.2
+term: Linear settlement
+meaning: Homes in a row along a road or river
+
+# 5.3 Agricultural Origins and Diffusions
+
+topic: 5.3
+term: Domestication
+meaning: Raising wild plants or animals so that they are useful to people
+
+topic: 5.3
+term: Columbian Exchange
+meaning: The movement of plants, animals and diseases across the Atlantic after 1492
+
+topic: 5.3
+term: Fertile Crescent
+meaning: An early hearth of farming in Southwest Asia
+
+topic: 5.3
+term: Hearth
+meaning: A place where an idea or practice begins and spreads from
+
+topic: 5.3
+term: Hunting and gathering
+meaning: Living on wild animals and plants instead of farming
+
+# 5.4 The Second Agricultural Revolution
+
+topic: 5.4
+term: Enclosure movement
+meaning: The change of shared English fields into private, fenced farms
+
+topic: 5.4
+term: Crop rotation
+meaning: Changing what is planted in a field from year to year to protect the soil
+
+topic: 5.4
+term: Seed drill
+meaning: A machine that plants in neat rows at an even depth
+
+topic: 5.4
+term: Selective breeding
+meaning: Choosing the best plants or animals to produce the next generation
+
+topic: 5.4
+term: Mechanization
+meaning: Using machines to do work once done by people or animals
+
+topic: 5.4
+term: Crop yield
+meaning: The amount harvested from each acre or hectare of land
+
+# 5.5 The Green Revolution
+
+topic: 5.5
+term: Green Revolution
+meaning: The spread of high-yield seeds, fertilizer and machines in the mid-1900s
+
+topic: 5.5
+term: High-yield seeds
+meaning: Varieties of wheat or rice bred to produce much larger harvests
+
+topic: 5.5
+term: Pesticide
+meaning: A chemical that kills insects or weeds that harm crops
+
+topic: 5.5
+term: Double cropping
+meaning: Getting two harvests from the same field in one year
+
+# 5.6 Agricultural Production Regions
+
+topic: 5.6
+term: Monocropping
+meaning: Growing a single crop on the same land year after year
+
+topic: 5.6
+term: Subsistence farming
+meaning: Growing food mainly to feed your own family
+
+topic: 5.6
+term: Pastoral nomadism
+meaning: Moving with herds of animals to find food and water
+
+topic: 5.6
+term: Plantation
+meaning: A large tropical farm that grows a single product for export
+
+topic: 5.6
+term: Commercial farming
+meaning: Growing crops or raising animals mainly to sell
+
+topic: 5.6
+term: Bid-rent theory
+meaning: The idea that the price of land falls as distance from the market grows
+
+# 5.7 Spatial Organization of Agriculture
+
+topic: 5.7
+term: Commodity chain
+meaning: The steps that take a product from producer to buyer
+
+topic: 5.7
+term: Agribusiness
+meaning: The large companies that grow, process and sell food
+
+topic: 5.7
+term: Contract farming
+meaning: Raising crops or animals for a company that agrees in advance to buy them
+
+topic: 5.7
+term: Carrying capacity
+meaning: The number of people that an area of land can support
+
+topic: 5.7
+term: Family farm
+meaning: An operation owned and run by relatives, often a small one
+
+# 5.8 Von Thünen Model
+
+topic: 5.8
+term: Concentric rings
+meaning: The pattern of farm types around a market in von Thünen’s model
+
+topic: 5.8
+term: Perishable
+meaning: Likely to spoil quickly, like milk or berries
+
+topic: 5.8
+term: Transportation cost
+meaning: What a farmer pays to move products to the market
+
+topic: 5.8
+term: Specialty farming
+meaning: Growing a product suited to one special place, such as wine grapes
+
+# 5.9 The Global System of Agriculture
+
+topic: 5.9
+term: Cash crop
+meaning: Something grown to be sold instead of eaten by the farmer
+
+topic: 5.9
+term: Subsidy
+meaning: Money a government gives to help producers
+
+topic: 5.9
+term: Global supply chain
+meaning: The network that moves goods from producers in some countries to buyers in others
+
+topic: 5.9
+term: Tariff
+meaning: A tax on goods that come from another country
+
+topic: 5.9
+term: Infrastructure
+meaning: Roads, ports, railroads and power lines that an economy needs
+
+topic: 5.9
+term: Commodity dependence
+meaning: Relying on one or a few raw products for most export income
+
+# 5.10 Consequences of Agricultural Practices
+
+topic: 5.10
+term: Desertification
+meaning: The change of dry grassland into land with little plant life
+
+topic: 5.10
+term: Salinization
+meaning: The buildup of salt in soil
+
+topic: 5.10
+term: Terracing
+meaning: Cutting flat steps into a hillside for crops
+
+topic: 5.10
+term: Deforestation
+meaning: The clearing of trees from a large area
+
+topic: 5.10
+term: Irrigation
+meaning: Bringing water to dry fields through canals, pipes or sprinklers
+
+topic: 5.10
+term: Slash and burn
+meaning: Clearing plants with fire so that the ash feeds the soil
+
+topic: 5.10
+term: Overgrazing
+meaning: Letting animals eat grass faster than it can grow back
+
+topic: 5.10
+term: Soil erosion
+meaning: The loss of topsoil to wind or water
+
+# 5.11 Challenges of Contemporary Agriculture
+
+topic: 5.11
+term: Aquaculture
+meaning: Raising fish and other water animals for food
+
+topic: 5.11
+term: Food desert
+meaning: An area with little access to fresh, affordable food
+
+topic: 5.11
+term: Biotechnology
+meaning: Using science to change living things for human use
+
+topic: 5.11
+term: Organic farming
+meaning: Growing food without most synthetic chemicals
+
+topic: 5.11
+term: Food insecurity
+meaning: Not having reliable access to enough healthy food
+
+topic: 5.11
+term: Community garden
+meaning: Shared land where neighbors grow food together
+
+topic: 5.11
+term: Fair trade
+meaning: A movement to pay producers in poorer countries a better price
+
+topic: 5.11
+term: Urban farming
+meaning: Growing food on rooftops, balconies and empty lots in a city
+
+topic: 5.11
+term: Biodiversity
+meaning: The variety of living things in an area
+
+topic: 5.11
+term: Value-added product
+meaning: A farm good that is processed so it sells for more, such as jam made from berries
+
+=== SORTS (for Sorting Office) ===
+
+topic: 5.1
+sort: Is each type of farming intensive or extensive?
+group: Intensive
+item: Market gardening
+why: It uses a lot of labor on a small area.
+item: Plantation agriculture
+why: It uses a lot of labor and money.
+item: Wet rice farming
+why: Paddies need a lot of labor in a small area.
+item: Mixed crop and livestock farming
+why: It uses a lot of labor and money for the land it covers.
+group: Extensive
+item: Ranching
+why: Animals graze over a large area with few workers.
+item: Nomadic herding
+why: Herds move across large areas of land.
+item: Shifting cultivation
+why: Farmers move between plots over a large area.
+
+topic: 5.2
+sort: Which survey method does each clue describe?
+group: Metes and bounds
+item: It uses trees, streams and stones as markers
+why: Natural features mark the property line.
+item: It made irregular property shapes in the eastern US
+why: Lines followed the local land.
+group: Township and range
+item: It made a grid of squares across the Midwest
+why: Land was split into six-mile squares.
+item: Each square mile is called a section
+why: A township holds 36 sections.
+group: Long lot
+item: Narrow farms run back from a river
+why: Every farm could reach the water.
+item: French settlers used it in Quebec and Louisiana
+why: The pattern gave each family river access.
+
+topic: 5.3
+sort: Where was each crop or animal before the Columbian Exchange?
+group: The Americas
+item: Potatoes
+why: They were first grown in the Andes.
+item: Corn
+why: It was first grown in Mexico.
+item: Tomatoes
+why: They come from the Americas.
+item: Cacao (chocolate)
+why: It comes from the Americas.
+group: Afro-Eurasia
+item: Horses
+why: The Spanish brought them to the Americas.
+item: Wheat
+why: It was first grown in Southwest Asia.
+item: Cattle
+why: Europeans brought them to the Americas.
+item: Sugar cane
+why: It was first grown in New Guinea and Asia.
+
+topic: 5.4
+sort: Which agricultural revolution does each one belong to?
+group: First
+item: People settle in villages to plant crops
+why: Farming let people stay in one place for the first time.
+item: Wild sheep and goats are tamed
+why: Animals were first domesticated thousands of years ago.
+group: Second
+item: English landowners fence in shared fields
+why: Enclosure was part of the change in Europe in the 1700s.
+item: The seed drill plants crops in rows
+why: It came into use in England in the 1700s.
+item: Extra farm workers move to factory towns
+why: More food from fewer workers fed the Industrial Revolution.
+group: Green Revolution
+item: High-yield wheat raises harvests in India
+why: New seeds spread through Asia in the 1960s.
+item: Rice farmers begin using chemical pesticides
+why: Chemicals were a main part of the Green Revolution.
+
+topic: 5.5
+sort: Was each one a benefit or a drawback of the Green Revolution?
+group: Benefit
+item: Larger harvests of wheat and rice
+why: More food was produced.
+item: Fewer famines in parts of Asia
+why: More food made famine less likely.
+item: Two harvests a year in some places
+why: Faster-growing crops raised output.
+group: Drawback
+item: Chemicals running into rivers
+why: Fertilizers and pesticides caused pollution.
+item: Heavy use of water for irrigation
+why: Some wells and rivers ran low.
+item: Poor farmers falling into debt for seeds
+why: The new methods cost money.
+item: Fewer varieties of crops being planted
+why: Many farms switched to the same few seeds.
+
+topic: 5.6
+sort: Is each one subsistence or commercial farming?
+group: Subsistence
+item: A family eats most of the rice it grows
+why: The food is for the family.
+item: Herders live on milk and meat from their animals
+why: They produce food for themselves.
+item: A villager grows cassava to feed the household
+why: The food is for the family.
+group: Commercial
+item: A plantation exports bananas
+why: The crop is grown to sell.
+item: A dairy sells milk to a supermarket chain
+why: The milk is produced to sell.
+item: A huge farm sells corn to a cereal company
+why: The crop is grown to sell.
+item: A rancher ships cattle to a meat packer
+why: The cattle are raised to sell.
+
+topic: 5.7
+sort: Which step in the coffee commodity chain is each one?
+group: Growing
+item: Workers pick ripe coffee cherries by hand
+why: Picking happens on the farm.
+item: A farmer plants young trees on a hillside
+why: This is the start of the chain.
+group: Processing and shipping
+item: The beans are dried and put into sacks
+why: Drying prepares the beans to travel.
+item: A container ship carries beans to Seattle
+why: Shipping links growers with buyers far away.
+item: A factory roasts and grinds the beans
+why: Roasting turns the raw beans into the product people use.
+group: Selling
+item: A café charges five dollars for a latte
+why: The customer pays at the end of the chain.
+item: A supermarket puts bags of coffee on sale
+why: The store sells to the final buyer.
+
+topic: 5.8
+sort: In the von Thünen model, is each one near the market or far from it?
+group: Near the market
+item: Milk
+why: It spoils quickly.
+item: Strawberries
+why: They spoil quickly and bruise easily.
+item: Fresh lettuce
+why: It wilts quickly.
+item: Firewood
+why: It was heavy and costly to move in the 1800s.
+group: Far from the market
+item: Wheat
+why: It lasts a long time and needs a lot of land.
+item: Beef cattle
+why: They need a lot of land and could walk to market.
+item: Sheep ranching
+why: It needs a lot of cheap land.
+
+topic: 5.9
+sort: Which factor in the global food trade does each one show?
+group: Politics
+item: A country puts a tax on imported rice
+why: A tariff is a government decision.
+item: A government pays its farmers to grow corn
+why: A subsidy is a government decision.
+item: Two countries sign a free trade agreement
+why: Trade agreements are made by governments.
+item: A country bans food sales to a rival
+why: An embargo is a political choice.
+group: Infrastructure
+item: A port is too shallow for large ships
+why: Ports are part of the system that moves goods.
+item: Mangoes rot because the road washed out
+why: Without good roads, crops can’t reach buyers.
+item: New cold storage keeps fish fresh for export
+why: Storage is part of the system that moves goods.
+item: A railroad links farms to the coast
+why: Railroads are part of the system that moves goods.
+
+topic: 5.10
+sort: Does each practice protect the soil or damage it?
+group: Protects soil
+item: Rotating corn with soybeans
+why: Soybeans add nitrogen back to the soil.
+item: Planting rows of trees as windbreaks
+why: Trees slow the wind that blows soil away.
+item: Cutting terraces into a hillside
+why: Flat steps slow running water.
+item: Planting cover crops in winter
+why: Roots hold the soil when fields would be bare.
+group: Damages soil
+item: Grazing too many goats on dry grassland
+why: With the grass gone, the soil can blow away.
+item: Watering desert fields that drain poorly
+why: The water evaporates and leaves salt behind.
+item: Clearing a steep forest for crops
+why: Without roots, rain washes the soil downhill.
+item: Plowing dry land during a drought
+why: Loose, dry soil blows away, as in the Dust Bowl.
+
+topic: 5.11
+sort: Is each one a new technology or a movement based on food choices?
+group: Technology
+item: Corn changed to resist insects
+why: This is a genetically modified crop.
+item: Salmon raised in ocean pens
+why: This is aquaculture.
+item: Drones that check fields for dry spots
+why: Drones help farmers use water and chemicals with care.
+item: Tractors steered by satellite
+why: This is part of precision farming.
+group: Food choice movement
+item: Buying a share in a local farm’s harvest
+why: This is community-supported agriculture.
+item: Paying more for fair trade chocolate
+why: Shoppers choose it to support growers.
+item: Switching to a plant-based diet
+why: This is a dietary shift.
+item: Shopping at a farmers’ market to eat local
+why: This is part of the local food movement.
+
+topic: 5.12
+sort: Is each one a barrier or a help to women who farm?
+group: Barrier
+item: Only sons can inherit the family’s land
+why: Without land, it is harder to borrow or invest.
+item: Banks lend only to people with land titles
+why: Fewer women than men hold titles to land.
+item: Farm training is offered only to men
+why: Women miss out on new methods.
+item: Women do all the housework after a day in the field
+why: This leaves less time for farming, school or paid work.
+group: Help
+item: A law lets wives and husbands own land together
+why: Shared ownership gives women more security.
+item: A group makes small loans for seeds and tools
+why: Small loans, or microloans, reach people whom banks turn away.
+item: A village well cuts the time spent hauling water
+why: In many places women and girls fetch the water.
+item: Women form a cooperative to sell their crops
+why: Selling as a group can bring better prices.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 5.3
+year: 1492
+event: Columbus reaches the Caribbean, opening the way for crops to cross the Atlantic
+why: It began the Columbian Exchange of plants, animals and diseases.
+
+topic: 5.4
+year: 1701
+event: Jethro Tull develops a horse-drawn seed drill in England
+why: Planting in rows wasted less seed and helped begin the Second Agricultural Revolution.
+
+topic: 5.2
+year: 1785
+event: Congress orders western land to be divided into townships six miles square
+why: This is the township and range system.
+
+topic: 5.4
+year: 1793
+event: Eli Whitney invents a cotton gin that quickly removes seeds
+why: Cotton became much more profitable, and slavery spread with it.
+
+topic: 5.8
+year: 1826
+event: Von Thünen publishes his model of farming around a city
+why: It explained land use by the cost of moving goods to market.
+
+topic: 5.4
+year: 1831
+event: Cyrus McCormick shows his mechanical reaper in Virginia
+why: One machine could cut grain much faster than workers with hand tools.
+
+topic: 5.4
+year: 1837
+event: John Deere makes a steel plow for prairie soil
+why: It cut through sticky soil and helped farmers settle the Midwest.
+
+topic: 5.3
+year: 1845
+event: A potato disease reaches Ireland and begins a famine
+why: Depending on one crop left millions of people at risk.
+
+topic: 5.2
+year: 1862
+event: The Homestead Act offers settlers 160 acres of western land
+why: It spread farms across the Plains on land taken from Native peoples.
+
+topic: 5.7
+year: 1874
+event: Joseph Glidden patents barbed wire
+why: Cheap fences helped close the open range and divide ranches from farms.
+
+topic: 5.7
+year: 1892
+event: John Froelich builds an early gasoline tractor in Iowa
+why: Tractors later replaced horses and many farm workers.
+
+topic: 5.5
+year: 1913
+event: A factory in Germany begins making ammonia that can be used in fertilizer
+why: The Haber-Bosch process made cheap chemical fertilizer possible.
+
+topic: 5.10
+year: 1935
+event: Congress creates the Soil Conservation Service during the Dust Bowl
+why: It taught farmers ways to keep soil from blowing away.
+
+topic: 5.5
+year: 1944
+event: Norman Borlaug begins his wheat research in Mexico
+why: His high-yield wheat later spread to India and Pakistan.
+
+topic: 5.5
+year: 1960
+event: The International Rice Research Institute is founded in the Philippines
+why: Its high-yield rice spread across Asia.
+
+topic: 5.10
+year: 1962
+event: Rachel Carson’s Silent Spring warns about pesticides
+why: The book helped start the modern environmental movement.
+
+topic: 5.5
+year: 1970
+event: Norman Borlaug wins the Nobel Peace Prize
+why: He was honored for helping to increase the world’s food supply.
+
+topic: 5.11
+year: 1988
+event: The first fair trade label appears on coffee in the Netherlands
+why: Shoppers could now choose coffee that paid growers a better price.
+
+topic: 5.11
+year: 1994
+event: A tomato becomes the first genetically modified food sold in US stores
+why: It was changed so that it would stay firm longer.
+
+topic: 5.11
+year: 2008
+event: A US farm law defines what a food desert is
+why: It ordered a study of areas with little access to healthy food.
+
+topic: 5.9
+year: 2022
+event: Russia’s invasion of Ukraine blocks grain ships in the Black Sea
+why: Food prices rose in countries far from the war.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 5.3, 5.5, 5.10, 5.11
+group: Foods first grown in the Americas
+words: Corn, Potatoes, Tomatoes, Cacao
+why: They spread to the rest of the world in the Columbian Exchange.
+group: Tools of the Green Revolution
+words: High-yield seeds, Pesticides, Chemical fertilizer, Tractors
+why: These raised harvests in the mid-1900s.
+group: Harm to the environment
+words: Desertification, Salinization, Deforestation, Water pollution
+why: Some farming practices can cause each of these.
+group: Food choice movements
+words: Fair trade, Organic farming, Local food, Urban farming
+why: Shoppers and growers support these to change how food is produced.
+
+topic: 5.1, 5.2
+group: Tropical crops
+words: Bananas, Cacao, Rubber, Sugar cane
+why: These need heat and plenty of rain.
+group: Mediterranean crops
+words: Olives, Grapes, Figs, Lemons
+why: These do well with dry summers and mild winters.
+group: Extensive farming
+words: Ranching, Nomadic herding, Shifting cultivation, Large wheat farms
+why: Each uses a lot of land and little labor on each acre.
+group: Words from land surveys
+words: Section, Township, Long lot, Metes and bounds
+why: Surveyors use these to divide and describe land.
+
+topic: 5.3
+group: From Europe, Asia or Africa
+words: Wheat, Horses, Cattle, Coffee
+why: These crossed the Atlantic to the Americas.
+group: From the Americas
+words: Peanuts, Squash, Cassava, Turkeys
+why: These crossed the Atlantic the other way.
+group: Hearths of agriculture
+words: Fertile Crescent, Indus River Valley, Southeast Asia, Central America
+why: Farming began early in each of these places.
+group: Results of the first farming
+words: Food surpluses, Permanent villages, Specialized jobs, Larger populations
+why: Farming let people stay in one place and do other kinds of work.
+
+topic: 5.4, 5.5
+group: People who changed farming
+words: Jethro Tull, John Deere, Norman Borlaug, Cyrus McCormick
+why: They developed new tools or seeds.
+group: Green Revolution methods
+words: High-yield seeds, Pesticides, Chemical fertilizer, Double cropping
+why: These raised harvests in the mid-1900s.
+group: Methods of the 1700s
+words: Enclosure, Crop rotation, Seed drill, Selective breeding
+why: These were part of the Second Agricultural Revolution.
+group: Results of the Second Agricultural Revolution
+words: Better diets, Longer lives, More factory workers, Growing cities
+why: More food from fewer farmers changed how people lived.
+
+topic: 5.6, 5.7, 5.8
+group: Steps in a commodity chain
+words: Growing, Processing, Shipping, Retail
+why: Together they carry a product from the farm to the buyer.
+group: Von Thünen’s rings
+words: Dairy, Forest, Grain, Ranching
+why: This is their order, from the city outward.
+group: Ways to feed your own family
+words: Paddy rice, Household garden, Pastoral nomadism, Shifting cultivation
+why: Each is a common kind of subsistence farming.
+group: Features of agribusiness
+words: Economies of scale, Contract farming, Corporate owners, Monocropping
+why: Large commercial operations often have these.
+
+topic: 5.9, 5.10
+group: Crops grown for export
+words: Coffee, Tea, Cocoa, Cotton
+why: Many countries depend on selling these abroad.
+group: Government tools in trade
+words: Tariff, Subsidy, Quota, Embargo
+why: Each one affects what is bought and sold.
+group: Damage to land
+words: Desertification, Salinization, Erosion, Overgrazing
+why: Each one makes land less useful for farming.
+group: Ways farmers reshape land
+words: Terraces, Irrigation, Slash and burn, Draining wetlands
+why: Each one changes the landscape so crops can grow.
+
+topic: 5.11, 5.12
+group: Choices shoppers make
+words: Fair trade, Buying local, Organic food, Plant-based diet
+why: These choices affect what farmers produce.
+group: Newer ways to produce food
+words: GMOs, Aquaculture, Drones, Vertical farms
+why: Each one brings benefits and debates.
+group: Barriers for women who farm
+words: No land title, No bank loans, Lower pay, Less training
+why: These can lower what women are able to harvest and earn.
+group: Causes of hunger
+words: Food deserts, Poverty, Drought, War
+why: Each one can keep people from getting enough food.
+
+topic: 5.5, 5.7, 5.10
+group: Grains
+words: Rice, Wheat, Millet, Sorghum
+why: These are staple foods in many parts of the world.
+group: Farm machines
+words: Tractor, Combine, Baler, Reaper
+why: Machines let fewer workers farm more land.
+group: Ways to protect soil
+words: Cover crops, Terracing, Crop rotation, Windbreaks
+why: Each one keeps soil in place or keeps it healthy.
+group: What farm runoff can carry
+words: Topsoil, Nitrogen, Manure, Weed killer
+why: Rain can wash these from fields into rivers.
+
+topic: 5.8, 5.9
+group: Foods that spoil quickly
+words: Milk, Strawberries, Lettuce, Fresh fish
+why: In the von Thünen model, such foods come from near the market.
+group: Foods that keep for months
+words: Wheat, Rice, Coffee beans, Dried beans
+why: These can travel long distances.
+group: Infrastructure for moving food
+words: Ports, Highways, Railroads, Cold storage
+why: Food trade depends on these.
+group: What von Thünen assumed
+words: Flat land, One central city, Equal soil, No rivers
+why: He kept the land simple so he could study distance.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 5.5
+picture: wheat-yields.svg
+describe: Column chart of metric tons of wheat grown on each hectare of land. 1961: India 0.9, Mexico 1.7. 1980: India 1.4, Mexico 3.8. 2000: India 2.8, Mexico 4.9. 2014: India 3.1, Mexico 5.2.
+credit: Chart made for this site. Data: UN Food and Agriculture Organization, through Our World in Data.
+question: Which statement does the chart support?
+right: Wheat yields rose over time in both countries
+wrong: India grew more wheat per hectare than Mexico by 2014
+wrong: Both countries used more land for wheat every year
+wrong: Mexico’s wheat yields fell between 1980 and 2000
+why: The yields rose in both countries at every date. The chart shows wheat per hectare, so it does not show how much land was used.
+question: Which set of changes best explains the trend after 1961?
+right: The Green Revolution
+wrong: The Columbian Exchange
+wrong: The First Agricultural Revolution
+wrong: The organic farming movement
+why: The Green Revolution brought high-yield seeds, chemical fertilizer and irrigation to Mexico, India and other countries.
+question: Which was a drawback of the farming methods behind this trend?
+right: Water supplies shrank and chemicals polluted the soil
+wrong: Yields became too low to feed people in cities
+wrong: Farmers had to go back to using animals for power
+wrong: Most countries stopped trading grain with each other
+why: High-yield crops need large amounts of water, fertilizer and pesticide, which can use up groundwater and harm land.
+write: Explain ONE reason that some farmers in developing countries did not benefit from the Green Revolution.
+earns: Gives a specific reason, such as the cost of seeds and fertilizer or the crops that were studied
+earns: Explains how that reason kept some farmers from sharing the gains
+example: The new seeds worked only with fertilizer and irrigation, which cost a lot of money. Farmers with small plots often could not afford them, so wealthier farmers grew more while poorer farmers fell behind.
+
+topic: 5.10
+picture: aral-sea.jpg
+describe: Two satellite images of the Aral Sea in Central Asia. In 1989, it is a large body of water. In 2014, most of the water is gone and dry, pale land covers the area.
+credit: NASA images of the Aral Sea, 1989 and 2014. Public domain.
+question: What caused most of the change between the two images?
+right: Rivers were used to water cotton fields
+wrong: A dam at the edge of the sea broke
+wrong: Cities far away pumped out the lake water
+wrong: Salt was mined from the bottom of the lake
+why: Beginning in the 1960s, the Soviet Union sent water from the two rivers that feed the sea to cotton fields in the desert.
+question: Which was an effect on people living near the water’s edge?
+right: Fishing towns lost their jobs
+wrong: Rice farming replaced fishing
+wrong: The towns became major ports
+wrong: Winters became much warmer
+why: The water moved far from the towns and became too salty for most fish, so the fishing industry collapsed.
+question: Which term describes land that turns dry and loses its ability to grow plants?
+right: Desertification
+wrong: Deforestation
+wrong: Terracing
+wrong: Crop rotation
+why: Desertification is the change of farmable or grassy land into desert. Dust from the dry seabed also damages nearby fields.
+write: Explain ONE way that farmers can grow food in a dry place with less harm to the environment.
+earns: Names a specific practice, such as drip irrigation or crops that need less water
+earns: Explains how it saves water or protects the soil
+example: Farmers can use drip irrigation, which sends water through small tubes straight to the roots. Less water evaporates, so farmers take less from rivers and less salt builds up in the soil.
+
+topic: 5.8
+picture: farm-rings.svg
+describe: Two drawings of a city market with four numbered rings of farming around it. Ring 1 is closest to the city and ring 4 is farthest. In A, the rings are circles. In B, a river runs through the city, and the rings are stretched out along the river.
+credit: Diagram made for this site, based on Johann Heinrich von Thünen’s model.
+question: In drawing A, which kind of farming would von Thünen place in ring 1?
+right: Dairy and vegetables
+wrong: Wheat and other grains
+wrong: Cattle ranching
+wrong: Growing trees for lumber
+why: Milk and vegetables spoil quickly and cost more to move, so farmers will pay high rents to be near the market.
+question: What does the river in drawing B change?
+right: The cost of moving crops to market
+wrong: The types of food that city people want
+wrong: The amount of rain that falls on each farm
+wrong: The number of people living in the city
+why: Moving goods by boat was cheaper than by wagon, so places along the river act as if they are closer to the city.
+question: Why does this model explain farming today less well than it did in the 1800s?
+right: Refrigerated trucks carry fresh food far
+wrong: Cities no longer need food from farms
+wrong: Land now costs the same no matter where it is
+wrong: Farmers now grow only one type of crop
+why: Fresh food can now travel across the world without spoiling, so distance to market matters less.
+write: Explain ONE way that the von Thünen model still matches how land is used near cities today.
+earns: Describes a specific pattern, such as high land prices or fresh produce farms near cities
+earns: Explains it with distance, transportation cost or the price of land
+example: Farms near large cities often grow vegetables, flowers or berries. Land there is expensive, so farmers choose crops that sell for a high price per acre, while grain and cattle are raised farther away on cheaper land.
+
+topic: 5.9
+picture: one-product-exports.svg
+describe: Bar chart of the share of all goods exported that came from one type of product, as a 2019 to 2021 average. Guinea-Bissau: fruits and nuts, 89 percent. Vanuatu: fish, 66 percent. Malawi: tobacco, 50 percent.
+credit: Chart made for this site. Data: UN Trade and Development, State of Commodity Dependence, 2023.
+question: What do the countries on this chart have in common?
+right: They depend on selling one type of product
+wrong: They buy most of their food from Europe
+wrong: They trade only with countries nearby
+wrong: They export more goods than China does
+why: In each country, one type of product makes up a large share of everything it sells to other countries.
+question: What is the biggest risk for these countries?
+right: A drop in the price would hurt the whole economy
+wrong: They would have too many factories for their workers
+wrong: Other countries would stop needing any imported goods
+wrong: Their farmers would grow too many kinds of crops
+why: When one product brings in most of the money, a low price, a drought or a plant disease can harm the entire country.
+question: Which part of history best explains why many developing countries export one crop?
+right: Colonizers set up plantations for export
+wrong: The Green Revolution ended the growing of grain
+wrong: The United Nations assigned a crop to each country
+wrong: Nomadic herders settled near seaports to trade
+why: Colonial powers organized land and roads to send crops such as cocoa, coffee and cotton to Europe, and the pattern lasted.
+write: Explain ONE way a country could become less dependent on exporting a single crop.
+earns: Describes a specific action, such as processing the crop or growing different crops
+earns: Explains how that action would lower the country’s risk or raise its income
+example: A country that sells cocoa beans could build factories to make chocolate. Finished goods sell for more than raw beans, and factory jobs would give people income that does not depend only on the harvest.
+
+=== CHARTS (for Skyline) ===
+
+topic: 5.4
+chart: Workers who farm
+number: #%
+unit: of all workers
+when: 2023
+credit: World Bank and International Labour Organization figures, as listed on Wikipedia
+think: Machines, better seeds and fertilizer let fewer people grow more food. The people who are no longer needed on farms move into other jobs, often in cities.
+bar: Burundi
+amount: 85.1
+why: Most families there grow their own food by hand on small plots.
+bar: Uganda
+amount: 65.9
+why: Many people farm to feed their families and sell a little coffee or other crops.
+bar: India
+amount: 43.5
+why: It has big modern industries, but hundreds of millions still depend on small farms.
+bar: Vietnam
+amount: 33
+why: Factories are pulling workers off rice farms.
+bar: China
+amount: 22.3
+why: It was mostly farmers a few decades ago, before factory jobs drew people to cities.
+bar: Mexico
+amount: 12
+why: It has both large export farms and small family plots.
+bar: Japan
+amount: 3
+why: Farms are small but use a lot of machines, and most people live in cities.
+bar: United States
+amount: 1.6
+why: Large machines let very few people farm huge fields.
+question: What usually happens to farm work as a country develops?
+right: Fewer people farm, but they grow more
+wrong: More people farm, because farms pay more
+wrong: Farming stops, and all food is imported
+wrong: Farms get smaller and use more hand labor
+why: That shift began with the Second Agricultural Revolution, when machines and new methods freed workers for factory jobs.
+
+topic: 5.6
+chart: Average size of a farm
+unit: acres
+when: 2022
+credit: US Department of Agriculture, 2022 Census of Agriculture
+think: Extensive farming uses a lot of land and little labor. It fits dry, cheap land. Intensive farming gets a lot from a small piece of land, often near cities where land costs more.
+bar: Wyoming
+amount: 2729
+why: It’s dry, so cattle need a lot of land to graze.
+bar: Montana
+amount: 2374
+why: Ranching and dry wheat farming both spread over cheap land.
+bar: North Dakota
+amount: 1537
+why: Big machines work huge fields of wheat and soybeans.
+bar: Nebraska
+amount: 989
+why: It mixes corn fields in the east with cattle ranches in the west.
+bar: Texas
+amount: 544
+why: It has some giant ranches, but also many small farms that bring down the average.
+bar: Iowa
+amount: 345
+why: Rich soil and enough rain mean a farm can earn a living on less land.
+bar: Ohio
+amount: 180
+why: Its land was divided into smaller farms, and it gets plenty of rain.
+bar: New Jersey
+amount: 71
+why: Land near big cities costs a lot, so farms grow vegetables and nursery plants.
+question: Why are farms in Wyoming so much larger than farms in New Jersey?
+right: Dry, cheap land is used for extensive ranching
+wrong: Wyoming has more people who want to farm
+wrong: Wyoming grows more vegetables per acre
+wrong: New Jersey is too dry for most crops
+why: It takes many acres of dry grass to feed one cow. Expensive land near cities gets used intensively instead.
+
+topic: 5.9
+chart: Coffee grown
+unit: million metric tons
+when: 2023
+credit: UN Food and Agriculture Organization, as listed on Wikipedia, List of countries by coffee production
+think: Coffee grows in warm places near the equator and is a classic plantation crop. Most of it is sold to richer countries that can’t grow it.
+bar: Brazil
+amount: 3.41
+why: It has led the world for well over a century, with large farms and plenty of warm highland.
+bar: Vietnam
+amount: 1.96
+why: It grew almost none before the 1980s, then planted it heavily for export.
+bar: Indonesia
+amount: 0.76
+why: The Dutch brought coffee there when it was their colony.
+bar: Colombia
+amount: 0.68
+why: Small farms in the Andes grow beans that are known for quality.
+bar: Ethiopia
+amount: 0.56
+why: Coffee first came from there, and people there drink a lot of what they grow.
+bar: Uganda
+amount: 0.38
+why: Coffee is one of the main things it sells to other countries.
+bar: Mexico
+amount: 0.19
+why: Small farms in its southern mountains grow most of it.
+question: What is a risk for a country that depends on selling one crop, such as coffee?
+right: A drop in the world price hurts the whole economy
+wrong: Its farmers can’t sell to other countries
+wrong: It has to stop growing all other crops by law
+wrong: Its climate becomes too cool for the crop
+why: This is called commodity dependence. The price is set by world demand, and the farmers can’t control it.
+
+topic: 5.10
+chart: Water it takes to produce one kilogram
+unit: liters
+when: world average
+credit: Mekonnen and Hoekstra’s estimates, as listed on Wikipedia, Water footprint
+think: Meat uses water twice, because animals eat crops that needed water too. Most of the water is rain, but some is pumped from rivers and wells. A kilogram is about 2.2 pounds.
+bar: Almonds, shelled
+short: Almonds
+amount: 16194
+why: The trees need water all year for a small weight of nuts.
+bar: Beef
+amount: 15415
+why: Cattle eat a lot of feed and grass over a long life.
+bar: Pork
+amount: 5988
+why: Pigs turn feed into meat better than cattle do.
+bar: Chicken
+amount: 4325
+why: Chickens grow quickly, so they need less feed than cattle or pigs.
+bar: Rice
+amount: 2497
+why: It’s often grown in flooded fields.
+bar: Wheat bread
+amount: 1608
+why: People eat the grain directly, so there are no animals to feed.
+bar: Apples
+amount: 822
+why: Trees give a lot of fruit by weight, and much of that weight is water.
+bar: Tomatoes
+amount: 214
+why: They give a very heavy harvest from a small area.
+question: Why does beef take so much more water than bread?
+right: Cattle eat crops and grass that needed water
+wrong: Cattle drink more water than wheat fields get
+wrong: Beef is washed many times before it’s sold
+wrong: Wheat grows without any water
+why: Nearly all of the water goes into growing feed. This is one way that eating more meat changes the environment.
+
+topic: 5.11
+chart: People who don’t get enough food
+number: #%
+unit: of the country
+when: 2024
+credit: UN Food and Agriculture Organization, from World Bank data
+think: The world grows enough food for everyone. Hunger comes from war, poverty, drought and trouble getting food to people.
+bar: Somalia
+amount: 56.5
+why: Years of war and repeated droughts have hit farms and herds.
+bar: Haiti
+amount: 51.4
+why: Violence blocks roads and markets, and food prices are high.
+bar: Madagascar
+amount: 41.8
+why: Droughts and cyclones hurt small farms, and most people are poor.
+bar: Kenya
+amount: 34.9
+why: Droughts and high food prices leave many people short.
+bar: Nigeria
+amount: 22.2
+why: Fighting in the north keeps farmers off their land.
+bar: Pakistan
+amount: 16.1
+why: Floods and rising prices have made food harder to afford.
+bar: India
+amount: 9.8
+why: The share is much lower than it used to be, but that is still more than 100 million people.
+bar: Mexico
+amount: 3.1
+why: Most people can get food, though poor rural areas have a harder time.
+question: What do the countries with the most hunger tend to share?
+right: Conflict, poverty or repeated droughts
+wrong: Farmers who grow only crops for fuel
+wrong: Governments that ban food imports
+wrong: Too many machines on their farms
+why: The main problem is access. Food may exist, but people can’t afford it or it can’t reach them.
+
+topic: 5.12
+chart: Working women who farm
+number: #%
+unit: of employed women
+when: 2025
+credit: World Bank, International Labour Organization estimates
+think: Where most food is grown by hand for the family, women do much of the work. Where farms use machines, most women work in other jobs.
+bar: Burundi
+amount: 93
+why: Women do much of the work on small family plots.
+bar: Uganda
+amount: 71
+why: Women grow much of the food that families eat, but fewer of them own land.
+bar: India
+amount: 60
+why: Many men have left for city jobs, and women have taken on more of the farm work.
+bar: Vietnam
+amount: 24
+why: Many women have moved to jobs in clothing and electronics factories.
+bar: Brazil
+amount: 3
+why: Large farms there use machines, and most women work in services.
+bar: United States
+amount: 1
+why: Very few people of any kind work on farms, though many women run them.
+question: Which change would most help women farmers in places like Uganda grow more?
+right: Equal rights to own land and get loans
+wrong: Laws that keep women from selling crops
+wrong: Replacing food crops with coffee
+wrong: Moving their farms closer to the coast
+why: Women farmers often can’t own land or borrow money, so it’s harder for them to buy better seeds and tools.

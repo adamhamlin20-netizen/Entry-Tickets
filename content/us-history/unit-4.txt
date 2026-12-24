@@ -1,0 +1,2533 @@
+# US History, Period 4: 1800–1848
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 4.1 Contextualizing Period 4
+
+topic: 4.1
+question: How did voting change between 1800 and 1848?
+right: Most states dropped property rules for white men
+wrong: Women gained the vote in most northern states
+wrong: Only landowners could vote in most states by 1848
+wrong: Most states gave the vote to free Black men
+why: Voting rights expanded for white men even as many free Black men lost the vote.
+
+topic: 4.1
+question: What tied distant parts of the nation closer together from 1800 to 1848?
+right: New roads, canals and railroads
+wrong: A single national church and school system
+wrong: A tax that paid for free schools
+wrong: A ban on trade with Europe
+why: Better transportation expanded markets and trade.
+
+topic: 4.1
+question: Which three changes shaped American life the most between 1800 and 1848?
+right: Politics, the economy and reform movements
+wrong: Two world wars and a long depression
+wrong: The end of slavery, war and rebuilding
+wrong: New colonies, kings and royal governors
+why: Voting grew, markets spread and Americans worked to improve society.
+
+topic: 4.1
+question: What was true about democracy in the United States by 1848?
+right: It had grown for white men but left out most others
+wrong: It had been limited to people who owned large farms
+wrong: It had been opened to women and free Black men
+wrong: It had been weakened because fewer people were voting
+why: Most states dropped property rules for white men. Many also took the vote away from free Black men.
+
+topic: 4.1
+question: How did the size of the United States change between 1800 and 1848?
+right: It reached the Pacific Ocean
+wrong: It lost land to Great Britain
+wrong: It stayed about the same as it had been in 1800
+wrong: It grew only as far west as Ohio
+why: The Louisiana Purchase, Oregon and the land taken from Mexico moved the border west.
+
+topic: 4.1
+question: What new kind of culture did Americans try to build after 1800?
+right: A national culture of their own
+wrong: A copy of life at the French royal court
+wrong: A culture led by a single official church
+wrong: A culture that rejected all European ideas
+why: Writers and artists mixed European ideas with American subjects.
+
+# 4.2 The Rise of Political Parties and the Era of Jefferson
+
+topic: 4.2
+question: What did Marbury v. Madison (1803) establish?
+right: Courts can strike down unconstitutional laws
+wrong: States can ignore federal court rulings
+wrong: Presidents can appoint judges without the Senate
+wrong: Congress can remove any state governor
+why: This power is called judicial review.
+
+topic: 4.2
+question: What was important about the Louisiana Purchase of 1803?
+right: It doubled the size of the United States
+wrong: It gave the US control of Florida
+wrong: It ended a war with Mexico
+wrong: It gave the US its first port on the Pacific
+why: Jefferson bought the land from France for about $15 million.
+
+topic: 4.2
+question: Why did the Louisiana Purchase create a problem for Thomas Jefferson?
+right: He believed in a strict reading of the Constitution
+wrong: He thought the country already had too many farmers
+wrong: He had promised to give the land to Great Britain
+wrong: He did not want to trade with France
+why: The Constitution did not clearly say that a president could buy land.
+
+topic: 4.2
+question: What was a goal of the Lewis and Clark expedition?
+right: To explore and map the new western land
+wrong: To remove Spanish settlers from Texas and Florida
+wrong: To build a railroad to the Pacific
+wrong: To search for people escaping slavery
+why: They also reported on plants, animals and Native nations.
+
+topic: 4.2
+question: What did the Supreme Court under John Marshall tend to strengthen?
+right: The federal government
+wrong: The state militias
+wrong: The power of local churches
+wrong: The rights of individual voters
+why: In McCulloch v. Maryland, it ruled that states could not tax the national bank.
+
+topic: 4.2
+question: What was remarkable about the election of 1800?
+right: Power passed peacefully from one party to another
+wrong: It was the first time that women voted for president
+wrong: The Supreme Court chose the president
+wrong: George Washington won a third term in office
+why: John Adams, a Federalist, stepped aside for Thomas Jefferson, a Democratic-Republican.
+
+topic: 4.2
+question: What did Thomas Jefferson want for the United States?
+right: A nation of small farmers with a small government
+wrong: A nation of large cities with a strong national bank
+wrong: A nation led by judges who served for life
+wrong: A nation joined again with Great Britain
+why: Jefferson feared that a powerful national government would threaten liberty.
+
+topic: 4.2
+question: What did the Supreme Court decide in McCulloch v. Maryland (1819)?
+right: A state could not tax the national bank
+wrong: Congress had no power to create a bank
+wrong: Maryland could print its own money
+wrong: Only states could collect taxes
+why: The ruling said that federal law is above state law.
+
+topic: 4.2
+question: What did the Supreme Court decide in Gibbons v. Ogden (1824)?
+right: Congress controls trade between states
+wrong: Each state controls the rivers inside its borders
+wrong: Steamboat companies could not be taxed
+wrong: Presidents may cancel state trade laws
+why: New York could not give one company the only right to run steamboats to New Jersey.
+
+topic: 4.2
+question: What happened to the Federalist Party after the War of 1812?
+right: It lost support and faded away
+wrong: It won the next three presidential elections
+wrong: It joined with the Whig Party in 1816
+wrong: It moved its headquarters to Canada
+why: Many people thought its opposition to the war was disloyal.
+
+topic: 4.2
+question: Why did the United States want the city of New Orleans?
+right: Western farmers shipped goods through its port
+wrong: It was the largest center of cloth factories
+wrong: It was the capital of the Spanish empire
+wrong: It had the richest gold mines in the South
+why: Goods from the Ohio and Mississippi valleys went down the river to the sea.
+
+# 4.3 Politics and Regional Interests
+
+topic: 4.3
+question: What did the Missouri Compromise of 1820 do?
+right: Kept the balance of free and slave states
+wrong: Ended slavery in all of the western territories
+wrong: Banned slavery in every new state
+wrong: Let settlers in Missouri vote on slavery
+why: Missouri joined as a slave state and Maine as a free state, with a line dividing future territory.
+
+topic: 4.3
+question: What was Henry Clay’s American System?
+right: A plan to build the economy with tariffs, a bank and roads
+wrong: A plan to move American Indians west and sell their land
+wrong: A plan to end tariffs and let states build their own roads
+wrong: A set of factories owned by the federal government
+why: Supporters hoped it would link the regions. Critics said it favored some over others.
+
+topic: 4.3
+question: Why did many Southerners oppose high tariffs?
+right: They raised the price of goods Southerners bought
+wrong: They lowered the cost of imported cloth
+wrong: They helped British factories more than American ones
+wrong: They forced planters to grow wheat instead of cotton
+why: The South sold crops abroad and bought many manufactured goods.
+
+topic: 4.3
+question: What did the debate over Missouri reveal?
+right: Regions were deeply divided over slavery
+wrong: Most Americans wanted to stop moving west
+wrong: The South had stopped growing cotton
+wrong: Both parties wanted to end slavery at once
+why: Thomas Jefferson called the crisis “a fire bell in the night”.
+
+topic: 4.3
+question: Why did New England merchants oppose the War of 1812?
+right: It hurt their trade
+wrong: It ended the trade in enslaved people
+wrong: It raised tariffs on cotton
+wrong: It gave land to Canada
+why: Some met at the Hartford Convention to protest.
+
+topic: 4.3
+question: What did the Missouri Compromise do about land north of the 36°30′ line?
+right: It banned slavery there, except in Missouri
+wrong: It sold the land back to France
+wrong: It set the land aside for free Black settlers
+wrong: It let each town there vote on slavery
+why: The line ran through the Louisiana Purchase. The compromise lasted until 1854.
+
+topic: 4.3
+question: Which part of the country gained the most from protective tariffs?
+right: Northern factory towns
+wrong: Southern cotton plantations
+wrong: Fur trading posts in Oregon
+wrong: Rice farms in South Carolina
+why: Tariffs made foreign goods cost more, so people bought more American goods.
+
+topic: 4.3
+question: Why did many leaders in the South oppose federal money for roads and canals?
+right: Most of the projects helped other regions
+wrong: They wanted the army to build them instead
+wrong: They believed that roads would end slavery
+wrong: The South already had the most railroads
+why: The South shipped cotton by river and gained less from the new routes.
+
+topic: 4.3
+question: What did the Hartford Convention of 1814 show?
+right: New England Federalists were angry about the war
+wrong: Southern planters were ready to leave the Union
+wrong: Western farmers wanted to join Canada
+wrong: Black leaders were asking for the vote
+why: Some delegates talked about leaving the Union. The war’s end made them look disloyal.
+
+topic: 4.3
+question: Which leader was known for making deals between the North and the South?
+right: Henry Clay
+wrong: John C. Calhoun
+wrong: Andrew Jackson
+wrong: William Lloyd Garrison
+why: Clay of Kentucky was called the Great Compromiser.
+
+# 4.4 America on the World Stage
+
+topic: 4.4
+question: What did the Monroe Doctrine of 1823 tell European powers?
+right: Do not set up new colonies in the Americas
+wrong: Do not trade with any country in Asia
+wrong: Send more settlers to the western frontier
+wrong: Help the US gain land in Africa
+why: It claimed a leading role for the US in the Western Hemisphere.
+
+topic: 4.4
+question: Which was a cause of the War of 1812?
+right: Britain forced American sailors into its navy
+wrong: France attacked the port of New Orleans
+wrong: Spain closed the Mississippi River to US trade
+wrong: Canada invaded the state of New York
+why: Trade limits and tension over the frontier also led to war.
+
+topic: 4.4
+question: How did the War of 1812 affect Americans’ feelings about their country?
+right: It increased national pride
+wrong: It convinced many people to rejoin Britain
+wrong: It made people distrust the army
+wrong: It ended interest in western land
+why: “The Star-Spangled Banner” was written during the war.
+
+topic: 4.4
+question: What did the US gain in the Adams-Onís Treaty of 1819?
+right: Florida
+wrong: Texas
+wrong: Cuba
+wrong: California
+why: Spain gave up Florida, and the two countries set a western border.
+
+topic: 4.4
+question: What did Tecumseh try to do in the early 1800s?
+right: Unite Native nations to resist US expansion
+wrong: Sell the Ohio Valley to the British Army and move west
+wrong: Lead settlers across the Rocky Mountains
+wrong: Win US citizenship for Native peoples
+why: He was killed in battle in 1813 while allied with the British.
+
+topic: 4.4
+question: What was the Embargo Act of 1807 meant to do?
+right: Pressure Britain and France by stopping trade
+wrong: Raise money to pay for the Louisiana Purchase
+wrong: Keep enslaved people from escaping by sea
+wrong: Protect New England’s new cloth factories
+why: It hurt American merchants and sailors far more than it hurt Europe.
+
+topic: 4.4
+question: What did the Treaty of Ghent do in 1814?
+right: It ended the War of 1812 without changing borders
+wrong: It gave the United States all of Canada
+wrong: It forced Britain to pay for its attack on Washington, DC
+wrong: It gave Florida back to Spain
+why: Neither side gained land. Native nations that had fought beside Britain lost the most.
+
+topic: 4.4
+question: Why did Andrew Jackson become a national hero in 1815?
+right: He defeated the British at New Orleans
+wrong: He wrote the treaty that ended the war
+wrong: He captured the city of Quebec
+wrong: He saved the White House from fire
+why: The battle happened after the peace treaty was signed, but before the news arrived.
+
+topic: 4.4
+question: Why did President Monroe issue his warning to Europe in 1823?
+right: He feared Europe would retake new Latin American nations
+wrong: He wanted to stop immigrants from coming to New York
+wrong: He planned to send an army to free the people of Canada
+wrong: He hoped to sell Florida back to Spain at a higher price
+why: Many Spanish colonies had just won their independence.
+
+topic: 4.4
+question: How did the United States and Britain deal with Oregon at first?
+right: They agreed to share it
+wrong: They fought two wars over it
+wrong: They sold it to Russia
+wrong: They gave it to Mexico
+why: An 1818 agreement let people from both countries settle there. It was divided in 1846.
+
+# 4.5 Market Revolution: Industrialization
+
+topic: 4.5
+question: How did the Erie Canal affect trade after it opened in 1825?
+right: It linked the Great Lakes to New York City
+wrong: It joined the Mississippi River to the Pacific
+wrong: It ended the need for farms in the Midwest
+wrong: It made shipping goods much more expensive
+why: Shipping costs fell sharply, and New York City grew.
+
+topic: 4.5
+question: Why were interchangeable parts important?
+right: Goods could be made and repaired faster
+wrong: Each product became one of a kind
+wrong: Workers needed many more years of training
+wrong: Factories no longer had to use machines
+why: Identical parts made mass production possible.
+
+topic: 4.5
+question: How did the cotton gin affect slavery?
+right: It made cotton more profitable, so slavery grew
+wrong: It replaced field workers, so slavery slowly ended
+wrong: It moved cotton farming to New England
+wrong: It led planters to pay wages to workers
+why: The machine cleaned cotton quickly, but people still had to plant and pick it.
+
+topic: 4.5
+question: What was the market revolution?
+right: A shift to producing goods for sale in distant markets
+wrong: A return to families making everything they needed
+wrong: A government takeover of the nation’s largest factories
+wrong: A protest that closed stores in the largest cities
+why: New transportation and machines drove the change.
+
+topic: 4.5
+question: Which regions did early railroads and canals link most closely?
+right: The North and the Midwest
+wrong: The South and the Pacific Coast
+wrong: New England and Florida
+wrong: Texas and the Great Plains
+why: These ties later mattered in the conflict between North and South.
+
+topic: 4.5
+question: How did the steamboat change trade on rivers?
+right: Goods could move quickly upstream
+wrong: Goods could travel only in the winter
+wrong: River trade was replaced by ocean trade
+wrong: Shipping took longer but was much safer
+why: Before steam power, boats going against the current were very slow.
+
+topic: 4.5
+question: What did the telegraph allow people to do?
+right: Send messages over long distances in minutes
+wrong: Talk to one another by voice from city to city
+wrong: Print newspapers without any workers
+wrong: See pictures of events as they happened
+why: Samuel Morse sent the first long-distance message in 1844.
+
+topic: 4.5
+question: Why did many farmers in the Midwest begin to grow more wheat and corn?
+right: They could now ship crops to eastern cities
+wrong: They were ordered to feed the army
+wrong: They could no longer grow cotton in Ohio
+wrong: They wanted to stop using money
+why: Canals and railroads linked western farms to eastern markets.
+
+topic: 4.5
+question: Who paid for many of the roads, canals and railroads built before 1848?
+right: State governments and private companies
+wrong: Kings and banks in Spain
+wrong: Churches in New England towns
+wrong: The workers who used them
+why: The federal government helped with a few, such as the National Road.
+
+topic: 4.5
+question: How did new farm machines such as the mechanical reaper help farmers?
+right: They could harvest more with fewer workers
+wrong: They could grow crops without good soil
+wrong: They could sell their crops only in the winter
+wrong: They no longer had to use railroads
+why: Cyrus McCormick’s reaper cut wheat far faster than people using hand tools.
+
+# 4.6 Market Revolution: Society and Culture
+
+topic: 4.6
+question: Who made up much of the workforce in the early textile mills of Lowell?
+right: Young women from New England farms
+wrong: Enslaved workers from Georgia
+wrong: Immigrants from China and Japan
+wrong: Skilled craftsmen from France
+why: They lived in company boardinghouses and worked long days.
+
+topic: 4.6
+question: What was the “cult of domesticity”?
+right: The belief that a woman’s place was in the home
+wrong: A religious group that lived in the wilderness
+wrong: A movement to hire women as factory managers
+wrong: A law that required families to grow their own food
+why: It described middle-class ideals. Many working-class and enslaved women could not live this way.
+
+topic: 4.6
+question: How did the market revolution affect social classes?
+right: It created a larger middle class and more working poor
+wrong: It made the incomes of most Americans about the same
+wrong: It ended the gap between owners and workers
+wrong: It moved most factory workers into the middle class
+why: The gap between wealthy business owners and laborers grew.
+
+topic: 4.6
+question: Where did many immigrants from Ireland settle in the 1840s?
+right: In northern cities
+wrong: On southern plantations
+wrong: In the Rocky Mountains
+wrong: Along the Mexican border
+why: Many took low-paid jobs in factories, on docks and on canals.
+
+topic: 4.6
+question: How did factory work differ from farm work in the early 1800s?
+right: Workers followed the clock instead of the seasons
+wrong: Workers owned the products that they made
+wrong: Workers could choose their own hours each day
+wrong: Workers were paid in land instead of money
+why: Long, fixed hours were a major change in daily life.
+
+topic: 4.6
+question: What happened to many skilled craftsmen as factories grew?
+right: They lost business to cheaper factory goods
+wrong: They became the owners of most railroads
+wrong: They moved south to work on plantations
+wrong: They were given land by the government
+why: Shoes, cloth and tools made by machine cost less than goods made by hand.
+
+topic: 4.6
+question: Why did many Irish people move to the United States in the 1840s?
+right: A potato disease had caused mass hunger
+wrong: They had been promised jobs on plantations
+wrong: They wanted to join the army of Mexico
+wrong: The British had closed every Irish port
+why: About one million people died in the Irish famine.
+
+topic: 4.6
+question: Where did many German immigrants settle in the 1840s?
+right: On farms and in cities in the Midwest
+wrong: On cotton plantations in Georgia
+wrong: In fishing towns along the Gulf Coast
+wrong: In mining towns in California
+why: Cities such as Milwaukee, Cincinnati and St. Louis had large German communities.
+
+topic: 4.6
+question: What did mill workers in Lowell do in 1834 and 1836 when their pay was cut?
+right: They walked off the job in protest
+wrong: They bought the mills from their owners
+wrong: They moved to the South to find work
+wrong: They voted the owners out of office
+why: These were some of the first strikes led by American women.
+
+# 4.7 Expanding Democracy
+
+topic: 4.7
+question: What helped more people take part in politics in the 1820s and 1830s?
+right: States dropped property requirements for voting
+wrong: Congress gave the vote to all men and women over 21
+wrong: Voters began to elect senators directly
+wrong: The Supreme Court ended literacy tests
+why: Nearly all adult white men could vote by the 1830s.
+
+topic: 4.7
+question: Who was left out as voting rights expanded in the early 1800s?
+right: Women and most free Black men
+wrong: White men without land
+wrong: Veterans of the War of 1812
+wrong: Farmers in western states
+why: Several states even took away voting rights from free Black men.
+
+topic: 4.7
+question: Why did Andrew Jackson’s supporters call the 1824 election a “corrupt bargain”?
+right: They believed Clay helped Adams win in return for a job
+wrong: They found that thousands of votes had been burned
+wrong: They learned that foreign leaders had paid for the campaign
+wrong: They thought Jackson had bought votes in the West
+why: Jackson had won the most votes, but the House chose John Quincy Adams.
+
+topic: 4.7
+question: How did political campaigns change by the 1820s and 1830s?
+right: Parties held rallies to excite ordinary voters
+wrong: Candidates stopped belonging to political parties
+wrong: Only members of Congress could give speeches
+wrong: Women led most of the campaigns
+why: Mass politics came with wider voting rights.
+
+topic: 4.7
+question: What happened to voter turnout between 1824 and 1840?
+right: It rose sharply
+wrong: It fell by half
+wrong: It stayed about the same
+wrong: It was not counted
+why: About one in four eligible voters took part in 1824. In 1840 it was about four in five.
+
+topic: 4.7
+question: Who won the most votes in 1824 but did not become president?
+right: Andrew Jackson
+wrong: John Quincy Adams
+wrong: Henry Clay
+wrong: James Monroe
+why: No one won a majority of electoral votes, so the House of Representatives chose Adams.
+
+topic: 4.7
+question: Which group often lost the right to vote as rules changed in the 1820s and 1830s?
+right: Free Black men in northern states
+wrong: White men who rented their homes
+wrong: White men who worked in factories
+wrong: Men who had fought in the War of 1812
+why: New York kept property rules for Black men while dropping them for white men.
+
+topic: 4.7
+question: How did supporters present Andrew Jackson to voters in 1828?
+right: As a common man and war hero
+wrong: As a scholar and friend of the banks
+wrong: As the son of a former president
+wrong: As a leader who would end slavery
+why: Jackson was a wealthy planter, but he was seen as a man of the people.
+
+# 4.8 Jackson and Federal Power
+
+topic: 4.8
+question: What did the Indian Removal Act of 1830 lead to?
+right: Native nations were forced west of the Mississippi
+wrong: Native nations gained full US citizenship
+wrong: Settlers were ordered to leave Native land in Georgia
+wrong: Most tribal land was split into family plots
+why: Thousands of Cherokee people died on the Trail of Tears.
+
+topic: 4.8
+question: What did the Supreme Court decide in Worcester v. Georgia (1832)?
+right: Georgia’s laws had no force on Cherokee land
+wrong: The Cherokee had to leave Georgia at once
+wrong: Georgia had to pay for land it had taken
+wrong: Jackson could not run for a second term
+why: Removal went ahead anyway.
+
+topic: 4.8
+question: What was the main issue in the Nullification Crisis?
+right: Whether a state could reject a federal law
+wrong: Whether the president could serve three terms
+wrong: Whether Texas could join the Union
+wrong: Whether women could own property
+why: South Carolina rejected federal tariffs in 1832.
+
+topic: 4.8
+question: Why did Andrew Jackson oppose the Second Bank of the United States?
+right: He said it favored the rich
+wrong: He said it lent too much to farmers
+wrong: He wanted Britain to run it
+wrong: He believed it was too small
+why: He vetoed a bill to renew its charter in 1832.
+
+topic: 4.8
+question: What did the Whig Party generally support?
+right: An active federal government and a national bank
+wrong: A weaker Congress and a more powerful president
+wrong: An end to roads and canals built with public money
+wrong: A smaller army and an end to protective tariffs
+why: Henry Clay led the Whigs against Jackson’s Democrats.
+
+topic: 4.8
+question: What was the spoils system?
+right: Giving government jobs to loyal supporters
+wrong: Taking land from people who did not pay their taxes
+wrong: Dividing money from tariffs among the states
+wrong: Selling western land to the highest bidder
+why: Jackson replaced many government workers with members of his own party.
+
+topic: 4.8
+question: How did Andrew Jackson respond when South Carolina rejected the tariff?
+right: He said a state could not cancel a federal law
+wrong: He ended all tariffs and closed the ports
+wrong: He asked the Supreme Court to rule on slavery
+wrong: He agreed that the state could leave the Union
+why: Congress gave him power to use the army, then a compromise lowered the tariff.
+
+topic: 4.8
+question: How did the Cherokee fight against removal?
+right: They took their case to the Supreme Court
+wrong: They signed an alliance with Great Britain
+wrong: They captured the capital city of Georgia
+wrong: They asked Mexico to buy their land
+why: The Cherokee also had a written constitution and a newspaper.
+
+topic: 4.8
+question: Why did Jackson’s critics call him “King Andrew”?
+right: They thought he used too much power
+wrong: He had been born into a royal family
+wrong: He wanted to rejoin the British Empire
+wrong: He was elected to serve for life
+why: He vetoed more bills than all earlier presidents combined.
+
+topic: 4.8
+question: What helped cause the Panic of 1837?
+right: Risky lending and the end of the national bank
+wrong: A war with Great Britain over Canada
+wrong: The sudden end of slavery in the South
+wrong: A disease that killed most of the cotton crop
+why: Banks failed and many people lost their jobs. President Van Buren took the blame.
+
+# 4.9 The Development of an American Culture
+
+topic: 4.9
+question: What did Transcendentalists such as Emerson and Thoreau value?
+right: Nature and individual thinking
+wrong: Factory work and city life
+wrong: Strict rules set by church leaders
+wrong: Loyalty to a political party
+why: Thoreau’s “Walden” described living simply near a pond.
+
+topic: 4.9
+question: What did Hudson River School painters often show?
+right: Grand American landscapes
+wrong: Crowded city factories
+wrong: Portraits of European kings
+wrong: Scenes from ancient Rome
+why: Their work expressed pride in the nation’s land.
+
+topic: 4.9
+question: What influenced the new national culture of the early 1800s?
+right: European ideas mixed with American themes
+wrong: Only the traditions of ancient Greece and Rome
+wrong: Rules about art written by the US Congress
+wrong: A ban on books and art from Europe
+why: Writers and artists wanted works that felt truly American.
+
+topic: 4.9
+question: What did Romantic writers and artists stress?
+right: Emotion and imagination
+wrong: Science and exact facts
+wrong: Obedience to authority
+wrong: The value of machines
+why: Romanticism was partly a reaction against the Enlightenment’s focus on reason.
+
+topic: 4.9
+question: Which people formed the first truly American school of landscape painting?
+right: The Hudson River School
+wrong: The Knickerbocker Club
+wrong: The Shakers
+wrong: The Know-Nothings
+why: Thomas Cole and others painted wild scenery in New York and beyond.
+
+topic: 4.9
+question: What did Henry David Thoreau do at Walden Pond?
+right: He lived simply and wrote about nature
+wrong: He built a factory run by water power
+wrong: He led a camp meeting for thousands
+wrong: He trained soldiers for the Mexican War
+why: He wanted to find out what really matters in life.
+
+topic: 4.9
+question: What was Noah Webster trying to do with his 1828 dictionary?
+right: Show that Americans had their own form of English
+wrong: Teach French to the children of diplomats
+wrong: Make spelling the same as it was in London
+wrong: Record the languages of Native peoples
+why: He chose American spellings, such as “color” instead of “colour.”
+
+topic: 4.9
+question: Why did writers such as James Fenimore Cooper write about the frontier?
+right: It was a subject that felt uniquely American
+wrong: It was the only place where books were sold
+wrong: The government paid authors to live there
+wrong: European readers refused to read about cities
+why: His novel The Last of the Mohicans came out in 1826.
+
+# 4.10 The Second Great Awakening
+
+topic: 4.10
+question: What did preachers of the Second Great Awakening teach?
+right: People could choose to be saved
+wrong: Only a few people were chosen for heaven
+wrong: Faith should be left to church leaders
+wrong: Science should replace worship
+why: Charles Finney was one of its best-known preachers.
+
+topic: 4.10
+question: How did the Second Great Awakening affect reform?
+right: It inspired people to try to fix social problems
+wrong: It convinced people that reform could never work
+wrong: It ended the temperance movement
+wrong: It led churches to support higher tariffs
+why: Many reformers saw their work as a religious duty.
+
+topic: 4.10
+question: Where did the Second Great Awakening often draw large crowds?
+right: At outdoor camp meetings
+wrong: Inside the US Capitol
+wrong: On ships crossing the Atlantic
+wrong: In factories during the workday
+why: Revivals were especially popular on the frontier and in western New York.
+
+topic: 4.10
+question: Which change helped cause the Second Great Awakening?
+right: The market revolution unsettled people’s lives
+wrong: The government required people to attend church
+wrong: Thousands of preachers arrived from Spain
+wrong: The Civil War had divided many families
+why: People who were moving and changing jobs looked for community and meaning.
+
+topic: 4.10
+question: How was the Second Great Awakening linked to democracy?
+right: Both said that ordinary people could make choices
+wrong: Both said that only property owners should lead
+wrong: Both were started by Andrew Jackson’s party
+wrong: Both ended when the War of 1812 began
+why: Preachers said that anyone could choose to be saved, not just a chosen few.
+
+topic: 4.10
+question: Which churches grew the fastest during the Second Great Awakening?
+right: Methodists and Baptists
+wrong: Puritans and Quakers
+wrong: Catholics and Lutherans
+wrong: Anglicans and Shakers
+why: Their traveling preachers reached people in small towns and on the frontier.
+
+topic: 4.10
+question: Who was Charles Grandison Finney?
+right: A preacher who led revivals in New York
+wrong: A senator who wrote the Missouri Compromise
+wrong: An inventor who improved the steam engine
+wrong: An artist who painted the Hudson River
+why: Western New York had so many revivals that it was called the “burned-over district.”
+
+# 4.11 An Age of Reform
+
+topic: 4.11
+question: What did the Seneca Falls Convention of 1848 demand?
+right: Equal rights for women, including the vote
+wrong: An end to immigration from Ireland and Germany
+wrong: Higher pay for railroad and canal workers
+wrong: A new national bank and lower tariffs
+why: Its declaration was modeled on the Declaration of Independence.
+
+topic: 4.11
+question: What was William Lloyd Garrison known for?
+right: Demanding an immediate end to slavery
+wrong: Leading the fight for higher tariffs
+wrong: Founding the first public high school
+wrong: Designing canals and steamboats
+why: He published the newspaper “The Liberator”.
+
+topic: 4.11
+question: What did Horace Mann work to improve?
+right: Public schools
+wrong: City prisons
+wrong: Naval ships
+wrong: Labor unions
+why: He believed free education would create better citizens.
+
+topic: 4.11
+question: What did Dorothea Dix try to change?
+right: The treatment of people with mental illness
+wrong: The hours that children worked in mines
+wrong: The way that presidents were elected
+wrong: The price of land in the West
+why: She reported on people kept in jails and poor conditions.
+
+topic: 4.11
+question: What did the temperance movement of the 1830s fight against?
+right: Drinking alcohol
+wrong: Child labor
+wrong: Gambling
+wrong: Slavery
+why: Reformers linked drinking to poverty and family violence.
+
+topic: 4.11
+question: Why did some reformers form communities such as Brook Farm and New Harmony?
+right: They hoped to create a perfect society
+wrong: They needed a place to train soldiers
+wrong: They wanted to grow cotton for export
+wrong: They were hiding from tax collectors
+why: These are called utopian communities. Most lasted only a few years.
+
+topic: 4.11
+question: How did the fight against slavery help start the women’s rights movement?
+right: Women reformers saw that they lacked rights too
+wrong: Women gained the vote for opposing slavery
+wrong: Women were elected to lead most abolition groups
+wrong: Women had to join the army to end slavery
+why: Lucretia Mott and Elizabeth Cady Stanton were kept out of debates at an antislavery meeting in London.
+
+topic: 4.11
+question: What did the American Anti-Slavery Society do in the 1830s?
+right: It mailed papers and sent petitions to Congress
+wrong: It bought land in the West for new plantations
+wrong: It raised an army to march into Virginia
+wrong: It ran candidates who won most southern states
+why: Southern states tried to block its mail, and Congress refused to discuss its petitions for years.
+
+topic: 4.11
+question: Who were Sarah and Angelina Grimké?
+right: Sisters from a slaveholding family who fought slavery
+wrong: Founders of the first American college for women
+wrong: Mill workers who led a strike in Lowell
+wrong: Teachers who started the public school movement
+why: They were from South Carolina and also spoke up for women’s rights.
+
+# 4.12 African Americans in the Early Republic
+
+topic: 4.12
+question: How did enslaved people protect their families and culture?
+right: Through religion, music and family ties
+wrong: By publishing their own newspapers in the South
+wrong: By electing leaders to state governments
+wrong: Through schools paid for by planters
+why: These communities helped people endure and resist slavery.
+
+topic: 4.12
+question: What happened after Nat Turner’s 1831 rebellion?
+right: Southern states passed harsher slave laws
+wrong: Virginia ended slavery within a few years
+wrong: Northern states sent troops to help him
+wrong: Planters began paying wages to workers
+why: Some laws made it illegal to teach enslaved people to read.
+
+topic: 4.12
+question: How did Frederick Douglass fight slavery?
+right: He spoke and wrote about his own experience
+wrong: He led an army into Virginia in 1831
+wrong: He served as a US senator from Maryland
+wrong: He bought plantations and freed the workers
+why: He published his life story in 1845 and later ran a newspaper.
+
+topic: 4.12
+question: What was life like for most free Black people in the North?
+right: They were free but faced discrimination
+wrong: They had the same rights as white citizens
+wrong: They were sent to live on western reservations
+wrong: They could not marry or own anything
+why: They built their own churches, schools and aid societies.
+
+topic: 4.12
+question: What did free Black communities create to support one another?
+right: Churches and mutual aid societies
+wrong: Large farms worked by hired immigrants
+wrong: A separate political party
+wrong: Their own state governments
+why: Richard Allen helped found the African Methodist Episcopal Church.
+
+topic: 4.12
+question: What was the goal of the American Colonization Society?
+right: To send free Black people to Africa
+wrong: To settle poor white families in Texas
+wrong: To bring new workers from Europe
+wrong: To buy farms for enslaved people in Ohio
+why: It helped found Liberia. Most free Black Americans opposed it because this was their home.
+
+topic: 4.12
+question: What did David Walker call for in his 1829 Appeal?
+right: Enslaved people should resist slavery
+wrong: Free Black people should return to Africa
+wrong: Planters should be paid to end slavery
+wrong: Congress should wait to discuss slavery
+why: Southern leaders were so afraid of the pamphlet that they banned it.
+
+topic: 4.12
+question: How did some enslaved people resist slavery from day to day?
+right: They worked slowly or broke tools
+wrong: They refused to speak to one another
+wrong: They voted against slaveholders
+wrong: They sued planters in state courts
+why: Open revolt was very dangerous, so people often resisted in quiet ways.
+
+topic: 4.12
+question: What did Black churches do for their communities in this period?
+right: They served as schools and meeting places
+wrong: They sold land to new immigrants
+wrong: They were run by the state governments
+wrong: They trained teachers for white schools only
+why: Richard Allen’s church in Philadelphia led to the first independent Black denomination.
+
+# 4.13 The Society of the South in the Early Republic
+
+topic: 4.13
+question: What was true of most white Southern families before the Civil War?
+right: They did not own enslaved people
+wrong: They owned plantations with many workers
+wrong: They worked in cotton mills
+wrong: They lived in cities on the coast
+why: Many still supported slavery and hoped to rise in society.
+
+topic: 4.13
+question: Why did many planters move west to Alabama and Mississippi?
+right: Cotton had worn out soil in the Southeast
+wrong: Gold had been found across both states
+wrong: The government had banned farming in Virginia
+wrong: Factories there offered higher wages
+why: Slavery spread with them, and many families were torn apart by sales.
+
+topic: 4.13
+question: What did Southern leaders argue about slavery by the 1830s?
+right: It was a necessary part of Southern life
+wrong: It should end within the next ten years
+wrong: It was less important to them than factory work
+wrong: It should be limited to northern states
+why: They used this claim to defend a system built on violence.
+
+topic: 4.13
+question: What did the Southern economy depend on in the early 1800s?
+right: Exporting crops such as cotton
+wrong: Making cloth in large mills
+wrong: Fishing and shipbuilding
+wrong: Selling furs to France
+why: Dependence on a few crops shaped a distinct regional identity.
+
+topic: 4.13
+question: What was the internal slave trade?
+right: Selling enslaved people from the Upper South to the Deep South
+wrong: Bringing enslaved people from West Africa to New York
+wrong: Trading enslaved people for goods from British factories
+wrong: Moving free workers from northern cities to the South
+why: About one million people were forced to move. Many families were broken apart.
+
+topic: 4.13
+question: Why did the South build fewer factories than the North?
+right: Planters made more money from land and slavery
+wrong: Federal law allowed factories only in the North
+wrong: The South had no rivers to power machines
+wrong: Southerners bought no goods made by machine
+why: Planters put their money into more land and more enslaved workers.
+
+topic: 4.13
+question: Which crops besides cotton were important in the South?
+right: Tobacco, rice and sugar
+wrong: Wheat, oats and barley
+wrong: Coffee, tea and cocoa
+wrong: Apples, grapes and corn
+why: Tobacco grew in Virginia, rice in South Carolina and sugar in Louisiana.
+
+# 4.14 Causation in Period 4
+
+topic: 4.14
+question: Which was a major effect of the market revolution?
+right: Regions became more connected and more different
+wrong: The South built more factories than the North
+wrong: Families went back to making all their own goods
+wrong: Cities lost most of their residents
+why: Trade linked the regions, but their economies grew in different directions.
+
+topic: 4.14
+question: What helped cause the reform movements of the early 1800s?
+right: Religious revivals and rapid social change
+wrong: A series of laws passed by the Supreme Court
+wrong: The end of the Civil War
+wrong: The spread of radio and national newspapers
+why: Reformers tried to improve a society that was changing quickly.
+
+topic: 4.14
+question: How did Americans disagree about federal power between 1800 and 1848?
+right: Over the bank, tariffs and roads
+wrong: Over whether to have a president
+wrong: Over whether to keep the Constitution
+wrong: Over rejoining the British Empire
+why: The same questions divided Federalists from Jefferson’s party, and then Whigs from Democrats.
+
+topic: 4.14
+question: Which event best shows growing conflict between the North and South before 1848?
+right: The debate over Missouri
+wrong: The election of 1800
+wrong: The Battle of New Orleans
+wrong: The opening of the Erie Canal
+why: It showed that each new state could reopen the fight over slavery.
+
+topic: 4.14
+question: What stayed the same for women from 1800 to 1848, even as democracy grew?
+right: They could not vote in national elections
+wrong: They could not work outside of the home
+wrong: They could not attend church meetings
+wrong: They could not write or publish books
+why: Women took part in reform and factory work but had few legal rights.
+
+# 4.2 The Rise of Political Parties and the Era of Jefferson
+
+topic: 4.2
+quote: It is emphatically the province and duty of the judicial department to say what the law is.
+credit: Chief Justice John Marshall, Marbury v. Madison, 1803
+question: What power did the Supreme Court claim in this ruling?
+right: To decide what the Constitution allows
+wrong: To choose the members of Congress
+wrong: To write new laws for the states
+wrong: To remove the president from office
+why: This power is called judicial review.
+
+topic: 4.2
+quote: … the power to tax involves the power to destroy …
+credit: Chief Justice John Marshall, McCulloch v. Maryland, 1819
+question: Why did Marshall think a state should not tax the national bank?
+right: A state could use taxes to ruin a federal bank
+wrong: A state had already spent too much money
+wrong: The bank belonged to the people of Maryland
+wrong: The bank did not have any money to pay
+why: The ruling put federal power above state power.
+
+topic: 4.2
+picture: louisiana-purchase.svg
+describe: Map of the United States in 1803. The Louisiana Purchase, west of the Mississippi River, is about as large as the states and territories to its east.
+credit: Drawn for this site from historical boundary data
+question: How did adding this land change the United States?
+right: It doubled the nation’s size
+wrong: It gave the nation its first Pacific port
+wrong: It ended Spanish rule in Florida
+wrong: It moved the capital to New Orleans
+why: The United States bought it from France for about 15 million dollars.
+
+# 4.3 Politics and Regional Interests
+
+topic: 4.3
+picture: missouri-compromise.svg
+describe: Map of the United States after 1820. Twelve free states in the North, including Maine, and twelve slave states in the South, including Missouri. The large territory north and west of Missouri is closed to slavery.
+credit: Drawn for this site from historical boundary data
+question: How did the Missouri Compromise keep the balance shown on this map?
+right: Missouri joined as a slave state and Maine as a free state
+wrong: Missouri and Maine both joined as free states
+wrong: Arkansas and Florida were closed to slavery
+wrong: Congress ended slavery in the Upper South
+why: Each side then had 12 states, so neither could control the Senate.
+
+topic: 4.3
+picture: missouri-compromise.svg
+describe: Map of the United States after 1820. Twelve free states in the North, including Maine, and twelve slave states in the South, including Missouri. The large territory north and west of Missouri is closed to slavery.
+credit: Drawn for this site from historical boundary data
+question: What does this map show about the country in the 1820s?
+right: Free and slave states were split by region
+wrong: Free states were only in the far West
+wrong: Slave states were mostly along the Great Lakes
+wrong: Every territory was open to slavery
+why: The split between North and South grew sharper as new land was added.
+
+# 4.4 America on the World Stage
+
+topic: 4.4
+quote: … the American continents, by the free and independent condition which they have assumed and maintain, are henceforth not to be considered as subjects for future colonization by any European powers …
+credit: President James Monroe, message to Congress, December 2, 1823
+question: What was the president telling European nations?
+right: Do not start new colonies in the Americas
+wrong: Do not sell any goods in Latin America
+wrong: Send settlers to help the new nations
+wrong: Give up the colonies you already have
+why: Monroe said that the US would leave existing colonies alone.
+
+topic: 4.4
+quote: … we should consider any attempt on their part to extend their system to any portion of this hemisphere as dangerous to our peace and safety.
+credit: President James Monroe, message to Congress, December 2, 1823
+question: Which later US action was most like the idea in this message?
+right: Warning Europe to stay out of Latin America around 1900
+wrong: Joining the United Nations after World War II
+wrong: Opening trade with Japan in the 1850s
+wrong: Buying Alaska from Russia in 1867
+why: Theodore Roosevelt added his own warning, the Roosevelt Corollary, in 1904.
+
+# 4.5 Market Revolution: Industrialization
+
+topic: 4.5
+picture: cotton-gin-patent.jpg
+describe: An old drawing of a machine. It shows a box with a wheel and a crank, and a roller with rows of teeth.
+credit: Eli Whitney’s patent drawing, 1794, National Archives
+question: What was an important result of this invention?
+right: Cotton became easier to clean and slavery spread
+wrong: Cotton could be grown in New England
+wrong: Planters no longer needed any field workers
+wrong: Wool replaced cotton as the main export
+why: The machine pulled the seeds out of the cotton. People still had to plant and pick it.
+
+topic: 4.5
+picture: railroad-poster.jpg
+describe: A poster with a drawing of a train racing past frightened people. The largest words are “Dreadful Casualty,” “Locomotive Rail Road” and “Outrage.”
+credit: Poster, Philadelphia, 1839, National Archives
+question: What was this poster trying to do?
+right: Stop a railroad from coming through the city
+wrong: Sell train tickets to families
+wrong: Ask workers to help build a railroad
+wrong: Raise money for a new canal
+why: Many people feared accidents and lost business. This one was made in Philadelphia in 1839.
+
+topic: 4.5
+picture: railroad-miles.svg
+describe: Column chart of railroad track in the United States: 23 miles in 1830, 2,818 in 1840 and 9,021 in 1850.
+credit: Data: Historical Statistics of the United States
+question: Which change does this chart help explain?
+right: Farmers could sell to distant cities
+wrong: Farmers grew food only for their families
+wrong: Rivers were no longer used for any trade
+wrong: The South built more track than the North
+why: Railroads cut travel times and linked farms to markets far away.
+
+# 4.6 Market Revolution: Society and Culture
+
+topic: 4.6
+picture: immigration-1820-1850.svg
+describe: Column chart of immigrants in thousands: 143 in the 1820s, 599 in the 1830s and 1,713 in the 1840s.
+credit: Data: US Department of Homeland Security
+question: What was one cause of the change shown on this chart?
+right: Hunger in Ireland and trouble in Germany
+wrong: New laws that paid people to move to the US
+wrong: The end of slavery in the southern states
+wrong: A war between Britain and the United States
+why: Most of these immigrants came from Ireland, Germany and Britain.
+
+topic: 4.6
+picture: immigration-1820-1850.svg
+describe: Column chart of immigrants in thousands: 143 in the 1820s, 599 in the 1830s and 1,713 in the 1840s.
+credit: Data: US Department of Homeland Security
+question: How did many native-born Americans react to the change on this chart?
+right: Some formed groups that opposed immigrants
+wrong: Most moved to Europe to find work
+wrong: Congress closed all of the ports in 1845
+wrong: Most states gave immigrants free farms
+why: Many were hostile to Catholic immigrants from Ireland.
+
+# 4.7 Expanding Democracy
+
+topic: 4.7
+picture: voter-turnout-1824-1840.svg
+describe: Bar chart of the percent of eligible voters who voted for president: 27 in 1824, 58 in 1828, 55 in 1832, 58 in 1836 and 80 in 1840.
+credit: Data: Historical Statistics of the United States
+question: What helped cause the change shown on this chart?
+right: Parties worked hard to win over ordinary voters
+wrong: Women gained the right to vote in 1828
+wrong: The voting age was lowered to 18
+wrong: States began to fine people who stayed home
+why: Rallies, songs and party newspapers brought voters out.
+
+topic: 4.7
+picture: voter-turnout-1824-1840.svg
+describe: Bar chart of the percent of eligible voters who voted for president: 27 in 1824, 58 in 1828, 55 in 1832, 58 in 1836 and 80 in 1840.
+credit: Data: Historical Statistics of the United States
+question: Who would have been counted as eligible voters on most of this chart?
+right: White men
+wrong: All adults
+wrong: White men and women
+wrong: Only men who owned land
+why: Most states had dropped their property rules, but almost all kept women and most Black men from voting.
+
+# 4.8 Jackson and Federal Power
+
+topic: 4.8
+quote: It gives me pleasure to announce to Congress that the benevolent policy of the Government … in relation to the removal of the Indians beyond the white settlements is approaching to a happy consummation.
+credit: President Andrew Jackson, message to Congress, December 6, 1830
+question: How did the president describe Indian removal in this speech?
+right: As a kindness that was almost complete
+wrong: As a mistake that should be ended
+wrong: As a decision for the Supreme Court
+wrong: As a cruel act that he regretted
+why: In fact, removal was forced. Thousands of Native people died on the way west.
+
+topic: 4.8
+quote: The Cherokee nation, then, is a distinct community occupying its own territory, … in which the laws of Georgia can have no force …
+credit: Chief Justice John Marshall, Worcester v. Georgia, 1832
+question: What happened after the Supreme Court made this ruling?
+right: Georgia ignored it, and the Cherokee were forced out
+wrong: Georgia gave the Cherokee back all of their land
+wrong: The Cherokee sold the land and moved to Canada
+wrong: President Jackson sent troops to protect the Cherokee
+why: US soldiers forced the Cherokee west in 1838. About 4,000 people died on the Trail of Tears.
+
+topic: 4.8
+picture: indian-removal.svg
+describe: Map of the South in the 1830s. Arrows start at the homelands of the Cherokee, Creek, Chickasaw, Choctaw and Seminole and end in Indian Territory, west of Arkansas.
+credit: Drawn for this site from historical boundary data
+question: What does this map show?
+right: Native nations being forced to move west
+wrong: Trade routes for cotton and tobacco
+wrong: The path of the Lewis and Clark expedition
+wrong: New railroads in the South
+why: The Indian Removal Act of 1830 led to these forced journeys.
+
+topic: 4.8
+quote: It is, Sir, the people’s Constitution, the people’s government, made for the people, made by the people, and answerable to the people.
+credit: Senator Daniel Webster, speech in the Senate, January 1830
+question: Which idea was this speaker arguing against?
+right: States can cancel federal laws
+wrong: Presidents can veto bills
+wrong: Congress can build roads
+wrong: Judges can serve for life
+why: Webster was answering Senator Hayne of South Carolina, who defended nullification.
+
+# 4.9 The Development of an American Culture
+
+topic: 4.9
+quote: I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach …
+credit: Henry David Thoreau, Walden, 1854, about living at Walden Pond from 1845 to 1847
+question: Which movement does this passage belong to?
+right: Transcendentalism
+wrong: The Enlightenment
+wrong: The temperance movement
+wrong: The Great Awakening
+why: Thoreau looked for truth in nature and in his own thoughts.
+
+topic: 4.9
+quote: Whoso would be a man must be a nonconformist.
+credit: Ralph Waldo Emerson, “Self-Reliance,” 1841
+question: What was Emerson telling his readers to do?
+right: Think for themselves
+wrong: Follow their church leaders
+wrong: Return to European ways
+wrong: Trust the judgment of the crowd
+why: A nonconformist is someone who does not simply go along with others.
+
+# 4.11 An Age of Reform
+
+topic: 4.11
+quote: We hold these truths to be self-evident: that all men and women are created equal …
+credit: Declaration of Sentiments, Seneca Falls Convention, 1848
+question: Which document were the writers copying on purpose?
+right: The Declaration of Independence
+wrong: The Bill of Rights
+wrong: The Monroe Doctrine
+wrong: The Mayflower Compact
+why: They added the words “and women” to show that the nation had not kept its promise.
+
+topic: 4.11
+quote: He has never permitted her to exercise her inalienable right to the elective franchise.
+credit: Declaration of Sentiments, Seneca Falls Convention, 1848
+question: What right were the writers demanding here?
+right: The right to vote
+wrong: The right to divorce
+wrong: The right to own land
+wrong: The right to a trial by jury
+why: “Elective franchise” means the vote. Women did not win it nationwide until 1920.
+
+topic: 4.11
+quote: I am in earnest—I will not equivocate—I will not excuse—I will not retreat a single inch—and I will be heard.
+credit: William Lloyd Garrison, The Liberator, January 1, 1831
+question: What does the writer’s tone show about his view of slavery?
+right: He wanted it to end at once
+wrong: He wanted it to end slowly
+wrong: He thought that both sides were right
+wrong: He thought slavery should be left to the states
+why: Garrison rejected gradual plans. He wrote this in the first issue of The Liberator.
+
+# 4.12 African Americans in the Early Republic
+
+topic: 4.12
+quote: Daily slandered, we think that there ought to be some channel of communication between us and the public: through which a single voice may be heard, in defence of five hundred thousand free people of colour.
+credit: Freedom’s Journal, New York City, 1827
+question: Why did the editors start this newspaper?
+right: To let Black Americans answer attacks in their own words
+wrong: To help Black Americans move to West Africa
+wrong: To support one party in the next election
+wrong: To sell goods made by free Black workers
+why: Freedom’s Journal was the first newspaper in the US owned and run by Black Americans.
+
+# 4.13 The Society of the South in the Early Republic
+
+topic: 4.13
+picture: slavery-moves-west.svg
+describe: Column chart of people held in slavery, in thousands. Virginia: 425 in 1820 and 449 in 1840. Alabama: 42, then 254. Mississippi: 33, then 195.
+credit: Data: US Census Bureau
+question: What most likely explains the change in Alabama and Mississippi?
+right: Traders forced enslaved people to move to new cotton land
+wrong: Ships brought most of the enslaved people from Africa
+wrong: Factories in those states needed more workers
+wrong: Free Black families moved there to buy farms
+why: Congress banned bringing enslaved people from other countries in 1808, but sales inside the US went on.
+
+topic: 4.13
+quote: … the relation now existing in the slaveholding States between the two, is, instead of an evil, a good—a positive good.
+credit: Senator John C. Calhoun, speech in the Senate about slavery, 1837
+question: How was this argument different from what many earlier Southern leaders had said?
+right: Earlier leaders had often called slavery a necessary evil
+wrong: Earlier leaders had already ended slavery in the South
+wrong: Earlier leaders had asked the North to allow slavery
+wrong: Earlier leaders had wanted to pay enslaved workers
+why: Calhoun’s claim was false and cruel, but it became the common defense of slavery in the South.
+
+=== TERMS ===
+
+# 4.1 Contextualizing Period 4
+
+topic: 4.1
+term: Democracy
+meaning: Government in which the people hold power through voting
+
+topic: 4.1
+term: Suffrage
+meaning: The right to vote
+
+topic: 4.1
+term: Expansion
+meaning: Growth of a nation into new land
+
+# 4.2 The Rise of Political Parties and the Era of Jefferson
+
+topic: 4.2
+term: Judicial review
+meaning: The power of courts to strike down laws that break the Constitution
+
+topic: 4.2
+term: Louisiana Purchase
+meaning: Land deal with France that doubled the size of the US
+
+topic: 4.2
+term: Strict construction
+meaning: Belief that government has only the powers listed in the Constitution
+
+topic: 4.2
+term: Marbury v Madison
+meaning: 1803 case in which the Supreme Court first struck down an act of Congress
+
+topic: 4.2
+term: John Marshall
+meaning: Chief justice who made the Supreme Court and the federal government stronger
+
+topic: 4.2
+term: Lewis and Clark
+meaning: Leaders of the group sent by Jefferson to explore the West
+
+topic: 4.2
+term: Thomas Jefferson
+meaning: President who bought Louisiana and wanted a nation of small farmers
+
+topic: 4.2
+term: McCulloch v Maryland
+meaning: 1819 case that protected the national bank from state taxes
+
+topic: 4.2
+term: Federalist Party
+meaning: Group that lost the election of 1800 and faded after the War of 1812
+
+# 4.3 Politics and Regional Interests
+
+topic: 4.3
+term: American System
+meaning: Henry Clay’s plan for tariffs, a national bank and better roads
+
+topic: 4.3
+term: Missouri Compromise
+meaning: Deal of 1820 that drew a line between free and slave territory
+
+topic: 4.3
+term: Internal improvements
+meaning: Public projects such as roads and canals
+
+topic: 4.3
+term: Henry Clay
+meaning: Kentucky leader known as the Great Compromiser
+
+topic: 4.3
+term: Protective tariff
+meaning: Tax on imports meant to help American factories
+
+topic: 4.3
+term: Sectionalism
+meaning: Loyalty to one’s own region more than to the whole nation
+
+topic: 4.3
+term: Hartford Convention
+meaning: 1814 meeting of New Englanders who were against the war with Britain
+
+# 4.4 America on the World Stage
+
+topic: 4.4
+term: Monroe Doctrine
+meaning: Warning to European powers against new colonies in the Americas
+
+topic: 4.4
+term: Impressment
+meaning: Forcing sailors to serve in another country’s navy
+
+topic: 4.4
+term: Tecumseh
+meaning: Shawnee leader who tried to unite Native nations
+
+topic: 4.4
+term: Embargo Act
+meaning: 1807 law that stopped American ships from trading with other countries
+
+topic: 4.4
+term: Treaty of Ghent
+meaning: Agreement that ended the War of 1812
+
+topic: 4.4
+term: War Hawks
+meaning: Members of Congress who pushed for a fight with Britain in 1812
+
+# 4.5 Market Revolution: Industrialization
+
+topic: 4.5
+term: Market revolution
+meaning: Shift from making goods at home to buying and selling them
+
+topic: 4.5
+term: Erie Canal
+meaning: Waterway that linked the Great Lakes to New York City
+
+topic: 4.5
+term: Cotton gin
+meaning: Machine that quickly separated seeds from fiber
+
+topic: 4.5
+term: Interchangeable parts
+meaning: Identical pieces that can replace one another
+
+topic: 4.5
+term: Steamboat
+meaning: Vessel that could carry goods upstream against the current
+
+topic: 4.5
+term: Telegraph
+meaning: Machine that sends messages over wires in code
+
+topic: 4.5
+term: Mechanical reaper
+meaning: Machine by Cyrus McCormick that cuts wheat quickly
+
+topic: 4.5
+term: National Road
+meaning: Federal highway that ran west from Maryland to Illinois
+
+topic: 4.5
+term: Eli Whitney
+meaning: Inventor who made it faster to remove seeds from cotton
+
+# 4.6 Market Revolution: Society and Culture
+
+topic: 4.6
+term: Lowell system
+meaning: Factory plan that hired young women and housed them nearby
+
+topic: 4.6
+term: Cult of domesticity
+meaning: Ideal that women should care for home and family
+
+topic: 4.6
+term: Artisan
+meaning: A skilled worker who makes goods by hand
+
+topic: 4.6
+term: Middle class
+meaning: People such as clerks and shop owners, neither rich nor poor
+
+topic: 4.6
+term: Irish famine
+meaning: Crisis of the 1840s that pushed many people to move to US cities
+
+topic: 4.6
+term: Urbanization
+meaning: The growth of cities
+
+topic: 4.6
+term: Strike
+meaning: When workers stop working to demand better pay or conditions
+
+# 4.7 Expanding Democracy
+
+topic: 4.7
+term: Universal male suffrage
+meaning: Voting rights for all men, though in the 1830s most states limited it to white men
+
+topic: 4.7
+term: Corrupt bargain
+meaning: What Jackson’s supporters called the outcome of the 1824 election
+
+topic: 4.7
+term: Spoils system
+meaning: Giving government jobs to loyal supporters
+
+topic: 4.7
+term: Andrew Jackson
+meaning: War hero elected president in 1828 with the votes of ordinary people
+
+topic: 4.7
+term: Democratic Party
+meaning: Group formed around Andrew Jackson in the 1820s
+
+topic: 4.7
+term: John Quincy Adams
+meaning: Winner of the disputed election of 1824
+
+topic: 4.7
+term: Voter turnout
+meaning: Share of eligible people who take part in an election
+
+# 4.8 Jackson and Federal Power
+
+topic: 4.8
+term: Trail of Tears
+meaning: Forced journey of the Cherokee to the West
+
+topic: 4.8
+term: Nullification
+meaning: Idea that a state can reject a federal law
+
+topic: 4.8
+term: Whig Party
+meaning: Group that opposed Andrew Jackson and favored a national bank
+
+topic: 4.8
+term: Indian Removal Act
+meaning: Law of 1830 used to force Native nations west
+
+topic: 4.8
+term: Bank War
+meaning: Jackson’s fight to end the Second Bank of the United States
+
+topic: 4.8
+term: Cherokee
+meaning: Native nation that took Georgia to the Supreme Court
+
+topic: 4.8
+term: John C Calhoun
+meaning: South Carolina leader who said that states could cancel federal laws
+
+topic: 4.8
+term: Veto
+meaning: A president’s refusal to sign a bill into law
+
+topic: 4.8
+term: Indian Territory
+meaning: Land in present-day Oklahoma where removed nations were sent
+
+# 4.9 The Development of an American Culture
+
+topic: 4.9
+term: Transcendentalism
+meaning: Movement that valued nature and trusting one’s own mind
+
+topic: 4.9
+term: Romanticism
+meaning: Artistic style that stressed emotion and imagination
+
+topic: 4.9
+term: Hudson River School
+meaning: Group of artists who painted grand American landscapes
+
+topic: 4.9
+term: Henry David Thoreau
+meaning: Author of Walden who lived simply beside a pond
+
+topic: 4.9
+term: Ralph Waldo Emerson
+meaning: Writer who told Americans to trust themselves in “Self-Reliance”
+
+# 4.10 The Second Great Awakening
+
+topic: 4.10
+term: Revival
+meaning: A large, emotional religious meeting
+
+topic: 4.10
+term: Camp meeting
+meaning: Outdoor religious gathering that could last for days
+
+topic: 4.10
+term: Second Great Awakening
+meaning: Wave of Protestant religious excitement in the early 1800s
+
+topic: 4.10
+term: Charles Finney
+meaning: Preacher known for lively meetings in western New York
+
+topic: 4.10
+term: Baptists
+meaning: Protestant group that, like the Methodists, grew quickly in this period
+
+# 4.11 An Age of Reform
+
+topic: 4.11
+term: Seneca Falls
+meaning: New York town that hosted an 1848 women’s rights convention
+
+topic: 4.11
+term: Abolition
+meaning: Ending slavery
+
+topic: 4.11
+term: The Liberator
+meaning: William Lloyd Garrison’s antislavery newspaper
+
+topic: 4.11
+term: Temperance
+meaning: Movement to stop people from drinking alcohol
+
+topic: 4.11
+term: Horace Mann
+meaning: Reformer who worked for free public schools
+
+topic: 4.11
+term: Dorothea Dix
+meaning: Reformer who worked for better care of people with mental illness
+
+topic: 4.11
+term: Utopian community
+meaning: Settlement that tried to create a perfect society
+
+topic: 4.11
+term: Lucretia Mott
+meaning: Quaker who fought slavery and helped plan the Seneca Falls meeting
+
+# 4.12 African Americans in the Early Republic
+
+topic: 4.12
+term: Spirituals
+meaning: Religious songs created by enslaved people
+
+topic: 4.12
+term: Nat Turner
+meaning: Leader of an 1831 slave rebellion in Virginia
+
+topic: 4.12
+term: Frederick Douglass
+meaning: Writer and speaker who escaped slavery and fought to end it
+
+topic: 4.12
+term: David Walker
+meaning: Author of an 1829 appeal that urged enslaved people to resist
+
+topic: 4.12
+term: Slave codes
+meaning: Laws that controlled the lives of people held in bondage
+
+# 4.13 The Society of the South in the Early Republic
+
+topic: 4.13
+term: King Cotton
+meaning: Phrase showing how much the South depended on one crop
+
+topic: 4.13
+term: Planter
+meaning: Owner of a large farm worked by enslaved people
+
+topic: 4.13
+term: Yeoman farmer
+meaning: Owner of a small farm who usually held no enslaved people
+
+topic: 4.13
+term: Cotton belt
+meaning: Area of the Deep South known for its main cash crop
+
+topic: 4.13
+term: Overseer
+meaning: Person hired to control enslaved workers on a plantation
+
+=== SORTS (for Sorting Office) ===
+
+topic: 4.1
+sort: Did it grow or shrink between 1800 and 1848?
+group: Grew
+item: The number of people who lived in cities
+why: Factories and trade drew people in.
+item: The number of enslaved people
+why: It rose from about one million to about three million.
+item: The area of the United States
+why: It reached the Pacific Ocean.
+item: Miles of railroad track
+why: The first lines opened around 1830.
+group: Shrank
+item: Land held by Native nations
+why: They were forced off of it.
+item: The time it took to travel
+why: Canals, steamboats and trains sped things up.
+item: The number of states with property rules for voting
+why: Most states dropped these rules.
+
+topic: 4.2
+sort: Match each idea to the party that supported it around 1800
+group: Federalists
+item: A strong national bank
+why: Alexander Hamilton created the first one.
+item: Close trade ties with Britain
+why: Many merchants depended on British trade.
+item: A loose reading of the Constitution
+why: It gave the government more power.
+group: Democratic-Republicans
+item: A nation of small farmers
+why: This was Jefferson’s ideal.
+item: A strict reading of the Constitution
+why: It kept the government small.
+item: More power for the states
+why: Jefferson feared a powerful center.
+item: Friendship with France
+why: Many admired the French Revolution at first.
+
+topic: 4.3
+sort: How did each region tend to see these ideas in the early 1800s?
+group: North
+item: High tariffs help us
+why: They protected local factories.
+item: Slavery should not spread west
+why: Free-state power in Congress was at stake.
+item: Factories are the key to growth
+why: Industry was expanding there.
+group: South
+item: High tariffs hurt us
+why: They raised the price of goods people bought.
+item: New territories should be open to slavery
+why: Planters wanted more cotton land.
+item: Cotton is the key to growth
+why: It was the region’s main export.
+
+topic: 4.4
+sort: Was it a cause or an effect of the War of 1812?
+group: Cause
+item: Britain forced US sailors into its navy
+why: This is called impressment.
+item: Britain blocked US trade with France
+why: Britain and France were at war.
+item: War Hawks in Congress wanted more land
+why: They hoped to gain land in Canada and Florida.
+item: Settlers thought Britain was arming Native nations
+why: Conflict in the Ohio Valley raised anger at Britain.
+group: Effect
+item: The Federalist Party faded away
+why: Its opposition to the war looked disloyal.
+item: National pride grew
+why: Francis Scott Key wrote “The Star-Spangled Banner.”
+item: American factories grew
+why: People could not buy British goods during the war.
+item: Native nations lost a powerful ally
+why: Britain stopped supporting them after the war.
+
+topic: 4.5
+sort: Transportation or production: what did each innovation mainly improve?
+group: Transportation
+item: Erie Canal
+why: It cut the cost of moving goods.
+item: Steamboat
+why: It could travel upstream.
+item: Railroad
+why: Trains moved goods in all seasons.
+group: Production
+item: Cotton gin
+why: It cleaned cotton quickly.
+item: Interchangeable parts
+why: Goods could be made faster.
+item: Mechanical reaper
+why: It harvested grain with fewer workers.
+item: Water-powered looms
+why: Mills could weave large amounts of cloth.
+
+topic: 4.6
+sort: Who does each statement describe in the early 1800s?
+group: Factory workers
+item: Young women lived in company boarding houses
+why: This was common in Lowell, Massachusetts.
+item: Bells told them when to start and stop
+why: Mill days often lasted 12 hours or more.
+group: Middle class families
+item: The husband worked in an office or a shop
+why: Work and home became separate.
+item: The wife was expected to care for the home
+why: This idea was called the cult of domesticity.
+group: Immigrants
+item: Many left Ireland to escape hunger
+why: The potato crop failed in the 1840s.
+item: Many Germans bought farms in the Midwest
+why: They also built communities in cities.
+
+topic: 4.7
+sort: How did voting rights change from 1800 to 1848?
+group: Gained the vote
+item: White men who owned no land
+why: Most states dropped property rules.
+item: White men who worked for wages
+why: By the 1840s most of them could vote.
+item: White settlers in new western states
+why: New states often had few voting rules.
+group: Were still left out
+item: Women
+why: They could not vote in any state by 1848.
+item: Enslaved people
+why: They had no legal rights.
+item: Most free Black men
+why: Many states took away the vote they once had.
+item: Most American Indians
+why: They were not treated as citizens.
+
+topic: 4.8
+sort: Jacksonian Democrat or Whig?
+group: Democrat
+item: Opposed the national bank
+why: Jackson said it served the rich.
+item: Wanted a smaller federal role in the economy
+why: They distrusted special favors for business.
+item: Strongly backed Indian removal
+why: Jackson signed the act in 1830.
+group: Whig
+item: Supported a national bank
+why: They said it steadied the economy.
+item: Wanted federal money for roads and canals
+why: This was part of Clay’s American System.
+item: Called the president “King Andrew”
+why: They said Jackson abused his power.
+
+topic: 4.9
+sort: Does each belong with writing or with painting?
+group: Writing
+item: Walden
+why: Henry David Thoreau
+item: “Self-Reliance”
+why: Ralph Waldo Emerson
+item: The Last of the Mohicans
+why: James Fenimore Cooper
+item: An American dictionary
+why: Noah Webster
+group: Painting
+item: The Hudson River School
+why: Thomas Cole was its founder.
+item: Pictures of wild landscapes
+why: They showed nature as grand and powerful.
+item: The Oxbow
+why: Thomas Cole made it in 1836.
+
+topic: 4.10
+sort: Did it lead to the Second Great Awakening, or come from it?
+group: Cause
+item: Fewer people were going to church
+why: Preachers wanted to win them back.
+item: Market changes unsettled people’s lives
+why: People looked for comfort and order.
+item: Families moved to places without churches
+why: Traveling preachers followed them.
+group: Effect
+item: Methodist and Baptist churches grew
+why: They welcomed ordinary people.
+item: More people joined reform groups
+why: Many felt a duty to improve society.
+item: Women took on public roles through church work
+why: This led some to other reforms.
+
+topic: 4.11
+sort: Match each reformer to a cause
+group: Ending slavery
+item: William Lloyd Garrison
+why: He published “The Liberator”.
+item: Frederick Douglass
+why: He told the story of his own escape.
+group: Women’s rights
+item: Elizabeth Cady Stanton
+why: She helped write the Seneca Falls declaration.
+item: Lucretia Mott
+why: She helped organize the convention.
+group: Schools and care
+item: Horace Mann
+why: He led the push for public schools.
+item: Dorothea Dix
+why: She worked for people with mental illness.
+
+topic: 4.12
+sort: How did Black Americans respond to slavery and discrimination?
+group: Building community
+item: Starting independent churches
+why: Richard Allen helped found the AME Church.
+item: Forming mutual aid societies
+why: Members helped one another in hard times.
+item: Passing down stories and songs
+why: They kept African traditions alive.
+item: Opening schools for Black children
+why: Many public schools turned them away.
+group: Open protest
+item: Printing Freedom’s Journal
+why: It argued against slavery and racism.
+item: Nat Turner’s 1831 rebellion
+why: It was the deadliest revolt before the Civil War.
+item: David Walker’s Appeal
+why: It urged enslaved people to resist.
+item: Speeches by Frederick Douglass
+why: He told crowds about his own life.
+
+topic: 4.13
+sort: Who in the early 1800s South does each describe?
+group: Planters
+item: Owned large farms and held political power
+why: They were a small but powerful group.
+item: Earned wealth from cotton exports
+why: Their profits came from forced labor.
+group: Yeoman farmers
+item: Worked small family farms
+why: Most white Southerners lived this way.
+item: Usually did not own enslaved people
+why: Many still supported the system.
+group: Enslaved people
+item: Had no legal right to marry
+why: Many formed families anyway.
+item: Could be sold away from their relatives
+why: Sales to the Deep South broke up families.
+
+topic: 4.14
+sort: Did each bring the nation together or pull it apart?
+group: Brought it together
+item: The National Road
+why: It joined the East and the West.
+item: The victory at New Orleans in 1815
+why: It gave Americans a shared hero.
+item: Noah Webster’s dictionary
+why: It gave the nation its own spelling.
+item: John Marshall’s rulings
+why: They made federal law stronger.
+group: Pulled it apart
+item: The debate over Missouri
+why: It split North and South over slavery.
+item: The Nullification Crisis
+why: South Carolina tried to cancel a tariff.
+item: The Hartford Convention
+why: Some New Englanders talked about leaving.
+item: The defense of slavery as a “positive good”
+why: It hardened the two sides.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 4.2
+year: 1801
+event: Thomas Jefferson takes office after a peaceful change of parties
+why: He defeated John Adams in the election of 1800.
+
+topic: 4.2
+year: 1803
+event: The US buys the Louisiana Territory from France
+why: The purchase doubled the size of the country.
+
+topic: 4.4
+year: 1807
+event: Congress passes the Embargo Act
+why: It stopped American ships from trading with other countries.
+
+topic: 4.13
+year: 1808
+event: A US ban on bringing in enslaved people from other countries begins
+why: Buying and selling people inside the country went on.
+
+topic: 4.4
+year: 1812
+event: Congress declares war on Great Britain
+why: Impressment and trade limits were among the causes.
+
+topic: 4.4
+year: 1814
+event: British troops burn the White House
+why: The war ended with a treaty signed that December.
+
+topic: 4.4
+year: 1815
+event: Andrew Jackson wins the Battle of New Orleans
+why: News of the peace treaty had not yet arrived.
+
+topic: 4.2
+year: 1819
+event: The Supreme Court protects the national bank in McCulloch v. Maryland
+why: It ruled that a state could not tax the bank.
+
+topic: 4.3
+year: 1820
+event: Congress agrees to admit Missouri as a slave state and Maine as a free state
+why: The Missouri Compromise only eased the conflict for a time.
+
+topic: 4.4
+year: 1823
+event: President Monroe warns Europe against new colonies in the Americas
+why: The Monroe Doctrine claimed a leading role for the US in the hemisphere.
+
+topic: 4.7
+year: 1824
+event: The House of Representatives must decide the presidential race after no one wins a majority
+why: It chose John Quincy Adams early the next year.
+
+topic: 4.5
+year: 1825
+event: The Erie Canal opens
+why: It cut shipping costs and helped New York City grow.
+
+topic: 4.12
+year: 1827
+event: Black editors in New York start Freedom’s Journal
+why: It was the first newspaper owned and run by Black Americans.
+
+topic: 4.7
+year: 1828
+event: Andrew Jackson is elected president
+why: More white men could vote than ever before.
+
+topic: 4.8
+year: 1830
+event: Congress passes the Indian Removal Act
+why: It led to the Trail of Tears.
+
+topic: 4.12
+year: 1831
+event: Nat Turner leads a rebellion in Virginia
+why: Southern states passed harsher laws in response.
+
+topic: 4.8
+year: 1832
+event: South Carolina tries to cancel federal tariffs
+why: Jackson threatened to use force, and a compromise ended the crisis.
+
+topic: 4.11
+year: 1833
+event: Abolitionists found the American Anti-Slavery Society
+why: William Lloyd Garrison was one of its leaders.
+
+topic: 4.8
+year: 1837
+event: A financial panic begins and many banks fail
+why: Hard times lasted into the early 1840s.
+
+topic: 4.8
+year: 1838
+event: US troops force the Cherokee to march west
+why: Thousands died on the Trail of Tears.
+
+topic: 4.5
+year: 1844
+event: Samuel Morse sends a telegraph message from Washington to Baltimore
+why: It read, “What hath God wrought.”
+
+topic: 4.12
+year: 1845
+event: Frederick Douglass publishes his life story
+why: It became a powerful argument against slavery.
+
+topic: 4.11
+year: 1848
+event: Women’s rights leaders meet at Seneca Falls
+why: They demanded equal rights, including the vote.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 4.2, 4.4, 4.5, 4.8, 4.9, 4.11
+group: Presidents
+words: Jefferson, Monroe, Jackson, Van Buren
+why: They served between 1801 and 1841.
+group: New technology
+words: Steamboat, Telegraph, Cotton gin, Mechanical reaper
+why: These inventions sped up transport, communication and production.
+group: Reformers
+words: Mann, Dix, Garrison, Mott
+why: They worked for schools, mental health care, abolition and women’s rights.
+group: American writers
+words: Emerson, Thoreau, Hawthorne, Cooper
+why: They helped create a national literature.
+
+topic: 4.2, 4.3, 4.4, 4.6
+group: Supreme Court cases
+words: Marbury, McCulloch, Gibbons, Worcester
+why: John Marshall’s Court decided all four.
+group: Compromisers and senators
+words: Clay, Calhoun, Webster, Hayne
+why: They argued over tariffs, states’ rights and slavery in the Senate.
+group: War of 1812
+words: Impressment, Ghent, Tecumseh, War Hawks
+why: All are tied to the war between the US and Britain.
+group: New workers
+words: Mill girls, Irish, Germans, Wage earners
+why: They filled the growing factories and cities.
+
+topic: 4.5, 4.8, 4.10, 4.13
+group: Ways to move goods
+words: Canal, Turnpike, Railroad, Steamboat
+why: All were part of the transportation revolution.
+group: Removed nations
+words: Cherokee, Creek, Choctaw, Seminole
+why: The US forced them to move west in the 1830s.
+group: Religious revival
+words: Finney, Methodists, Camp meeting, Conversion
+why: All were part of the Second Great Awakening.
+group: Southern crops
+words: Cotton, Rice, Tobacco, Sugar
+why: Enslaved workers grew them on plantations.
+
+topic: 4.7, 4.8, 4.11
+group: Andrew Jackson
+words: Old Hickory, Spoils system, Bank veto, New Orleans
+why: All are tied to the seventh president.
+group: Whig Party ideas
+words: National bank, High tariffs, Federal roads, Strong Congress
+why: Whigs wanted an active federal government.
+group: Reform causes
+words: Temperance, Abolition, Public schools, Prison reform
+why: Reformers wanted to fix social problems.
+group: Who could not vote
+words: Women, Enslaved people, Immigrants not citizens, Most Cherokee
+why: They were left out as voting grew for white men.
+
+topic: 4.9, 4.12, 4.13
+group: Transcendentalists
+words: Emerson, Thoreau, Fuller, Alcott
+why: They valued nature and the individual.
+group: Black leaders
+words: Douglass, Walker, Allen, Truth
+why: They worked against slavery and discrimination.
+group: Southern society
+words: Planter, Yeoman, Overseer, Field hand
+why: Each had a different place in the South.
+group: Painting
+words: Cole, Hudson River, Landscape, The Oxbow
+why: All are tied to American landscape art.
+
+topic: 4.2, 4.3, 4.4, 4.5
+group: Louisiana Purchase
+words: France, Napoleon, Fifteen million, New Orleans
+why: The US bought the land in 1803.
+group: American System
+words: Tariff, Bank, Roads, Canals
+why: Henry Clay’s plan joined these to help the economy grow.
+group: Missouri Compromise
+words: Maine, Balance, Slave state, Dividing line
+why: It settled the fight over slavery for a while.
+group: Inventors
+words: Whitney, Morse, Fulton, McCormick
+why: They built the gin, the telegraph, a steamboat and a reaper.
+
+topic: 4.6, 4.7, 4.11
+group: Lowell
+words: Textiles, Boarding house, Young women, Water power
+why: All were part of the Massachusetts mill town.
+group: Women’s rights
+words: Stanton, Mott, Seneca Falls, Grimké sisters
+why: All are tied to the early movement.
+group: Election of 1824
+words: Adams, Jackson, Clay, Crawford
+why: Four men ran, and the House chose the winner.
+group: Perfect societies
+words: Brook Farm, New Harmony, Oneida, Shakers
+why: These groups tried to build ideal communities.
+
+topic: 4.1, 4.8, 4.12, 4.14
+group: Presidents
+words: Madison, Monroe, Adams, Van Buren
+why: All served between 1809 and 1841.
+group: Resisting slavery
+words: Work slowdowns, Escape, Rebellion, Broken tools
+why: Enslaved people fought back in many ways.
+group: Nullification Crisis
+words: South Carolina, Calhoun, Tariff, Force Bill
+why: A state tried to cancel a federal law.
+group: National unity
+words: Anthem, Dictionary, National Road, Fourth of July
+why: Each helped Americans feel like one nation.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 4.4
+quote: … we should consider any attempt on their part to extend their system to any portion of this hemisphere as dangerous to our peace and safety. With the existing colonies or dependencies of any European power we have not interfered and shall not interfere.
+credit: President James Monroe, message to Congress, December 1823
+question: What does Monroe tell European powers?
+right: Do not add new colonies in the Americas
+wrong: Give up all of your colonies right away
+wrong: Pay a tax to trade with South America
+wrong: Help the United States fight Mexico
+why: He accepts the colonies that exist but warns that any new attempt to take control would threaten the United States.
+question: Which development led to this message?
+right: Latin American countries won independence from Spain
+wrong: Britain burned Washington during the War of 1812
+wrong: France sold the Louisiana Territory
+wrong: Texas declared independence from Mexico
+why: US leaders feared that Spain or other European monarchies would try to take back the new republics.
+question: What does this message show about US foreign policy after the War of 1812?
+right: The US wanted more influence in its own hemisphere
+wrong: The US planned to join wars between European powers
+wrong: The US gave up trying to expand its own borders
+wrong: The US depended on France to protect its coast
+why: The nation was trying to act independently and to limit European power nearby.
+write: Briefly explain ONE way the United States expanded its territory or influence between 1800 and 1848.
+earns: Names a specific event or agreement, such as the Louisiana Purchase or the war with Mexico
+earns: Explains how it added land or power
+example: In 1803, Jefferson’s government bought the Louisiana Territory from France. It doubled the size of the country and gave farmers control of the Mississippi River and New Orleans for shipping their crops.
+
+topic: 4.8
+quote: It will separate the Indians from immediate contact with settlements of whites; free them from the power of the States; enable them to pursue happiness in their own way and under their own rude institutions …
+credit: President Andrew Jackson, message to Congress, December 1830. “Rude” here means simple.
+question: Which policy is Jackson defending?
+right: Moving Native nations west of the Mississippi
+wrong: Giving Native Americans the right to vote
+wrong: Returning land in Georgia to the Cherokee
+wrong: Ending all contact with Native nations
+why: He is praising the Indian Removal Act of 1830, which he had signed that spring.
+question: How does Jackson try to make the policy sound?
+right: As a benefit to Native Americans
+wrong: As a punishment for a lost war
+wrong: As a way to save the government money
+wrong: As a step the Supreme Court had ordered
+why: He says it will “free” them and let them “pursue happiness,” although most Native nations did not want to leave.
+question: Which event was a direct result of this policy?
+right: The Trail of Tears
+wrong: The Battle of Tippecanoe
+wrong: The War of 1812
+wrong: The Whiskey Rebellion
+why: In 1838 and 1839, US troops forced the Cherokee to march to what is now Oklahoma. Thousands died.
+write: Briefly explain ONE way that Native Americans resisted removal in the 1830s.
+earns: Names a specific group or action, such as the Cherokee court cases or the Seminole War
+earns: Explains how it opposed removal
+example: The Cherokee went to court to protect their land. In Worcester v. Georgia, the Supreme Court ruled that Georgia’s laws did not apply on Cherokee land, but Jackson’s government did not enforce the decision.
+
+topic: 4.11
+quote: The history of mankind is a history of repeated injuries and usurpations on the part of man toward woman, having in direct object the establishment of an absolute tyranny over her. … He has never permitted her to exercise her inalienable right to the elective franchise.
+credit: Declaration of Sentiments, Seneca Falls, New York, 1848
+question: Which document does this passage copy in style?
+right: The Declaration of Independence
+wrong: The Bill of Rights
+wrong: The Monroe Doctrine
+wrong: The Articles of Confederation
+why: It replaces the king with “man” and lists complaints, just as the Declaration of Independence did in 1776.
+question: Which right does the last sentence demand?
+right: Voting
+wrong: Owning land
+wrong: Attending college
+wrong: Running a business
+why: The “elective franchise” is the right to vote.
+question: Which earlier movement gave many of these women experience as organizers?
+right: The movement to end slavery
+wrong: The movement to form labor unions
+wrong: The movement to limit immigration
+wrong: The movement to create a national bank
+why: Leaders such as Elizabeth Cady Stanton and Lucretia Mott had worked against slavery and faced limits because they were women.
+write: Briefly explain how the Second Great Awakening helped cause ONE reform movement between 1800 and 1848.
+earns: Names a specific reform, such as temperance, abolition or public schools
+earns: Explains how religious ideas led people to join it
+example: Preachers in the Second Great Awakening taught that people could choose to improve themselves and society. Many who heard them joined the temperance movement, because they believed that drinking led to sin and hurt families.
+
+topic: 4.13
+picture: ap-us-enslaved.svg
+describe: Column chart of the number of enslaved people in the United States, in millions. 1790: 0.7. 1820: 1.5. 1840: 2.5. 1860: 4.
+credit: Chart made for this site. Data: US Census.
+question: Which invention best explains the trend in the chart?
+right: The cotton gin
+wrong: The steam locomotive
+wrong: The telegraph
+wrong: The steel plow
+why: The cotton gin, patented in 1794, made cotton far more profitable, so planters wanted more land and more enslaved workers.
+question: Congress banned bringing enslaved people into the country in 1808. How did the number keep growing?
+right: Children born to enslaved mothers were also enslaved
+wrong: Most free workers in the North lost their freedom
+wrong: The ban ended a few years after it was passed
+wrong: Many people from Mexico were enslaved by law
+why: Growth came mostly from births. Traders then sold about a million people from the Upper South to cotton lands in the Deep South.
+question: How did the growth of slavery connect the South to the North?
+right: Northern mills made cloth from southern cotton
+wrong: Northern farmers moved south to grow wheat
+wrong: Northern states paid taxes to southern planters
+wrong: Northern railroads were owned by enslaved workers
+why: Textile mills, banks and shipping companies in the North all made money from cotton grown by enslaved people.
+write: Briefly explain ONE way that enslaved people built community or resisted slavery between 1800 and 1848.
+earns: Describes something specific, such as families, religion, escape or Nat Turner’s rebellion
+earns: Explains how it helped people survive or fight slavery
+example: Enslaved people created their own religious gatherings and songs. Spirituals often used Bible stories about escape from slavery, which gave people hope and brought them together even when owners tried to control them.
+
+=== PEOPLE (for Mystery Portrait) ===
+
+# 4.2 The Rise of Political Parties and the Era of Jefferson
+
+topic: 4.2
+person: John Marshall
+lived: 1755–1835
+picture: john-marshall.webp
+clue: Spent the winter at Valley Forge as a young officer
+clue: Was secretary of state under the second president
+clue: Ruled in 1819 that Maryland could not tax the national bank
+clue: Led the Supreme Court for 34 years
+clue: Wrote the decision in Marbury v. Madison
+why: Marbury v. Madison set up judicial review, the power of courts to throw out laws that break the Constitution.
+
+topic: 4.2
+person: Meriwether Lewis
+lived: 1774–1809
+picture: meriwether-lewis.webp
+clue: Was Thomas Jefferson’s private secretary
+clue: Studied plants, medicine and the stars to get ready for a long trip
+clue: Traveled with a Newfoundland dog named Seaman
+clue: Became governor of the Louisiana Territory
+clue: Explored the West with William Clark
+why: The trip of 1804 to 1806 mapped the new Louisiana Purchase and built US claims to the Pacific Northwest.
+
+topic: 4.2
+person: Tenskwatawa
+lived: 1775–1836
+picture: tenskwatawa.webp
+clue: Lost the sight in one eye as a child
+clue: Correctly said when an eclipse of the sun would happen in 1806
+clue: Told followers to give up alcohol, guns and European clothes
+clue: Started a town that was burned after the Battle of Tippecanoe in 1811
+clue: Was called the Prophet and was the brother of Tecumseh
+why: The two brothers tried to unite Native nations to stop the US from taking more land.
+
+# 4.3 Politics and Regional Interests
+
+topic: 4.3
+person: Henry Clay
+lived: 1777–1852
+picture: henry-clay.webp
+clue: Became speaker of the House on the first day there
+clue: Wanted a war with Britain in 1812
+clue: Ran for president and lost several times
+clue: Promoted tariffs, a national bank and roads in a plan called the American System
+clue: Was the Kentucky leader known as the “Great Compromiser”
+why: The American System was meant to tie the regions together, but the South did not like its tariffs.
+
+topic: 4.3
+person: John C. Calhoun
+lived: 1782–1850
+picture: john-c-calhoun.webp
+clue: Went to Yale and wanted war with Britain in 1812
+clue: Was vice president under two different presidents
+clue: Resigned as vice president in 1832
+clue: Called slavery “a positive good”
+clue: Said that South Carolina could nullify, or cancel, a federal tariff
+why: The nullification crisis was an early fight over states’ rights, almost 30 years before the Civil War.
+
+topic: 4.3
+person: Daniel Webster
+lived: 1782–1852
+picture: daniel-webster.webp
+clue: Went to Dartmouth College and later defended it before the Supreme Court
+clue: Was secretary of state and settled the border between Maine and Canada
+clue: Gave a speech for the Compromise of 1850 that angered many northerners
+clue: Was a famous speaker and senator from Massachusetts
+clue: Said, “Liberty and Union, now and forever, one and inseparable!”
+why: This senator argued that the people, not the states, had created the Union.
+
+# 4.4 America on the World Stage
+
+topic: 4.4
+person: James Monroe
+lived: 1758–1831
+picture: james-monroe.webp
+clue: Was wounded at the Battle of Trenton
+clue: Helped make the deal for the Louisiana Purchase
+clue: Has a name on the capital city of Liberia
+clue: Was president during the “Era of Good Feelings”
+clue: Told Europe in 1823 not to start new colonies in the Americas
+why: The Monroe Doctrine was a first step toward US leadership in the Western Hemisphere.
+
+# 4.5 Market Revolution: Industrialization
+
+topic: 4.5
+person: Eli Whitney
+lived: 1765–1825
+picture: eli-whitney.webp
+clue: Made nails as a teenager in Massachusetts
+clue: Visited a plantation in Georgia after finishing college
+clue: Spent years in court over a patent and made little money from it
+clue: Promised to make 10,000 muskets for the government
+clue: Invented the cotton gin
+why: The cotton gin made cotton very profitable, so slavery grew and spread west.
+
+topic: 4.5
+person: Samuel Slater
+lived: 1768–1835
+picture: samuel-slater.webp
+clue: Worked as an apprentice in an English cotton mill
+clue: Left England secretly, because workers with special skills could not leave
+clue: Rebuilt a spinning machine from memory
+clue: Hired whole families, including children
+clue: Built one of the first American factories in Pawtucket, Rhode Island
+why: Mills like this one started the shift from making cloth at home to making it in factories.
+
+topic: 4.5
+person: DeWitt Clinton
+lived: 1769–1828
+picture: dewitt-clinton.webp
+clue: Was mayor of New York City for about ten years
+clue: Lost the presidential election of 1812 to James Madison
+clue: Was laughed at for a plan that people called a “ditch”
+clue: Poured a barrel of Lake Erie water into New York Harbor in 1825
+clue: Was the governor who got the Erie Canal built
+why: The canal cut the cost of shipping, tied the Midwest to the Northeast and helped New York City grow.
+
+# 4.8 Jackson and Federal Power
+
+topic: 4.8
+person: Andrew Jackson
+lived: 1767–1845
+picture: andrew-jackson.webp
+clue: Was cut by a British officer’s sword as a boy
+clue: Killed a man in a duel in 1806
+clue: Won the most votes in 1824 but lost the election in the House
+clue: Won the Battle of New Orleans in 1815
+clue: Signed the Indian Removal Act and ended the national bank
+why: More white men could vote by 1828. Jackson said he spoke for the common man, but also forced Native people west.
+
+topic: 4.8
+person: Nicholas Biddle
+lived: 1786–1844
+picture: nicholas-biddle.webp
+clue: Finished college at Princeton at age 15
+clue: Edited the journals of Lewis and Clark for a book
+clue: Came from a well-known Philadelphia family
+clue: Asked for a new charter four years early, in 1832
+clue: Ran the Second Bank of the United States and fought with Andrew Jackson
+why: The Bank War showed how much power a president could use, and it helped create the Whig Party.
+
+topic: 4.8
+person: John Ross
+lived: 1790–1866
+picture: john-ross.webp
+clue: Had mostly Scottish ancestors and ran a ferry in Tennessee
+clue: Fought beside Andrew Jackson in the War of 1812
+clue: Sent Congress a protest signed by thousands of people
+clue: Lost a wife on the forced journey west in 1839
+clue: Was principal chief of the Cherokee during the Trail of Tears
+why: The Cherokee won in the Supreme Court in 1832, but Jackson and Georgia did not protect their land.
+
+topic: 4.8
+person: Osceola
+lived: about 1804–1838
+picture: osceola.webp
+clue: Moved to Florida as a child with other Creek people
+clue: Was said to have stabbed a treaty with a knife
+clue: Was captured in 1837 while under a white flag of truce
+clue: Died in a fort in South Carolina
+clue: Led the Seminole in Florida against being forced west
+why: The Second Seminole War lasted seven years. Some Seminole were never moved, and their descendants still live in Florida.
+
+# 4.9 The Development of an American Culture
+
+topic: 4.9
+person: Sequoyah
+lived: about 1770–1843
+picture: sequoyah.webp
+clue: Worked with silver and had a bad leg
+clue: Could not read English, but was interested in “talking leaves”
+clue: Taught a young daughter to read first
+clue: Made 86 symbols, one for each syllable
+clue: Created a way to write the Cherokee language
+why: The Cherokee started a newspaper in their own language in 1828, while the US still pushed for their removal.
+
+topic: 4.9
+person: Henry David Thoreau
+lived: 1817–1862
+picture: henry-david-thoreau.webp
+clue: Made pencils in a family business
+clue: Was a close friend of Ralph Waldo Emerson
+clue: Spent a night in jail for not paying a tax
+clue: Wrote an essay called “Civil Disobedience”
+clue: Lived in a small cabin near Walden Pond
+why: Transcendentalists said that people should trust their own conscience. This idea later shaped Martin Luther King Jr.
+
+# 4.10 The Second Great Awakening
+
+topic: 4.10
+person: Richard Allen
+lived: 1760–1831
+picture: richard-allen.webp
+clue: Was enslaved in Delaware and paid for freedom
+clue: Helped nurse the sick when yellow fever hit Philadelphia in 1793
+clue: Left a church that made Black members sit apart
+clue: Led a national meeting of free Black people in 1830
+clue: Founded the African Methodist Episcopal Church
+why: Independent Black churches became centers of community and of the fight against slavery.
+
+# 4.11 An Age of Reform
+
+topic: 4.11
+person: William Lloyd Garrison
+lived: 1805–1879
+picture: william-lloyd-garrison.webp
+clue: Learned the printing trade as a teenager in Massachusetts
+clue: Was dragged through Boston by a mob in 1835
+clue: Burned a copy of the Constitution in public
+clue: Demanded that slavery end right away, not slowly
+clue: Published a newspaper called The Liberator
+why: The Liberator started in 1831 and made the movement against slavery more urgent.
+
+topic: 4.11
+person: Dorothea Dix
+lived: 1802–1887
+picture: dorothea-dix.webp
+clue: Opened a school in Boston at about age 19
+clue: Taught a Sunday school class in a jail in 1841 and was shocked
+clue: Told lawmakers about people kept “in cages, closets, cellars, stalls, pens!”
+clue: Was in charge of army nurses for the Union in the Civil War
+clue: Got states to build hospitals for people with mental illness
+why: The Second Great Awakening inspired many people to try to improve society.
+
+topic: 4.11
+person: Horace Mann
+lived: 1796–1859
+picture: horace-mann.webp
+clue: Grew up poor and studied in the town library in Franklin, Massachusetts
+clue: Became the first secretary of a state board of education in 1837
+clue: Visited schools in Prussia to learn from them
+clue: Was the first president of Antioch College
+clue: Is called the father of the American public school
+why: Reformers wanted tax money to pay for schools so that all children could become good citizens.
+
+topic: 4.11
+person: Lucretia Mott
+lived: 1793–1880
+picture: lucretia-mott.webp
+clue: Grew up on the island of Nantucket
+clue: Was a Quaker minister who would not use cotton or sugar made by enslaved people
+clue: Was not allowed to take part in a meeting against slavery in London in 1840
+clue: Helped start a women’s group against slavery in Philadelphia
+clue: Helped plan the Seneca Falls Convention with Elizabeth Cady Stanton
+why: Many women learned to organize and speak in public in the movement against slavery.
+
+topic: 4.11
+person: Elizabeth Cady Stanton
+lived: 1815–1902
+picture: elizabeth-cady-stanton.webp
+clue: Studied law books in a father’s office
+clue: Left the word “obey” out of the wedding vows
+clue: Raised seven children
+clue: Worked with Susan B. Anthony for about 50 years
+clue: Wrote most of the Declaration of Sentiments for Seneca Falls in 1848
+why: The Declaration of Sentiments copied the Declaration of Independence to ask for equal rights and the vote.
+
+# 4.12 African Americans in the Early Republic
+
+topic: 4.12
+person: Frederick Douglass
+lived: about 1818–1895
+picture: frederick-douglass.webp
+clue: Learned to read partly by trading bread with boys in Baltimore
+clue: Escaped by train and boat dressed as a sailor
+clue: Published a newspaper called the North Star
+clue: Asked, “What to the Slave Is the Fourth of July?”
+clue: Wrote a famous 1845 story of life in slavery
+why: This story showed people in the North what slavery was like, from someone who had lived it.
+
+topic: 4.12
+person: Sojourner Truth
+lived: about 1797–1883
+picture: sojourner-truth.webp
+clue: Spoke only Dutch as a child in New York
+clue: Went to court to get back a son who had been sold illegally, and won
+clue: Sold photographs of herself to pay for speaking trips
+clue: Chose a new name in 1843
+clue: Gave a speech remembered as “Ain’t I a Woman?”
+why: The speech was first printed without that line. This speaker joined the causes of ending slavery and women’s rights.

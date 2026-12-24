@@ -1,0 +1,2308 @@
+# Human Geography, Unit 7: Industrial and Economic Development Patterns and Processes
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 7.1 The Industrial Revolution
+
+topic: 7.1
+question: Why did the Industrial Revolution begin in Great Britain?
+right: It had coal, iron, money to invest and growing markets
+wrong: It had the largest population and army in the world
+wrong: It had no farmland and needed factories
+wrong: It had more oil than any other country
+why: Natural resources, investment and new technology came together in Britain in the 1700s.
+
+topic: 7.1
+question: What was one major effect of industrialization on where people lived?
+right: Many people moved from farms to cities
+wrong: Many people moved from cities to farms
+wrong: Most cities lost population
+wrong: People stopped moving for work
+why: Factories offered jobs, so industrial cities grew quickly.
+
+topic: 7.1
+question: Which new source of power was most important to early factories in the late 1700s and 1800s?
+right: Steam engines
+wrong: Solar panels
+wrong: Nuclear reactors
+wrong: Gasoline motors
+why: Steam engines burned coal and let factories run almost anywhere.
+
+topic: 7.1
+question: How did industrialization help drive European imperialism in the 1800s?
+right: Factories needed raw materials and new markets
+wrong: Factories made Europe stop trading with others
+wrong: Workers refused to live in European cities
+wrong: Europe had no more need for overseas goods
+why: Industrial countries took colonies partly to supply their factories and sell their products.
+
+topic: 7.1
+question: How did industrialization change social classes in cities?
+right: A larger middle class and working class grew
+wrong: Most families came to earn the same income
+wrong: Farm owners became the only wealthy group
+wrong: The gap between rich and poor disappeared
+why: Factory owners, managers and wage workers formed new groups in society.
+
+topic: 7.1
+question: Why were many early British factories built near coalfields?
+right: Coal was heavy and costly to move
+wrong: Coal could be dug only by factory workers
+wrong: Coal lost its heat after a few hours
+wrong: Coal towns had the lowest taxes
+why: Coal powered steam engines. Moving it was expensive, so factories went to the coal.
+
+topic: 7.1
+question: From Britain, where did industrialization spread first?
+right: Western Europe and the United States
+wrong: Southeast Asia and Australia
+wrong: West Africa and the Middle East
+wrong: China and the Pacific islands
+why: Belgium, France, Germany and the northeastern US industrialized in the 1800s. Japan followed late in the century.
+
+topic: 7.1
+question: How did the Industrial Revolution help the population grow?
+right: Food supplies rose, and death rates fell
+wrong: Families moved to farms and ate less
+wrong: Women began to have children much later
+wrong: People stopped moving between countries
+why: Better tools and transportation brought more food, and later improvements in health cut deaths.
+
+topic: 7.1
+question: Before factories, many families spun and wove cloth at home for a merchant. What replaced this system?
+right: Machines under one roof with paid workers
+wrong: Large farms that grew cotton for export
+wrong: Government shops that gave cloth away
+wrong: Markets where families traded cloth for food
+why: The factory system brought workers, machines and power together, and it made goods faster and cheaper.
+
+topic: 7.1
+question: Britain bought raw cotton from India and sold finished cloth back to it. What did this pattern do?
+right: It hurt India’s own cloth makers
+wrong: It made India the first industrial power
+wrong: It ended Britain’s need for colonies
+wrong: It raised the price of all British cloth
+why: Colonies supplied raw materials and bought factory goods. Local industries often declined.
+
+topic: 7.1
+question: Which effect of industrialization was most negative for workers in the 1800s?
+right: Long hours in dangerous factories
+wrong: Lower prices for everyday goods
+wrong: Faster travel between large cities
+wrong: New kinds of jobs in offices
+why: Early factories had few safety rules, and many children worked in them.
+
+topic: 7.1
+question: How did railroads speed up industrialization?
+right: They moved heavy goods quickly and cheaply
+wrong: They cut the demand for iron and coal
+wrong: They kept farm products from reaching cities
+wrong: They let factories run without any workers
+why: Railroads linked mines, factories, ports and markets. Building them also used huge amounts of iron and coal.
+
+topic: 7.1
+question: Which pair of resources did a region most need to become an early center of heavy industry?
+right: Coal and iron ore
+wrong: Oil and rubber
+wrong: Gold and silver
+wrong: Timber and salt
+why: Coal gave power, and iron made machines, rails and ships. Germany’s Ruhr Valley had easy access to both.
+
+topic: 7.1
+question: Which group grew the most in new industrial cities in the 1800s?
+right: Factory workers who earned wages
+wrong: Nobles who lived on rent from land
+wrong: Farmers who owned their own fields
+wrong: Craft workers who owned their own shops
+why: Industrialization created a large urban working class.
+
+# 7.2 Economic Sectors and Patterns
+
+topic: 7.2
+question: A miner digs copper out of the ground. Which economic sector is this?
+right: Primary
+wrong: Secondary
+wrong: Tertiary
+wrong: Quaternary
+why: The primary sector takes resources from the Earth through work such as mining, farming and fishing.
+
+topic: 7.2
+question: A worker builds cars in a factory. Which economic sector is this?
+right: Secondary
+wrong: Primary
+wrong: Tertiary
+wrong: Quinary
+why: The secondary sector turns raw materials into finished goods.
+
+topic: 7.2
+question: A nurse, a bus driver and a store clerk all work in the same economic sector. Which one?
+right: Tertiary
+wrong: Primary
+wrong: Secondary
+wrong: Quaternary
+why: The tertiary sector provides services to people and businesses.
+
+topic: 7.2
+question: Weber’s least cost theory explains where factories locate. Which cost did he treat as most important?
+right: Transportation
+wrong: Advertising
+wrong: Building design
+wrong: Worker training
+why: Weber also considered labor costs and agglomeration, but transportation came first.
+
+topic: 7.2
+question: Copper ore loses most of its weight when it is processed. Where should the processing plant be?
+right: Close to the mine
+wrong: Close to the customers
+wrong: Halfway around the world
+wrong: In the center of a large city
+why: In a bulk-reducing industry it is cheaper to ship the lighter product than the heavy raw material.
+
+topic: 7.2
+question: Bottled drinks get heavier when water is added. Where is a bottling plant most likely to be?
+right: Close to the customers
+wrong: Close to a copper mine
+wrong: Far from any roads
+wrong: Close to a foreign port
+why: In a bulk-gaining industry the finished product costs more to ship, so plants locate near the market.
+
+topic: 7.2
+question: A scientist runs a lab that designs new medicines. Which economic sector is this?
+right: Quaternary
+wrong: Primary
+wrong: Secondary
+wrong: Quinary
+why: The quaternary sector is based on knowledge, research and information.
+
+topic: 7.2
+question: The head of a national health agency makes decisions that affect millions of people. Which sector is this job in?
+right: Quinary
+wrong: Secondary
+wrong: Primary
+wrong: Quaternary
+why: The quinary sector is made up of top decision makers in government, business and research.
+
+topic: 7.2
+question: How did shipping containers change where goods are made?
+right: Shipping got cheaper, so factories could be far away
+wrong: Shipping got slower, so factories moved near stores
+wrong: Ports closed, so goods had to be moved by truck
+wrong: Ships got smaller, so fewer goods crossed oceans
+why: Containers move between ships, trains and trucks without being unpacked. That cut the cost of loading and theft.
+
+topic: 7.2
+question: Which change usually happens as a country develops?
+right: A smaller share of workers farm
+wrong: A larger share of workers mine
+wrong: A smaller share of workers sell services
+wrong: A larger share of workers farm
+why: Workers tend to move from the primary sector to the secondary and then to the tertiary and quaternary sectors.
+
+topic: 7.2
+question: A clothing company moves its factories to a country with much lower wages. Which factor matters most for its location?
+right: Labor
+wrong: Climate
+wrong: Raw materials
+wrong: Distance to customers
+why: Sewing clothes takes many workers for each dollar of goods, so it is a labor-intensive industry.
+
+topic: 7.2
+question: Why did many steel mills locate on the Great Lakes?
+right: Iron ore and coal could meet there by water and rail
+wrong: The lakes had the largest number of steel customers
+wrong: Steel had to be cooled in very cold lake water
+wrong: The land there was too dry for any other industry
+why: Ore came by lake ship and coal by rail. Meeting between the two kept transportation costs low.
+
+topic: 7.2
+question: In Weber’s theory, a factory may pay more for transportation if it can save even more on what?
+right: Labor
+wrong: Decoration
+wrong: Rent for homes
+wrong: Vacation time
+why: Weber began with transportation, then showed that cheap labor or agglomeration could pull a factory to a different place.
+
+topic: 7.2
+question: Fresh bread and newspapers are usually made close to customers. Why?
+right: They lose value quickly
+wrong: They use rare raw materials
+wrong: They need very cheap labor
+wrong: They weigh less than their inputs
+why: Perishable goods must reach the market fast, so the market pulls the producer toward it.
+
+topic: 7.2
+question: Why do so many warehouses and factories stand near ports?
+right: Goods change from one kind of transport to another there
+wrong: Land beside the ocean costs less than any other land
+wrong: Ships can carry only goods that are made next to the port
+wrong: Port workers aren’t allowed to work in other places
+why: A port is a break-of-bulk point. Processing goods there saves one extra loading.
+
+topic: 7.2
+question: A country’s jobs are mostly in farming and mining. Where would world system theory most likely place it?
+right: In the periphery
+wrong: In the core
+wrong: In the semiperiphery
+wrong: Outside the system
+why: Economies built on the primary sector tend to have lower incomes and less power in world trade.
+
+# 7.3 Measures of Development
+
+topic: 7.3
+question: What does the Human Development Index combine?
+right: Income, education and life expectancy
+wrong: Population, land area and average climate
+wrong: Exports, imports and military size
+wrong: Birth rate, death rate and migration
+why: The HDI is meant to show quality of life, not only money.
+
+topic: 7.3
+question: What does the Gender Inequality Index measure?
+right: Gaps in reproductive health, empowerment and work
+wrong: The number of women and men living in a country
+wrong: The gap in average height between women and men
+wrong: The number of girls born each year
+why: A higher score on the index means more inequality.
+
+topic: 7.3
+question: Someone sells food on the street without a license and does not report the income. Which part of the economy is this?
+right: Informal
+wrong: Formal
+wrong: Quaternary
+wrong: Primary
+why: Informal work is not registered or taxed, so it is hard to count in measures such as GDP.
+
+topic: 7.3
+question: What does GDP measure?
+right: The value of all goods and services a country produces in a year
+wrong: The total number of people who have a paid job in a country each year
+wrong: The amount of money the average family keeps in the bank
+wrong: The number of goods a country buys from its neighbors
+why: Gross domestic product measures the size of an economy.
+
+topic: 7.3
+question: Two countries have the same GNI per capita. Why might most people live better in one of them?
+right: Income may be shared more equally there
+wrong: Its currency may be older
+wrong: Its total land area may be smaller
+wrong: It may export fewer raw materials
+why: An average can hide a large gap between rich and poor.
+
+topic: 7.3
+question: How does GNI differ from GDP?
+right: It counts income that citizens earn abroad
+wrong: It counts only the value of farm products
+wrong: It leaves out all goods sold to other countries
+wrong: It measures health as well as income
+why: GDP counts what is produced inside a country. GNI counts what its people and companies earn, wherever they earn it.
+
+topic: 7.3
+question: Why do geographers divide a country’s income by its population?
+right: To compare countries of different sizes
+wrong: To find out which country has more land
+wrong: To show how evenly income is shared
+wrong: To count workers in the informal economy
+why: Per capita figures give an average for each person. They still don’t show how the income is shared.
+
+topic: 7.3
+question: Country X has high total fertility and high infant mortality. What is most likely true of its economy?
+right: A large share of its people farm
+wrong: Most of its people work in offices
+wrong: It has a high GNI per capita
+wrong: It has one of the highest HDI scores
+why: High fertility and infant mortality are common where incomes and access to health care are low.
+
+topic: 7.3
+question: Many people in a city sell goods from carts and don’t pay taxes on them. How does this affect the country’s GDP?
+right: GDP looks smaller than the real economy
+wrong: GDP looks larger than the real economy
+wrong: GDP counts these sales twice each year
+wrong: GDP can no longer be measured at all
+why: The informal economy is large in many developing countries, and official figures miss much of it.
+
+topic: 7.3
+question: Which fact would best show that a country has good access to health care?
+right: A low infant mortality rate
+wrong: A high total fertility rate
+wrong: A large number of exports
+wrong: A high rate of rural poverty
+why: Fewer babies die where mothers can get care, clean water and vaccines.
+
+topic: 7.3
+question: Which three things does the Gender Inequality Index look at?
+right: Reproductive health, empowerment and jobs
+wrong: Literacy, wages and number of marriages
+wrong: Income, life expectancy and years of school
+wrong: Population, migration and birth rates
+why: Empowerment includes seats in the legislature and schooling. Income, life expectancy and school years belong to the HDI.
+
+topic: 7.3
+question: A country’s HDI rises even though its income per person stays the same. What could explain this?
+right: People are living longer and staying in school
+wrong: The country has gained land from a neighbor
+wrong: More of its people have moved to other countries
+wrong: The country is selling more oil at a higher price
+why: The HDI also counts life expectancy and education, so better health or schooling raises it.
+
+topic: 7.3
+question: Rich countries once used mostly coal and now use more gas, wind and solar. What does energy use tell geographers?
+right: It is a clue to a country’s level of development
+wrong: It proves that a country has no factories left
+wrong: It shows which language a country’s people speak
+wrong: It measures how evenly income is shared
+why: Energy use rises with industry, and the mix of sources often changes as countries get richer.
+
+topic: 7.3
+question: Why might a high literacy rate help an economy grow?
+right: Workers can learn new skills more easily
+wrong: Workers need less pay for the same job
+wrong: Fewer people are able to leave the country
+wrong: Fewer children need to go to school
+why: Education lets people do more complex and better-paid work.
+
+# 7.4 Women and Economic Development
+
+topic: 7.4
+question: How do microloans help many women in developing countries?
+right: They give small amounts of money to start a business
+wrong: They pay for large national highways
+wrong: They replace the need for schooling
+wrong: They let governments control the price of all goods
+why: Microloans reach people who usually cannot borrow from a bank.
+
+topic: 7.4
+question: What usually happens to women’s roles as a country’s economy develops?
+right: More women work for pay outside the home
+wrong: Fewer girls are able to attend school
+wrong: Women lose the right to own property
+wrong: Women stop taking part in the economy
+why: Development often brings more schooling and jobs for women, though not equally everywhere.
+
+topic: 7.4
+question: More women have paid jobs than in the past. Which problem still remains in many countries?
+right: Women are often paid less than men
+wrong: Women are not counted in the population
+wrong: Women cannot find any work in services
+wrong: Women outnumber men in every top job
+why: Equal numbers in the workforce do not always mean equal pay or opportunity.
+
+topic: 7.4
+question: A country wants to raise its score for gender equality. Which step would help most?
+right: Electing more women to its legislature
+wrong: Building a larger national airport
+wrong: Exporting more copper and oil
+wrong: Raising the cost of school for girls
+why: Empowerment, including seats in the legislature, is part of the Gender Inequality Index.
+
+topic: 7.4
+question: What is gender parity?
+right: Equal access and representation for women and men
+wrong: A higher number of women than men in a country
+wrong: Separate schools and jobs for women and men
+wrong: A tax paid only by working women
+why: Parity means an equal share, such as in school enrollment or jobs.
+
+topic: 7.4
+question: A village woman gets a $150 loan to buy chickens and sell eggs. Why couldn’t she get it from a regular bank?
+right: She had no property to promise as security
+wrong: She asked for more than any bank can lend
+wrong: Banks are allowed to lend only to farmers
+wrong: Banks lend money only for growing crops
+why: Banks often want land or a house as a guarantee. Microlenders use small groups and trust instead.
+
+topic: 7.4
+question: What often happens to birth rates when more women go to school and work for pay?
+right: They fall
+wrong: They double
+wrong: They rise for a few years
+wrong: They stay the same
+why: Women with more education and job choices tend to marry later and have fewer children.
+
+topic: 7.4
+question: In many countries women cook, clean and care for children without pay. How does GDP treat this work?
+right: It leaves it out
+wrong: It counts it twice
+wrong: It counts it as exports
+wrong: It counts it as farm work
+why: GDP counts goods and services that are sold. So it misses much of the work that women do.
+
+topic: 7.4
+question: Factories in export zones often hire mostly young women. What is a common criticism of these jobs?
+right: They have low pay and few protections
+wrong: They require a college degree
+wrong: They are open only in winter
+wrong: They pay women more than managers
+why: The jobs can bring new income and independence, but often with long hours and little job security.
+
+topic: 7.4
+question: A company has equal numbers of women and men, but nearly all of its managers are men. What does this show?
+right: Being hired does not always mean equal opportunity
+wrong: Women in the company don’t work the same hours
+wrong: The company has reached full gender parity
+wrong: The company has broken a rule of world trade
+why: This barrier to top jobs is sometimes called the glass ceiling.
+
+topic: 7.4
+question: Studies find that women who earn their own income spend much of it on what?
+right: Their children’s food, health and schooling
+wrong: Travel to other countries for vacation
+wrong: Taxes that men do not have to pay
+wrong: Machines for large export factories
+why: This is one reason why development programs often lend to women.
+
+topic: 7.4
+question: Girls in a region must walk three hours a day to get water. How would a new well most likely help?
+right: They would have more time for school
+wrong: They would have fewer teachers
+wrong: They would need to move to a city
+wrong: They would marry at a younger age
+why: Basic services can open up education and work, above all for girls and women.
+
+topic: 7.4
+question: Which change would most directly shrink the wage gap between women and men?
+right: More women in high-paying jobs
+wrong: More women in unpaid farm work
+wrong: Fewer women in the labor force
+wrong: Fewer girls finishing high school
+why: Part of the gap comes from the kinds of jobs that women and men hold. Unequal pay for the same work is another part.
+
+topic: 7.4
+question: In a mostly agricultural country, where do most employed women usually work?
+right: On farms
+wrong: In banks
+wrong: In car factories
+wrong: In software companies
+why: As an economy develops, more women move into industry and then into services.
+
+# 7.5 Theories of Development
+
+topic: 7.5
+question: In Rostow’s model, what is the final stage of economic growth?
+right: High mass consumption
+wrong: Traditional society
+wrong: Takeoff
+wrong: Drive to maturity
+why: Rostow described five stages, from traditional society to an age of high mass consumption.
+
+topic: 7.5
+question: In Wallerstein’s world system theory, which countries hold the most economic power?
+right: Core countries
+wrong: Periphery countries
+wrong: Semiperiphery countries
+wrong: Landlocked countries
+why: Core countries have high incomes and advanced industry, and they gain the most from world trade.
+
+topic: 7.5
+question: What does dependency theory argue?
+right: Poorer countries stay poor because they rely on richer ones
+wrong: All countries become rich by following the same five steps
+wrong: Countries develop best without any trade or contact
+wrong: Climate decides which countries become rich
+why: Dependency theory points to unequal relationships, many of which began with colonialism.
+
+topic: 7.5
+question: In world system theory, which description fits a semiperiphery country?
+right: It has growing industry and is between rich and poor countries
+wrong: It is among the richest countries and controls most world banking
+wrong: It has almost no contact with any other country in the world
+wrong: It provides only raw materials and has the lowest incomes
+why: Brazil, India and Mexico are often given as examples.
+
+topic: 7.5
+question: What is a common criticism of Rostow’s model?
+right: It assumes every country will follow the same path
+wrong: It says that poor countries can never develop at all
+wrong: It ignores the experience of Western countries
+wrong: It includes too many different paths to growth
+why: Rostow based his stages mostly on Western countries and paid little attention to colonialism.
+
+topic: 7.5
+question: A country starts to build textile mills and railroads, and a few industries grow very fast. Which of Rostow’s stages is this?
+right: Takeoff
+wrong: Traditional society
+wrong: High mass consumption
+wrong: Drive to maturity
+why: In takeoff, a small number of industries lead rapid growth.
+
+topic: 7.5
+question: Most families in a country farm to feed themselves, and there is little technology. Which of Rostow’s stages is this?
+right: Traditional society
+wrong: Preconditions for takeoff
+wrong: Takeoff
+wrong: Drive to maturity
+why: In the first stage, most people do subsistence farming and incomes change very little.
+
+topic: 7.5
+question: How do Rostow’s model and dependency theory disagree?
+right: On whether poor countries can develop as rich ones did
+wrong: On whether rich countries have large service sectors
+wrong: On whether trade between countries has ever existed
+wrong: On whether the Industrial Revolution began in Britain
+why: Rostow says any country can climb the same steps. Dependency theory says rich countries’ power holds others back.
+
+topic: 7.5
+question: A country gets 80 percent of its export income from copper. What happens if the world price of copper falls by half?
+right: The government loses money for schools and roads
+wrong: The country’s factories sell more of their goods
+wrong: The country becomes part of the core
+wrong: Other exports rise to replace copper at once
+why: Commodity dependence makes a whole economy rise and fall with one price.
+
+topic: 7.5
+question: South Korea was poor in 1960 and now exports cars and computer chips. What does this suggest about world system theory?
+right: A country can move from the periphery to the core
+wrong: A country’s place in the system never changes
+wrong: Only countries with colonies can become rich
+wrong: Countries grow rich by selling raw materials
+why: Wallerstein’s system can shift over time. Some countries rise, though many do not.
+
+topic: 7.5
+question: Which example best fits dependency theory?
+right: A former colony still sells cocoa and buys chocolate
+wrong: A rich country builds its own cars and airplanes
+wrong: Two rich countries trade cars for machines
+wrong: A farm village grows all of its own food
+why: The profit from finished goods goes to richer countries, while the former colony earns little from the raw crop.
+
+topic: 7.5
+question: Can core and periphery also describe areas inside one country?
+right: Yes, a rich capital can dominate poorer regions
+wrong: No, the terms apply only to whole continents
+wrong: Yes, but only in countries with no large cities
+wrong: No, every region in a country develops equally
+why: The pattern appears at many scales, such as wealthy coastal China and its poorer interior.
+
+topic: 7.5
+question: Which country is most often placed in the semiperiphery?
+right: Mexico
+wrong: Germany
+wrong: Niger
+wrong: Japan
+why: Mexico has large industries and middle incomes. Germany and Japan are in the core, and Niger is in the periphery.
+
+topic: 7.5
+question: What is one strength of Wallerstein’s theory compared with Rostow’s model?
+right: It shows how countries affect one another
+wrong: It gives an exact date for each stage
+wrong: It uses only the history of one country
+wrong: It leaves out trade and colonial history
+why: Rostow looked at each country alone. Wallerstein looked at one connected world economy.
+
+# 7.6 Trade and the World Economy
+
+topic: 7.6
+question: Country A makes phones cheaply, and Country B grows coffee cheaply. They trade. Which idea explains why both can gain?
+right: Comparative advantage
+wrong: Import substitution
+wrong: Deindustrialization
+wrong: Structural adjustment
+why: Each country gains by making what it can produce at the lowest opportunity cost, then trading for the rest.
+
+topic: 7.6
+question: What does a tariff do?
+right: It taxes imported goods
+wrong: It bans all exports
+wrong: It gives loans to small farms
+wrong: It removes taxes on trade
+why: Tariffs raise the price of imports, often to protect producers at home.
+
+topic: 7.6
+question: Country A has oil but needs food. Country B has food but needs oil. What makes them good trading partners?
+right: Complementarity
+wrong: Deindustrialization
+wrong: Agglomeration
+wrong: Self-sufficiency
+why: Complementarity means that each place has what the other one needs.
+
+topic: 7.6
+question: What is the main aim of a free trade agreement?
+right: To lower barriers to trade between members
+wrong: To make all members use one language
+wrong: To stop members from trading with each other
+wrong: To set up one shared army
+why: Free trade agreements reduce tariffs and other limits on trade.
+
+topic: 7.6
+question: What does the International Monetary Fund (IMF) do?
+right: It lends money to countries in financial trouble
+wrong: It delivers mail between countries
+wrong: It trains soldiers and police for member countries
+wrong: It sets the borders of new countries
+why: IMF loans often come with conditions, such as cuts in government spending.
+
+topic: 7.6
+question: A country puts a 25 percent tariff on imported steel. Who is most likely to benefit first?
+right: Steel companies inside the country
+wrong: Steel companies in other countries
+wrong: Builders who need cheap steel
+wrong: Shoppers who buy new cars
+why: Imported steel costs more, so local steel sells better. Buyers of steel pay higher prices.
+
+topic: 7.6
+question: What do oil-producing members of OPEC try to do together?
+right: Influence the supply and price of oil
+wrong: Build one shared army for defense
+wrong: Set the price of food in Europe
+wrong: End the use of oil around the world
+why: By raising or cutting production, members can push the world price down or up.
+
+topic: 7.6
+question: What is the main job of the World Trade Organization?
+right: Setting trade rules and settling disputes
+wrong: Lending money to people in poor villages
+wrong: Printing a currency for all its members
+wrong: Sending soldiers to protect cargo ships
+why: Most of the world’s countries belong to the WTO.
+
+topic: 7.6
+question: In 2008, a crisis in the US housing market spread to banks and factories around the world. What does this show?
+right: Economies are interdependent
+wrong: Economies are self-sufficient
+wrong: Trade between countries had ended
+wrong: Poor countries caused the crisis
+why: Banks and companies in many countries are linked, so trouble in one place can spread quickly.
+
+topic: 7.6
+question: A country borrows so much that it can’t pay back its foreign loans. What is this called?
+right: A debt crisis
+wrong: A trade surplus
+wrong: A free-trade zone
+wrong: A growth pole
+why: Countries in a debt crisis often turn to the IMF for help.
+
+topic: 7.6
+question: Which policy is most typical of neoliberalism?
+right: Lowering tariffs and selling state-owned companies
+wrong: Raising tariffs and taking over private companies
+wrong: Setting the price of all goods by government order
+wrong: Closing the country’s ports to foreign ships
+why: Neoliberal policies favor free markets, private business and fewer limits on trade.
+
+topic: 7.6
+question: How does the European Union make trade among its members easier?
+right: Goods cross their borders without tariffs
+wrong: Each member makes only one kind of product
+wrong: All members must buy goods from one country
+wrong: Members may not trade with other countries
+why: The EU is a single market. Goods, services, money and people can move among members.
+
+topic: 7.6
+question: A city gives a car company a tax break to build a plant there. What does this example show?
+right: Local governments can shape economic growth
+wrong: Only national governments can affect trade
+wrong: Companies never consider cost when they move
+wrong: Tax breaks are allowed only in poor countries
+why: Government actions at every scale, from cities to groups of countries, affect development.
+
+topic: 7.6
+question: Which pair of countries shows complementarity?
+right: Japan needs oil, and Saudi Arabia sells it
+wrong: France and Italy both make wine for export
+wrong: Two islands both grow only bananas
+wrong: Two deserts both need to buy water
+why: Trade works well when one place has a surplus of what the other one lacks.
+
+# 7.7 Changes as a Result of the World Economy
+
+topic: 7.7
+question: A company moves its call center to another country, where wages are lower. What is this called?
+right: Offshore outsourcing
+wrong: Agglomeration
+wrong: Import substitution
+wrong: Gentrification
+why: Companies move work abroad to lower their costs, which shifts jobs between countries.
+
+topic: 7.7
+question: Factories close in an older industrial region, and many jobs disappear. What is this process called?
+right: Deindustrialization
+wrong: Industrialization
+wrong: Urbanization
+wrong: Agglomeration
+why: Parts of the US Midwest lost many factory jobs in the late 1900s.
+
+topic: 7.7
+question: What is a special economic zone?
+right: An area with special rules to attract foreign companies
+wrong: An area where businesses are not allowed to hire foreign workers
+wrong: A national park with no visitors
+wrong: A trade group formed by several countries
+why: Lower taxes and fewer rules can bring in factories. Shenzhen in China is a well-known example.
+
+topic: 7.7
+question: Parts for a car arrive at the factory a few hours before they are needed. What is this system called?
+right: Just-in-time delivery
+wrong: High mass consumption
+wrong: Cottage industry
+wrong: Break-of-bulk
+why: It lowers storage costs, but a late shipment can stop the whole factory.
+
+topic: 7.7
+question: Many computer companies choose to locate close to one another in Silicon Valley. What is this clustering called?
+right: Agglomeration
+wrong: Deindustrialization
+wrong: Outsourcing
+wrong: Distance decay
+why: Companies in a cluster can share skilled workers, suppliers and ideas.
+
+topic: 7.7
+question: Under Fordism, each worker repeated one task on an assembly line. How is post-Fordist production different?
+right: It uses flexible teams and smaller batches
+wrong: It uses no machines or computers at all
+wrong: It makes one identical product for years
+wrong: It keeps every step inside one huge factory
+why: Post-Fordist companies use technology, flexible work and many suppliers to change products quickly.
+
+topic: 7.7
+question: In the new international division of labor, which work is most often done in developing countries?
+right: Assembling products for low wages
+wrong: Designing products in research labs
+wrong: Managing the world’s largest banks
+wrong: Advertising products to rich customers
+why: Better-paid design and management jobs mostly stay in core countries.
+
+topic: 7.7
+question: A new car plant opens, and soon the town gains restaurants, day care centers and repair shops. What is this?
+right: The multiplier effect
+wrong: Just-in-time delivery
+wrong: Break-of-bulk
+wrong: Comparative advantage
+why: Workers spend their pay nearby, which supports other jobs.
+
+topic: 7.7
+question: A large factory can make each shoe for less than a small workshop can. Which idea explains this?
+right: Economies of scale
+wrong: Distance decay
+wrong: Deindustrialization
+wrong: Import tariffs
+why: Making more units spreads the cost of buildings and machines over more shoes.
+
+topic: 7.7
+question: What are maquiladoras?
+right: Factories in Mexico that assemble goods for export
+wrong: Farms in Mexico that grow food for local markets
+wrong: Unions in Mexico that limit the hours of work
+wrong: Ports in Mexico that ship oil to other countries
+why: Many are near the US border, where parts arrive without tariffs and finished goods go north.
+
+topic: 7.7
+question: A government builds a university and research park to bring technology companies to a poor region. What is it trying to create?
+right: A growth pole
+wrong: A free-trade agreement
+wrong: A squatter settlement
+wrong: A commodity chain
+why: A growth pole is a cluster of new industry that is meant to spread growth to the area around it.
+
+topic: 7.7
+question: A storm closes a port, and a car plant 500 miles away stops within two days. Which practice made it so vulnerable?
+right: Just-in-time delivery
+wrong: Agglomeration
+wrong: Economies of scale
+wrong: Vertical integration
+why: With few parts in storage, any delay in shipping can stop the line.
+
+topic: 7.7
+question: Which change best describes old industrial cities such as Pittsburgh since the 1980s?
+right: Fewer factory jobs and more service jobs
+wrong: Fewer service jobs and more farm jobs
+wrong: More steel mills and fewer hospitals
+wrong: More coal mining and fewer universities
+why: Pittsburgh lost most of its steel jobs. Health care, education and technology are now major employers.
+
+topic: 7.7
+question: Why would a government create an export processing zone?
+right: To attract foreign factories and create jobs
+wrong: To protect farmland from new factories
+wrong: To stop goods from leaving the country
+wrong: To raise taxes on companies that export
+why: These zones offer low taxes and easy trade rules. Critics point to low pay and weak protections.
+
+topic: 7.7
+question: Factory jobs moved from the US to China, and later some moved on to Vietnam. What is the most likely reason?
+right: Wages rose in China
+wrong: China ran out of ports
+wrong: Vietnam has more people
+wrong: Vietnam is closer to the US
+why: Companies that depend on labor keep looking for lower costs.
+
+# 7.8 Sustainable Development
+
+topic: 7.8
+question: What is the goal of sustainable development?
+right: To meet today’s needs without harming the future
+wrong: To grow the economy as fast as possible
+wrong: To stop all building and trade
+wrong: To use up natural resources before other countries can
+why: It tries to balance the economy, the environment and people’s well-being.
+
+topic: 7.8
+question: Visitors pay to see a rain forest, and the money helps protect it and supports local people. What is this called?
+right: Ecotourism
+wrong: Outsourcing
+wrong: Deforestation
+wrong: Mass tourism
+why: Ecotourism aims to protect natural places while giving local communities an income.
+
+topic: 7.8
+question: Which is an example of a UN Sustainable Development Goal?
+right: Clean water and sanitation for everyone
+wrong: One shared currency for every country in the UN
+wrong: A single world government by 2030
+wrong: An end to all international travel
+why: The UN adopted 17 goals in 2015 that cover poverty, health, education and the environment.
+
+topic: 7.8
+question: A city replaces old diesel buses with electric ones. How does this support sustainable development?
+right: It cuts pollution while people can still travel
+wrong: It ends the need for public transportation
+wrong: It uses up more fossil fuel on each trip
+wrong: It makes it harder for most workers to reach their jobs
+why: Good transportation can support the economy and lower harm to the environment.
+
+topic: 7.8
+question: What is one risk of ecotourism?
+right: Too many visitors can damage the place
+wrong: It always bans local people from working
+wrong: It replaces forests with steel mills
+wrong: It makes wild animals easier to farm
+why: Ecotourism works best when the number of visitors is managed carefully.
+
+topic: 7.8
+question: Which plan best fits the idea of sustainable development?
+right: Cutting trees no faster than new ones grow
+wrong: Cutting all of the trees while prices are high
+wrong: Banning people from ever using the forest
+wrong: Replacing the forest with one large factory
+why: Resources can be used today, as long as enough is left for the future.
+
+topic: 7.8
+question: People in a wealthy country buy new phones and clothes often and throw the old ones away. Which problem is this?
+right: Mass consumption
+wrong: Overpopulation
+wrong: Deindustrialization
+wrong: Commodity dependence
+why: Mass consumption uses up resources and creates waste, often far from where the goods are bought.
+
+topic: 7.8
+question: Low-lying Bangladesh produces little carbon dioxide but faces worse floods as seas rise. What does this show?
+right: The effects of climate change are uneven
+wrong: Climate change affects only rich countries
+wrong: Flooding is not linked to climate change
+wrong: Poor countries cause most of the warming
+why: The countries that released the least often have the fewest resources to adapt.
+
+topic: 7.8
+question: Which would best show progress on a UN goal to reduce poverty?
+right: More families with small savings and loans
+wrong: More airports used by foreign tourists
+wrong: More tons of copper exported each year
+wrong: More office towers in the capital city
+why: The Sustainable Development Goals use measures such as access to small-scale finance and public transportation.
+
+topic: 7.8
+question: A lodge in Costa Rica hires local guides and protects the forest. Who would be hurt most if the forest were cut?
+right: The local workers who depend on visitors
+wrong: The tourists who have already gone home
+wrong: The companies that sell airplane tickets
+wrong: The farmers who live in other countries
+why: Ecotourism gives local people an economic reason to protect nature.
+
+topic: 7.8
+question: Factories in one country cause acid rain that falls on its neighbor. Why is this problem hard to solve?
+right: Pollution crosses borders, so countries must cooperate
+wrong: Rain clouds can’t be tracked by any modern technology
+wrong: Acid rain falls only over oceans, not over any country
+wrong: The neighbor can simply close the other country’s factories
+why: Environmental problems often need agreements between countries.
+
+topic: 7.8
+question: Why do some developing countries object to strict limits on carbon dioxide?
+right: Rich countries grew by burning fossil fuels first
+wrong: They have no industries that use any energy
+wrong: They already use more energy than rich countries
+wrong: Carbon dioxide does not cross their borders
+why: They argue that the countries that polluted the most should cut the most and help pay for cleaner energy.
+
+topic: 7.8
+question: Which change would make a factory more sustainable?
+right: Reusing its waste water and heat
+wrong: Moving its waste to a poorer country
+wrong: Burning coal in place of natural gas
+wrong: Making products that break sooner
+why: Reuse saves resources and cuts pollution at the same time.
+
+topic: 7.8
+question: A mining company offers jobs near a coral reef that supports fishing and tourism. What is the main trade-off?
+right: Short-term income against long-term resources
+wrong: Male workers against female workers
+wrong: Imports of coal against exports of coal
+wrong: Local currency against foreign currency
+why: Sustainable development asks whether today’s gain will harm what people depend on later.
+
+# 7.1 The Industrial Revolution
+
+topic: 7.1
+picture: uk-coal-smoke.svg
+describe: Column chart of carbon dioxide from burning coal in Britain, in millions of metric tons a year. 1750: 9. 1800: 31. 1850: 122. 1900: 417.
+credit: Chart made for this site. Data: Global Carbon Project, through Our World in Data.
+question: What best explains the change in the chart?
+right: Factories, trains and homes ran on coal
+wrong: Forests were burned to make new farmland
+wrong: Coal was replaced by oil and natural gas
+wrong: Fewer people lived and worked in cities
+why: The Industrial Revolution ran on coal. Its use grew more than 40 times in 150 years.
+
+topic: 7.1
+picture: girls-weaving-1908.jpg
+describe: Black and white photo from 1908. A girl stands at a large weaving machine in a factory and reaches across its threads. Behind her, two more young workers tend other machines in a long row.
+credit: Lewis Hine, Evansville, Indiana, October 1908. National Archives, public domain.
+question: How does the work in this photo differ from a cottage industry?
+right: Workers go to the machines and are paid wages
+wrong: Workers make cloth at home with their families
+wrong: Workers own the machines and sell the cloth
+wrong: Workers grow the cotton that they weave
+why: In a cottage industry, families made goods by hand at home. Factories brought workers, machines and power together.
+
+topic: 7.1
+quote: Colonial policy is the daughter of industrial policy.
+credit: Jules Ferry, former prime minister of France, 1890 (translated)
+question: What link was this French leader describing?
+right: Factories needed markets, so countries took colonies
+wrong: Colonies built factories, so Europe closed its own
+wrong: Factory workers wanted peace, so empires broke up
+wrong: Colonies had no resources, so industry avoided them
+why: Industrial countries wanted raw materials and buyers for their goods, which helped drive imperialism.
+
+# 7.2 Economic Sectors and Patterns
+
+topic: 7.2
+picture: jobs-by-sector.svg
+describe: Chart of the percent of workers in each kind of job in 2024. Ethiopia: farming 61, industry 6, services 33. China: farming 22, industry 32, services 46. United States: farming 2, industry 19, services 79.
+credit: Chart made for this site. Data: World Bank, International Labour Organization estimates.
+question: Which conclusion about development does the chart support?
+right: Workers shift from farming to services over time
+wrong: Workers shift from services to farming over time
+wrong: Industry employs most workers in every country
+wrong: Farming employs most workers in rich countries
+why: The tertiary sector is largest in high-income economies such as the United States.
+
+topic: 7.2
+picture: copper-plant.svg
+describe: Diagram of a 300-mile railroad from a copper mine to customers. Point A is close to the mine, B is halfway and C is close to the customers. A note says that 100 tons of ore make 2 tons of copper.
+credit: Diagram made for this site, based on Alfred Weber’s least cost theory.
+question: Weber would place this plant at which point, and why?
+right: A, because the ore is far heavier than the copper
+wrong: C, because the copper is far heavier than the ore
+wrong: B, because it makes the two trips the same length
+wrong: C, because customers want to watch the work
+why: Copper processing is bulk-reducing. It is cheaper to ship 2 tons of copper than 100 tons of ore.
+
+topic: 7.2
+picture: container-trip.svg
+describe: Diagram of the trip of one shipping container. 1: a truck carries it 40 miles from a factory. 2: at a port in Asia, a crane lifts it onto a ship. 3: at a port in California, a crane moves it from ship to train. 4: at a rail yard in Kansas, a crane moves it from train to truck. 5: at a store, workers unpack the goods.
+credit: Diagram made for this site.
+question: Which steps show break-of-bulk points?
+right: 2, 3 and 4
+wrong: 1 and 5
+wrong: 1, 2 and 3
+wrong: Only 5
+why: At a break-of-bulk point, goods move from one kind of transport to another. Containers make each move faster and cheaper.
+
+topic: 7.2
+picture: jobs-by-sector.svg
+describe: Chart of the percent of workers in each kind of job in 2024. Ethiopia: farming 61, industry 6, services 33. China: farming 22, industry 32, services 46. United States: farming 2, industry 19, services 79.
+credit: Chart made for this site. Data: World Bank, International Labour Organization estimates.
+question: The US makes more goods today than in 1950, but with a smaller share of its workers. How is that possible?
+right: Machines let each worker make more
+wrong: Most of its factories are now farms
+wrong: Service workers also make the goods
+wrong: It counts only workers who are paid
+why: Automation raised output for each worker, while most new jobs were in services.
+
+# 7.3 Measures of Development
+
+topic: 7.3
+picture: three-countries-hdi.svg
+describe: Table of development in 2023. Kuwait: income per person $56,612, life expectancy 80 years, HDI 0.852. Costa Rica: $23,417, 81 years, HDI 0.833. Gabon: $18,854, 68 years, HDI 0.733. The HDI runs from 0 to 1, and a higher number means more development.
+credit: Table made for this site. Data: UN Development Programme, Human Development Report 2025.
+question: What does the table show about using income alone to measure development?
+right: Countries can do well on health with less income
+wrong: Countries with more income always live longer
+wrong: Income and health have no link in any country
+wrong: Income is the only number that the HDI counts
+why: Costa Rica has less than half of Kuwait’s income per person, but its people live just as long.
+
+topic: 7.3
+picture: income-gap.svg
+describe: Bar chart of the Gini index of income inequality. A higher number means a bigger gap between rich and poor. South Africa: 54.1. Brazil: 50.3. United States: 41.8. Norway: 26.5. Slovakia: 23.8.
+credit: Chart made for this site. Data: World Bank, latest year for each country, 2022 to 2024.
+question: In which country does the average income tell you the least about how a typical person lives?
+right: South Africa
+wrong: Slovakia
+wrong: Norway
+wrong: United States
+why: Where income is shared very unevenly, a few high incomes pull up the average.
+
+topic: 7.3
+picture: infant-mortality.svg
+describe: Column chart of deaths before a baby’s first birthday for every 1,000 babies born in 2023. Niger: 67. India: 25. Brazil: 12. United States: 5.5. Norway: 2.
+credit: Chart made for this site. Data: World Bank and UN agencies.
+question: Which change would most likely lower the number for Niger?
+right: More clinics and clean water in villages
+wrong: More tariffs on imported medicine
+wrong: More uranium exports to richer countries
+wrong: More people moving into the army
+why: Infant mortality is a social measure of development. It falls when mothers and babies can get health care, clean water and food.
+
+# 7.4 Women and Economic Development
+
+topic: 7.4
+picture: women-in-parliament.svg
+describe: Bar chart of the percent of seats held by women in the lower or only house of the legislature in 2025. Rwanda: 64 percent. Mexico: 50 percent. United States: 29 percent. Japan: 16 percent. Nigeria: 4 percent.
+credit: Chart made for this site. Data: World Bank, Inter-Parliamentary Union.
+question: Which conclusion does the chart support?
+right: Wealth alone does not bring equal political power
+wrong: Richer countries always elect more women
+wrong: No country has reached equal representation
+wrong: Women hold fewer seats where incomes are low
+why: Rwanda and Mexico have rules that guarantee women a share of seats or candidates. Japan is much richer but elects far fewer.
+
+topic: 7.4
+picture: pay-gap.svg
+describe: Bar chart of typical yearly pay in the United States in 2025 for people who worked full time all year. Men: $72,380. Women: $60,760.
+credit: Chart made for this site. Data: US Census Bureau, public domain.
+question: Which explanation do these numbers best support?
+right: Having jobs has not brought women equal pay
+wrong: Women work full time less often than men do
+wrong: Women now earn more than men in most jobs
+wrong: Few women in the US work outside the home
+why: Both groups worked full time, but women earned about 84 cents for each dollar that men earned.
+
+topic: 7.4
+picture: small-loan.svg
+describe: Diagram of how one very small loan was used. A $200 loan, too small for a bank, pays for a sewing machine. The borrower makes school uniforms and earns $15 a week in new income. She pays back the loan in five months, keeps her daughters in school and hires a neighbor.
+credit: Diagram made for this site. The story is made up.
+question: How does this example support the case for microlending?
+right: A small loan led to income, schooling and a new job
+wrong: A small loan replaced the need to work or go to school
+wrong: A small loan let the borrower leave her village for good
+wrong: A small loan brought a foreign factory to the area
+why: Supporters point to stories like this one. Critics note that high interest can trap borrowers whose businesses fail.
+
+# 7.5 Theories of Development
+
+topic: 7.5
+picture: growth-stages.svg
+describe: Line graph of income per person over time with five numbered stages. The line is nearly flat at 1, traditional society, and 2, preconditions for takeoff. It turns sharply up at 3, takeoff, climbs through 4, drive to maturity, and levels off at 5, high mass consumption.
+credit: Diagram made for this site, based on Walt Rostow’s model.
+question: A country has a few fast-growing industries such as textiles, but most people still farm. Which number fits it?
+right: 3
+wrong: 1
+wrong: 4
+wrong: 5
+why: In takeoff, a few leading industries grow quickly and begin to change the whole economy.
+
+topic: 7.5
+picture: trade-groups.svg
+describe: Diagram of trade between three groups of countries. Group 1 has banks, new technology and high wages. Group 2 has growing factories and middle incomes. Group 3 has mines, farms and low wages. Raw materials and cheap labor flow up from Group 3, cheap goods and parts flow up from Group 2, and expensive goods flow down.
+credit: Diagram made for this site, based on Immanuel Wallerstein’s theory.
+question: A country in Group 3 mostly exports cocoa. Which theory says that this pattern helps keep it poor?
+right: Dependency theory
+wrong: Rostow’s stages of growth
+wrong: Least cost theory
+wrong: Comparative advantage
+why: Dependency theory says that poorer countries earn little from raw materials and must buy expensive goods from richer ones.
+
+topic: 7.5
+quote: … we must embark on a bold new program for making the benefits of our scientific advances and industrial progress available for the improvement and growth of underdeveloped areas.
+credit: President Harry S. Truman, Inaugural Address, January 20, 1949
+question: This idea is most like which view of development?
+right: Rostow’s, that poorer countries can follow the same path
+wrong: Dependency theory, that rich countries keep others poor
+wrong: Wallerstein’s, that the core gains most from the periphery
+wrong: Weber’s, that factories go where their costs are lowest
+why: Truman, like Rostow later, believed that aid and technology could help other countries develop as Western countries had.
+
+# 7.6 Trade and the World Economy
+
+topic: 7.6
+picture: two-countries-output.svg
+describe: Table of what one worker can make in a day. In Country A, 10 phones or 5 bags of coffee. In Country B, 2 phones or 4 bags of coffee.
+credit: Table made for this site. The countries are made up.
+question: Which country should make phones, and which should grow coffee?
+right: A should make phones, and B should grow coffee
+wrong: B should make phones, and A should grow coffee
+wrong: A should make both, and B should make neither
+wrong: Both should make phones and give up coffee
+why: A gives up only half a bag of coffee for each phone. B gives up 2 bags, but its coffee costs only half a phone. This is comparative advantage.
+
+topic: 7.6
+quote: If a foreign country can supply us with a commodity cheaper than we ourselves can make it, better buy it of them with some part of the produce of our own industry …
+credit: Adam Smith, The Wealth of Nations, 1776
+question: Smith was arguing against which kind of policy?
+right: High tariffs that keep out imports
+wrong: Low taxes on goods made at home
+wrong: New roads to carry goods to market
+wrong: Loans to farmers in poor villages
+why: Smith said that countries gain when each one makes what it does best and trades for the rest. That is the basis of free trade.
+
+topic: 7.6
+picture: world-exports.svg
+describe: Column chart of the value of exports as a percent of the world’s total output. 1970: 13 percent. 1990: 19 percent. 2008: 31 percent. 2020: 26 percent. 2024: 29 percent.
+credit: Chart made for this site. Data: World Bank.
+question: Which developments best explain the change from 1970 to 2008?
+right: Free trade agreements and cheaper shipping
+wrong: Higher tariffs and slower ships
+wrong: Fewer companies with offices abroad
+wrong: Countries growing all of their own food
+why: Neoliberal trade policies, shipping containers and global companies tied economies together. The share dropped in the 2020 pandemic.
+
+topic: 7.6
+picture: mercosur.svg
+describe: Map of South America. The five full members of one trade group are shaded: Argentina, Bolivia, Brazil, Paraguay and Uruguay. A note says that Venezuela is suspended.
+credit: Map made for this site. Data: Mercosur, 2026. Borders: Natural Earth, public domain.
+question: What is the main purpose of the group on this map?
+right: To make trade among its members easier
+wrong: To set the world price of oil together
+wrong: To defend its members with one army
+wrong: To lend money to countries in Africa
+why: The group is Mercosur. Its members lower tariffs on one another’s goods and set a shared tariff on many goods from outside.
+
+# 7.7 Changes as a Result of the World Economy
+
+topic: 7.7
+picture: us-factory-jobs.svg
+describe: Column chart of factory jobs in the United States in millions of workers. 1979: 19.6. 1990: 17.8. 2000: 17.3. 2010: 11.5. 2019: 12.8.
+credit: Chart made for this site. Data: US Bureau of Labor Statistics, public domain.
+question: Which process does the chart show?
+right: Deindustrialization
+wrong: Agglomeration
+wrong: Industrial takeoff
+wrong: Import substitution
+why: Outsourcing and automation both cut factory jobs. The losses hit places such as the Midwest hardest.
+
+topic: 7.7
+picture: shenzhen-growth.svg
+describe: Column chart of the population of Shenzhen, China, in millions. 1982: 0.4. 1990: 1.7. 2000: 7.0. 2010: 10.4. 2020: 17.6.
+credit: Chart made for this site. Data: China’s national censuses.
+question: In 1980, China made Shenzhen a special economic zone. How does that help explain the chart?
+right: Foreign factories came, and workers moved there for jobs
+wrong: Farmland was given away, and villagers came to plant rice
+wrong: The port was closed, and sailors had to settle in the city
+wrong: Taxes were raised, and the city could pay for more homes
+why: Low taxes and easier rules drew companies that made goods for export. Millions of people moved from rural China to work.
+
+topic: 7.7
+picture: phone-chain.svg
+describe: Bar chart of who gets the money from an $800 phone. Design and marketing in the United States and other core countries: $430. Screens, chips and other parts from Japan, South Korea, Taiwan and others: $330. Final assembly in China, India and Vietnam: $40.
+credit: Diagram made for this site. The amounts are an example of a common pattern.
+question: What does this example show about the international division of labor?
+right: Core countries keep the best-paid work
+wrong: Assembly earns the most money of any step
+wrong: One country does every step in the work
+wrong: Parts are made only where wages are lowest
+why: Design and marketing earn the most. Assembly creates many jobs, but it earns the least from each phone.
+
+# 7.8 Sustainable Development
+
+topic: 7.8
+picture: carbon-per-person.svg
+describe: Column chart of metric tons of carbon dioxide for each person in 2024. United States: 14.2. China: 8.7. India: 2.2. Nigeria: 0.6.
+credit: Chart made for this site. Data: Global Carbon Project, through Our World in Data.
+question: China releases the most carbon dioxide in total. What does this chart add to the debate over who should cut the most?
+right: The average American releases more than anyone else shown
+wrong: The average Nigerian releases as much as an American
+wrong: India releases more for each person than China does
+wrong: China releases more for each person than the US does
+why: Totals and per capita figures tell different stories, so countries disagree about what is fair.
+
+topic: 7.8
+picture: denmark-electricity.svg
+describe: Line graph of the percent of Denmark’s electricity from two sources, 2000 to 2024. Renewable sources rise from 16 percent to 89 percent. Coal falls from 46 percent to 5 percent. The lines cross around 2011.
+credit: Chart made for this site. Data: Ember and Energy Institute, through Our World in Data.
+question: What does the chart show about Denmark?
+right: A developed country can cut its use of coal sharply
+wrong: A country must use coal to make most of its electricity
+wrong: Renewable power can’t supply more than half of a country
+wrong: Denmark stopped using electricity to protect the climate
+why: Denmark built many wind farms. Changing energy sources is one response to climate change.
+
+topic: 7.8
+quote: The nation behaves well if it treats the natural resources as assets which it must turn over to the next generation increased, and not impaired, in value.
+credit: Theodore Roosevelt, speech in Denver, Colorado, August 29, 1910
+question: Which idea of today is closest to Roosevelt’s?
+right: Sustainable development
+wrong: High mass consumption
+wrong: Comparative advantage
+wrong: Commodity dependence
+why: Sustainable development meets the needs of today without taking away from people in the future.
+
+=== TERMS ===
+
+# 7.1 The Industrial Revolution
+
+topic: 7.1
+term: Cottage industry
+meaning: Making goods by hand at home
+
+topic: 7.1
+term: Industrial Revolution
+meaning: The change from handmade goods to machines and factories, starting in Britain
+
+topic: 7.1
+term: Raw materials
+meaning: Natural products such as cotton and iron that are made into goods
+
+topic: 7.1
+term: Imperialism
+meaning: Building an empire by gaining control of other lands
+
+topic: 7.1
+term: Factory system
+meaning: Workers and machines gathered in one building to make goods
+
+topic: 7.1
+term: Steam engine
+meaning: A coal-burning machine that powered early mills and trains
+
+topic: 7.1
+term: Working class
+meaning: People who earn wages, often in factories
+
+topic: 7.1
+term: Colonialism
+meaning: One country’s direct control of another land and its people
+
+topic: 7.1
+term: Fossil fuel
+meaning: Coal, oil or natural gas
+
+topic: 7.1
+term: Textile industry
+meaning: The making of cloth, one of the first to use large machines
+
+# 7.2 Economic Sectors and Patterns
+
+topic: 7.2
+term: Primary sector
+meaning: The part of the economy that takes resources from the Earth
+
+topic: 7.2
+term: Secondary sector
+meaning: The part of the economy that makes finished goods
+
+topic: 7.2
+term: Tertiary sector
+meaning: The part of the economy that provides services
+
+topic: 7.2
+term: Break-of-bulk point
+meaning: A place where goods move from one kind of transport to another
+
+topic: 7.2
+term: Quaternary sector
+meaning: The part of the economy based on knowledge, research and data
+
+topic: 7.2
+term: Least cost theory
+meaning: Weber’s idea that factories locate where total expenses are lowest
+
+topic: 7.2
+term: Quinary sector
+meaning: The part of the economy made up of top decision makers
+
+topic: 7.2
+term: Shipping container
+meaning: A steel box that moves between ships, trains and trucks without being unpacked
+
+topic: 7.2
+term: Bulk-reducing industry
+meaning: One whose product weighs less than its raw materials, such as copper
+
+topic: 7.2
+term: Bulk-gaining industry
+meaning: One whose product weighs more or takes up more space than its inputs
+
+topic: 7.2
+term: Labor-intensive
+meaning: Needing many workers for each unit of output, such as sewing clothes
+
+topic: 7.2
+term: Alfred Weber
+meaning: The German economist who explained where factories locate
+
+# 7.3 Measures of Development
+
+topic: 7.3
+term: Informal economy
+meaning: Work that is not registered, taxed or counted by the government
+
+topic: 7.3
+term: Gross domestic product
+meaning: The value of all goods and services made in a country in a year
+
+topic: 7.3
+term: Literacy rate
+meaning: The share of people who can read and write
+
+topic: 7.3
+term: Human Development Index
+meaning: A score based on income, education and life expectancy
+
+topic: 7.3
+term: Gross national income
+meaning: All the money a country’s people and companies earn, at home and abroad
+
+topic: 7.3
+term: Per capita
+meaning: For each person
+
+topic: 7.3
+term: Infant mortality rate
+meaning: Deaths before age one for every 1,000 births
+
+topic: 7.3
+term: Life expectancy
+meaning: The average number of years a person can expect to live
+
+topic: 7.3
+term: Gender Inequality Index
+meaning: A score based on reproductive health, empowerment and work
+
+topic: 7.3
+term: Formal economy
+meaning: Work that is registered with the government and taxed
+
+topic: 7.3
+term: Income distribution
+meaning: How a country’s money is shared among rich and poor
+
+# 7.4 Women and Economic Development
+
+topic: 7.4
+term: Microloan
+meaning: A very small amount of money lent to help start a business
+
+topic: 7.4
+term: Gender parity
+meaning: Equal access and representation for women and men
+
+topic: 7.4
+term: Wage gap
+meaning: A difference in average pay between two groups
+
+topic: 7.4
+term: Microlending
+meaning: Giving very small loans to people whom banks won’t serve
+
+topic: 7.4
+term: Labor force
+meaning: Everyone who has a job or is looking for one
+
+topic: 7.4
+term: Glass ceiling
+meaning: An unseen barrier that keeps women out of top jobs
+
+topic: 7.4
+term: Empowerment
+meaning: Gaining the power to make choices about one’s own life
+
+topic: 7.4
+term: Unpaid labor
+meaning: Work such as child care and cooking that earns no wage
+
+topic: 7.4
+term: Collateral
+meaning: Property promised to a lender in case a loan is not repaid
+
+# 7.5 Theories of Development
+
+topic: 7.5
+term: Dependency theory
+meaning: The view that poorer countries stay poor because they rely on richer ones
+
+topic: 7.5
+term: Core country
+meaning: A wealthy place with advanced industry and power in world trade
+
+topic: 7.5
+term: Periphery country
+meaning: A poorer place that mostly supplies raw materials and cheap labor
+
+topic: 7.5
+term: Commodity dependence
+meaning: Relying on one or two raw products for most export income
+
+topic: 7.5
+term: World system theory
+meaning: Wallerstein’s view of core, semiperiphery and periphery countries
+
+topic: 7.5
+term: Semiperiphery
+meaning: The middle group of countries, with growing industry
+
+topic: 7.5
+term: Takeoff
+meaning: Rostow’s stage in which a few industries begin to grow very fast
+
+topic: 7.5
+term: High mass consumption
+meaning: Rostow’s last stage, when most people can buy many goods and services
+
+topic: 7.5
+term: Immanuel Wallerstein
+meaning: The scholar who divided the world economy into three connected parts
+
+topic: 7.5
+term: Walt Rostow
+meaning: The economist who described five stages of growth
+
+# 7.6 Trade and the World Economy
+
+topic: 7.6
+term: Comparative advantage
+meaning: Being able to make something at a lower opportunity cost than others
+
+topic: 7.6
+term: Tariff
+meaning: A tax on imported goods
+
+topic: 7.6
+term: Complementarity
+meaning: When each of two places has what the other one needs
+
+topic: 7.6
+term: Free trade agreement
+meaning: A deal that lowers barriers to buying and selling between countries
+
+topic: 7.6
+term: Neoliberalism
+meaning: Policies that favor free markets, free trade and private companies
+
+topic: 7.6
+term: World Trade Organization
+meaning: The body that sets rules for commerce between countries and settles disputes
+
+topic: 7.6
+term: Mercosur
+meaning: A trade group in South America
+
+topic: 7.6
+term: OPEC
+meaning: A group of countries that work together on the supply of oil
+
+topic: 7.6
+term: Debt crisis
+meaning: When a country can’t pay back what it has borrowed
+
+topic: 7.6
+term: Interdependence
+meaning: Countries relying on one another
+
+# 7.7 Changes as a Result of the World Economy
+
+topic: 7.7
+term: Outsourcing
+meaning: Paying another company to do part of the work
+
+topic: 7.7
+term: Agglomeration
+meaning: The clustering of related businesses in one place
+
+topic: 7.7
+term: Deindustrialization
+meaning: The loss of factories and factory jobs in a region
+
+topic: 7.7
+term: Multiplier effect
+meaning: New jobs in one industry leading to more jobs in others
+
+topic: 7.7
+term: Special economic zone
+meaning: An area with looser business rules to attract foreign companies
+
+topic: 7.7
+term: Growth pole
+meaning: A center of new industry that boosts the area around it
+
+topic: 7.7
+term: Economies of scale
+meaning: Lower cost for each item when more of them are made
+
+topic: 7.7
+term: Just-in-time delivery
+meaning: Bringing parts to a factory only when they are needed
+
+topic: 7.7
+term: Post-Fordism
+meaning: Flexible production that uses teams, technology and many suppliers
+
+topic: 7.7
+term: Maquiladora
+meaning: A factory in Mexico that assembles goods for export
+
+topic: 7.7
+term: Offshoring
+meaning: Moving a company’s work to another country
+
+# 7.8 Sustainable Development
+
+topic: 7.8
+term: Ecotourism
+meaning: Travel that protects natural places and helps local people
+
+topic: 7.8
+term: Sustainable development
+meaning: Meeting needs today without harming people in the future
+
+topic: 7.8
+term: Renewable energy
+meaning: Power from sources that do not run out, such as wind and sunlight
+
+topic: 7.8
+term: Climate change
+meaning: Long-term warming and shifts in weather, caused mainly by burning fossil fuels
+
+topic: 7.8
+term: Mass consumption
+meaning: Buying and using huge amounts of goods
+
+topic: 7.8
+term: Resource depletion
+meaning: Using up natural materials faster than they can be replaced
+
+topic: 7.8
+term: Carbon footprint
+meaning: The greenhouse gases released by a person, product or country
+
+=== SORTS (for Sorting Office) ===
+
+topic: 7.1
+sort: Did each one help cause industrialization in Britain, or was it an effect?
+group: Cause
+item: Coal and iron close to rivers and ports
+why: Resources made industry possible.
+item: New machines for spinning thread
+why: New technology started the change.
+item: Merchants with money to invest
+why: Investment paid for factories.
+group: Effect
+item: Fast growth of cities such as Manchester
+why: Workers moved to factory towns.
+item: A large class of wage workers
+why: Factories changed the class structure.
+item: A search for colonies with raw materials
+why: Factories needed supplies and markets.
+item: Thick smoke over industrial towns
+why: Burning coal polluted the air.
+
+topic: 7.2
+sort: Which economic sector does each job belong to?
+group: Primary
+item: Farmer
+why: Farming takes resources from the land.
+item: Coal miner
+why: Mining takes resources from the Earth.
+item: Commercial fisher
+why: Fishing takes resources from the water.
+group: Secondary
+item: Steelworker
+why: Steel mills turn ore into a finished material.
+item: Car assembler
+why: Assembly turns parts into a finished product.
+item: Worker sewing shirts in a factory
+why: The factory turns cloth into clothing.
+group: Tertiary
+item: Bank teller
+why: Banking is a service.
+item: Truck driver
+why: Moving goods is a service.
+item: Restaurant server
+why: Serving customers is a service.
+
+topic: 7.2
+sort: Should each factory be near its raw materials or near its customers?
+group: Near raw materials (bulk-reducing)
+item: Copper processing
+why: Most of the ore’s weight is waste.
+item: A sawmill
+why: Logs are heavier and harder to move than boards.
+item: A sugar cane mill
+why: Cane is heavy, and only part of it becomes sugar.
+group: Near customers (bulk-gaining)
+item: Soft drink bottling
+why: Adding water makes the product heavier.
+item: Car assembly
+why: A finished car takes up more space than its parts.
+item: A bakery
+why: Bread is bulky and goes stale quickly.
+
+topic: 7.3
+sort: Is each one an economic or a social measure of development?
+group: Economic
+item: GDP
+why: It measures the value of production.
+item: GNI per capita
+why: It measures average income.
+item: The share of workers in factories
+why: It describes the structure of the economy.
+item: How evenly income is shared
+why: It describes who earns the money.
+group: Social
+item: Literacy rate
+why: It measures education.
+item: Infant mortality rate
+why: It measures health.
+item: Number of doctors per 1,000 people
+why: It measures access to health care.
+item: Total fertility rate
+why: It describes family size.
+
+topic: 7.4
+sort: Does each one move a country toward gender parity or away from it?
+group: Toward parity
+item: A law that requires equal pay for equal work
+why: It attacks the wage gap.
+item: Small loans for women who start businesses
+why: They give women their own income.
+item: Free high school for girls and boys
+why: Education opens up better jobs.
+item: More women elected to the legislature
+why: This is political empowerment.
+group: Away from parity
+item: Only sons may inherit land
+why: Women lose access to property.
+item: Girls leave school early to do housework
+why: They lose future choices.
+item: Top jobs go almost only to men
+why: Opportunity is unequal.
+
+topic: 7.5
+sort: Where does each country type fit in Wallerstein’s world system?
+group: Core
+item: Has major banks and high-tech companies
+why: Core countries lead the world economy.
+item: Has high incomes and strong influence on trade
+why: Core countries gain the most from trade.
+group: Semiperiphery
+item: Has fast-growing factories and rising incomes
+why: It is between the richest and the poorest.
+item: Shares features of both rich and poor countries
+why: It is in the middle of the system.
+group: Periphery
+item: Exports mostly raw materials
+why: It earns less from trade.
+item: Has low wages and weak infrastructure
+why: It has the least power in the system.
+
+topic: 7.6
+sort: Does each policy make international trade easier or limit it?
+group: Makes trade easier
+item: A free trade agreement
+why: It lowers barriers between members.
+item: Lower tariffs on farm goods
+why: Imports cost less.
+item: One shared currency among neighbors
+why: Buyers and sellers don’t need to exchange money.
+item: A new container port
+why: Goods move more quickly and cheaply.
+group: Limits trade
+item: A 50 percent tax on imported cars
+why: This is a high tariff.
+item: A limit on tons of imported sugar
+why: This is a quota.
+item: A ban on selling computer chips to a rival
+why: It stops exports.
+
+topic: 7.7
+sort: Is each change more likely to add factory jobs to a region or remove them?
+group: Adds factory jobs
+item: A new export processing zone opens
+why: It attracts foreign factories.
+item: A car company builds a plant nearby
+why: The plant hires workers.
+item: A growth pole forms around a new industry
+why: New industry draws more companies.
+group: Removes factory jobs
+item: A company moves its production overseas
+why: Jobs move to another country.
+item: Robots replace workers on an assembly line
+why: Fewer people are needed.
+item: A steel mill closes for good
+why: Its workers lose their jobs.
+
+topic: 7.7
+sort: Which idea about today’s economy does each one show?
+group: Agglomeration
+item: Film studios cluster in one part of Los Angeles
+why: They share workers and suppliers.
+item: Chip makers build near one another
+why: Being close lets them share skills and ideas.
+group: Outsourcing
+item: A US bank pays a company in India to answer calls
+why: The work is done by another company.
+item: A shoe brand hires factories it does not own
+why: Other companies make the shoes.
+group: Multiplier effect
+item: Pay from a new plant keeps local stores busy
+why: One job supports others.
+item: A new airport leads to hotels and taxi jobs
+why: New spending spreads through the area.
+
+topic: 7.8
+sort: Does each one support sustainable development or work against it?
+group: Supports it
+item: Building wind farms
+why: Wind power does not use up fuel.
+item: Ecotourism that pays local guides
+why: It protects nature and creates jobs.
+item: Recycling metal from old cars
+why: It saves resources.
+item: Electric public transportation
+why: It lowers pollution and moves many people.
+group: Works against it
+item: Dumping factory waste in a river
+why: It harms health and water supplies.
+item: Clearing a forest without replanting
+why: It uses up a resource.
+item: Overfishing until the fish are gone
+why: It leaves nothing for the future.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 7.1
+year: 1712
+event: Thomas Newcomen builds a steam engine to pump water out of mines
+why: It used a lot of coal, but it opened deeper mines.
+
+topic: 7.1
+year: 1769
+event: James Watt patents a much better steam engine
+why: It used less fuel and could later power factories far from rivers.
+
+topic: 7.1
+year: 1771
+event: Richard Arkwright opens a water-powered cotton mill at Cromford, England
+why: It became a model for the factory system.
+
+topic: 7.6
+year: 1776
+event: Adam Smith publishes The Wealth of Nations
+why: He argued that specialization and free trade make countries richer.
+
+topic: 7.1
+year: 1790
+event: Samuel Slater starts the first successful cotton-spinning mill in the US
+why: He brought knowledge of British machines to Rhode Island.
+
+topic: 7.6
+year: 1817
+event: David Ricardo explains comparative advantage
+why: He showed that two countries can gain from trade even if one is better at making everything.
+
+topic: 7.1
+year: 1830
+event: The Liverpool and Manchester Railway opens in England
+why: It carried cotton, coal and passengers between a port and a factory city.
+
+topic: 7.1
+year: 1868
+event: The Meiji government takes power and begins to industrialize Japan
+why: Japan became the first industrial power in Asia.
+
+topic: 7.2
+year: 1909
+event: Alfred Weber publishes his theory of where factories locate
+why: His least cost theory put transportation first.
+
+topic: 7.7
+year: 1913
+event: Henry Ford’s company begins using a moving assembly line
+why: It cut the time and cost of making a car.
+
+topic: 7.6
+year: 1944
+event: The International Monetary Fund is planned at a meeting in New Hampshire
+why: Countries wanted to prevent another worldwide depression.
+
+topic: 7.2
+year: 1956
+event: The first modern container ship sails from New Jersey to Texas
+why: Containers cut the cost of loading and changed where goods are made.
+
+topic: 7.5
+year: 1960
+event: Walt Rostow publishes The Stages of Economic Growth
+why: His model has five stages, based mostly on Western countries.
+
+topic: 7.5
+year: 1974
+event: Immanuel Wallerstein publishes the first volume on his world system theory
+why: He described one world economy with a core, semiperiphery and periphery.
+
+topic: 7.7
+year: 1980
+event: China opens its first special economic zones
+why: They drew foreign factories to cities such as Shenzhen.
+
+topic: 7.4
+year: 1983
+event: Grameen Bank, founded by Muhammad Yunus, becomes an official bank in Bangladesh
+why: It made small loans, mostly to women in villages.
+
+topic: 7.3
+year: 1990
+event: The United Nations publishes the first Human Development Index
+why: It added health and education to income.
+
+topic: 7.6
+year: 1995
+event: The World Trade Organization begins its work
+why: It replaced an older trade agreement that dated from the 1940s.
+
+topic: 7.6
+year: 2008
+event: A crisis that began in US housing spreads to banks around the world
+why: It showed how closely economies are linked.
+
+topic: 7.8
+year: 2015
+event: UN members adopt the 17 Sustainable Development Goals
+why: The goals cover poverty, health, education, equality and the environment.
+
+topic: 7.7
+year: 2020
+event: A pandemic closes factories and breaks supply chains around the world
+why: Companies that kept few parts in storage were hit hard.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 7.2, 7.5, 7.6, 7.8
+group: Jobs in the primary sector
+words: Farmer, Miner, Logger, Fisher
+why: These workers take resources from the Earth.
+group: Renewable energy
+words: Solar, Wind, Geothermal, Hydropower
+why: These sources do not run out when they are used.
+group: International trade groups
+words: Mercosur, OPEC, WTO, European Union
+why: Each one affects trade between countries.
+group: Stages in Rostow’s model
+words: Traditional society, Preconditions, Takeoff, Drive to maturity
+why: The fifth and last stage is high mass consumption.
+
+topic: 7.1, 7.2
+group: What early factories needed
+words: Coal, Iron, Investors, Workers
+why: These came together first in Britain.
+group: Jobs in the tertiary sector
+words: Nurse, Cashier, Pilot, Barber
+why: They provide services.
+group: Ways to move freight
+words: Barge, Pipeline, Cargo plane, Truck
+why: The cost of transportation shapes where factories go.
+group: Economic sectors past the third
+words: Quaternary, Quinary, Research, Top management
+why: The fourth sector is knowledge work, and the fifth is the highest decision makers.
+
+topic: 7.3, 7.4
+group: Used in the HDI
+words: Life expectancy, Mean school years, GNI per capita, Expected schooling
+why: The HDI combines health, education and income.
+group: Informal economy jobs
+words: Street vendor, Day laborer, Trash picker, Shoe shiner
+why: This work is often not registered or taxed.
+group: Barriers for women workers
+words: Wage gap, Glass ceiling, No child care, Bias in hiring
+why: Each one limits equal opportunity.
+group: What a microloan might buy
+words: Sewing machine, Goat, Food cart, Loom
+why: Each one can start a small business.
+
+topic: 7.5, 7.6
+group: Core countries
+words: Japan, Germany, United States, Canada
+why: They have high incomes and advanced industry.
+group: Theorists of development and trade
+words: Rostow, Wallerstein, Ricardo, Smith
+why: They tried to explain why some countries grow rich.
+group: Commodities
+words: Cocoa, Copper, Crude oil, Coffee
+why: Depending on one of these exports is risky.
+group: Ways to limit imports
+words: Tariff, Quota, Import ban, Embargo
+why: Each one makes it harder for foreign goods to enter.
+
+topic: 7.7, 7.8
+group: US cities that lost many factory jobs
+words: Detroit, Cleveland, Gary, Youngstown
+why: They are in the region known as the Rust Belt.
+group: Goals of the UN for development
+words: No poverty, Clean water, Gender equality, Zero hunger
+why: They are among the 17 Sustainable Development Goals.
+group: Why companies move work abroad
+words: Low wages, Tax breaks, Weak unions, New markets
+why: Each one can lower costs or raise sales.
+group: Environmental damage
+words: Smog, Oil spill, Deforestation, Acid rain
+why: Industry can cause each of these.
+
+topic: 7.2, 7.7
+group: High technology industries
+words: Software, Biotech, Robotics, Aerospace
+why: They depend on research and skilled workers.
+group: Places known for tech clusters
+words: Silicon Valley, Bangalore, Shenzhen, Austin
+why: Agglomeration draws companies together.
+group: Weber’s factory location ideas
+words: Transport cost, Labor cost, Agglomeration, Least cost
+why: His theory weighs these to find the cheapest site.
+group: Names for trade zones
+words: Free-trade, Special economic, Export processing, Duty-free
+why: Each has special rules to attract companies.
+
+topic: 7.3, 7.8
+group: Fossil fuels
+words: Coal, Petroleum, Natural gas, Diesel
+why: Burning them releases carbon dioxide.
+group: Ecotourism activities
+words: Bird watching, Snorkeling, Whale watching, Jungle hike
+why: They depend on healthy natural places.
+group: Social measures of development
+words: Literacy, Infant mortality, Fertility, Doctors per person
+why: They look at people’s lives, not only money.
+group: Ways to cut waste
+words: Recycle, Repair, Reuse, Compost
+why: Each one saves resources.
+
+topic: 7.1, 7.5, 7.6
+group: Early industrial machines
+words: Spinning jenny, Power loom, Steam engine, Water frame
+why: They moved work from homes into factories.
+group: Global organizations
+words: WTO, IMF, World Bank, United Nations
+why: They set rules or lend money across the world.
+group: Often called semiperiphery
+words: Brazil, Mexico, India, Turkey
+why: They have growing industry and middle incomes.
+group: Early industrial cities in Britain
+words: Manchester, Birmingham, Leeds, Glasgow
+why: They grew quickly in the 1800s.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 7.2
+picture: ap-jobs-by-sector.svg
+describe: Bar chart of the percent of workers in each kind of job in 2024. Ethiopia: 62 percent agriculture, 6 percent industry, 32 percent services. Vietnam: 27 percent agriculture, 33 percent industry, 40 percent services. United States: 2 percent agriculture, 19 percent industry, 79 percent services.
+credit: Chart made for this site. Data: International Labour Organization, modeled estimates.
+question: Based on the chart, which country is most likely the least developed?
+right: Ethiopia
+wrong: Vietnam
+wrong: The United States
+wrong: The chart can’t suggest an answer
+why: In less developed countries, most people work in agriculture, which is part of the primary sector.
+question: What best explains Vietnam’s large share of industrial jobs?
+right: Companies moved factories there for lower labor costs
+wrong: Most of its farmers retired at the same time
+wrong: It has more natural resources than any other country
+wrong: Its government closed most service businesses
+why: Electronics, clothing and shoe companies have built many factories in Vietnam as part of the new international division of labor.
+question: What usually happens to a country’s jobs as it develops?
+right: Workers move out of farming and into services
+wrong: Workers move out of services and into farming
+wrong: Industry takes over nearly all of the jobs
+wrong: The share of jobs in each sector becomes equal
+why: Machines replace farm labor, factories grow for a time, and then most new jobs are in services.
+write: Explain ONE reason that a country with most of its workers in agriculture may have a low gross national income per person.
+earns: Gives a specific reason, such as farming to feed a family or low prices for raw goods
+earns: Explains how that reason keeps incomes low
+example: Many farmers in these countries practice subsistence farming. They grow food for their own families and have little left to sell, so their work adds little money to the country’s total income.
+
+topic: 7.7
+text: A clothing company has its main office in New York, where workers design its shirts and plan its ads. The cotton is grown in India. The shirts are sewn in Bangladesh, in a factory near a port. The government there created a special zone where companies pay lower taxes and can bring in cloth without tariffs. Most of the workers who sew the shirts are women from rural areas.
+credit: Example written for this site, based on how many clothing companies work
+question: Why did the company most likely choose to sew its shirts in Bangladesh?
+right: Lower wages and taxes reduce its costs
+wrong: The most customers live near the factory
+wrong: Cotton can be grown only in that country
+wrong: The designers wanted to live near a port
+why: Sewing takes a lot of labor, so clothing companies look for places where wages are low.
+question: What is the special zone in this example called?
+right: An export processing zone
+wrong: An exclusive economic zone
+wrong: A central business district
+wrong: A growth pole
+why: Export processing zones attract foreign companies with low taxes and few tariffs. An exclusive economic zone is an area of the sea.
+question: In world systems theory, which job in this example belongs to the core?
+right: Designing the shirts
+wrong: Growing the cotton
+wrong: Sewing the shirts
+wrong: Loading the ship
+why: Core countries do the high-skill, high-wage work, such as design and advertising. The other jobs go to the periphery and semi-periphery.
+write: Explain ONE way that factories like this one can affect women in developing countries.
+earns: Describes a specific effect, such as earning a wage, moving to a city or unsafe work
+earns: Explains how the factory job causes it
+example: Factory jobs give many women their own income for the first time. Women who earn money often marry later, have fewer children and have more say in how their families spend money.
+
+topic: 7.4
+text: A woman in rural Kenya borrows $150 from a small lender. She has no bank account and owns no land, so a regular bank turned her down. She buys a sewing machine, makes school uniforms and pays the loan back in a year. She uses part of her profit to pay school fees for her two daughters.
+credit: Example written for this site, based on how small loans work
+question: What is this kind of loan called?
+right: Microcredit
+wrong: Foreign aid
+wrong: A tariff
+wrong: Foreign direct investment
+why: Microcredit, or a microloan, is a small loan to someone who can’t get one from a regular bank, often a woman starting a business.
+question: Which measure would most directly show progress toward equality for women in Kenya?
+right: The Gender Inequality Index
+wrong: The total population
+wrong: Gross domestic product
+wrong: The crude death rate
+why: The index compares women and men in reproductive health, political power, education and work.
+question: How could paying her daughters’ school fees affect the country over time?
+right: Birth rates would likely fall
+wrong: Life expectancy would likely fall
+wrong: Fewer women would work for pay
+wrong: More people would move to farms
+why: Women with more schooling tend to marry later, earn more and have fewer children.
+write: Explain ONE limit of using small loans to reduce poverty.
+earns: Describes a specific limit, such as high interest or too few customers
+earns: Explains why that limit keeps some borrowers from escaping poverty
+example: A business in a poor village may have few customers with money to spend. If sales are low, the borrower still has to pay back the loan with interest and can end up deeper in debt.
+
+topic: 7.5
+text: Two leaders disagree about how a developing country should grow. Leader A says every country can pass through the same stages, from farming to factories to a wealthy society that buys many goods. Leader B says wealthy countries stay rich by buying cheap raw materials from poorer ones, so poorer countries stay stuck.
+credit: Example written for this site, based on two theories of development
+question: Which theory does Leader A’s view match?
+right: Rostow’s stages of growth
+wrong: Dependency theory
+wrong: Weber’s least cost theory
+wrong: Central place theory
+why: Rostow argued that countries move through five stages, ending in high mass consumption.
+question: Which fact would best support Leader B?
+right: Many former colonies still export mostly raw goods
+wrong: South Korea grew rich by building its own industries
+wrong: Most countries now have more factories than in 1950
+wrong: Life expectancy has gone up in most countries
+why: Dependency theory says that trade patterns from the colonial era keep poorer countries tied to wealthier ones.
+question: What is a common criticism of Leader A’s view?
+right: It assumes every country starts with the same chances
+wrong: It says that no country can ever become wealthy
+wrong: It leaves out farming as a stage of development
+wrong: It claims that trade always makes countries poorer
+why: Rostow based his stages on Europe and the United States and paid little attention to colonialism and trade.
+write: Explain ONE strategy a developing country could use to grow its economy.
+earns: Names a specific strategy, such as new industries, tourism or trade agreements
+earns: Explains how it would bring in money or jobs
+example: A country could protect new local industries with tariffs on imports. Local factories would face less competition while they learn to make goods well, which creates jobs and keeps money in the country.
+
+=== CHARTS (for Skyline) ===
+
+topic: 7.2
+chart: Workers with service jobs
+number: #%
+unit: of all workers
+when: 2025
+credit: World Bank, International Labour Organization estimates
+think: Service jobs include teaching, selling, banking and nursing. As a country develops, work tends to move from farms to factories, and then to services.
+bar: Singapore
+amount: 85.9
+why: It has almost no farmland and is a center for banking and shipping.
+bar: United States
+amount: 79.6
+why: Many factories have closed or use machines, and about four in five people work in services.
+bar: Japan
+amount: 74
+why: It still makes a lot of goods, but most people work in offices, shops and care.
+bar: Mexico
+amount: 64.1
+why: It has shops, tourism and offices along with its factories.
+bar: China
+amount: 46.5
+why: Many people still work in factories and on farms.
+bar: Vietnam
+amount: 40.1
+why: It’s in the middle of moving from farms to factories.
+bar: India
+amount: 32.6
+why: Its tech companies are famous, but far more people work on farms.
+bar: Niger
+amount: 17.7
+why: Most people there farm or raise animals.
+question: Which jobs belong to the quaternary sector?
+right: Research and information work
+wrong: Mining and fishing
+wrong: Making cars and clothes
+wrong: Growing cotton and rice
+why: Primary jobs take things from the earth, secondary jobs make goods, and tertiary jobs are services. Quaternary work deals with knowledge.
+
+topic: 7.3
+chart: Income per person
+number: $#
+unit: a year
+when: 2025
+credit: World Bank, gross national income per person, adjusted for prices in each country
+think: This measure divides a country’s total income by its people. It’s adjusted because a dollar buys more in some places. It doesn’t show who gets the money.
+bar: Norway
+amount: 107670
+why: It has oil and gas, and only about 5.6 million people to share the income.
+bar: United States
+amount: 89890
+why: It has a huge economy built on technology, finance and other services.
+bar: South Korea
+amount: 64400
+why: It was poor in the 1950s and grew rich by making goods for export.
+bar: Mexico
+amount: 25050
+why: It’s a semi-periphery country with many factories that export to the United States.
+bar: South Africa
+amount: 16240
+why: It has mines and industry, but also one of the widest gaps between rich and poor.
+bar: India
+amount: 11680
+why: Its total economy is among the largest, but it’s shared by more than 1.4 billion people.
+bar: Kenya
+amount: 6910
+why: Many people farm or work in informal jobs, though its tech industry is growing.
+bar: Niger
+amount: 2140
+why: It’s landlocked and mostly desert, and most people farm.
+question: Why does the Human Development Index use more than income?
+right: Income alone doesn’t show health or education
+wrong: Income can’t be measured in poor countries
+wrong: Income is the same in most countries
+wrong: Income includes only money from farming
+why: The HDI adds life expectancy and schooling. A country can earn a lot and still have people who lack doctors and schools.
+
+topic: 7.3
+chart: Babies who die before their first birthday
+unit: for every 1,000 born
+when: 2024
+credit: World Bank, from UN agencies
+think: Geographers use this to measure development, because it shows whether families have clean water, food and doctors.
+bar: Nigeria
+amount: 69.8
+why: Many families live far from a clinic, and conflict makes care harder to reach.
+bar: Pakistan
+amount: 48.2
+why: Many mothers don’t get care before or after a birth, above all in rural areas.
+bar: Kenya
+amount: 34.2
+why: The rate has fallen a lot with vaccines and more births in clinics.
+bar: India
+amount: 23.3
+why: It has dropped fast as more babies are born in hospitals.
+bar: Mexico
+amount: 12.1
+why: Most families have basic care, but poor rural areas lag behind.
+bar: United States
+amount: 5.5
+why: It’s higher than in most rich countries, partly because care isn’t equal for everyone.
+bar: Japan
+amount: 1.8
+why: Everyone has health coverage, and mothers get many checkups.
+question: What usually lowers this number the most?
+right: Clean water, vaccines and care for mothers
+wrong: Bigger factories in the largest cities
+wrong: Fewer girls going to school
+wrong: Selling more raw materials to other countries
+why: Simple care saves the most babies. Educating girls helps too, since mothers with more schooling tend to have healthier children.
+
+topic: 7.4
+chart: Seats in the legislature held by women
+number: #%
+unit: of seats
+when: 2025
+credit: World Bank, Inter-Parliamentary Union, lower or only house
+think: The Gender Inequality Index counts women in government along with health, schooling and jobs. Being rich doesn’t guarantee a high number. Some countries set quotas.
+bar: Rwanda
+amount: 64
+why: Its constitution saves at least 30% of seats for women, and voters have chosen many more.
+bar: Mexico
+amount: 50
+why: The law makes parties run as many women as men.
+bar: United States
+amount: 29
+why: It has no quota, and the number has grown slowly.
+bar: Japan
+amount: 16
+why: It’s a rich country, but politics there has long been run by men.
+bar: Nigeria
+amount: 4
+why: It has no quota, and few parties choose women to run.
+question: What does this chart show about development and gender equality?
+right: A richer country isn’t always more equal
+wrong: Only rich countries elect women
+wrong: Quotas keep women out of government
+wrong: Every country is moving at the same speed
+why: Rwanda has a much lower income than Japan, but far more women make its laws. That’s why the UN measures gender inequality separately.
+
+topic: 7.6
+chart: Goods and services sold to other countries
+number: #%
+unit: of the economy
+when: 2025
+credit: World Bank, exports as a percent of gross domestic product
+think: Small countries often depend on trade more than large ones do. A country that buys parts and ships them out again can even export more than its whole economy produces.
+bar: Singapore
+amount: 177.9
+why: It’s a port that brings goods in and ships them out again, so exports top 100%.
+bar: Vietnam
+amount: 98.2
+why: Phone and clothing companies moved factories there to sell to the world.
+bar: South Korea
+amount: 46
+why: It sells chips, cars and ships all over the world.
+bar: Germany
+amount: 40.1
+why: It sells cars and machines, much of it to its neighbors in the European Union.
+bar: South Africa
+amount: 29.9
+why: It sells gold, platinum and coal.
+bar: China
+amount: 21.1
+why: It exports more than any other country, but its own market is huge too.
+bar: Pakistan
+amount: 10
+why: It sells mostly cloth and clothing, and exports are a small part of the economy.
+question: What is one risk of depending heavily on exports?
+right: A slump in other countries costs you jobs at home
+wrong: Other countries can’t sell anything to you
+wrong: Your factories have to stop using machines
+wrong: Your farmers are no longer allowed to grow food
+why: When buyers in other countries cut back or add tariffs, orders dry up. Big home markets can soften the blow.
+
+topic: 7.7
+chart: Manufacturing
+number: #%
+unit: of the economy
+when: 2024
+credit: World Bank, manufacturing as a percent of gross domestic product
+think: Companies have moved factories to places with lower wages, good ports and special economic zones. Older industrial countries have lost factories.
+bar: South Korea
+amount: 26.7
+why: Large companies such as Samsung and Hyundai make chips, ships and cars.
+bar: China
+amount: 24.8
+why: Special economic zones brought in factories that sell to the whole world.
+bar: Mexico
+amount: 20.1
+why: Maquiladoras near the border make goods for the United States.
+bar: Germany
+amount: 18.1
+why: It kept many factories by making high-value goods such as cars and machines.
+bar: India
+amount: 13.2
+why: It grew more through services, such as call centers and software.
+bar: United States
+amount: 9.9
+why: Factories still make a lot, but services make up most of the economy.
+bar: Ethiopia
+amount: 4.4
+why: Most of its economy is still farming and services.
+question: What is outsourcing?
+right: Paying another company to do work, often in another country
+wrong: Moving a factory closer to its raw materials
+wrong: Selling extra goods to a country at a loss
+wrong: Training workers for a new kind of job
+why: Companies outsource to cut costs. It created jobs in the semi-periphery and periphery, and it cost jobs in older industrial regions.

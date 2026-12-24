@@ -1,0 +1,2886 @@
+# US History, Period 8: 1945–1980
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 8.1 Contextualizing Period 8
+
+topic: 8.1
+question: Which rivalry shaped US foreign policy from 1945 to 1980?
+right: The United States and the Soviet Union
+wrong: The United States and Great Britain
+wrong: The United States and West Germany
+wrong: The United States and Spain
+why: The two superpowers led opposing sides in the Cold War.
+
+topic: 8.1
+question: Which change shaped American society between 1945 and 1980?
+right: New movements demanded civil rights
+wrong: Most families left suburbs for the cities
+wrong: The government ended aid to other countries
+wrong: The birth rate fell in every decade
+why: Civil rights activism inspired other movements for equality.
+
+topic: 8.1
+question: How did the US role in the world after 1945 differ from its role after World War I?
+right: It took on lasting global leadership
+wrong: It pulled back from Europe and Asia
+wrong: It refused to join the United Nations
+wrong: It gave its navy to its allies
+why: After World War I the Senate rejected the League of Nations. After 1945 the US joined alliances and kept troops overseas.
+
+topic: 8.1
+question: Which mood did rapid economic growth encourage in the years after World War II?
+right: Optimism about the future
+wrong: Fear of another bank panic
+wrong: Anger at returning veterans
+wrong: Doubt that science was useful
+why: Jobs, homes and new goods made many Americans hopeful, though not everyone shared in the gains.
+
+topic: 8.1
+question: Which debate did Cold War policies start inside the United States?
+right: How much power the federal government should have
+wrong: Whether the states should print their own money
+wrong: Whether to bring back limits on alcohol
+wrong: How to divide western land among settlers
+why: Loyalty checks, secret programs and undeclared wars all raised questions about government power.
+
+topic: 8.1
+question: Which promises did postwar civil rights activists say the nation had not kept?
+right: The equal rights promised in Reconstruction
+wrong: The land promised by the Homestead Act
+wrong: The pensions promised by the New Deal
+wrong: The free trade promised by the Open Door
+why: The 14th and 15th Amendments promised equal protection and voting rights, but segregation continued.
+
+# 8.2 The Cold War from 1945 to 1980
+
+topic: 8.2
+question: What was the goal of containment?
+right: To stop communism from spreading to new countries
+wrong: To force the Soviet Union to give up all of its land
+wrong: To keep nuclear waste in safe storage
+wrong: To limit the number of immigrants to the US
+why: The policy shaped decisions from the Truman Doctrine through the Vietnam War.
+
+topic: 8.2
+question: What did the Marshall Plan do?
+right: It sent aid to rebuild Western Europe
+wrong: It divided Korea into two countries
+wrong: It created the first nuclear submarines
+wrong: It set up the state of Israel
+why: Leaders hoped stronger economies would resist communism.
+
+topic: 8.2
+question: What did the treaty that created NATO in 1949 say?
+right: Members would defend one another if attacked
+wrong: Members would share one currency and one army
+wrong: Members would give up nuclear weapons
+wrong: Members would control the price of oil
+why: The US joined Canada and Western European nations in the alliance.
+
+topic: 8.2
+question: How did the Korean War end in 1953?
+right: With an armistice that left Korea divided
+wrong: With all of Korea allied with the US
+wrong: With all of Korea under communist rule
+wrong: With free elections in both Koreas
+why: The border settled near the 38th parallel, close to where the war began.
+
+topic: 8.2
+question: What was détente in the 1970s?
+right: A period of eased tension with the Soviet Union
+wrong: A buildup of nuclear weapons by both superpowers
+wrong: A plan to send more troops to Vietnam
+wrong: A trade ban on all communist countries
+why: It included arms control talks such as SALT I.
+
+topic: 8.2
+question: How did the US respond when the Soviets blocked roads and rail lines into West Berlin in 1948?
+right: It flew in food and fuel for almost a year
+wrong: It sent tanks to break through the blockade
+wrong: It gave the city up to East Germany
+wrong: It asked the UN to divide the city again
+why: The Berlin Airlift supplied the city without starting a war. The Soviets ended the blockade in 1949.
+
+topic: 8.2
+question: Why did President Truman remove General MacArthur from command in Korea in 1951?
+right: He publicly challenged the plan for a limited war
+wrong: He refused to send troops ashore at Inchon
+wrong: He agreed to a truce without permission
+wrong: He urged the US to leave Asia at once
+why: MacArthur wanted to widen the war to China. Truman upheld civilian control of the military.
+
+topic: 8.2
+question: What does collective security mean?
+right: Nations agree to protect one another
+wrong: One nation protects itself without allies
+wrong: Every nation gives up its army
+wrong: Rival nations share their secrets
+why: NATO, founded in 1949, is an example.
+
+topic: 8.2
+question: What was one result of the policy of détente?
+right: Agreements to limit nuclear weapons
+wrong: The end of communist rule in China
+wrong: The reunion of East and West Germany
+wrong: The breakup of the NATO alliance
+why: The US and the Soviet Union signed the first SALT agreement in 1972.
+
+# 8.3 The Red Scare
+
+topic: 8.3
+question: What did Senator Joseph McCarthy become known for?
+right: Making unproven claims about communists
+wrong: Writing the law that ended school segregation
+wrong: Leading US troops in the Korean War
+wrong: Arguing for friendship with the Soviet Union
+why: His influence collapsed after televised hearings in 1954.
+
+topic: 8.3
+question: What did the House Un-American Activities Committee investigate?
+right: People suspected of communist ties
+wrong: Companies that polluted rivers and lakes
+wrong: Police officers who attacked marchers
+wrong: Factories that hired children
+why: Its hearings on Hollywood led studios to blacklist writers and actors.
+
+topic: 8.3
+question: Why were many Americans afraid of communist spies around 1950?
+right: The Soviets had tested a bomb, and China was now communist
+wrong: Soviet troops had landed on the coast of Alaska and nearby islands
+wrong: A communist had won the presidential election in 1948
+wrong: Congress had voted to join the Soviet bloc
+why: Real spy cases, such as that of Julius and Ethel Rosenberg, added to the fear.
+
+topic: 8.3
+question: What did loyalty programs under President Truman check?
+right: Whether federal workers had communist ties
+wrong: Whether soldiers had finished their service
+wrong: Whether voters had joined a political party
+wrong: Whether companies paid their taxes on time
+why: Thousands of workers were investigated, and some lost their jobs.
+
+topic: 8.3
+question: How did Democrats and Republicans compare on communism in the early Cold War?
+right: Both supported containing it
+wrong: Both wanted to end all defense spending
+wrong: Only Democrats opposed the Soviet Union
+wrong: Neither party thought it was a concern
+why: They argued over methods, not the basic goal.
+
+topic: 8.3
+question: What happened to the Hollywood Ten?
+right: They were jailed for refusing to answer Congress
+wrong: They won awards for films that praised the FBI
+wrong: They were sent to the Soviet Union as spies
+wrong: They became advisers to Senator McCarthy
+why: These writers and directors would not tell a House committee whether they were communists.
+
+topic: 8.3
+question: Why did Senator McCarthy lose his influence in 1954?
+right: Televised hearings showed him bullying witnesses
+wrong: The Soviet Union admitted sending him false lists
+wrong: He was found guilty of spying for China
+wrong: The Supreme Court removed him from the Senate
+why: Millions watched the Army-McCarthy hearings. The Senate then voted to condemn his conduct.
+
+topic: 8.3
+question: Which concern did critics of the Red Scare raise?
+right: It threatened freedom of speech and association
+wrong: It did too much to protect accused people
+wrong: It gave labor unions too much power
+wrong: It made the country forget about communism
+why: People lost jobs over their beliefs, their friends or accusations nobody proved.
+
+# 8.4 Economy after 1945
+
+topic: 8.4
+question: How did the GI Bill help veterans of World War II?
+right: It helped pay for college, training and home loans
+wrong: It gave each veteran 160 acres of land
+wrong: It promised each veteran a job with the government
+wrong: It let veterans vote at age 18
+why: Many Black veterans were denied the same benefits in practice.
+
+topic: 8.4
+question: What helped suburbs grow quickly after World War II?
+right: New highways and low-cost home loans
+wrong: A sharp drop in the birth rate
+wrong: A lack of jobs in large cities
+wrong: New laws that ended segregated housing
+why: The 1956 Interstate Highway Act made commuting by car easier.
+
+topic: 8.4
+question: What was the Sun Belt?
+right: The fast-growing South and West
+wrong: The farm region damaged by drought in the 1930s
+wrong: The northern factory region that lost jobs
+wrong: A chain of military bases in the Pacific
+why: Defense jobs, air conditioning and lower costs drew people there.
+
+topic: 8.4
+question: What was the baby boom?
+right: A sharp rise in births after World War II
+wrong: A rise in the price of children’s goods
+wrong: A drop in family size during the 1950s
+wrong: A program that paid families to have children
+why: It increased demand for homes, schools and consumer goods.
+
+topic: 8.4
+question: How did housing policy affect many Black families after World War II?
+right: They were often refused loans and homes in new suburbs
+wrong: They were given the first choice of new suburban homes
+wrong: They were required by law to move to the countryside
+wrong: They were paid to sell their homes to veterans
+why: Redlining and discrimination limited the wealth many families could build.
+
+topic: 8.4
+question: How did the Interstate Highway Act of 1956 affect the economy?
+right: It made travel, trade and suburban life easier
+wrong: It moved most freight back onto canals
+wrong: It cut the number of cars that Americans bought
+wrong: It brought more shoppers into old downtowns
+why: The law paid for about 41,000 miles of highway. Many roads also cut through city neighborhoods, often Black ones.
+
+topic: 8.4
+question: Why did the Sun Belt attract so many people and businesses after 1945?
+right: Defense jobs, warm weather and lower taxes
+wrong: Large coal mines and steel mills
+wrong: Strong unions and high factory wages
+wrong: Free farmland given out by Congress
+why: Growth in the South and West also gave those regions more seats in Congress.
+
+topic: 8.4
+question: How did federal spending help the economy grow in the 1950s?
+right: It paid for defense, highways and education
+wrong: It bought most of the nation’s farms
+wrong: It took over the car and steel industries
+wrong: It gave every family a monthly income
+why: Private business, the baby boom and new technology also drove growth.
+
+# 8.5 Culture after 1945
+
+topic: 8.5
+question: How did television affect the culture of the 1950s?
+right: It spread shared images of family life
+wrong: It made movies and radio illegal
+wrong: It was used only for government news
+wrong: It reached only people in large cities
+why: Critics said mass culture pushed people to conform.
+
+topic: 8.5
+question: What did Beat writers such as Jack Kerouac criticize?
+right: Conformity and materialism
+wrong: Jazz music and poetry
+wrong: Civil rights marches
+wrong: The end of the military draft
+why: The Beats challenged mainstream values in the 1950s.
+
+topic: 8.5
+question: How did rock and roll challenge the culture of the 1950s?
+right: It appealed to young people across racial lines
+wrong: It was performed only in concert halls for adults
+wrong: It urged teenagers to follow their parents’ rules
+wrong: It replaced television in most American homes
+why: It drew on Black rhythm and blues, and some adults saw it as a threat.
+
+topic: 8.5
+question: Why did some people criticize new suburbs such as Levittown?
+right: Homes and lifestyles there seemed too much alike
+wrong: Houses there cost more than most city mansions
+wrong: Families there had no access to roads or cars
+wrong: Builders there refused to use modern methods
+why: Many of these communities also refused to sell to Black families.
+
+topic: 8.5
+question: What did art and writing by critics of 1950s culture often attack?
+right: Pressure to fit in
+wrong: Too much government support for poets
+wrong: The spread of communism in schools
+wrong: The return of silent films
+why: Artists, intellectuals and young rebels pushed back against conformity.
+
+topic: 8.5
+question: Which statement best describes mass culture in the 1950s?
+right: People in every region saw the same shows and ads
+wrong: Each region kept its own movies and music
+wrong: Most families refused to buy brand name goods
+wrong: Radio and film were limited to big cities
+why: National television and advertising made American culture more alike from place to place.
+
+topic: 8.5
+question: How did magazines and television of the 1950s usually show the ideal woman?
+right: As a full-time wife and mother
+wrong: As a leader in national politics
+wrong: As a factory worker or welder
+wrong: As a college professor or lawyer
+why: In reality, the number of married women with paid jobs grew during the decade.
+
+# 8.6 Early Steps in the Civil Rights Movement (1940s and 1950s)
+
+topic: 8.6
+question: What did the Supreme Court decide in Brown v. Board of Education (1954)?
+right: Segregated public schools were unconstitutional
+wrong: Segregation was legal if the schools were equal in quality
+wrong: Schools had to teach evolution
+wrong: Schools could not require daily prayer
+why: The ruling rejected “separate but equal” in public education.
+
+topic: 8.6
+question: What did the Montgomery Bus Boycott show?
+right: Organized, peaceful protest could defeat segregation
+wrong: Bus companies could ignore the rulings of federal courts
+wrong: Violence was the only way to win lasting change
+wrong: Northern cities had no segregation
+why: The boycott began after the arrest of Rosa Parks in December 1955.
+
+topic: 8.6
+question: What did President Truman order in 1948?
+right: The desegregation of the armed forces
+wrong: The desegregation of all restaurants
+wrong: The end of the poll tax
+wrong: The start of affirmative action in colleges
+why: Executive Order 9981 called for equal treatment in the military.
+
+topic: 8.6
+question: What did the Little Rock Nine do in 1957?
+right: They integrated a high school in Arkansas
+wrong: They led a bus boycott in Alabama
+wrong: They argued a case before the Supreme Court
+wrong: They organized sit-ins at lunch counters in North Carolina
+why: President Eisenhower sent federal troops to protect them.
+
+topic: 8.6
+question: How did many white Southern leaders respond to Brown v. Board of Education?
+right: They called for massive resistance to integration
+wrong: They integrated every school within a single year
+wrong: They asked the Court to rule on buses as well
+wrong: They closed all of their colleges to every student
+why: Some places shut public schools instead of integrating them.
+
+topic: 8.6
+question: Why did the NAACP focus on court cases in the 1940s and 1950s?
+right: To use the 14th Amendment against segregation
+wrong: To raise money by winning large fines
+wrong: To avoid working with Black lawyers
+wrong: To delay changes in southern schools
+why: Thurgood Marshall and other lawyers won a string of cases that led to Brown v. Board of Education.
+
+topic: 8.6
+question: What did the Court’s 1955 order to desegregate schools with “all deliberate speed” allow?
+right: Many districts to delay for years
+wrong: Every school to integrate by fall
+wrong: States to shut down the NAACP
+wrong: Congress to overrule the Court
+why: The order set no deadline, so progress was slow.
+
+topic: 8.6
+question: How did World War II help the civil rights movement grow?
+right: Black veterans came home determined to win equal rights
+wrong: The army ended segregation on its first day
+wrong: Southern states dropped their voting tests in thanks
+wrong: The war closed the northern factories that hired Black workers
+why: Fighting for freedom abroad made unequal treatment at home harder to accept.
+
+# 8.7 America as a World Power
+
+topic: 8.7
+question: Why did the US support some undemocratic governments during the Cold War?
+right: They opposed communism
+wrong: They had joined the Soviet bloc
+wrong: They were required to by the Constitution
+wrong: They refused US aid
+why: The US also backed coups, such as those in Iran in 1953 and Guatemala in 1954.
+
+topic: 8.7
+question: What caused the Cuban Missile Crisis of 1962?
+right: Soviet missiles were placed in Cuba
+wrong: The US placed missiles in Cuba
+wrong: The US sold missiles to Cuba
+wrong: Spain tried to take back Cuba
+why: The crisis ended when the Soviets agreed to remove the missiles.
+
+topic: 8.7
+question: What did President Eisenhower warn about in his 1961 farewell address?
+right: The power of the military-industrial complex
+wrong: The dangers of spending too little on the military
+wrong: The growth of the suburbs
+wrong: The end of the gold standard
+why: He worried about the influence of the military and arms makers working together.
+
+topic: 8.7
+question: Why did many new nations in Africa and Asia stay nonaligned in the Cold War?
+right: They did not want to be controlled by either side
+wrong: They had already joined a secret alliance with NATO
+wrong: They had no contact with the Soviet Union
+wrong: They were still ruled by European empires
+why: The US and the Soviet Union competed to win them as allies.
+
+topic: 8.7
+question: What did the CIA help do in Iran in 1953 and Guatemala in 1954?
+right: Overthrow elected governments
+wrong: Build schools and highways for farmers
+wrong: Hold the first free elections there
+wrong: Stop an invasion by the Soviet army
+why: US leaders feared communist influence and wanted to protect business interests.
+
+topic: 8.7
+question: What was the Peace Corps, started in 1961, meant to do?
+right: Send volunteers to help developing nations
+wrong: Train soldiers for service in Europe
+wrong: Patrol the border between the two Germanys
+wrong: Collect weapons from new nations
+why: President Kennedy also hoped it would win friends for the US in the Cold War.
+
+topic: 8.7
+question: What happened at the Bay of Pigs in 1961?
+right: Exiles backed by the CIA failed to topple Castro
+wrong: Soviet ships attacked a US naval base
+wrong: The US and Cuba signed a trade treaty
+wrong: Castro’s army invaded the coast of Florida
+why: The defeat pushed Fidel Castro closer to the Soviet Union.
+
+topic: 8.7
+question: What did the Camp David Accords of 1978 lead to?
+right: Peace between Egypt and Israel
+wrong: An end to the war in Vietnam
+wrong: The return of the Panama Canal
+wrong: A US alliance with Iran
+why: President Carter hosted the talks between Anwar Sadat and Menachem Begin.
+
+# 8.8 The Vietnam War
+
+topic: 8.8
+question: What did the 1964 Gulf of Tonkin Resolution do?
+right: It let the president expand military action in Vietnam
+wrong: It ended the draft
+wrong: It recognized North Vietnam as an independent country
+wrong: It ordered all US troops to come home
+why: Congress passed it after reported attacks on US ships.
+
+topic: 8.8
+question: How did the 1968 Tet Offensive affect Americans?
+right: Many doubted the war was nearly won
+wrong: Most came to believe the war had ended
+wrong: Many called for a second front in Korea
+wrong: Most stopped following news of the war
+why: The attacks failed militarily for the communists but shocked the American public.
+
+topic: 8.8
+question: What did the War Powers Act of 1973 try to do?
+right: Limit a president’s power to wage war
+wrong: Give the president full control of the army
+wrong: Bring back the draft for men over 30
+wrong: Give the Supreme Court the power to declare war
+why: It was a response to the Vietnam War.
+
+topic: 8.8
+question: What was the domino theory?
+right: If one country fell to communism, its neighbors would follow
+wrong: If one bank failed, every other bank would close
+wrong: If one city integrated its schools, others would do the same
+wrong: If one nation gained the bomb, all others would give theirs up
+why: It was used to justify US involvement in Vietnam.
+
+topic: 8.8
+question: What happened in Vietnam in 1975?
+right: Communist forces took over the South
+wrong: The US won and brought its troops home in victory
+wrong: The country was divided for the first time
+wrong: France returned to rule its former colony
+why: The war had taken the lives of about 58,000 Americans and millions of Vietnamese people.
+
+topic: 8.8
+question: Why did the US first send aid and advisers to South Vietnam in the 1950s?
+right: To stop the spread of communism in Asia
+wrong: To win control of the region’s oil
+wrong: To help France keep Algeria
+wrong: To punish Japan for World War II
+why: Leaders applied the policy of containment to Vietnam after France withdrew.
+
+topic: 8.8
+question: What did the Pentagon Papers show when they were published in 1971?
+right: Leaders had misled the public about Vietnam
+wrong: The war had been approved by the voters
+wrong: North Vietnam had offered to surrender
+wrong: The army had won every battle it fought
+why: The secret Defense Department study made many Americans trust the government less.
+
+topic: 8.8
+question: Why did the US find it hard to defeat the Viet Cong?
+right: They used guerrilla tactics and blended in with villagers
+wrong: They had more planes and tanks than the US
+wrong: They fought only in large battles on open ground
+wrong: They stayed inside the borders of China
+why: The jungle, local support and supply lines through Laos and Cambodia also helped them.
+
+topic: 8.8
+question: Why did the 1970 move into Cambodia cause protests in the US?
+right: It seemed to widen a war Nixon had promised to end
+wrong: It broke an alliance between the US and Cambodia
+wrong: It took soldiers away from the Korean War
+wrong: It brought the draft back after ten years
+why: Students at hundreds of colleges went on strike, and protesters were killed at Kent State and Jackson State.
+
+# 8.9 The Great Society
+
+topic: 8.9
+question: What was the main goal of Lyndon Johnson’s Great Society?
+right: To reduce poverty and racial injustice
+wrong: To cut the size of the federal government
+wrong: To win the space race within a year
+wrong: To return power to the states
+why: It built on the idea that government could solve social problems.
+
+topic: 8.9
+question: Which programs began in 1965 to help pay for health care?
+right: Medicare and Medicaid
+wrong: Social Security and welfare
+wrong: The CCC and the WPA
+wrong: Head Start and the Peace Corps
+why: Medicare serves mainly older people. Medicaid serves people with low incomes.
+
+topic: 8.9
+question: What did the Immigration and Nationality Act of 1965 change?
+right: It ended the national origins quota system
+wrong: It banned most immigration from Latin America
+wrong: It gave land to new immigrants
+wrong: It closed the border to war refugees
+why: Immigration from Asia and Latin America rose in the following decades.
+
+topic: 8.9
+question: What did Michael Harrington’s “The Other America” (1962) help reveal?
+right: Millions lived in poverty in a rich nation
+wrong: Most Americans no longer watched television
+wrong: The Soviet Union had more factories than the US
+wrong: Suburbs were growing faster than most cities
+why: The book helped shape the War on Poverty.
+
+topic: 8.9
+question: What was the purpose of Head Start, begun in 1965?
+right: To give poor children early education
+wrong: To train astronauts for the moon landing
+wrong: To pay the college costs of returning Vietnam veterans
+wrong: To help small businesses open stores in city centers
+why: It was part of the War on Poverty.
+
+topic: 8.9
+question: Which belief was at the heart of 1960s liberalism?
+right: Government can solve social problems at home
+wrong: Government should leave the economy alone
+wrong: States should decide who may vote
+wrong: The US should avoid all foreign alliances
+why: Liberals of the time also supported the fight against communism abroad.
+
+topic: 8.9
+question: How did immigration change after the 1965 immigration law took effect?
+right: More people came from Asia and Latin America
+wrong: More people came from Great Britain and Germany
+wrong: Fewer people came than in the 1930s
+wrong: Only people with jobs in farming could come
+why: The law gave preference to relatives of people already in the US and to people with needed skills.
+
+topic: 8.9
+question: What made it harder for President Johnson to pay for the Great Society?
+right: The rising cost of the Vietnam War
+wrong: The end of the federal income tax
+wrong: A ban on spending for education
+wrong: A steep drop in the nation’s population
+why: The war took money, attention and political support.
+
+# 8.10 The African American Civil Rights Movement (1960s)
+
+topic: 8.10
+question: What did the Civil Rights Act of 1964 ban?
+right: Discrimination in public places and in hiring
+wrong: Poll taxes in state elections
+wrong: The drafting of college students
+wrong: Segregation in the armed forces
+why: It covered discrimination based on race, color, religion, sex and national origin.
+
+topic: 8.10
+question: What was the main goal of the Voting Rights Act of 1965?
+right: To end barriers that kept Black citizens from voting
+wrong: To lower the voting age to 18
+wrong: To let women vote for the first time
+wrong: To let states run elections without any federal oversight
+why: The act banned literacy tests and followed the marches from Selma to Montgomery.
+
+topic: 8.10
+question: How did Malcolm X’s early message differ from Martin Luther King Jr.’s?
+right: He questioned nonviolence and stressed Black self-reliance
+wrong: He argued that lawsuits were the best way to end segregation
+wrong: He relied only on cases in federal court
+wrong: He wanted Black and white schools combined faster
+why: Debates over goals and methods grew within the movement during the 1960s.
+
+topic: 8.10
+question: What was the purpose of the 1963 March on Washington?
+right: To demand jobs and civil rights laws
+wrong: To protest the war in Vietnam
+wrong: To support a tax cut for large businesses
+wrong: To call for lowering the voting age to 18
+why: Martin Luther King Jr. gave his “I Have a Dream” speech there.
+
+topic: 8.10
+question: What tactic did students use at a Greensboro lunch counter in 1960?
+right: A sit-in
+wrong: A hunger strike
+wrong: A lawsuit
+wrong: A bus boycott
+why: Similar protests soon spread to other Southern cities.
+
+topic: 8.10
+question: What was the goal of Freedom Summer in 1964?
+right: To register Black voters in Mississippi
+wrong: To integrate swimming pools in Chicago
+wrong: To raise pay for garbage workers in Memphis
+wrong: To end the draft for college students
+why: Volunteers faced beatings, bombings and murder.
+
+topic: 8.10
+question: How did the 24th Amendment, ratified in 1964, protect voters?
+right: It banned poll taxes in federal elections
+wrong: It lowered the voting age to 18
+wrong: It ended the use of voting machines
+wrong: It required voters to pass a reading test
+why: Poll taxes had kept many poor people, Black and white, from voting.
+
+topic: 8.10
+question: What did the Supreme Court rule in Miranda v. Arizona (1966)?
+right: Police must tell suspects about their rights
+wrong: Schools may not hold official prayers
+wrong: States must draw equal voting districts
+wrong: Couples may marry across racial lines
+why: The Warren Court widened the rights of people accused of crimes.
+
+topic: 8.10
+question: What did the Black Panther Party do in the 1960s?
+right: It armed for self-defense and ran free breakfast programs
+wrong: It worked to bring back separate schools in the South
+wrong: It told members to wait for Congress to act
+wrong: It ran the 1955 bus boycott in Montgomery
+why: The party began in Oakland, California, in 1966.
+
+# 8.11 The Civil Rights Movement Expands
+
+topic: 8.11
+question: What did Cesar Chavez and Dolores Huerta organize for?
+right: Better pay and conditions for farmworkers
+wrong: The return of land to American Indians in California
+wrong: An end to the Vietnam War
+wrong: Equal pay for office workers
+why: Their union led a national boycott of grapes.
+
+topic: 8.11
+question: What does Title IX of 1972 ban?
+right: Sex discrimination in federally funded education
+wrong: Racial segregation in the sale and rental of housing
+wrong: Age limits for people holding public office
+wrong: Child labor in farm work
+why: It greatly expanded school sports for girls and women.
+
+topic: 8.11
+question: What did the American Indian Movement demand?
+right: Respect for treaty rights and self-determination
+wrong: An end to reservations and tribal governments
+wrong: More boarding schools for Native children
+wrong: Higher taxes on tribal land
+why: Protests included the 1973 occupation of Wounded Knee.
+
+topic: 8.11
+question: What did Betty Friedan’s “The Feminine Mystique” (1963) argue?
+right: Many women felt limited by the role of housewife
+wrong: Women should leave politics to their husbands
+wrong: Women had already gained full equality at work
+wrong: Most women were happiest when they stayed at home
+why: The book helped inspire a new wave of the women’s movement.
+
+topic: 8.11
+question: Why is the 1969 Stonewall uprising remembered?
+right: It helped energize the gay rights movement
+wrong: It led directly to the end of the Vietnam War
+wrong: It was the first sit-in against segregated restaurants
+wrong: It forced Congress to pass the Voting Rights Act
+why: People at a New York City bar resisted a police raid.
+
+topic: 8.11
+question: What did the Chicano movement work for?
+right: Better schools, political power and cultural pride
+wrong: An end to all immigration from Mexico
+wrong: The return of the national origins quotas
+wrong: Lower pay for workers without papers
+why: Students in East Los Angeles walked out of class in 1968 to demand better schools.
+
+topic: 8.11
+question: Why did the Equal Rights Amendment fail?
+right: Too few states ratified it before the deadline
+wrong: The president refused to sign it into law
+wrong: The Supreme Court ruled it unconstitutional
+wrong: Voters rejected it in a national election
+why: Phyllis Schlafly led a campaign against it. It needed 38 states and reached 35 by the deadline.
+
+topic: 8.11
+question: What did the National Organization for Women, founded in 1966, demand?
+right: Equal treatment in jobs, pay and law
+wrong: A return to traditional family roles
+wrong: Separate colleges for women in each state
+wrong: A women’s army for the Vietnam War
+why: Its founders wanted laws against sex discrimination in hiring to be enforced.
+
+# 8.12 Youth Culture of the 1960s
+
+topic: 8.12
+question: What did the counterculture of the 1960s reject?
+right: The values of older generations
+wrong: Music festivals and communal living
+wrong: Opposition to the Vietnam War
+wrong: New styles of clothing and art
+why: Many young people questioned tradition, authority and materialism.
+
+topic: 8.12
+question: What did many college students protest in the late 1960s?
+right: The Vietnam War and the draft
+wrong: The building of the interstate highways
+wrong: The creation of Medicare for older people
+wrong: The admission of Hawaii and Alaska as states
+why: Protests grew as the war expanded.
+
+topic: 8.12
+question: Why did some on the left criticize liberal leaders in the 1960s?
+right: They thought reforms on race and poverty did too little
+wrong: They wanted lower taxes for large corporations
+wrong: They believed the government had ended the war too soon
+wrong: They thought civil rights laws should be repealed
+why: Groups such as Students for a Democratic Society wanted deeper change.
+
+topic: 8.12
+question: What happened at Kent State University in May 1970?
+right: National Guard troops shot and killed student protesters
+wrong: Students ended their protests after talks with the president
+wrong: The president announced the end of the Vietnam War
+wrong: Civil rights leaders founded a new national party
+why: Four students died, and protests spread to campuses across the country.
+
+topic: 8.12
+question: How did the counterculture change everyday American life?
+right: Dress and manners became more informal
+wrong: Most people moved to farms and gave up cars
+wrong: Traditional gender roles became stricter than before
+wrong: Young people stopped listening to popular music
+why: It also brought more open debate about sexual norms.
+
+topic: 8.12
+question: What was the main idea behind Students for a Democratic Society?
+right: Ordinary people should help make decisions
+wrong: Colleges should train more army officers
+wrong: Government should be led only by experts
+wrong: Young people should stay out of politics
+why: Its 1962 Port Huron Statement called this participatory democracy.
+
+topic: 8.12
+question: What did the Free Speech Movement at Berkeley in 1964 protest?
+right: Limits on political activity on campus
+wrong: The high price of student housing
+wrong: The admission of women to the college
+wrong: The use of computers in classrooms
+why: Many of its leaders had worked in the civil rights movement.
+
+# 8.13 The Environment and Natural Resources from 1968 to 1980
+
+topic: 8.13
+question: Rachel Carson’s 1962 book “Silent Spring” warned about what?
+right: The harm done by pesticides
+wrong: The spread of nuclear weapons
+wrong: The loss of small farms
+wrong: The noise of modern cities
+why: The book helped inspire the modern environmental movement.
+
+topic: 8.13
+question: What event contributed to the US gasoline shortage of 1973?
+right: An oil embargo by Arab producers
+wrong: A fire at the largest US refinery
+wrong: A ban on cars in major cities
+wrong: A strike by all US truck drivers
+why: The embargo pushed the US to think about a national energy policy.
+
+topic: 8.13
+question: What was the Environmental Protection Agency created in 1970 to do?
+right: Set and enforce pollution rules
+wrong: Sell public land to mining companies
+wrong: Run all of the nation’s oil refineries
+wrong: Advise farmers on which crops to plant
+why: It was created under President Nixon.
+
+topic: 8.13
+question: What did the first Earth Day in 1970 show?
+right: Wide public concern about the environment
+wrong: Strong support for building more coal plants
+wrong: A lack of interest among students
+wrong: Agreement to end the use of all cars
+why: About 20 million Americans took part.
+
+topic: 8.13
+question: How did the 1979 accident at Three Mile Island affect Americans?
+right: It increased fears about nuclear power
+wrong: It ended the use of coal in the United States
+wrong: It led to a war over oil in the Middle East
+wrong: It caused the first shortage of gasoline
+why: A reactor at the Pennsylvania plant partly melted down.
+
+topic: 8.13
+question: Why did many Americans support new environmental laws around 1970?
+right: They had seen oil spills, smog and burning rivers
+wrong: They wanted factories to use more coal
+wrong: They hoped to end all travel by plane
+wrong: They believed nature could not be harmed
+why: The 1969 Santa Barbara oil spill and the Cuyahoga River fire drew wide attention.
+
+topic: 8.13
+question: Why did Arab oil producers cut off sales to the US in 1973?
+right: The US supported Israel in a war
+wrong: The US had stopped buying cars
+wrong: The US had invaded Saudi Arabia
+wrong: The US refused to sell them wheat
+why: Gas prices jumped and drivers waited in long lines.
+
+# 8.14 Society in Transition
+
+topic: 8.14
+question: How did the Watergate scandal affect the United States?
+right: It weakened public trust in government
+wrong: It increased the power of the presidency
+wrong: It led to the end of the two-party system
+wrong: It caused the US to enter Vietnam
+why: Richard Nixon resigned in 1974 rather than face likely impeachment.
+
+topic: 8.14
+question: What was “stagflation” in the 1970s?
+right: High inflation with slow growth
+wrong: Low prices with fast growth
+wrong: Stable prices with no change in wages
+wrong: Falling prices with a shortage of workers
+why: The mix was hard to fix because remedies for one problem could worsen the other.
+
+topic: 8.14
+question: What did conservatives of the 1960s and 1970s criticize?
+right: The growth of federal programs
+wrong: High military spending against communism
+wrong: The influence of churches in public life
+wrong: The end of the New Deal
+why: Barry Goldwater’s 1964 campaign helped build the movement.
+
+topic: 8.14
+question: What happened to evangelical Christian churches in the 1970s?
+right: They grew and became more active in politics
+wrong: They lost most of their members to other faiths
+wrong: They stayed out of every political debate
+wrong: They joined together as one national church
+why: Religious conservatives became a major force by 1980.
+
+topic: 8.14
+question: What did Roe v. Wade (1973) become an example of?
+right: Sharp division over social issues
+wrong: Agreement between the parties on social issues
+wrong: A ruling that ended school segregation
+wrong: A decision that limited a president’s war powers
+why: The ruling protected a right to abortion until the Court overturned it in 2022.
+
+topic: 8.14
+question: Which event led to the Watergate scandal?
+right: A break-in at the Democratic Party’s offices
+wrong: The secret sale of weapons to Iran
+wrong: A gift of oil land to a friend of the president
+wrong: The bombing of a government building
+why: President Nixon tried to cover up his staff’s role. He resigned in 1974.
+
+topic: 8.14
+question: What did the Supreme Court rule in the Bakke case of 1978?
+right: Colleges could consider race but could not use quotas
+wrong: Colleges had to admit every student who applied
+wrong: Colleges could be separated by race again
+wrong: Colleges had to stop admitting women
+why: The case showed how divided Americans were over affirmative action.
+
+topic: 8.14
+question: Why did some Americans turn against liberal programs in the 1970s?
+right: They blamed them for high taxes and little progress
+wrong: They thought the programs spent too much on defense
+wrong: They wanted the programs run by labor unions
+wrong: They believed poverty no longer existed
+why: This helped a conservative movement grow, especially in the Sun Belt.
+
+topic: 8.14
+question: What happened to American hostages in Iran from 1979 to 1981?
+right: They were held for 444 days
+wrong: They were rescued within a week
+wrong: They were traded for land in Alaska
+wrong: They were freed by Soviet troops
+why: The crisis hurt President Carter’s image. They were released the day Ronald Reagan took office.
+
+# 8.15 Continuity and Change in Period 8
+
+topic: 8.15
+question: Which was a continuity in US foreign policy from 1945 to 1980?
+right: Opposition to the spread of communism
+wrong: Refusal to join any military alliances
+wrong: Avoidance of involvement in Asia
+wrong: A steady cut in the number of nuclear weapons
+why: Methods changed over time, but the goal stayed the same.
+
+topic: 8.15
+question: How did the federal government’s role in civil rights change from 1945 to 1980?
+right: It did more to ban discrimination
+wrong: It left all civil rights questions to the states
+wrong: It ended enforcement of voting laws in the South
+wrong: It required segregation in the armed forces
+why: Court rulings, executive orders and new laws all played a part.
+
+topic: 8.15
+question: Which change took place in the American economy between 1945 and 1980?
+right: Fast growth gave way to inflation and slow growth
+wrong: A long depression gave way to steady growth
+wrong: Farming passed industry as the main source of jobs
+wrong: Foreign trade came to an end
+why: The boom of the 1950s and 1960s ended in the stagflation of the 1970s.
+
+topic: 8.15
+question: Which struggle continued from Reconstruction through 1980?
+right: Black Americans’ fight for equal rights
+wrong: The fight over the gold standard
+wrong: The effort to end Prohibition
+wrong: The debate over annexing Texas
+why: Laws changed in the 1960s, but gaps in schools, housing and income remained.
+
+topic: 8.15
+question: How did Americans’ trust in the federal government change from the early 1960s to 1980?
+right: It fell after Vietnam and Watergate
+wrong: It rose after the Watergate hearings
+wrong: It stayed the same in every poll
+wrong: It fell only during the Korean War
+why: Polls showed a steep drop between 1964 and the late 1970s.
+
+topic: 8.15
+question: How were the women’s, Chicano and American Indian movements like the African American civil rights movement?
+right: They used protest and lawsuits to demand equality
+wrong: They depended on support from southern governors
+wrong: They asked the government to end its social programs
+wrong: They reached all of their goals by 1970
+why: Activists learned from one another and often used the same methods.
+
+# 8.1 Contextualizing Period 8
+
+topic: 8.1
+picture: us-births.svg
+describe: Column chart titled Births in the United States, for every 1,000 women aged 15 to 44. 1940: 80. 1945: 86. 1950: 106. 1955: 118. 1960: 118. 1965: 96. 1970: 88. 1975: 66. 1980: 68.
+credit: Chart made for this site. Data: National Center for Health Statistics.
+question: Which trend after World War II does the left half of the chart show?
+right: The baby boom
+wrong: The Great Migration
+wrong: The growth of the Sun Belt
+wrong: The end of rationing
+why: Births rose sharply once the war was over and families felt more secure.
+
+# 8.2 The Cold War from 1945 to 1980
+
+topic: 8.2
+quote: I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.
+credit: Harry Truman, speech to Congress, March 12, 1947
+question: Which policy did this speech announce?
+right: Helping nations resist communism
+wrong: Sending the navy to blockade Cuba
+wrong: Easing tensions with the Soviet Union
+wrong: Bringing US troops home from Europe
+why: The Truman Doctrine began with aid to Greece and Turkey and shaped US policy for decades.
+
+topic: 8.2
+quote: Our policy is directed not against any country or doctrine but against hunger, poverty, desperation, and chaos. Its purpose should be the revival of a working economy in the world …
+credit: George Marshall, secretary of state, June 5, 1947
+question: What did US leaders hope to gain from the plan described here?
+right: A stronger Europe that would not turn to communism
+wrong: New colonies to replace the ones lost in the war
+wrong: Lower tariffs on goods made in the Soviet Union
+wrong: Money from Europe to pay for the New Deal
+why: The Marshall Plan sent about 13 billion dollars to Western Europe. Leaders believed poverty made communism more appealing.
+
+# 8.3 The Red Scare
+
+topic: 8.3
+picture: is-this-tomorrow.jpg
+describe: Cover of a comic book. The title says, Is This Tomorrow. Below it, a US flag burns while soldiers and other men attack struggling people. A banner at the bottom says, America under communism!
+credit: Catechetical Guild, 1947. Public domain.
+question: Which feeling of the late 1940s does this comic book try to stir up?
+right: Fear that communists could take over the US
+wrong: Hope that the US and Soviets would be friends
+wrong: Anger about the cost of rebuilding Europe
+wrong: Pride in the soldiers who fought in Korea
+why: Popular culture helped spread the fears behind the Red Scare.
+
+topic: 8.3
+picture: is-this-tomorrow.jpg
+describe: Cover of a comic book. The title says, Is This Tomorrow. Below it, a US flag burns while soldiers and other men attack struggling people. A banner at the bottom says, America under communism!
+credit: Catechetical Guild, 1947. Public domain.
+question: What does this comic book suggest about the late 1940s?
+right: The Cold War shaped entertainment as well as politics
+wrong: Most Americans had lost interest in foreign affairs
+wrong: The government had banned stories about communism
+wrong: Comic books were read only by soldiers
+why: Films, comics and schoolbooks of the time all carried anti-communist messages.
+
+# 8.4 Economy after 1945
+
+topic: 8.4
+picture: us-births.svg
+describe: Column chart titled Births in the United States, for every 1,000 women aged 15 to 44. 1940: 80. 1945: 86. 1950: 106. 1955: 118. 1960: 118. 1965: 96. 1970: 88. 1975: 66. 1980: 68.
+credit: Chart made for this site. Data: National Center for Health Statistics.
+question: Which effect did the change from 1945 to 1960 most likely have?
+right: More demand for homes and schools
+wrong: More empty houses in the suburbs
+wrong: Fewer jobs making goods for children
+wrong: Fewer students in elementary schools
+why: The baby boom helped drive the growth of suburbs, schools and consumer goods.
+
+# 8.5 Culture after 1945
+
+topic: 8.5
+picture: us-homes-tv.svg
+describe: Column chart titled American homes with a television, as a percent of all homes. 1950: 9. 1955: 65. 1960: 87. 1965: 93. 1970: 95.
+credit: Chart made for this site. Data: Nielsen and the Television Bureau of Advertising.
+question: Which result of this change do historians often point to?
+right: A more uniform national culture
+wrong: A return to local folk traditions
+wrong: A sharp drop in advertising
+wrong: An end to national news
+why: Families across the country watched the same shows and ads.
+
+# 8.6 Early Steps in the Civil Rights Movement (1940s and 1950s)
+
+topic: 8.6
+quote: … there shall be equality of treatment and opportunity for all persons in the armed services without regard to race, color, religion or national origin.
+credit: Harry Truman, executive order, July 26, 1948
+question: How did this order change the armed forces?
+right: It ended segregation in the military
+wrong: It opened every combat job to women
+wrong: It created the first Black regiments
+wrong: It ended the draft in peacetime
+why: Executive Order 9981 was signed on July 26, 1948. The last segregated units ended in the 1950s.
+
+topic: 8.6
+quote: Separate educational facilities are inherently unequal.
+credit: Chief Justice Earl Warren, US Supreme Court, May 17, 1954
+question: Which earlier idea did this ruling reject for public schools?
+right: Segregation was legal if facilities were equal
+wrong: Congress could tax incomes to pay for schools
+wrong: Children had to attend school until age 16
+wrong: Private schools could teach religion
+why: Brown v. Board of Education overturned the rule from Plessy v. Ferguson (1896) in public schools.
+
+topic: 8.6
+picture: virginia-auditoriums-1951.jpg
+describe: Two black and white photographs, one above the other. The top photo is labeled, High school for white students. It shows a large auditorium with rows of fixed seats and a balcony. The bottom photo is labeled, High school for Black students. It shows a crowded room with folding chairs on a flat floor.
+credit: Prince Edward County, Virginia, court exhibits, about 1951. National Archives. Public domain.
+question: These photos were used as evidence in a lawsuit. What were they meant to prove?
+right: Separate schools were not equal
+wrong: Virginia spent too much on schools
+wrong: Students preferred small assemblies
+wrong: New schools were poorly designed
+why: The case, Davis v. Prince Edward County, was decided as part of Brown v. Board of Education.
+
+topic: 8.6
+quote: We regard the decisions of the Supreme Court in the school cases as a clear abuse of judicial power.
+credit: Statement by southern members of Congress, March 1956
+question: What were the signers of this statement objecting to?
+right: The Brown v. Board of Education ruling
+wrong: The draft for the Korean War
+wrong: The Miranda v. Arizona ruling
+wrong: The Voting Rights Act
+why: Over 90 southern members of Congress signed the “Southern Manifesto” in 1956 and promised to resist integration.
+
+# 8.7 America as a World Power
+
+topic: 8.7
+quote: In the councils of government, we must guard against the acquisition of unwarranted influence, whether sought or unsought, by the military-industrial complex.
+credit: Dwight Eisenhower, farewell address, January 17, 1961
+question: What was the speaker warning about?
+right: Defense companies and the military gaining too much power
+wrong: The Soviet Union buying American weapons plants
+wrong: Unions stopping the production of weapons
+wrong: The army becoming too small to fight
+why: Dwight Eisenhower worried that the arms race would shape politics at home.
+
+topic: 8.7
+picture: cuba-missile-range.svg
+describe: Map of North America titled Soviet missiles in Cuba, 1962. Two circles are drawn around Cuba. The smaller one, with a range of 1,100 nautical miles, takes in Miami, Houston and Washington, DC. The larger one, with a range of 2,200 nautical miles, takes in New York, Chicago, Denver and Los Angeles. Seattle is outside both.
+credit: Map made for this site with borders from Natural Earth. Range: Central Intelligence Agency, 1962.
+question: Why did US leaders see the situation on this map as a serious threat?
+right: Missiles there could reach most major US cities
+wrong: Cuba could cut off all US trade with Europe
+wrong: The Soviet navy had surrounded Florida
+wrong: Cuban troops were ready to invade Mexico
+why: In October 1962 the US blockaded Cuba until the Soviets agreed to remove the missiles.
+
+topic: 8.7
+quote: … we shall pay any price, bear any burden, meet any hardship, support any friend, oppose any foe to assure the survival and the success of liberty.
+credit: John F. Kennedy, inaugural address, January 20, 1961
+question: How does this promise connect to US policy in the 1960s?
+right: It backed a costly global fight against communism
+wrong: It called for the US to leave its alliances
+wrong: It asked allies to pay for their own defense
+wrong: It promised to end the arms race at once
+why: The same goal led to aid programs, the Peace Corps and deeper involvement in Vietnam.
+
+topic: 8.7
+picture: atomic-test-house.jpg
+describe: Two black and white photographs of the same two-story house in an empty desert. In the first, labeled Before, the house is whole. In the second, labeled After, the front is burned black, the windows are gone, and the roof and chimney are broken.
+credit: Federal test photographs, Nevada, 1950s. National Archives. Public domain.
+question: The government built this house for a test in Nevada. What was it studying?
+right: What a nuclear attack would do to homes
+wrong: How desert storms damage wood houses
+wrong: How fast suburbs could be built
+wrong: How to heat homes with nuclear power
+why: Officials used tests like this to plan civil defense during the arms race.
+
+# 8.8 The Vietnam War
+
+topic: 8.8
+quote: … Congress approves and supports the determination of the President … to take all necessary measures to repel any armed attack against the forces of the United States and to prevent further aggression.
+credit: Joint resolution of Congress, August 1964
+question: How did presidents use this resolution?
+right: To widen the war without a formal declaration
+wrong: To bring all US troops home from Asia
+wrong: To ask voters to approve the draft
+wrong: To turn the war over to the United Nations
+why: Congress passed the Gulf of Tonkin Resolution in August 1964 with only two votes against it in the Senate.
+
+topic: 8.8
+picture: us-troops-vietnam.svg
+describe: Column chart titled US troops in Vietnam, in thousands. 1964: 23. 1965: 184. 1966: 385. 1967: 486. 1968: 536. 1969: 475. 1970: 335. 1971: 157. 1972: 24.
+credit: Chart made for this site. Data: US Department of Defense.
+question: Which event helps explain the change that began after 1968?
+right: The Tet Offensive turned many Americans against the war
+wrong: The Soviet Union put missiles in Cuba
+wrong: North Vietnam surrendered to the South
+wrong: Congress passed the Gulf of Tonkin Resolution
+why: Doubts about the war grew after Tet, and President Nixon began to bring troops home.
+
+topic: 8.8
+picture: us-troops-vietnam.svg
+describe: Column chart titled US troops in Vietnam, in thousands. 1964: 23. 1965: 184. 1966: 385. 1967: 486. 1968: 536. 1969: 475. 1970: 335. 1971: 157. 1972: 24.
+credit: Chart made for this site. Data: US Department of Defense.
+question: What was the change from 1969 to 1972 called?
+right: Vietnamization
+wrong: Escalation
+wrong: Containment
+wrong: Massive retaliation
+why: South Vietnamese troops were supposed to take over the fighting as Americans left.
+
+# 8.9 The Great Society
+
+topic: 8.9
+quote: This administration today, here and now, declares unconditional war on poverty in America.
+credit: Lyndon Johnson, State of the Union address, January 8, 1964
+question: Which set of programs grew out of this promise?
+right: The Great Society
+wrong: The New Deal
+wrong: The Marshall Plan
+wrong: The Square Deal
+why: Programs such as Head Start, Job Corps and Medicaid followed.
+
+topic: 8.9
+picture: us-poverty.svg
+describe: Column chart titled Americans living in poverty, as a percent of all people. 1959: 22.4. 1964: 19.0. 1966: 14.7. 1969: 12.1. 1973: 11.1. 1980: 13.0.
+credit: Chart made for this site. Data: US Census Bureau.
+question: Which conclusion about the Great Society does this chart best support?
+right: Poverty fell in the 1960s but did not disappear
+wrong: Poverty rose in every year after 1964
+wrong: Poverty ended by the early 1970s
+wrong: Poverty stayed the same from 1959 to 1980
+why: Supporters credit the programs. Critics give more credit to economic growth.
+
+# 8.10 The African American Civil Rights Movement (1960s)
+
+topic: 8.10
+quote: All persons shall be entitled to the full and equal enjoyment of the goods, services, facilities … of any place of public accommodation … without discrimination or segregation on the ground of race, color, religion, or national origin.
+credit: Civil Rights Act of 1964
+question: How did this law affect daily life in the South?
+right: Hotels and restaurants could no longer turn away Black customers
+wrong: Businesses had to be owned by the federal government
+wrong: Black and white customers had to be served separately
+wrong: Restaurants had to close on election days
+why: Title II of the Civil Rights Act of 1964 ended legal segregation in public places.
+
+topic: 8.10
+picture: black-voter-registration.svg
+describe: Column chart titled Black adults registered to vote. Two columns for each state: before the Voting Rights Act, and in 1967. Mississippi: 7 percent, then 60. Alabama: 19, then 52. Georgia: 27, then 53. Louisiana: 32, then 59.
+credit: Chart made for this site. Data: US Commission on Civil Rights, 1968.
+question: Which action best explains the change in this chart?
+right: Federal officials began to protect voter registration
+wrong: Southern states gave up literacy tests on their own
+wrong: Congress lowered the voting age to 18
+wrong: Many Black voters moved out of the South
+why: The Voting Rights Act of 1965 banned literacy tests and sent federal examiners to register voters.
+
+topic: 8.10
+quote: … lawyers in criminal courts are necessities, not luxuries.
+credit: Justice Hugo Black, US Supreme Court, 1963
+question: What did the Court decide in this case?
+right: States must provide a lawyer to defendants who cannot pay
+wrong: Only wealthy people may hire their own lawyers
+wrong: Lawyers must work without pay in criminal cases
+wrong: Police may question suspects without a lawyer
+why: Gideon v. Wainwright (1963) was one of several Warren Court rulings that expanded individual rights.
+
+# 8.11 The Civil Rights Movement Expands
+
+topic: 8.11
+quote: No person in the United States shall, on the basis of sex, be excluded from participation in, be denied the benefits of, or be subjected to discrimination under any education program or activity receiving Federal financial assistance …
+credit: Education Amendments of 1972
+question: Which change did this law help bring about?
+right: More women in college sports
+wrong: Separate colleges for men and women
+wrong: Equal pay in every private company
+wrong: A military draft for women
+why: Title IX applies to any school that gets federal money.
+
+# 8.12 Youth Culture of the 1960s
+
+topic: 8.12
+quote: And so tonight – to you, the great silent majority of my fellow Americans – I ask for your support.
+credit: Richard Nixon, televised speech on Vietnam, November 3, 1969
+question: Who was the president contrasting this group with?
+right: Antiwar protesters
+wrong: Soviet leaders
+wrong: Southern Democrats
+wrong: Returning soldiers
+why: Nixon claimed that most Americans supported him but did not protest or speak out.
+
+# 8.13 The Environment and Natural Resources from 1968 to 1980
+
+topic: 8.13
+quote: The energy crisis is real. It is worldwide. It is a clear and present danger to our Nation.
+credit: Jimmy Carter, televised speech, July 15, 1979
+question: Which events led to this warning?
+right: Oil shortages and price jumps in the 1970s
+wrong: The discovery of oil in Alaska in 1968
+wrong: The first use of nuclear power in the 1950s
+wrong: A drop in world oil prices in 1980
+why: President Carter asked Americans to save energy and backed new sources of fuel.
+
+# 8.14 Society in Transition
+
+topic: 8.14
+picture: us-trust-government.svg
+describe: Column chart titled Trust in the federal government. Percent of Americans who trusted it always or most of the time. 1958: 73. 1964: 77. 1974: 36.
+credit: Chart made for this site. Data: Pew Research Center.
+question: Which two events do the most to explain this change?
+right: The Vietnam War and Watergate
+wrong: The moon landing and Earth Day
+wrong: The Korean War and Sputnik
+wrong: The GI Bill and the baby boom
+why: By 1974 many Americans believed that presidents had lied to them.
+
+topic: 8.14
+picture: us-stagflation.svg
+describe: Column chart titled Inflation and unemployment. 1965: inflation 1.6 percent, unemployment 4.5 percent. 1970: 5.7 and 4.9. 1975: 9.1 and 8.5. 1980: 13.5 and 7.1.
+credit: Chart made for this site. Data: US Bureau of Labor Statistics.
+question: Which term describes the problem shown for 1975 and 1980?
+right: Stagflation
+wrong: Détente
+wrong: Deregulation
+wrong: Escalation
+why: Prices rose fast while many people were out of work, which many economists had not expected.
+
+topic: 8.14
+quote: The threat is nearly invisible in ordinary ways. It is a crisis of confidence. It is a crisis that strikes at the very heart and soul and spirit of our national will.
+credit: Jimmy Carter, televised speech, July 15, 1979
+question: What problem was the president describing?
+right: Americans were losing faith in the nation and its future
+wrong: American banks were running out of cash
+wrong: Allies no longer trusted the US to defend them
+wrong: Students were failing national tests
+why: Vietnam, Watergate, inflation and gas lines had all shaken the country.
+
+# 8.15 Continuity and Change in Period 8
+
+topic: 8.15
+picture: us-stagflation.svg
+describe: Column chart titled Inflation and unemployment. 1965: inflation 1.6 percent, unemployment 4.5 percent. 1970: 5.7 and 4.9. 1975: 9.1 and 8.5. 1980: 13.5 and 7.1.
+credit: Chart made for this site. Data: US Bureau of Labor Statistics.
+question: How did the economy of 1980 differ from the economy of 1965?
+right: Prices were rising much faster
+wrong: Almost everyone had a job
+wrong: Prices were falling every year
+wrong: Inflation had come to an end
+why: The change led many voters to look for new leaders and new ideas by 1980.
+
+=== TERMS ===
+
+# 8.1 Contextualizing Period 8
+
+topic: 8.1
+term: Cold War
+meaning: Decades of rivalry between the US and the Soviet Union without direct fighting between them
+
+topic: 8.1
+term: Superpower
+meaning: A nation with far more military and economic strength than almost any other
+
+topic: 8.1
+term: Affluence
+meaning: Having plenty of money and goods
+
+topic: 8.1
+term: Baby boomer
+meaning: A person born in the years of high birth rates after World War II
+
+# 8.2 The Cold War from 1945 to 1980
+
+topic: 8.2
+term: Containment
+meaning: US policy of stopping the spread of communism
+
+topic: 8.2
+term: Marshall Plan
+meaning: US aid program that helped rebuild Western Europe
+
+topic: 8.2
+term: Truman Doctrine
+meaning: Promise to aid countries resisting communist takeover, starting with Greece and Turkey
+
+topic: 8.2
+term: Proxy war
+meaning: A conflict in which larger powers support opposing sides
+
+topic: 8.2
+term: Iron Curtain
+meaning: Churchill’s name for the line dividing Western Europe from Soviet-controlled Eastern Europe
+
+topic: 8.2
+term: Berlin Airlift
+meaning: Flights that brought supplies to a German city cut off by the Soviets in 1948
+
+topic: 8.2
+term: Warsaw Pact
+meaning: Military alliance of the Soviet Union and its Eastern European allies
+
+topic: 8.2
+term: Brinkmanship
+meaning: Pushing a dangerous conflict to the edge of war to make the other side back down
+
+topic: 8.2
+term: Armistice
+meaning: An agreement to stop fighting
+
+# 8.3 The Red Scare
+
+topic: 8.3
+term: McCarthyism
+meaning: Accusing people of being communists with little or no proof
+
+topic: 8.3
+term: Blacklist
+meaning: A list of people who are refused work
+
+topic: 8.3
+term: Subversive
+meaning: Seeking to weaken or overthrow a government
+
+topic: 8.3
+term: Red Scare
+meaning: A time of widespread fear of communists inside the US
+
+topic: 8.3
+term: Loyalty oath
+meaning: A signed promise not to support enemies of the government
+
+topic: 8.3
+term: Hollywood Ten
+meaning: Film writers and directors jailed for refusing to answer Congress
+
+# 8.4 Economy after 1945
+
+topic: 8.4
+term: Baby boom
+meaning: Sharp rise in births after World War II
+
+topic: 8.4
+term: GI Bill
+meaning: Law that helped veterans pay for college and homes
+
+topic: 8.4
+term: Sun Belt
+meaning: Fast-growing region across the South and West
+
+topic: 8.4
+term: Redlining
+meaning: Refusing loans to people in certain neighborhoods, often because of race
+
+topic: 8.4
+term: Suburb
+meaning: A community of mostly homes on the edge of a city
+
+topic: 8.4
+term: Interstate highway
+meaning: A wide, fast road that is part of a national system begun in 1956
+
+topic: 8.4
+term: White flight
+meaning: The movement of many white families out of cities as Black families moved in
+
+# 8.5 Culture after 1945
+
+topic: 8.5
+term: Conformity
+meaning: Acting and thinking like everyone else
+
+topic: 8.5
+term: Levittown
+meaning: Planned suburb of nearly identical, low-cost homes
+
+topic: 8.5
+term: Beat Generation
+meaning: Writers of the 1950s who rejected mainstream values
+
+topic: 8.5
+term: Rock and roll
+meaning: Popular music with roots in Black rhythm and blues that thrilled 1950s teenagers
+
+topic: 8.5
+term: Consumerism
+meaning: The idea that buying more goods leads to a better life
+
+# 8.6 Early Steps in the Civil Rights Movement (1940s and 1950s)
+
+topic: 8.6
+term: Desegregation
+meaning: Ending the separation of people by race
+
+topic: 8.6
+term: Boycott
+meaning: Refusing to buy or use something as a protest
+
+topic: 8.6
+term: Civil disobedience
+meaning: Peacefully breaking a law believed to be unjust
+
+topic: 8.6
+term: Integration
+meaning: Bringing people of different races together as equals
+
+topic: 8.6
+term: Massive resistance
+meaning: Campaign by white southern leaders to block school desegregation
+
+# 8.7 America as a World Power
+
+topic: 8.7
+term: Decolonization
+meaning: The process by which colonies become independent nations
+
+topic: 8.7
+term: Nonaligned
+meaning: Not taking sides in the Cold War
+
+topic: 8.7
+term: Arms race
+meaning: Competition between nations to build more and better weapons
+
+topic: 8.7
+term: Peace Corps
+meaning: Program that sends American volunteers to help other countries
+
+topic: 8.7
+term: Bay of Pigs
+meaning: Failed 1961 attempt by US-backed exiles to overthrow Fidel Castro
+
+topic: 8.7
+term: Coup
+meaning: A sudden, illegal takeover of a government
+
+# 8.8 The Vietnam War
+
+topic: 8.8
+term: Domino theory
+meaning: Idea that if one country became communist, its neighbors would too
+
+topic: 8.8
+term: Tet Offensive
+meaning: Surprise 1968 attacks that turned many Americans against the Vietnam War
+
+topic: 8.8
+term: Vietnamization
+meaning: Nixon’s plan to replace US troops with South Vietnamese forces
+
+topic: 8.8
+term: Escalation
+meaning: A steady increase in the size of a conflict
+
+topic: 8.8
+term: Guerrilla warfare
+meaning: Fighting with surprise attacks by small, hidden groups
+
+topic: 8.8
+term: Viet Cong
+meaning: Communist fighters in South Vietnam
+
+topic: 8.8
+term: Agent Orange
+meaning: Chemical sprayed to kill jungle plants, which harmed people too
+
+topic: 8.8
+term: Pentagon Papers
+meaning: Secret study showing that leaders misled the public about Vietnam
+
+# 8.9 The Great Society
+
+topic: 8.9
+term: Great Society
+meaning: Lyndon Johnson’s programs to fight poverty and racial injustice
+
+topic: 8.9
+term: Medicare
+meaning: Health insurance program mainly for people 65 and older
+
+topic: 8.9
+term: Liberalism
+meaning: Belief that government action can solve social problems
+
+topic: 8.9
+term: Medicaid
+meaning: Health insurance program for people with low incomes
+
+topic: 8.9
+term: War on Poverty
+meaning: Lyndon Johnson’s campaign to help people with low incomes
+
+# 8.10 The African American Civil Rights Movement (1960s)
+
+topic: 8.10
+term: Sit-in
+meaning: A protest in which people occupy seats and refuse to leave
+
+topic: 8.10
+term: Freedom Riders
+meaning: Activists who rode buses to test bans on segregated travel
+
+topic: 8.10
+term: Black Power
+meaning: Movement stressing pride, self-reliance and political strength
+
+topic: 8.10
+term: Voter registration
+meaning: Signing up to be able to cast a ballot
+
+topic: 8.10
+term: Freedom Summer
+meaning: 1964 drive to sign up Black voters in Mississippi
+
+topic: 8.10
+term: Filibuster
+meaning: Long speeches used to delay or block a vote in the Senate
+
+# 8.11 The Civil Rights Movement Expands
+
+topic: 8.11
+term: Feminism
+meaning: The belief in equal rights for women and men
+
+topic: 8.11
+term: Title IX
+meaning: Law banning sex discrimination in schools that get federal money
+
+topic: 8.11
+term: United Farm Workers
+meaning: Union led by Cesar Chavez and Dolores Huerta
+
+topic: 8.11
+term: Chicano
+meaning: A Mexican American who took pride in that identity in the 1960s movement
+
+topic: 8.11
+term: Stonewall
+meaning: 1969 uprising in New York that energized the gay rights movement
+
+# 8.12 Youth Culture of the 1960s
+
+topic: 8.12
+term: Counterculture
+meaning: Young people of the 1960s who rejected mainstream values
+
+topic: 8.12
+term: New Left
+meaning: Student movement that called for deeper social change in the 1960s
+
+topic: 8.12
+term: Draft
+meaning: A system that requires people to serve in the military
+
+topic: 8.12
+term: Woodstock
+meaning: Huge 1969 music festival that became a symbol of 1960s youth culture
+
+# 8.13 The Environment and Natural Resources from 1968 to 1980
+
+topic: 8.13
+term: Embargo
+meaning: A ban on selling goods to another country
+
+topic: 8.13
+term: Earth Day
+meaning: Yearly event since 1970 that calls attention to protecting nature
+
+topic: 8.13
+term: OPEC
+meaning: Group of oil-producing nations that work together on supply and prices
+
+topic: 8.13
+term: Pesticide
+meaning: A chemical used to kill insects or other pests
+
+# 8.14 Society in Transition
+
+topic: 8.14
+term: Watergate
+meaning: Scandal that led Richard Nixon to resign
+
+topic: 8.14
+term: Stagflation
+meaning: High inflation together with slow growth and high unemployment
+
+topic: 8.14
+term: Silent Majority
+meaning: Nixon’s name for voters who did not join protests or speak out
+
+topic: 8.14
+term: Impeachment
+meaning: Formal charges by the House of Representatives against a president
+
+topic: 8.14
+term: Affirmative action
+meaning: Policies meant to increase opportunities for groups that had faced discrimination
+
+topic: 8.14
+term: Moral Majority
+meaning: Religious group formed in 1979 to support conservative causes
+
+=== SORTS (for Sorting Office) ===
+
+topic: 8.1
+sort: Did each become more common or less common in the US from 1945 to 1960?
+group: More common
+item: Living in a suburb
+why: New roads and home loans made it possible.
+item: Owning a television
+why: Nearly nine in ten homes had one by 1960.
+item: Owning a car
+why: Suburban life depended on driving.
+item: Going to college
+why: The GI Bill opened college to many veterans.
+group: Less common
+item: Working on a farm
+why: Machines let fewer people grow more food.
+item: Riding streetcars to work
+why: Many cities shut their streetcar lines.
+item: Waiting to have children until better times
+why: Births had been low in the Depression and the war.
+
+topic: 8.2
+sort: Which side took each Cold War action?
+group: United States
+item: Sent aid through the Marshall Plan
+why: The goal was a stronger Western Europe.
+item: Helped found NATO
+why: Members promised to defend one another.
+item: Airlifted supplies to West Berlin
+why: Planes brought food and fuel for almost a year.
+group: Soviet Union
+item: Blockaded West Berlin
+why: It hoped to force the Western powers out.
+item: Formed the Warsaw Pact
+why: It joined Eastern European nations in an alliance.
+item: Placed missiles in Cuba
+why: This led to the crisis of 1962.
+item: Launched Sputnik
+why: The 1957 satellite set off the space race.
+
+topic: 8.2
+sort: Was each a time of open tension or eased tension between the superpowers?
+group: Open tension
+item: The Berlin blockade
+why: The Soviets tried to cut off the city in 1948.
+item: The Cuban Missile Crisis
+why: It brought the world close to nuclear war in 1962.
+item: The Korean War
+why: US troops fought communist forces backed by the Soviets.
+item: The downing of a U-2 spy plane
+why: The Soviets shot it down in 1960, and planned talks fell apart.
+group: Eased tension
+item: The first SALT agreement
+why: It limited some nuclear weapons in 1972.
+item: The 1963 ban on some nuclear tests
+why: It ended tests in the air, in space and underwater.
+item: President Nixon’s visit to Moscow
+why: In 1972 he became the first president to go there.
+
+topic: 8.3
+sort: Did each fuel the Red Scare or help to end it?
+group: Fueled it
+item: The Soviet atomic bomb test of 1949
+why: Many suspected spies had helped the Soviets.
+item: The communist victory in China
+why: Some said officials had “lost” China.
+item: The trial of the Rosenbergs
+why: They were executed in 1953 for spying.
+item: McCarthy’s claim to have a list of communists
+why: He never proved it.
+group: Helped to end it
+item: The Army-McCarthy hearings on television
+why: Viewers saw him bully witnesses.
+item: The Senate’s vote to condemn McCarthy
+why: It ended his influence in 1954.
+item: Reporters who challenged McCarthy’s claims
+why: Edward R. Murrow used McCarthy’s own words against him.
+
+topic: 8.4
+sort: Did each push people out of cities or draw them to suburbs or the Sun Belt after 1945?
+group: Pushed out
+item: Crowded and aging city housing
+why: Many families wanted more space.
+item: Factories closing in northern cities
+why: Workers had to look elsewhere.
+group: Drew in
+item: Low-cost home loans for veterans
+why: The GI Bill made buying easier.
+item: New interstate highways
+why: People could commute by car.
+item: Defense plants opening in California and Texas
+why: Military spending created jobs.
+item: Air conditioning
+why: Hot regions became more comfortable.
+
+topic: 8.5
+sort: Did each reflect 1950s conformity or challenge it?
+group: Conformity
+item: Rows of matching houses
+why: Suburbs such as Levittown looked much alike.
+item: Family comedies on television
+why: They showed similar, happy suburban homes.
+item: Office workers in gray flannel suits
+why: Critics saw them as a sign of sameness.
+item: Ads showing the ideal housewife
+why: They pushed one idea of family life.
+group: Challenge
+item: The poems of Allen Ginsberg
+why: “Howl” attacked the values of mainstream America.
+item: The novel “On the Road”
+why: Jack Kerouac wrote about life outside the mainstream.
+item: The music of Elvis Presley and Chuck Berry
+why: Many parents thought it was too wild.
+item: Paintings by Jackson Pollock
+why: He dripped paint in place of painting a scene.
+
+topic: 8.6
+sort: Did each work against segregation or defend it?
+group: Worked against it
+item: The NAACP’s lawsuits
+why: Its lawyers won Brown v. Board of Education.
+item: The Montgomery Bus Boycott
+why: It lasted 381 days.
+item: President Truman’s order on the armed forces
+why: It called for equal treatment in the military.
+item: Federal troops at Little Rock
+why: They protected nine Black students in 1957.
+group: Defended it
+item: The Southern Manifesto
+why: Members of Congress promised to resist the Brown ruling.
+item: White Citizens’ Councils
+why: They pressured people who supported integration.
+item: Closing public schools in Virginia
+why: Some counties shut schools rather than integrate.
+
+topic: 8.7
+sort: Which region was the setting for each Cold War event?
+group: Latin America
+item: The Bay of Pigs invasion
+why: It took place in Cuba in 1961.
+item: The overthrow of Jacobo Árbenz
+why: The CIA backed the 1954 coup in Guatemala.
+item: The overthrow of Salvador Allende
+why: He was Chile’s elected president until 1973.
+item: The Alliance for Progress
+why: President Kennedy offered aid to the region in 1961.
+group: Middle East and Africa
+item: The Suez Crisis
+why: It began when Egypt took control of the canal in 1956.
+item: The 1953 coup in Iran
+why: The US helped restore the power of the shah.
+item: The Camp David Accords
+why: Egypt and Israel agreed to make peace.
+item: The civil war in Angola
+why: The US and the Soviets backed opposing sides in the 1970s.
+
+topic: 8.8
+sort: Did each increase or reduce US involvement in Vietnam?
+group: Increased
+item: The Gulf of Tonkin Resolution
+why: It gave the president broad power to use force.
+item: Operation Rolling Thunder
+why: This bombing campaign began in 1965.
+item: Sending ground troops in 1965
+why: Over 500,000 Americans were there by 1968.
+group: Reduced
+item: Vietnamization
+why: South Vietnamese troops took over the fighting.
+item: The Paris Peace Accords
+why: The 1973 agreement led to US withdrawal.
+item: Congress cutting off money for combat in 1973
+why: The law barred US combat there after August 15, 1973.
+
+topic: 8.9
+sort: Match each action to the problem it was meant to address
+group: Poverty
+item: Job Corps
+why: It trained young people for work.
+item: Food stamps
+why: They helped families buy groceries.
+item: Head Start
+why: It gave young children from poor families a stronger start.
+group: Health care
+item: Medicare
+why: It covers people 65 and older.
+item: Medicaid
+why: It covers people with low incomes.
+group: Discrimination
+item: The Civil Rights Act of 1964
+why: It banned unequal treatment in public places and jobs.
+item: The Fair Housing Act of 1968
+why: It banned unequal treatment in selling and renting homes.
+item: The Immigration Act of 1965
+why: It ended quotas that favored northern Europe.
+
+topic: 8.10
+sort: Match each action to the type of strategy it used
+group: Direct action
+item: The Greensboro sit-in
+why: Students refused to leave a segregated counter.
+item: The Freedom Rides
+why: Riders tested rules on buses between states.
+item: The march from Selma to Montgomery
+why: Marchers called for voting rights.
+item: The Birmingham campaign
+why: Protesters filled the streets and the jails.
+group: Courts and laws
+item: Brown v. Board of Education
+why: NAACP lawyers won the case.
+item: The Civil Rights Act of 1964
+why: Congress banned segregation in public places.
+item: The Voting Rights Act of 1965
+why: It sent federal officials to protect voters.
+
+topic: 8.11
+sort: Match each group or leader to its movement
+group: Farmworkers
+item: Cesar Chavez
+why: He helped lead a national grape boycott.
+item: Dolores Huerta
+why: She cofounded the union and led contract talks.
+group: Women’s rights
+item: Betty Friedan
+why: She wrote “The Feminine Mystique”.
+item: National Organization for Women
+why: It was founded in 1966.
+item: Supporters of the Equal Rights Amendment
+why: It passed Congress but was not ratified in time.
+group: American Indian rights
+item: The occupation of Alcatraz
+why: Activists held the island from 1969 to 1971.
+item: American Indian Movement
+why: It demanded that treaties be honored.
+
+topic: 8.12
+sort: Who was more likely to hold each view in the late 1960s?
+group: Counterculture or New Left
+item: The US should leave Vietnam now
+why: Students led many antiwar marches.
+item: Universities have too much control over students
+why: Students at Berkeley and Columbia protested campus rules.
+item: Money and possessions matter too much
+why: Some young people joined communes.
+item: Liberals in power are too cautious
+why: The New Left wanted deeper change.
+group: Silent Majority
+item: Protesters are hurting the country
+why: Many voters were tired of unrest.
+item: We need more law and order
+why: Nixon used this message in 1968.
+item: Young people should respect tradition
+why: Many felt that the old values were under attack.
+
+topic: 8.13
+sort: Did each concern energy supply or protection of nature?
+group: Energy supply
+item: The 1973 oil embargo
+why: It led to gas shortages.
+item: The 55 mile per hour speed limit
+why: It was meant to save fuel.
+item: The Alaska pipeline
+why: It opened in 1977 to bring oil south.
+item: The Department of Energy
+why: It was created in 1977.
+group: Protection of nature
+item: The Endangered Species Act
+why: It protects animals and plants at risk.
+item: The first Earth Day
+why: About 20 million people took part.
+item: The Clean Water Act
+why: It limits what can be dumped in rivers.
+item: The book “Silent Spring”
+why: It warned about pesticides.
+
+topic: 8.14
+sort: Match each development of the 1970s to the group it encouraged most
+group: Conservatives
+item: Growth of evangelical churches
+why: Many members became active in politics.
+item: The California tax revolt
+why: Voters cut property taxes in 1978.
+item: The campaign to stop the ERA
+why: Phyllis Schlafly led it.
+item: Anger over busing for school integration
+why: Protests were fierce in Boston.
+group: Liberals
+item: Roe v. Wade
+why: The Court protected a right to abortion in 1973.
+item: Affirmative action programs
+why: They aimed to open jobs and colleges to more people.
+item: New federal rules on pollution
+why: They widened the role of government.
+
+topic: 8.15
+sort: Did each continue from 1945 to 1980 or change during those years?
+group: Continued
+item: Rivalry with the Soviet Union
+why: It lasted through every presidency of the period.
+item: US membership in NATO
+why: The US has belonged since 1949.
+item: Growth of the suburbs
+why: More Americans lived there each decade.
+group: Changed
+item: Legal segregation in public places
+why: The Civil Rights Act banned it in 1964.
+item: National origins quotas for immigrants
+why: They ended in 1965.
+item: Low inflation
+why: Prices rose quickly in the 1970s.
+item: The military draft
+why: It ended in 1973.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 8.4
+year: 1944
+event: Congress passes the GI Bill to help veterans
+why: It paid for college and helped veterans buy homes.
+
+topic: 8.2
+year: 1947
+event: The Truman Doctrine pledges aid to nations resisting communism
+why: It began with help for Greece and Turkey.
+
+topic: 8.2
+year: 1948
+event: The Soviets block land routes into West Berlin
+why: The US and its allies answered with an airlift.
+
+topic: 8.2
+year: 1949
+event: NATO is formed
+why: Members agreed to defend one another.
+
+topic: 8.2
+year: 1950
+event: The Korean War begins
+why: North Korea invaded the South, and the US led a UN force in response.
+
+topic: 8.6
+year: 1954
+event: Brown v. Board of Education strikes down school segregation
+why: The Court rejected “separate but equal” in public schools.
+
+topic: 8.6
+year: 1955
+event: The Montgomery Bus Boycott begins
+why: It followed the arrest of Rosa Parks and lasted more than a year.
+
+topic: 8.4
+year: 1956
+event: Congress funds a national system of interstate highways
+why: The roads sped up travel and the growth of suburbs.
+
+topic: 8.7
+year: 1957
+event: The Soviet Union launches Sputnik
+why: The first satellite set off a space race.
+
+topic: 8.10
+year: 1960
+event: Students begin a sit-in at a Greensboro lunch counter
+why: The tactic spread to dozens of cities within weeks.
+
+topic: 8.7
+year: 1961
+event: The Berlin Wall goes up
+why: East Germany built it to stop people from leaving for the West.
+
+topic: 8.7
+year: 1962
+event: Soviet missiles in Cuba bring the world close to nuclear war
+why: The Soviets removed the missiles after 13 tense days.
+
+topic: 8.10
+year: 1963
+event: Martin Luther King Jr. speaks at the March on Washington
+why: About 250,000 people called for jobs and freedom.
+
+topic: 8.10
+year: 1964
+event: The Civil Rights Act bans discrimination in public places
+why: It also banned discrimination in hiring.
+
+topic: 8.10
+year: 1965
+event: The Voting Rights Act bans literacy tests
+why: Black voter registration rose quickly in the South.
+
+topic: 8.8
+year: 1968
+event: The Tet Offensive shocks the American public
+why: Many people stopped believing the Vietnam War was nearly won.
+
+topic: 8.7
+year: 1969
+event: American astronauts walk on the moon
+why: The landing fulfilled a goal set by President Kennedy.
+
+topic: 8.13
+year: 1970
+event: Millions of people take part in the first Earth Day
+why: The Environmental Protection Agency was created the same year.
+
+topic: 8.11
+year: 1972
+event: Title IX bans sex discrimination in schools that get federal money
+why: It opened college sports and programs to more women.
+
+topic: 8.13
+year: 1973
+event: Arab oil producers stop selling oil to the US
+why: The embargo caused gas shortages and higher prices.
+
+topic: 8.14
+year: 1974
+event: Richard Nixon resigns over Watergate
+why: The scandal lowered public trust in government.
+
+topic: 8.8
+year: 1975
+event: South Vietnam falls to communist forces
+why: The Vietnam War ended with the capture of Saigon.
+
+topic: 8.13
+year: 1979
+event: A nuclear plant accident takes place at Three Mile Island
+why: It made many Americans doubt nuclear power.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 8.2, 8.7, 8.8, 8.9, 8.10, 8.13, 8.14
+group: Places of Cold War conflict
+words: Berlin, Cuba, Korea, Vietnam
+why: The US and communist powers faced off over each one.
+group: Civil rights leaders
+words: Rosa Parks, John Lewis, Malcolm X, Medgar Evers
+why: They used different strategies to fight for equality.
+group: Great Society programs
+words: Medicare, Medicaid, Head Start, Job Corps
+why: They began in the 1960s to reduce poverty.
+group: Troubles of the 1970s
+words: Watergate, Stagflation, Gas shortages, Three Mile Island
+why: These events lowered public trust and confidence.
+
+topic: 8.2, 8.3
+group: Members of the Soviet bloc
+words: Poland, Hungary, Romania, Bulgaria
+why: These Eastern European nations joined the Warsaw Pact.
+group: Ways the US worked to contain communism
+words: Marshall Plan, NATO, Berlin Airlift, Truman Doctrine
+why: All began between 1947 and 1949.
+group: Tools of the Red Scare
+words: Blacklists, Loyalty oaths, HUAC hearings, Accusations
+why: People could lose their jobs without any proof.
+group: People accused in the Red Scare
+words: Alger Hiss, Hollywood Ten, Ethel Rosenberg, Julius Rosenberg
+why: Some cases had evidence behind them and others had little.
+
+topic: 8.4, 8.5
+group: Signs of the postwar suburbs
+words: Levittown, Backyards, Station wagons, Shopping centers
+why: Families moved out of cities in large numbers.
+group: Beat and rebel voices
+words: Kerouac, Ginsberg, Ferlinghetti, Pollock
+why: They were writers and an artist who broke with the mainstream.
+group: Causes of economic growth
+words: GI Bill, Baby boom, Defense spending, Highway building
+why: They raised demand and created jobs.
+group: Growing Sun Belt cities
+words: Phoenix, Houston, San Diego, Atlanta
+why: Jobs and warm weather drew people south and west.
+
+topic: 8.6, 8.10
+group: Cities known for civil rights campaigns
+words: Montgomery, Greensboro, Birmingham, Selma
+why: Each was the scene of a famous protest.
+group: Civil rights organizations
+words: SNCC, SCLC, NAACP, CORE
+why: They worked together at times and disagreed at others.
+group: Methods of nonviolent protest
+words: Boycott, Sit-in, March, Freedom ride
+why: Protesters broke or challenged unjust rules in peace.
+group: Federal actions for civil rights
+words: 24th Amendment, Voting Rights Act, Brown ruling, Fair Housing Act
+why: Courts, Congress and the states all took part.
+
+topic: 8.7, 8.8
+group: Leaders in the Vietnam War era
+words: Ho Chi Minh, Johnson, Nixon, Diem
+why: Two led the US, and two led North and South Vietnam.
+group: Terms of the nuclear arms race
+words: ICBM, Fallout shelter, Hydrogen bomb, Test ban
+why: Both superpowers built huge arsenals.
+group: Events of the Vietnam War
+words: Tet Offensive, Gulf of Tonkin, My Lai, Fall of Saigon
+why: They run from 1964 to 1975.
+group: Countries where the CIA worked against leaders
+words: Iran, Guatemala, Chile, Congo
+why: The US feared that these leaders would side with the Soviets.
+
+topic: 8.9, 8.11
+group: Movement leaders
+words: Cesar Chavez, Dolores Huerta, Betty Friedan, Russell Means
+why: They spoke for farmworkers, women and American Indians.
+group: Great Society programs for learning or health
+words: Head Start, Medicaid, Medicare, Upward Bound
+why: All began in the mid-1960s.
+group: Places where activists took a stand
+words: Alcatraz, Stonewall Inn, Wounded Knee, Delano
+why: Each became a symbol of a movement.
+group: Goals of the women’s movement
+words: Equal pay, Title IX, The ERA, Child care
+why: Activists wanted equal chances at school, at work and in law.
+
+topic: 8.12, 8.13
+group: Signs of the counterculture
+words: Woodstock, Communes, Tie-dye, Long hair
+why: Young people rejected many of their parents’ values.
+group: Environmental laws and agencies
+words: EPA, Clean Air Act, Clean Water Act, Endangered Species Act
+why: All date from 1970 to 1973.
+group: Student protest sites
+words: Berkeley, Kent State, Columbia, Jackson State
+why: Students protested campus rules and the war.
+group: Causes of alarm about the environment
+words: Love Canal, Oil spills, Smog, Pesticides
+why: They led people to demand action.
+
+topic: 8.13, 8.14
+group: Ways Americans met the energy crisis
+words: Smaller cars, Lower speed limit, Gas rationing, Turning down heat
+why: The government asked people to use less fuel.
+group: Words tied to Watergate
+words: Break-in, Tapes, Cover-up, Resignation
+why: The scandal ended Richard Nixon’s presidency.
+group: Conservative causes of the 1970s
+words: Tax cuts, School prayer, Stop ERA, Smaller government
+why: They helped elect Ronald Reagan in 1980.
+group: Presidents of the 1960s and 1970s
+words: Kennedy, Johnson, Ford, Carter
+why: The troubles of these years tested each of them.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 8.2
+quote: I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures. … I believe that our help should be primarily through economic and financial aid which is essential to economic stability and orderly political processes.
+credit: President Harry Truman, speech to Congress, March 1947
+question: What is the name for the foreign policy that this speech began?
+right: Containment
+wrong: Isolationism
+wrong: Détente
+wrong: Appeasement
+why: Truman promised to help countries resist communism. The aim was to stop it from spreading, or to contain it.
+question: Which situation led to this speech?
+right: Communist pressure on Greece and Turkey
+wrong: A Soviet blockade of West Berlin
+wrong: North Korea’s attack on South Korea
+wrong: Soviet missiles found in Cuba
+why: Truman asked Congress for aid to Greece, which was fighting a communist-led uprising, and Turkey, which faced Soviet pressure.
+question: Which program best shows the kind of help described in the second sentence?
+right: The Marshall Plan
+wrong: The Manhattan Project
+wrong: The Lend-Lease Act
+wrong: The Great Society
+why: The Marshall Plan sent billions of dollars to rebuild western Europe after the war so that communism would have less appeal there.
+write: Briefly explain how ONE event between 1947 and 1975 shows the policy in this speech in action.
+earns: Names a specific event, such as the Berlin Airlift, the Korean War or the Vietnam War
+earns: Explains how the United States was trying to stop the spread of communism
+example: When communist North Korea invaded South Korea in 1950, the United States led a United Nations force to push it back. Truman sent troops so that communism would not spread to the south.
+
+topic: 8.6
+quote: To separate them from others of similar age and qualifications solely because of their race generates a feeling of inferiority as to their status in the community that may affect their hearts and minds in a way unlikely ever to be undone. … Separate educational facilities are inherently unequal.
+credit: US Supreme Court, Brown v. Board of Education, 1954
+question: What is the Court’s main reason for its decision?
+right: Segregation itself harms Black children
+wrong: Black schools had older buildings
+wrong: States were spending too much on schools
+wrong: Parents should pick their children’s schools
+why: The Court said that separation “generates a feeling of inferiority,” so even schools with equal buildings would be unequal.
+question: Which earlier decision did this ruling reject for public schools?
+right: Plessy v. Ferguson
+wrong: Marbury v. Madison
+wrong: Dred Scott v. Sandford
+wrong: Schenck v. United States
+why: Plessy, in 1896, had allowed “separate but equal” facilities.
+question: What does the conflict at Central High School in Little Rock in 1957 show about this ruling?
+right: Some states resisted it until the federal government stepped in
+wrong: Southern governors carried it out quickly and without protest
+wrong: The Supreme Court reversed the ruling a few years later
+wrong: It applied only to colleges, not to public high schools
+why: Arkansas’s governor used the National Guard to block nine Black students, and President Eisenhower sent in the Army.
+write: Briefly explain ONE way that activists challenged segregation between 1955 and 1965.
+earns: Names a specific protest, group or campaign, such as the Montgomery Bus Boycott
+earns: Explains how it put pressure on businesses or the government to change
+example: In 1955 and 1956, Black residents of Montgomery, Alabama, refused to ride city buses for more than a year. The boycott cost the bus company money and drew national attention, and a court ended segregation on the buses.
+
+topic: 8.7
+quote: This conjunction of an immense military establishment and a large arms industry is new in the American experience. … In the councils of government, we must guard against the acquisition of unwarranted influence, whether sought or unsought, by the military-industrial complex.
+credit: President Dwight Eisenhower, farewell address, January 1961
+question: What is Eisenhower warning about?
+right: The military and arms makers could gain too much power
+wrong: The United States had too few weapons to defend itself
+wrong: Factories were moving weapons jobs to other countries
+wrong: Congress was cutting the military budget too quickly
+why: He fears the “unwarranted influence” of the military and the companies that supply it.
+question: Which development made this situation “new in the American experience”?
+right: A large peacetime military built for the Cold War
+wrong: The first use of a military draft in US history
+wrong: The end of trade between the US and Europe
+wrong: A sharp drop in federal spending after 1950
+why: Before the Cold War, the United States shrank its military after each war. The arms race kept it large.
+question: Which event would critics later point to as proof of Eisenhower’s warning?
+right: The growth of the war in Vietnam
+wrong: The launch of the Great Society
+wrong: The passage of the Clean Air Act
+wrong: The visit of Nixon to China
+why: Antiwar critics argued that the military and defense companies helped push the country deeper into Vietnam.
+write: Briefly explain ONE way the Cold War affected life inside the United States between 1945 and 1961.
+earns: Names a specific effect, such as loyalty checks, fallout shelters or spending on science
+earns: Explains how the Cold War caused it
+example: Fear of communist spies led the government to check the loyalty of its workers. Senator Joseph McCarthy accused many people with little evidence, and some lost their jobs just for their past beliefs or friends.
+
+topic: 8.4
+picture: us-births.svg
+describe: Column chart titled Births in the United States, for every 1,000 women aged 15 to 44. 1940: 80. 1945: 86. 1950: 106. 1955: 118. 1960: 118. 1965: 96. 1970: 88. 1975: 66. 1980: 68.
+credit: Chart made for this site. Data: National Center for Health Statistics.
+question: Which best explains the change from 1940 to 1955?
+right: Strong wages and cheap home loans after World War II
+wrong: A rise in the average age at which people married
+wrong: A drop in jobs that kept families on their farms
+wrong: A large increase in immigration from Europe
+why: Good jobs and the GI Bill let many young couples marry early, buy homes and have children.
+question: Which effect did this change have in the 1950s?
+right: Suburbs and new schools grew quickly
+wrong: Cities in the Northeast gained the most people
+wrong: Most women took full-time factory jobs
+wrong: The federal government cut highway spending
+why: Growing families moved to new suburbs, which needed houses, roads and schools.
+question: How did this generation shape the 1960s?
+right: Its size fed a large youth culture and student protests
+wrong: It was too young to be drafted for the war in Vietnam
+wrong: It led most of the marches for civil rights in the 1950s
+wrong: It voted to end the Great Society in the 1964 election
+why: By the late 1960s, millions of baby boomers were in college. Many joined antiwar protests or the counterculture.
+write: Briefly explain ONE group that was left out of the prosperity of the 1950s and why.
+earns: Names a specific group, such as Black families kept out of suburbs
+earns: Explains what kept that group from sharing in the prosperity
+example: Many Black veterans could not use the GI Bill to buy a house in the suburbs. Banks refused them loans, and developments such as Levittown sold only to white families, so they missed the chance to build wealth.
+
+=== CHARTS (for Skyline) ===
+
+topic: 8.2
+chart: Marshall Plan aid
+number: $#
+unit: million
+when: 1948 to 1951
+credit: The Marshall Plan Fifty Years Later, as listed on Wikipedia. Historians’ totals differ a little
+think: The United States paid to rebuild Western Europe so that hungry, jobless people wouldn’t turn to communism. Large industrial countries needed the most.
+bar: United Kingdom
+amount: 3297
+why: The war had left it deep in debt, and it was America’s closest ally.
+bar: France
+amount: 2296
+why: It had a strong Communist Party, which worried American leaders.
+bar: West Germany
+amount: 1448
+why: American leaders wanted a strong Germany on their side against the Soviets.
+bar: Italy
+amount: 1204
+why: The United States feared that communists would win its elections.
+bar: Netherlands
+amount: 1128
+why: German occupation and flooding had done heavy damage there.
+bar: Austria
+amount: 468
+why: It was a small country, and Soviet troops still held part of it.
+bar: Turkey
+amount: 137
+why: It had stayed out of most of the war, and it got other aid under the Truman Doctrine.
+question: How did the Marshall Plan fit the policy of containment?
+right: Stronger economies would make communism less appealing
+wrong: It paid for an invasion of Eastern Europe
+wrong: It gave Western Europe nuclear weapons
+wrong: It ended trade between the United States and Europe
+why: Containment meant stopping communism from spreading. The Marshall Plan did it with money instead of soldiers.
+
+topic: 8.2
+chart: Nuclear warheads the United States had
+unit: warheads
+credit: Estimates listed on Wikipedia, Historical nuclear weapons stockpiles
+think: The Soviets tested their first atomic bomb in 1949, and the arms race sped up from there. Later, the two sides signed treaties to limit weapons, and the United States retired older ones.
+bar: 1950
+amount: 299
+why: The Soviets had tested their first bomb only a year earlier.
+bar: 1955
+amount: 2422
+why: Eisenhower relied on nuclear weapons because they cost less than a huge army.
+bar: 1960
+amount: 18638
+why: Production exploded in the late 1950s.
+bar: 1965
+amount: 31149
+why: This was close to the peak, just after the Cuban missile crisis.
+bar: 1970
+amount: 26008
+why: Older weapons were being retired, and the two sides had begun arms talks.
+bar: 1980
+amount: 23368
+why: The SALT treaty of 1972 had put limits on missiles during détente.
+question: What was the idea behind “mutually assured destruction”?
+right: Neither side would attack, because both would be destroyed
+wrong: The two sides agreed to destroy all of their weapons
+wrong: One side would win by building more bombs
+wrong: Smaller countries would be given bombs for safety
+why: Each side kept enough weapons to strike back. The fear of that was supposed to stop either one from starting a war.
+
+topic: 8.4
+chart: Births for every 1,000 women
+unit: births
+credit: National Center for Health Statistics, women aged 15 to 44
+think: Couples put off having children during the Depression and the war. The baby boom ran from 1946 to 1964. The birth control pill was approved in 1960.
+bar: 1940
+amount: 80
+why: Many couples still felt the Depression and waited to have children.
+bar: 1945
+amount: 86
+why: Millions of men were away in the war for most of the year.
+bar: 1950
+amount: 106
+why: Veterans were home, jobs paid well, and the GI Bill helped families buy houses.
+bar: 1960
+amount: 118
+why: The baby boom was still near its peak.
+bar: 1965
+amount: 96
+why: The boom had just ended, and more women were using the pill.
+bar: 1970
+amount: 88
+why: More women were staying in college and working before having children.
+bar: 1975
+amount: 66
+why: The economy was weak, and many women were building careers.
+question: Which change did the baby boom help cause in the 1950s?
+right: Fast growth of suburbs and schools
+wrong: A shortage of workers in defense plants
+wrong: A return of families to farms
+wrong: The end of the GI Bill
+why: Growing families wanted houses with yards. Builders such as Levitt put up whole suburbs, and towns rushed to build schools.
+
+topic: 8.8
+chart: US troops in Vietnam
+unit: thousand
+credit: US Department of Defense
+think: Congress passed the Gulf of Tonkin Resolution in August 1964. The Tet Offensive came in early 1968. Nixon took office in 1969 and promised “Vietnamization.”
+bar: 1964
+amount: 23
+why: Most were advisers to the South Vietnamese army.
+bar: 1965
+amount: 184
+why: Johnson sent the first large combat units that year.
+bar: 1966
+amount: 385
+why: Johnson kept sending more troops as the fighting spread.
+bar: 1967
+amount: 486
+why: Protests at home were growing along with the war.
+bar: 1968
+amount: 536
+why: This was the peak. The Tet Offensive turned many Americans against the war.
+bar: 1970
+amount: 335
+why: Nixon was bringing troops home, but he also sent some into Cambodia.
+bar: 1971
+amount: 157
+why: South Vietnamese soldiers were taking over more of the fighting.
+bar: 1972
+amount: 24
+why: Few Americans were left by the time of the 1973 peace agreement.
+question: What did Nixon mean by “Vietnamization”?
+right: South Vietnam’s army would take over the fighting
+wrong: American troops would become citizens of Vietnam
+wrong: North and South Vietnam would vote to unite
+wrong: The draft would be made larger
+why: Nixon wanted to pull Americans out without giving up on South Vietnam. North Vietnam took over the South in 1975.
+
+topic: 8.9
+chart: Americans living in poverty
+number: #%
+unit: of all people
+credit: US Census Bureau
+think: Johnson declared a “War on Poverty” in 1964. Medicare, Medicaid and food stamps followed. The economy was strong in the 1960s and shaky by the end of the 1970s.
+bar: 1959
+amount: 22.4
+why: More than one American in five was poor in the middle of the postwar boom.
+bar: 1964
+amount: 19
+why: Johnson declared the War on Poverty that January.
+bar: 1966
+amount: 14.7
+why: Jobs were easy to find, and new programs had begun.
+bar: 1969
+amount: 12.1
+why: Five years of Great Society programs and a strong economy had cut the rate by a third.
+bar: 1973
+amount: 11.1
+why: This was the lowest point of the period.
+bar: 1980
+amount: 13
+why: High prices and lost jobs pushed the rate back up.
+question: A historian wants to give the Great Society full credit for the drop in poverty. What is the best reason to be careful?
+right: The economy was also growing fast in the 1960s
+wrong: Poverty went up between 1964 and 1969
+wrong: The programs did not begin until 1973
+wrong: Congress voted down every program
+why: Two things changed at once. Jobs and new programs both helped, so the numbers alone can’t show how much each one did.
+
+topic: 8.10
+chart: Black adults registered to vote
+number: #%
+unit: of Black adults
+when: just before the 1965 Voting Rights Act
+credit: US Commission on Civil Rights, Political Participation, 1968
+think: States used literacy tests, poll taxes and threats to keep Black citizens from voting. The Deep South was the hardest place to register.
+bar: Mississippi
+short: Missis­sippi
+amount: 6.7
+why: Officials and violence kept nearly everyone out. By 1967 it was about 60%.
+bar: Alabama
+amount: 19.3
+why: The marches from Selma in 1965 were about this. By 1967 it was about 52%.
+bar: Georgia
+amount: 27.4
+why: By 1967 it was about 53%.
+bar: Louisiana
+amount: 31.6
+why: By 1967 it was about 59%.
+bar: South Carolina
+amount: 37.3
+why: By 1967 it was about 51%.
+bar: North Carolina
+amount: 46.8
+why: Some counties let Black citizens register, while others kept using literacy tests.
+bar: Texas
+amount: 53.1
+why: Its poll tax kept many poor voters away, but it had no literacy test.
+bar: Tennessee
+amount: 69.5
+why: It was in the Upper South and had no literacy test.
+question: What did the Voting Rights Act of 1965 do in places like Mississippi and Alabama?
+right: Ended literacy tests and sent federal officials
+wrong: Gave Black women the vote for the first time
+wrong: Moved voting from the states to the army
+wrong: Lowered the voting age to 18
+why: Federal officials could register voters where local ones refused. The law also made those places get approval before they changed voting rules.
+
+topic: 8.14
+chart: How much prices rose
+number: #%
+unit: in a year
+credit: Consumer Price Index, Federal Reserve Bank of Minneapolis
+think: Oil prices shot up twice, after the 1973 embargo and after the 1979 revolution in Iran. Prices rose while jobs were hard to find, which people called stagflation.
+bar: 1965
+amount: 1.6
+why: Prices were steady before spending on Vietnam and the Great Society grew.
+bar: 1968
+amount: 4.3
+why: The government was paying for a war and new programs at the same time.
+bar: 1972
+amount: 3.3
+why: Nixon had put controls on wages and prices the year before.
+bar: 1974
+amount: 11.1
+why: Arab oil producers had cut off sales to the United States in late 1973.
+bar: 1976
+amount: 5.7
+why: Prices rose more slowly after the first oil shock wore off.
+bar: 1978
+amount: 7.6
+why: Inflation was climbing again under President Carter.
+bar: 1980
+amount: 13.5
+why: A second oil shock hit, and it helped Reagan beat Carter that fall.
+question: Why did stagflation surprise so many economists?
+right: Prices and unemployment were high at the same time
+wrong: Prices fell while wages went up
+wrong: Oil became cheaper during a war
+wrong: Unemployment disappeared during a recession
+why: Prices usually rise slowly when many people are out of work. In the 1970s both problems came together, and the usual fixes for one made the other worse.
+
+=== PEOPLE (for Mystery Portrait) ===
+
+# 8.2 The Cold War from 1945 to 1980
+
+topic: 8.2
+person: Harry S. Truman
+lived: 1884–1972
+picture: harry-s-truman.webp
+clue: Ran a men’s clothing store in Kansas City that went out of business
+clue: Ordered the military to end racial segregation in 1948
+clue: Won an election that a Chicago newspaper wrongly said was lost
+clue: Promised to help countries resist communism, starting with Greece and Turkey
+clue: Became president when Franklin Roosevelt died in 1945
+why: The Truman Doctrine made containment, or stopping the spread of communism, the center of US foreign policy.
+
+# 8.7 America as a World Power
+
+topic: 8.7
+person: Dwight D. Eisenhower
+lived: 1890–1969
+picture: dwight-d-eisenhower.webp
+clue: Became president of Columbia University after World War II
+clue: Signed the 1956 law that paid for the interstate highways
+clue: Sent soldiers to protect nine Black students in Little Rock, Arkansas
+clue: Warned Americans about the “military-industrial complex”
+clue: Was president from 1953 to 1961, after commanding the D-Day invasion
+why: Eisenhower kept containing communism, often with nuclear threats and secret missions instead of large armies.
+
+# 8.2 The Cold War from 1945 to 1980
+
+topic: 8.2
+person: George Marshall
+lived: 1880–1959
+picture: george-marshall.webp
+clue: Graduated from the Virginia Military Institute in 1901
+clue: Was the army’s chief of staff during all of World War II
+clue: Won the Nobel Peace Prize in 1953, a rare award for an army general
+clue: Was both secretary of state and secretary of defense under Truman
+clue: Has a name on the plan that sent billions of dollars to rebuild Western Europe
+why: The Marshall Plan rebuilt economies in Western Europe so that communism would be less appealing there.
+
+# 8.3 The Red Scare
+
+topic: 8.3
+person: Joseph McCarthy
+lived: 1908–1957
+picture: joseph-mccarthy.webp
+clue: Was a judge in Wisconsin before joining the Senate
+clue: Gave a 1950 speech in Wheeling, West Virginia, that made national news
+clue: Lost support after televised hearings about the army in 1954
+clue: Was asked on live television, “Have you no sense of decency?”
+clue: Claimed to have a list of communists working in the State Department
+why: McCarthy showed how fear of communism could ruin careers without real evidence. The Senate condemned him in 1954.
+
+# 8.6 Early Steps in the Civil Rights Movement (1940s and 1950s)
+
+topic: 8.6
+person: Jackie Robinson
+lived: 1919–1972
+picture: jackie-robinson.webp
+clue: Played four sports at UCLA
+clue: Faced an army court-martial for refusing to move to the back of a bus, and won
+clue: Was named Rookie of the Year in 1947
+clue: Wore number 42, which every major league team has now retired
+clue: Broke baseball’s color line with the Brooklyn Dodgers
+why: Robinson joined the Dodgers in 1947, a year before the army was desegregated and seven years before Brown v. Board.
+
+topic: 8.6
+person: Thurgood Marshall
+lived: 1908–1993
+picture: thurgood-marshall.webp
+clue: Grew up in Baltimore and studied law at Howard University
+clue: Traveled the South for the NAACP, defending Black clients in court
+clue: Was solicitor general, the lawyer who argues for the federal government
+clue: Won Brown v. Board of Education in 1954
+clue: Became the first Black justice on the Supreme Court
+why: Marshall’s plan of challenging segregation in court led to the ruling that separate schools are unequal.
+
+topic: 8.6
+person: Earl Warren
+lived: 1891–1974
+picture: earl-warren.webp
+clue: Was elected governor of California three times
+clue: Supported moving Japanese Americans to camps in 1942 and later regretted it
+clue: Led the official investigation of President Kennedy’s murder
+clue: Wrote that separate schools are “inherently unequal”
+clue: Was chief justice when the Supreme Court decided Brown v. Board of Education
+why: The Warren Court ruled against school segregation and expanded the rights of people accused of crimes.
+
+# 8.7 America as a World Power
+
+topic: 8.7
+person: John F. Kennedy
+lived: 1917–1963
+picture: john-f-kennedy.webp
+clue: Commanded a small navy boat that was sunk in World War II
+clue: Started the Peace Corps
+clue: Set the goal of landing a person on the moon by the end of the 1960s
+clue: Demanded that the Soviets remove their missiles from Cuba in 1962
+clue: Was the president shot in Dallas in 1963
+why: Kennedy’s handling of the Cuban Missile Crisis avoided a nuclear war and led to a hotline between the two sides.
+
+# 8.9 The Great Society
+
+topic: 8.9
+person: Lyndon B. Johnson
+lived: 1908–1973
+picture: lyndon-b-johnson.webp
+clue: Taught children of Mexican American families in Cotulla, Texas
+clue: Was the Senate’s majority leader in the 1950s
+clue: Signed the laws that created Medicare and Medicaid
+clue: Declared a “war on poverty” and called the plan the Great Society
+clue: Signed the Civil Rights Act of 1964 and sent combat troops to Vietnam
+why: Johnson’s Great Society was the largest growth of federal programs since the New Deal.
+
+# 8.8 The Vietnam War
+
+topic: 8.8
+person: Robert McNamara
+lived: 1916–2009
+picture: robert-mcnamara.webp
+clue: Was president of the Ford Motor Company for only about two months
+clue: Advised President Kennedy during the Cuban Missile Crisis
+clue: Later led the World Bank
+clue: Ordered the secret study known as the Pentagon Papers
+clue: Was secretary of defense as the US sent more and more troops to Vietnam
+why: McNamara planned the growth of the war, then came to doubt it. The Pentagon Papers later deepened public mistrust.
+
+# 8.9 The Great Society
+
+topic: 8.9
+person: Barry Goldwater
+lived: 1909–1998
+picture: barry-goldwater.webp
+clue: Helped run a family department store in Phoenix
+clue: Wrote The Conscience of a Conservative
+clue: Voted against the Civil Rights Act of 1964 in the Senate
+clue: Said that “extremism in the defense of liberty is no vice”
+clue: Lost the 1964 presidential election to Lyndon Johnson in a landslide
+why: Goldwater lost, but the campaign helped build the conservative movement that later elected Ronald Reagan.
+
+# 8.10 The African American Civil Rights Movement (1960s)
+
+topic: 8.10
+person: Martin Luther King Jr.
+lived: 1929–1968
+picture: martin-luther-king-jr.webp
+clue: Started college at age 15
+clue: Led the bus boycott in Montgomery, Alabama
+clue: Won the Nobel Peace Prize in 1964
+clue: Wrote a famous letter from a jail in Birmingham
+clue: Told a crowd at the Lincoln Memorial, “I have a dream”
+why: King used nonviolent protest to push the country toward the Civil Rights Act and the Voting Rights Act.
+
+topic: 8.10
+person: Malcolm X
+lived: 1925–1965
+picture: malcolm-x.webp
+clue: Was born in Omaha, Nebraska, with the last name Little
+clue: Read widely while in prison and joined the Nation of Islam there
+clue: Gave a speech in 1964 called “The Ballot or the Bullet”
+clue: Told an autobiography to the writer Alex Haley
+clue: Urged Black Americans to defend themselves and used one letter as a last name
+why: Malcolm X spoke for people who doubted that nonviolence alone could end racism, and inspired the Black Power movement.
+
+topic: 8.10
+person: Fannie Lou Hamer
+lived: 1917–1977
+picture: fannie-lou-hamer.webp
+clue: Was the youngest of 20 children in a family of sharecroppers
+clue: Was forced off a plantation in 1962 for trying to register to vote
+clue: Survived a beating in a Mississippi jail
+clue: Described that violence on national television at the 1964 Democratic convention
+clue: Said, “I am sick and tired of being sick and tired”
+why: Hamer’s testimony showed the country what Black voters faced in Mississippi, a year before the Voting Rights Act.
+
+topic: 8.10
+person: James Meredith
+lived: born 1933
+picture: james-meredith.webp
+clue: Served nine years in the Air Force
+clue: Sued a university that had turned down two applications
+clue: Was shot in 1966 while marching from Memphis toward Jackson
+clue: Needed federal marshals for protection on campus as riots broke out in 1962
+clue: Was the first Black student at the University of Mississippi
+why: Meredith’s enrollment forced President Kennedy to use federal power against a state that refused to integrate.
+
+topic: 8.10
+person: George Wallace
+lived: 1919–1998
+picture: george-wallace.webp
+clue: Won boxing titles as a teenager
+clue: Won five southern states as a third-party candidate for president in 1968
+clue: Was shot and paralyzed while campaigning in 1972
+clue: Stood in a doorway at the University of Alabama to block two Black students
+clue: Promised “segregation forever” as governor of Alabama
+why: Wallace led southern resistance to civil rights. Wallace later asked Black Alabamians for forgiveness.
+
+# 8.12 Youth Culture of the 1960s
+
+topic: 8.12
+person: Robert F. Kennedy
+lived: 1925–1968
+picture: robert-f-kennedy.webp
+clue: Managed a brother’s campaign for the Senate in 1952
+clue: Went after organized crime as attorney general
+clue: Announced the death of Martin Luther King Jr. to a crowd in Indianapolis
+clue: Ran for president in 1968 as a critic of the Vietnam War
+clue: Was shot in Los Angeles after winning California’s primary
+why: Kennedy’s death was one of the shocks of 1968, along with King’s murder and the protests at the Democratic convention.
+
+topic: 8.12
+person: Muhammad Ali
+lived: 1942–2016
+picture: muhammad-ali.webp
+clue: Started boxing at age 12, after a bicycle was stolen
+clue: Won an Olympic gold medal in Rome in 1960
+clue: Was born Cassius Clay and changed that name after joining the Nation of Islam
+clue: Lost the heavyweight title for refusing to be drafted during the Vietnam War
+clue: Said to “float like a butterfly, sting like a bee”
+why: Ali became a symbol of protest against the war. The Supreme Court threw out the draft conviction in 1971.
+
+# 8.11 The Civil Rights Movement Expands
+
+topic: 8.11
+person: Cesar Chavez
+lived: 1927–1993
+picture: cesar-chavez.webp
+clue: Moved from farm to farm as a child after the family lost its land in Arizona
+clue: Went without food for 25 days in 1968 to support nonviolence
+clue: Worked with Dolores Huerta to start a union
+clue: Asked Americans to stop buying grapes
+clue: Led the United Farm Workers
+why: Chavez’s boycotts won contracts for farmworkers and gave the Latino civil rights movement a national voice.
+
+topic: 8.11
+person: Betty Friedan
+lived: 1921–2006
+picture: betty-friedan.webp
+clue: Grew up in Peoria, Illinois, and studied psychology at Smith College
+clue: Sent a survey to college classmates that turned into a book
+clue: Helped organize a nationwide strike for women’s equality in 1970
+clue: Was the first president of the National Organization for Women
+clue: Wrote The Feminine Mystique
+why: Friedan’s 1963 book said many housewives felt trapped, and it helped start a new wave of the women’s movement.
+
+topic: 8.11
+person: Shirley Chisholm
+lived: 1924–2005
+picture: shirley-chisholm.webp
+clue: Lived with a grandmother in Barbados as a young child
+clue: Ran a day care center and taught nursery school in New York
+clue: Used the campaign slogan “Unbought and Unbossed”
+clue: Ran for the Democratic nomination for president in 1972
+clue: Was the first Black woman elected to Congress
+why: Chisholm’s career joined two movements of the time, civil rights and women’s rights.
+
+# 8.14 Society in Transition
+
+topic: 8.14
+person: Phyllis Schlafly
+lived: 1924–2016
+picture: phyllis-schlafly.webp
+clue: Tested ammunition at a factory to pay for college during World War II
+clue: Wrote A Choice Not an Echo to support Barry Goldwater
+clue: Founded a conservative group called the Eagle Forum
+clue: Said that a new amendment would hurt housewives and lead to women being drafted
+clue: Led the campaign that stopped the Equal Rights Amendment
+why: Schlafly helped bring religious and social conservatives into politics during the 1970s.
+
+topic: 8.14
+person: Richard Nixon
+lived: 1913–1994
+picture: richard-nixon.webp
+clue: Was Eisenhower’s vice president for eight years
+clue: Set up the Environmental Protection Agency in 1970
+clue: Visited communist China in 1972
+clue: Said in 1973, “I am not a crook”
+clue: Was the only president to resign, because of Watergate
+why: Nixon eased tensions with China and the Soviet Union, but Watergate made many Americans lose trust in government.
+
+# 8.7 America as a World Power
+
+topic: 8.7
+person: Henry Kissinger
+lived: 1923–2023
+picture: henry-kissinger.webp
+clue: Fled Nazi Germany as a teenager and settled in New York
+clue: Was a professor at Harvard before working at the White House
+clue: Made a secret trip to China in 1971
+clue: Shared the 1973 Nobel Peace Prize for a cease-fire agreement in Vietnam
+clue: Was secretary of state for both Nixon and Ford
+why: Kissinger shaped détente, a period of less tension with the Soviet Union and China.
+
+# 8.14 Society in Transition
+
+topic: 8.14
+person: Gerald Ford
+lived: 1913–2006
+picture: gerald-ford.webp
+clue: Played football for the University of Michigan on two championship teams
+clue: Fought rising prices with buttons that said WIN
+clue: Was president when Saigon fell in 1975
+clue: Became president without ever being elected president or vice president
+clue: Pardoned Richard Nixon
+why: Ford hoped the pardon would help the country move on from Watergate, but it cost him support in the 1976 election.
+
+topic: 8.14
+person: Barbara Jordan
+lived: 1936–1996
+picture: barbara-jordan.webp
+clue: Won debate contests at Texas Southern University
+clue: Was the first Black woman elected to the Texas Senate
+clue: Gave a main speech at the 1976 Democratic convention
+clue: Said in 1974, “My faith in the Constitution is whole; it is complete; it is total”
+clue: Represented Houston in Congress and spoke for impeaching Nixon
+why: Jordan’s Watergate speech explained to the country why no president is above the Constitution.
+
+# 8.13 The Environment and Natural Resources from 1968 to 1980
+
+topic: 8.13
+person: Jimmy Carter
+lived: 1924–2024
+picture: jimmy-carter.webp
+clue: Served on navy submarines and later ran a family farm
+clue: Put solar panels on the roof of the White House
+clue: Created the Department of Energy during a time of oil shortages
+clue: Brought the leaders of Egypt and Israel together at Camp David
+clue: Was the peanut farmer from Georgia who became president
+why: Carter asked Americans to save energy. High prices and the hostage crisis in Iran cost Carter the 1980 election.

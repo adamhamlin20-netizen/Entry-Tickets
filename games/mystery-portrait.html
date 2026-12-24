@@ -195,7 +195,7 @@ ${bust(120, "#7f98a5")}${bust(256, "#4d6472")}${bust(540, "#4d6472")}${bust(676,
             const n = log.length,
               p = list[n],
               last = n + 1 === list.length;
-            const pic = el("img", { alt: "", draggable: false, src: "../content/people/portraits/" + p.picture });
+            const pic = el("img", { alt: "", draggable: false, src: "../content/portraits/" + p.picture });
             pic.onerror = () => pic.remove();
             const covers = ORDER.map(strip => {
               const c = el("i", { className: "cover" });
@@ -315,7 +315,7 @@ ${bust(120, "#7f98a5")}${bust(256, "#4d6472")}${bust(540, "#4d6472")}${bust(676,
             );
             draw();
             Kit.toQuestion(h);
-            if (!last) new Image().src = "../content/people/portraits/" + list[n + 1].picture; // the next picture starts to download now
+            if (!last) new Image().src = "../content/portraits/" + list[n + 1].picture; // the next picture starts to download now
           }
           Kit.open(box, { intro, begin, resume });
         }

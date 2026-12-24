@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Check the questions</title>
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href="shared/site.css" />
+    <style>
+      main {
+        padding-block: 14px 48px;
+      }
+      h1 {
+        font-size: clamp(36px, 7vw, 52px);
+      }
+      h2 {
+        font-size: 28px;
+        margin-bottom: 14px;
+      }
+      .box {
+        background: var(--paper);
+        border-radius: 14px;
+        padding: 22px;
+        margin-top: 20px;
+      }
+      h3 {
+        font-size: 22px;
+        margin: 22px 0 6px;
+      }
+      ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      li {
+        padding-block: 10px;
+        border-top: 1px solid var(--rule);
+        overflow-wrap: anywhere;
+      }
+      li a {
+        font-weight: 700;
+      }
+      label {
+        display: block;
+        font-weight: 700;
+        margin-top: 14px;
+      }
+      select,
+      textarea {
+        display: block;
+        width: 100%;
+        font: inherit;
+        font-weight: 500;
+        min-height: 48px;
+        padding: 8px 10px;
+        margin-top: 4px;
+        border: 2px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper);
+        color: var(--ink);
+      }
+      textarea {
+        min-height: 300px;
+        font-size: 16px;
+      }
+      .counts {
+        overflow-x: auto;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        min-width: 860px;
+      }
+      th,
+      td {
+        text-align: end;
+        padding: 9px 0 9px 14px;
+        border-top: 1px solid var(--rule);
+      }
+      th:first-child {
+        text-align: start;
+        padding-left: 0;
+      }
+      thead th {
+        border: 0;
+      }
+      #result {
+        margin-top: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="wrap top"><a href="teacher.html">Links for your classes</a></header>
+    <main class="wrap">
+      <h1>Check the questions</h1>
+      <section class="box">
+        <h2>On the site now</h2>
+        <p id="summary" role="status">Reading every unit…</p>
+        <div id="found"></div>
+        <p style="margin-top: 14px">
+          A change you make on GitHub gets here a few minutes later. Reload this page if you don’t see it yet.
+        </p>
+      </section>
+      <section class="box">
+        <h2>Try something before you add it</h2>
+        <p>Paste one or more new parts here to look for mistakes. Nothing you paste is saved or sent anywhere.</p>
+        <label>Unit<select id="unit"></select></label>
+        <label
+          >Your new part<textarea
+            id="text"
+            spellcheck="true"
+            placeholder="topic: 6.1&#10;question: …&#10;right: …&#10;wrong: …&#10;wrong: …&#10;wrong: …&#10;why: …"
+          ></textarea>
+        </label>
+        <div id="result" role="status"></div>
+      </section>
+      <section class="box">
+        <h2>What each unit has</h2>
+        <div class="counts" id="counts" tabindex="0" role="region" aria-label="What each unit has"></div>
+      </section>
+    </main>
+    <script src="content/courses.js"></script>
+    <script src="shared/unit.js"></script>
+    <script src="shared/bank-check.js"></script>
+    <script>
+      (async () => {
+        const { find, currentUnits, bank } = EntryTicket.site;
+        await bank;
+        const $ = id => document.getElementById(id),
+          esc = EntryTicket.esc,
+          plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`,
+          NAMES = {
+            questions: "question",
+            terms: "term",
+            sorts: "sort",
+            events: "event",
+            puzzles: "puzzle",
+            sets: "AP set",
+            figures: "chart",
+            people: "portrait",
+          };
+        const units = COURSES.flatMap(course =>
+          course.units.map(unit => ({ course, unit, file: `content/${course.id}/unit-${unit.id}.txt` })),
+        );
+        const get = async file => {
+          const r = await fetch(file, { cache: "no-cache" });
+          if (!r.ok) throw new Error(file + ": " + r.status);
+          return r;
+        };
+        const there = file =>
+          fetch(file, { method: "HEAD" }).then(
+            r => r.status !== 404,
+            () => true, // no internet is not a missing picture
+          );
+
+        async function check(at) {
+          let text;
+          try {
+            text = await (await get(at.file)).text();
+          } catch {
+            return { ...at, bank: null, mistakes: [{ line: 1, text: "This file didn’t load." }], tips: [] };
+          }
+          const bank = Bank.parse(text, Object.keys(at.unit.topics)),
+            found = BankCheck(bank);
+          for (const [folder, list] of [
+            ["sources", found.pictures],
+            ["portraits", found.portraits],
+          ])
+            await Promise.all(
+              list.map(async p => {
+                if (!(await there(`content/${folder}/${p.file}`)))
+                  found.mistakes.push({ line: p.line, text: `The picture ${p.file} isn’t in the ${folder} folder.` });
+              }),
+            );
+          return { ...at, bank, ...found };
+        }
+        const lines = (list, file) =>
+          `<ul>${list
+            .map(
+              m =>
+                `<li>${file ? `<a href="${SITE.repository}/blob/main/${file}?plain=1#L${m.line}">Line ${m.line}</a>` : `<b>Line ${m.line}</b>`}: ${esc(m.text)}</li>`,
+            )
+            .join("")}</ul>`;
+
+        // The paste box
+        $("unit").innerHTML = COURSES.map(
+          c =>
+            `<optgroup label="${esc(c.name)}">${c.units.map(u => `<option value="${c.id}-${u.id}">${esc(u.name)}</option>`).join("")}</optgroup>`,
+        ).join("");
+        function tryOut() {
+          const text = $("text").value;
+          if (!text.trim()) return void ($("result").innerHTML = "");
+          const bank = Bank.parse(text, Object.keys(find($("unit").value).unit.topics)),
+            { mistakes, tips } = BankCheck(bank),
+            has = Bank.LISTS.filter(k => bank[k].length).map(k => plural(bank[k].length, NAMES[k]));
+          $("result").innerHTML =
+            (has.length ? `<p><b>Ready to add:</b> ${has.join(", ")}.</p>` : "") +
+            (mistakes.length ? `<h3>Fix these first</h3>${lines(mistakes)}` : "") +
+            (tips.length ? `<h3>Could be better</h3>${lines(tips)}` : "");
+        }
+        let wait;
+        $("text").oninput = () => {
+          clearTimeout(wait);
+          wait = setTimeout(tryOut, 400);
+        };
+        $("unit").onchange = tryOut;
+
+        // The whole site
+        const now = await currentUnits().catch(() => null),
+          lost = now ? COURSES.filter(c => !now[c.id]) : [],
+          all = await Promise.all(units.map(check)),
+          mistakes = all.reduce((n, x) => n + x.mistakes.length, 0) + lost.length,
+          tips = all.reduce((n, x) => n + x.tips.length, 0);
+        $("summary").innerHTML = mistakes
+          ? `<b>${plural(mistakes, "mistake")} to fix.</b> Students don’t get a part with a mistake in it until it’s fixed.`
+          : `<b>Everything works.</b> ${tips ? "" : "There are no mistakes in any unit."}`;
+        $("found").innerHTML =
+          (lost.length
+            ? `<h3>Unit list</h3><ul>${lost.map(c => `<li><a href="${SITE.repository}/edit/main/content/current-units.txt">current-units.txt</a>: ${esc(c.name)} needs a unit number.</li>`).join("")}</ul>`
+            : "") +
+          all
+            .filter(x => x.mistakes.length)
+            .map(x => `<h3>${esc(x.course.name)}, ${esc(x.unit.name)}</h3>${lines(x.mistakes, x.file)}`)
+            .join("") +
+          (tips
+            ? `<details><summary>${plural(tips, "thing")} that could be better</summary>${all
+                .filter(x => x.tips.length)
+                .map(x => `<h3>${esc(x.course.name)}, ${esc(x.unit.name)}</h3>${lines(x.tips, x.file)}`)
+                .join("")}</details>`
+            : "");
+        $("counts").innerHTML =
+          `<table><thead><tr><th scope="col">Unit</th>${Bank.LISTS.map(k => `<th scope="col">${NAMES[k][0].toUpperCase() + NAMES[k].slice(1)}s</th>`).join("")}</tr></thead><tbody>${all
+            .map(
+              x =>
+                `<tr><th scope="row"><a href="${SITE.repository}/edit/main/${x.file}">${esc(x.course.name)}, ${esc(x.unit.name.split(":")[0])}</a></th>${Bank.LISTS.map(k => `<td>${x.bank?.[k].length ?? ""}</td>`).join("")}</tr>`,
+            )
+            .join("")}</tbody></table>`;
+        const picked = Object.entries(now || {}).find(([, u]) => u);
+        if (picked && !$("text").value) $("unit").value = picked[0] + "-" + picked[1].id;
+      })();
+    </script>
+  </body>
+</html>

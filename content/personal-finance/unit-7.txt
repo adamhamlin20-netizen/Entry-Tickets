@@ -1,0 +1,1566 @@
+# Personal Finance, Unit 7: Career
+# How to edit this file: content/README.md
+#
+# Update each year: pay and unemployment by education, for 2025, in the education picture (tools/draw-documents.py) and the charts, and pay by job (BLS).
+
+=== QUESTIONS ===
+
+# 7.1 Career Exploration
+
+topic: 7.1
+question: What is the best way to find out what a job is really like?
+right: Shadow or interview someone who does it
+wrong: Look up the highest salary listed for the job
+wrong: Watch a television show about the job
+wrong: Read only the ads that companies post
+why: Talking to people in the job shows you the daily work, not just the title.
+
+topic: 7.1
+question: Which source gives reliable data on pay and job growth in the US?
+right: The Occupational Outlook Handbook from the Bureau of Labor Statistics
+wrong: The most popular career video posted on social media this week
+wrong: An advertisement from a school that sells job training
+wrong: A message board where people guess what other jobs pay
+why: It is a free government source that covers hundreds of jobs.
+
+topic: 7.1
+question: Job A pays $20 an hour for 40 hours a week. Job B pays $40,000 a year. Which pays more over 52 weeks?
+right: Job A, by $1,600
+wrong: Job B, by $1,600
+wrong: They pay the same
+wrong: Job B, by $20,000
+why: $20 x 40 x 52 = $41,600.
+
+topic: 7.1
+question: What are transferable skills?
+right: Skills you can use in many different jobs
+wrong: Skills that only one company will ever need
+wrong: Skills that expire when you leave a job
+wrong: Skills you have to be born with to use
+why: Teamwork and problem solving are useful almost anywhere.
+
+topic: 7.1
+question: What is an apprenticeship?
+right: Paid training where you learn a trade on the job
+wrong: A loan that pays for technical school
+wrong: Unpaid work that you do for a school club or team
+wrong: A retirement plan for skilled workers
+why: Apprentices earn money while they learn from experienced workers.
+
+topic: 7.1
+question: What is the difference between a job and a career?
+right: A career is a path of related work over many years
+wrong: A career is any work that pays more than $20 an hour
+wrong: A job is work for a company, and a career is self-employment
+wrong: A job needs a college degree, and a career does not
+why: One job can be a step in a career, because it builds skills you use later.
+
+topic: 7.1
+question: What does an interest inventory do?
+right: Matches the things you like with possible careers
+wrong: Lists the interest rates that local banks charge
+wrong: Shows employers how much you want to be paid
+wrong: Tests whether you’re qualified for a certain job
+why: There are no wrong answers. It gives you ideas to look into, not a final decision.
+
+topic: 7.1
+question: A job’s median pay is $55,000. What does that mean?
+right: Half of the workers earn more and half earn less
+wrong: Every worker in the job earns exactly $55,000
+wrong: New workers in the job start at $55,000 a year
+wrong: No worker in the job can earn more than $55,000
+why: New workers often earn less than the median, so look up starting pay too.
+
+topic: 7.1
+question: Which of these careers usually requires a state license?
+right: Barber
+wrong: Cashier
+wrong: Dog walker
+wrong: Warehouse worker
+why: Barbers, electricians, nurses and teachers are among the workers who need a license in most states.
+
+topic: 7.1
+question: A welding program costs $8,000 and takes 9 months. A related job pays $42,000. A student now earns $30,000. How long would the raise take to cover the program’s cost?
+right: About 8 months
+wrong: About 3 years
+wrong: About 2 months
+wrong: About 5 years
+why: The raise is $12,000 a year, or $1,000 a month, and $8,000 / $1,000 = 8 months. That’s before taxes.
+
+topic: 7.1
+question: What is an opportunity cost of going to college full time?
+right: The pay you could have earned by working
+wrong: The scholarship money that you receive
+wrong: The skills that you’ll learn in your classes
+wrong: The friends that you’ll meet on campus
+why: Opportunity cost is what you give up when you choose something else.
+
+topic: 7.1
+question: The demand for a job is expected to fall as machines do more of the work. What is the best response for someone in that job?
+right: Learn skills that are hard to automate
+wrong: Wait, since such changes never happen
+wrong: Quit working until the machines break
+wrong: Refuse to use any of the new machines
+why: Training, problem solving and working with people can help you move into a growing field.
+
+topic: 7.1
+question: What is a main advantage of a paid apprenticeship over a program you pay for?
+right: You earn money while you learn the trade
+wrong: You can finish the training in one weekend
+wrong: You don’t have to follow a boss’s directions
+wrong: You never have to take a test or a class
+why: Many apprenticeships also lead to a certificate that employers across the country accept.
+
+topic: 7.1
+question: Someone drives for a delivery app. Which cost do they usually have to cover themselves?
+right: Gas and repairs for their car
+wrong: The app company’s advertising
+wrong: The restaurant’s rent and power
+wrong: The food that customers order
+why: Gig workers are usually independent contractors, so they pay their own expenses and get few benefits.
+
+topic: 7.1
+question: Which question helps you judge whether a career fits your values?
+right: Does the daily work matter to me?
+wrong: What is the company’s stock price?
+wrong: Is the office near a coffee shop?
+wrong: Did my friends pick this career?
+why: Pay matters, but so do things like helping others, free time and working outdoors.
+
+topic: 7.1
+question: What does “10-year job growth of 15%” tell you about a career?
+right: There will likely be more of these jobs in ten years
+wrong: Each worker will get a raise of 15% in ten years
+wrong: Only 15% of the people who apply will get hired
+wrong: The job will last ten years and then disappear
+why: Growth above the average for all jobs usually means better chances of finding work.
+
+topic: 7.1
+question: What is an entrepreneur?
+right: A person who starts and runs a business
+wrong: A person who trains new office workers
+wrong: A person who works two part-time jobs
+wrong: A person who checks a company’s taxes
+why: Entrepreneurs take on more risk, and they keep the profit if the business does well.
+
+topic: 7.1
+picture: education-pay.svg
+describe: Bar chart of typical weekly pay and unemployment for US workers age 25 and over in 2025. No high school diploma: $770 a week, 6.1% unemployed. High school diploma: $966, 4.3%. Some college, no degree: $1,062, 3.8%. Associate’s degree: $1,135, 3.0%. Bachelor’s degree: $1,578, 2.8%. Master’s degree: $1,876, 2.6%.
+credit: Drawn for this site from US Bureau of Labor Statistics data for 2025. Pay is the median for full-time workers.
+question: About how much more did a typical worker with a bachelor’s degree earn each week than one with only a high school diploma?
+right: $612
+wrong: $516
+wrong: $966
+wrong: $1,578
+why: $1,578 - $966 = $612 a week, or about $32,000 over a year. Individual jobs vary a lot.
+
+topic: 7.1
+picture: education-pay.svg
+describe: Bar chart of typical weekly pay and unemployment for US workers age 25 and over in 2025. No high school diploma: $770 a week, 6.1% unemployed. High school diploma: $966, 4.3%. Some college, no degree: $1,062, 3.8%. Associate’s degree: $1,135, 3.0%. Bachelor’s degree: $1,578, 2.8%. Master’s degree: $1,876, 2.6%.
+credit: Drawn for this site from US Bureau of Labor Statistics data for 2025. Pay is the median for full-time workers.
+question: What happens to unemployment as education goes up in this chart?
+right: It goes down
+wrong: It goes up
+wrong: It stays the same
+wrong: It has no pattern
+why: It falls from 6.1% with no diploma to 2.6% with a master’s degree.
+
+topic: 7.1
+picture: education-pay.svg
+describe: Bar chart of typical weekly pay and unemployment for US workers age 25 and over in 2025. No high school diploma: $770 a week, 6.1% unemployed. High school diploma: $966, 4.3%. Some college, no degree: $1,062, 3.8%. Associate’s degree: $1,135, 3.0%. Bachelor’s degree: $1,578, 2.8%. Master’s degree: $1,876, 2.6%.
+credit: Drawn for this site from US Bureau of Labor Statistics data for 2025. Pay is the median for full-time workers.
+question: Which conclusion goes further than this chart can show?
+right: Everyone with a degree earns more than those without
+wrong: Typical pay is higher at each level of education shown
+wrong: Workers with a diploma earn more than those without
+wrong: People with less education are more often unemployed
+why: The chart shows medians. Some skilled trades pay more than many jobs that need a degree.
+
+# 7.2 Finding a Job
+
+topic: 7.2
+question: What is networking?
+right: Building relationships that can lead to job information
+wrong: Fixing computers and internet systems at work
+wrong: Applying to every job that you can find online
+wrong: Paying a company to find you a new job
+why: Many jobs are found through people you know.
+
+topic: 7.2
+question: A “job” online asks you to pay $100 for training before you’re hired. What should you do?
+right: Stop, because it is probably a scam
+wrong: Pay it quickly before the job is gone
+wrong: Send your bank login instead of the fee
+wrong: Ask for a discount on the training fee
+why: Real employers don’t ask you to pay to get hired.
+
+topic: 7.2
+question: Who makes the best job reference?
+right: A coach or teacher who knows your work
+wrong: A cousin who knows you really well
+wrong: A classmate who has the same goals
+wrong: A neighbor you met for the first time
+why: Choose adults who aren’t family and can describe how you work. Ask them first.
+
+topic: 7.2
+question: Where is the safest place to start a search for a first job?
+right: Known job sites and employers’ own websites
+wrong: Text messages from numbers you don’t know
+wrong: Posts that promise very high pay for almost no work
+wrong: Emails that ask for your bank details
+why: Your school counselor and local businesses are good places to look too.
+
+topic: 7.2
+question: What should you do before you apply for a job?
+right: Read the listing and check that you meet its needs
+wrong: Ask for a raise so you’re paid well from the start
+wrong: Send the same application to every company in town
+wrong: Quit your current job so that you seem available
+why: Employers notice when your application fits what they asked for.
+
+topic: 7.2
+question: What is the “hidden job market”?
+right: Jobs that are filled before they’re ever advertised
+wrong: Jobs that pay workers in cash to avoid paying taxes
+wrong: Jobs that you can find only on a paid website
+wrong: Jobs that take place at night when stores are closed
+why: This is why it helps to tell people you know that you’re looking.
+
+topic: 7.2
+question: How can you network if you’ve never had a job?
+right: Tell teachers, coaches and family what you’re looking for
+wrong: Wait until you’ve worked for five years before you begin
+wrong: Buy a list of names and phone numbers from a website
+wrong: Send the same message to every company in the country
+why: You already know people who know employers.
+
+topic: 7.2
+question: A listing says “experience preferred.” You have none but meet the other needs. What should you do?
+right: Apply, and point to skills from school or volunteering
+wrong: Skip it, because “preferred” means the same as “required”
+wrong: Apply, and make up a year of experience at a store
+wrong: Call and ask them to remove that line from the listing
+why: “Preferred” means it helps but isn’t a must.
+
+topic: 7.2
+question: You’ve applied to 20 jobs and heard nothing. What is the best next step?
+right: Ask someone to look over your resume and applications
+wrong: Send the same application to the same 20 jobs again
+wrong: Stop applying, because no one is hiring right now
+wrong: Add a college degree that you haven’t earned yet
+why: A counselor or teacher may spot a fixable problem. You can also follow up politely.
+
+topic: 7.2
+question: What should you do a week after applying if you haven’t heard back?
+right: Send a short, polite message to ask about it
+wrong: Visit every day until the manager agrees to talk
+wrong: Leave an angry review of the business online
+wrong: Assume that you got the job and show up to work
+why: One follow-up shows interest. Many of them becomes a bother.
+
+topic: 7.2
+question: Before you use someone as a reference, what should you do?
+right: Ask for their permission
+wrong: Pay them a small fee
+wrong: Write their answers for them
+wrong: Wait until they’ve been called
+why: Tell them about the job too, so they’re ready to talk about your strengths.
+
+topic: 7.2
+question: Someone “hires” you by text, sends a check for supplies and asks you to send part of it back. What will likely happen?
+right: The check will bounce, and you’ll owe the bank
+wrong: The check will clear, and you’ll start on Monday
+wrong: The bank will keep your money safe if it’s a scam
+wrong: The company will pay you back in your first check
+why: This is a fake check scam. Real employers buy their own supplies.
+
+topic: 7.2
+question: Why might an employer look at your social media?
+right: To see how you present yourself in public
+wrong: To find out what your credit score is
+wrong: To check what you earned at your last job
+wrong: To decide which state you’ll pay taxes in
+why: Search for your own name and clean up public posts before you apply.
+
+topic: 7.2
+question: What is a career fair?
+right: An event where many employers meet job seekers
+wrong: A website where workers can sell used uniforms
+wrong: A test that shows which job you should take
+wrong: A party for people who are about to retire
+why: Bring copies of your resume and be ready to introduce yourself.
+
+topic: 7.2
+question: Which job usually has rules that limit how many hours a 15-year-old can work?
+right: Cashier at a grocery store during the school year
+wrong: Babysitter for a neighbor on Saturday nights
+wrong: Dog walker for people in the same building
+wrong: Newspaper carrier before school in the morning
+why: Federal and state laws limit hours for young teens in most regular jobs. Babysitting and delivering papers are exceptions to the federal rules.
+
+topic: 7.2
+question: Job A is 5 minutes away and pays $15 an hour. Job B is 45 minutes away and pays $16. You’d work 4-hour shifts. Which pays more for your total time, including travel both ways?
+right: Job A, at about $14 an hour
+wrong: Job B, at about $16 an hour
+wrong: Job B, at about $14 an hour
+wrong: They come out the same
+why: Job A: $60 for 4 hours 10 minutes. Job B: $64 for 5 hours 30 minutes, or under $12 an hour.
+
+# 7.3 Resumes and Cover Letters
+
+topic: 7.3
+question: What is the main purpose of a resume?
+right: To show you fit the job so you get an interview
+wrong: To tell the employer the full story of your life
+wrong: To list every job and class you have ever had
+wrong: To ask for the pay and hours that you want
+why: Keep it short and focused on that job.
+
+topic: 7.3
+question: Which resume line is strongest?
+right: Trained 5 new cashiers and handled $2,000 in sales per shift
+wrong: Was a cashier and did a lot of different stuff at the store
+wrong: Good worker who always tries hard and is nice to people
+wrong: Worked at a store for a while and helped when it was busy
+why: Action words and numbers show what you did.
+
+topic: 7.3
+question: What should a cover letter do?
+right: Explain why you fit this particular job
+wrong: Repeat your resume word for word
+wrong: List all your hobbies and interests
+wrong: State the lowest pay you’d accept
+why: Use it to connect your experience to what the employer needs.
+
+topic: 7.3
+question: You’ve never had a paid job. What can you put on your resume?
+right: Volunteering, clubs and school projects
+wrong: A made-up job at a business that a friend owns
+wrong: The jobs your older siblings have had
+wrong: Nothing, so wait until you’re older
+why: Unpaid experience still shows skills. Never invent jobs.
+
+topic: 7.3
+question: Which email address looks best on a resume?
+right: maria.lopez@example.com
+wrong: xXgamerboiXx@example.com
+wrong: sleepy4ever@example.com
+wrong: pizzaluvr99@example.com
+why: Use a simple address with your name.
+
+topic: 7.3
+question: What does it mean to tailor your resume?
+right: Change it to match what each job asks for
+wrong: Print it on thick and colorful paper
+wrong: Make it longer every time you apply
+wrong: Add a photo of you in formal clothes
+why: Use words from the listing when they truly describe you.
+
+topic: 7.3
+question: How long should a first resume usually be?
+right: One page
+wrong: Three pages
+wrong: Five pages
+wrong: One sentence
+why: Employers often spend only seconds on a first look.
+
+topic: 7.3
+question: Why do some companies use software to scan resumes?
+right: To find words that match the job listing
+wrong: To check whether you’ve paid your taxes
+wrong: To see how fast you can type a page
+wrong: To set the pay that you’ll be offered
+why: This is one reason to use the same key words as the listing, as long as they’re true.
+
+topic: 7.3
+question: Which verb makes the strongest start to a resume line?
+right: Organized
+wrong: Helped
+wrong: Was
+wrong: Did
+why: “Organized a 40-person food drive” shows what you did. Weak verbs leave the reader guessing.
+
+topic: 7.3
+question: In what order do most resumes list jobs?
+right: Newest first
+wrong: Oldest first
+wrong: Highest pay first
+wrong: In ABC order
+why: Employers care most about what you’ve done lately.
+
+topic: 7.3
+question: What is a good reason to ask someone else to read your resume?
+right: They may catch mistakes that you missed
+wrong: They may be able to take the job for you
+wrong: They must sign it before you can send it
+wrong: They can add skills that you don’t have
+why: Spell-check misses some errors, such as “manger” for “manager.”
+
+topic: 7.3
+question: Which cover letter opening is best?
+right: “Your ad for a camp counselor fits my two summers of babysitting”
+wrong: “I am writing this letter because my mom told me to get a job”
+wrong: “To whom it may concern, please read all of the attached pages”
+wrong: “I’ve never heard of your company, but I need some money soon”
+why: It names the job and gives a reason the writer fits it.
+
+topic: 7.3
+question: What is the risk of lying on a resume?
+right: You could lose the offer or be fired later
+wrong: You could be asked to work fewer hours
+wrong: You could be given a job that’s too easy
+wrong: You could be charged a fee by the website
+why: Employers can check schools, dates and past jobs.
+
+topic: 7.3
+question: A student writes “Hard worker” on a resume. What would make it stronger?
+right: “Worked 15 hours a week while keeping a 3.5 GPA”
+wrong: “Very, very hard worker who always works hard”
+wrong: “Hard worker, unlike most of the people I know”
+wrong: “HARD WORKER” in large and brightly colored letters
+why: Show the skill with facts instead of just naming it.
+
+topic: 7.3
+question: Where should your references usually go?
+right: On a separate page, ready when asked
+wrong: At the top of page one, above your name
+wrong: In the subject line of your email
+wrong: Nowhere, since no one checks them
+why: Have names, phone numbers and emails ready before your interview.
+
+topic: 7.3
+question: Which file name is best for a resume you send to an employer?
+right: Ava-Chen-Resume.pdf
+wrong: asdfgh.pdf
+wrong: resume-FINAL-final-2.pdf
+wrong: new document (7).pdf
+why: A clear name is easy to find later. A PDF also keeps your layout the same on any device.
+
+topic: 7.3
+question: You babysat, mowed lawns and tutored a neighbor. How should this go on a resume?
+right: As work experience, with what you did for each
+wrong: As hobbies, because no company paid you for it
+wrong: As nothing, since the jobs were for neighbors
+wrong: As a single line that just says “odd jobs”
+why: Informal jobs count. They show that people trust you and that you can manage your time.
+
+topic: 7.3
+picture: sample-resume.svg
+describe: A resume for Jordan Kim. Email: partyking09@example.com. Work: Cashier, Elm Street Grocery, 2026 to now. Line 1: Rang up 150 customers per shift. Line 2: Trained 3 new cashiers. Dishwasher, Corner Diner, summer 2025. Line 3: Did stuff in the kitchen. Skills: Speak Spanish, work well on a team, use spreedsheets. Activities: Captain of the wrestling team.
+credit: Sample resume made for this site. The person and the businesses are made up.
+question: What should Jordan change first on this resume?
+right: The email address
+wrong: The name of the store
+wrong: The wrestling team
+wrong: The dates of each job
+why: A simple address with Jordan’s name would look more professional.
+
+topic: 7.3
+picture: sample-resume.svg
+describe: A resume for Jordan Kim. Email: partyking09@example.com. Work: Cashier, Elm Street Grocery, 2026 to now. Line 1: Rang up 150 customers per shift. Line 2: Trained 3 new cashiers. Dishwasher, Corner Diner, summer 2025. Line 3: Did stuff in the kitchen. Skills: Speak Spanish, work well on a team, use spreedsheets. Activities: Captain of the wrestling team.
+credit: Sample resume made for this site. The person and the businesses are made up.
+question: Which line most needs more detail?
+right: Did stuff in the kitchen
+wrong: Trained 3 new cashiers
+wrong: Rang up 150 customers per shift
+wrong: Captain of the wrestling team
+why: Something like “Washed dishes for 200 meals a night” would show what Jordan did.
+
+topic: 7.3
+picture: sample-resume.svg
+describe: A resume for Jordan Kim. Email: partyking09@example.com. Work: Cashier, Elm Street Grocery, 2026 to now. Line 1: Rang up 150 customers per shift. Line 2: Trained 3 new cashiers. Dishwasher, Corner Diner, summer 2025. Line 3: Did stuff in the kitchen. Skills: Speak Spanish, work well on a team, use spreedsheets. Activities: Captain of the wrestling team.
+credit: Sample resume made for this site. The person and the businesses are made up.
+question: Why does “Trained 3 new cashiers” work well?
+right: It starts with a strong verb and gives a number
+wrong: It explains why Jordan wants to leave the store
+wrong: It shows how much Jordan earned at the store
+wrong: It gives the names of people who could be references
+why: It also suggests that a manager trusted Jordan. One more fix: “spreedsheets” is misspelled.
+
+# 7.4 Interview Tips
+
+topic: 7.4
+question: What should you do within a day of an interview?
+right: Send a short thank-you message
+wrong: Call every hour until they decide
+wrong: Post about the interview online
+wrong: Ask when you’ll get your first pay
+why: A thank-you is polite and reminds them of you.
+
+topic: 7.4
+question: What is the best way to prepare for an interview?
+right: Research the company and practice your answers
+wrong: Memorize a full speech and say it word for word
+wrong: Plan to arrive just as the interview begins
+wrong: Decide what to wear on the way there
+why: Knowing the company and practicing out loud help you sound ready.
+
+topic: 7.4
+question: What should you wear to an interview if you aren’t sure?
+right: Something a little dressier than the job’s usual clothes
+wrong: Whatever is most comfortable for you at home
+wrong: The most expensive outfit that you can borrow
+wrong: A costume, so that they will remember you
+why: Neat and slightly dressier is a safe choice.
+
+topic: 7.4
+question: Your interview is on a video call. What should you do first?
+right: Test your camera, sound and background
+wrong: Turn off your camera so you can relax
+wrong: Join from a loud place to seem busy
+wrong: Keep your phone out in case you get bored
+why: A quick test helps you avoid problems and look prepared.
+
+topic: 7.4
+question: What should you bring to an in-person interview?
+right: Copies of your resume and a pen
+wrong: A friend who can answer for you
+wrong: Your lunch and a pair of headphones
+wrong: A list of reasons you need money
+why: Extra copies help if more than one person interviews you.
+
+topic: 7.4
+question: What is the best reason to research a company before an interview?
+right: You can explain why you want to work there
+wrong: You can point out the mistakes it has made
+wrong: You can ask to be paid the same as the owner
+wrong: You can skip the questions about yourself
+why: Look at what it sells, who its customers are and any recent news.
+
+topic: 7.4
+question: Your interview is at 4:00, and the drive takes 25 minutes. Which plan is best?
+right: Leave at 3:15, in case of traffic
+wrong: Leave at 3:35, to get there at 4:00
+wrong: Leave at 3:50, and call from the car
+wrong: Leave at 2:00, and wait in the lobby
+why: Aim to walk in about 10 minutes early. Much earlier can get in the way.
+
+topic: 7.4
+question: You realize you’ll be ten minutes late to an interview. What should you do?
+right: Call right away, say sorry and give a new time
+wrong: Say nothing and hope that no one notices
+wrong: Go home and apply for a different job instead
+wrong: Arrive and blame the directions they sent you
+why: Calling ahead shows respect. It can sometimes save the interview.
+
+topic: 7.4
+question: What do good posture and steady eye contact usually tell an interviewer?
+right: That you’re confident and paying attention
+wrong: That you’re bored with their questions
+wrong: That you’re trying to end the talk early
+wrong: That you’ve memorized all of your answers
+why: Practice helps if this feels awkward. People differ, so what you say matters more.
+
+topic: 7.4
+question: What is the best way to practice for an interview?
+right: Do a mock interview out loud with an adult
+wrong: Read a list of questions once on the way there
+wrong: Watch a movie that has an interview in it
+wrong: Think about it, but don’t say anything aloud
+why: Saying answers out loud shows you where you get stuck.
+
+topic: 7.4
+question: What should you do with your phone during an interview?
+right: Silence it and put it away
+wrong: Set it on the table facing up
+wrong: Answer it if a friend calls
+wrong: Use it to look up your answers
+why: Even a buzz can be distracting.
+
+topic: 7.4
+question: Which thank-you message is best?
+right: “Thank you for your time. I enjoyed hearing about the summer program.”
+wrong: “thx for the interview!! lmk asap if i got it, i have other stuff to do”
+wrong: “Thank you. I forgot to say that my last three managers did not like me.”
+wrong: “You’re welcome for coming in. I’ll be waiting for your call by tonight.”
+why: It’s short, polite and mentions something from the conversation.
+
+topic: 7.4
+question: You have to be tested on a skill, such as typing, at the interview. What should you do?
+right: Practice ahead of time and stay calm
+wrong: Ask a friend to take the test for you
+wrong: Refuse, since only schools give tests
+wrong: Tell them that you’re good at it already
+why: Employers use skill tests to see what you can really do.
+
+topic: 7.4
+question: A phone interview is set for 3:00. Which spot is best?
+right: A quiet room with a strong signal
+wrong: A bus on your way home from school
+wrong: A lunch table with all your friends
+wrong: A store with music playing loudly
+why: Have your resume and some notes in front of you, since they can’t see you.
+
+topic: 7.4
+question: Why should you bring your own questions to an interview?
+right: You’re also deciding whether the job is right for you
+wrong: You need to use up time so they ask you fewer things
+wrong: You can show that you know more than the interviewer
+wrong: You’re required by law to ask at least two of them
+why: Good topics are training, the schedule and what makes someone do well there.
+
+# 7.5 The Interview
+
+topic: 7.5
+question: What is the best way to answer “Tell me about a time you solved a problem”?
+right: Describe the situation, what you did and the result
+wrong: Say that you’ve never had a problem at work or school
+wrong: Explain how someone else should have solved it for you
+wrong: Give a short answer, such as “I solve problems all the time”
+why: This structure is often called the STAR method: situation, task, action, result.
+
+topic: 7.5
+question: What is a good question to ask an interviewer?
+right: What does a typical day look like?
+wrong: What does this company do, anyway?
+wrong: How soon can I take a week off?
+wrong: How often do you check on people?
+why: It shows interest and helps you decide if the job fits you.
+
+topic: 7.5
+question: The interviewer asks, “What is your biggest weakness?” Which answer is best?
+right: I used to miss deadlines, so now I use a planner
+wrong: I don’t have any weaknesses that I know of
+wrong: I’m late a lot, but that’s just how I am
+wrong: I’d rather not answer that kind of question
+why: Name something real, then say what you’re doing about it.
+
+topic: 7.5
+question: Which question is an employer generally not supposed to use when deciding whom to hire?
+right: What is your religion?
+wrong: Can you work weekends?
+wrong: Why do you want this job?
+wrong: Do you have a driver’s license?
+why: Federal law bars most employers from deciding based on religion, race, sex, disability and other protected traits.
+
+topic: 7.5
+question: You’re offered $15 an hour, but similar jobs nearby pay $17. What is the best response?
+right: Politely share what you found and ask about $17
+wrong: Say yes, and complain about it to your coworkers
+wrong: Refuse the job and leave without explaining
+wrong: Say you were offered $30 somewhere else
+why: Politely asking with real facts is normal. Don’t make up other offers.
+
+topic: 7.5
+question: What does the “R” in the STAR method stand for?
+right: Result
+wrong: Reason
+wrong: Resume
+wrong: Raise
+why: Situation, task, action, result. End by saying how things turned out.
+
+topic: 7.5
+question: “Tell me about yourself” is a common first question. What is the best kind of answer?
+right: A short summary of your school, skills and interest in the job
+wrong: A full life story that starts with the town where you were born
+wrong: A list of the reasons that you didn’t like your last manager
+wrong: A one-word answer, so that they can go on to the next question
+why: Aim for about a minute and keep it connected to the job.
+
+topic: 7.5
+question: You don’t understand a question the interviewer asks. What should you do?
+right: Politely ask them to explain or repeat it
+wrong: Answer a different question that you like
+wrong: Guess, and hope it’s close to what they meant
+wrong: Stay silent until they go on to the next one
+why: Asking shows that you listen and want to get it right.
+
+topic: 7.5
+question: “Why should we hire you?” Which answer is strongest?
+right: “I’ve run a snack stand, so I’m good with cash and customers”
+wrong: “I really need the money, and your store is close to my house”
+wrong: “You probably won’t find anyone else who wants this job”
+wrong: “I’m not sure, but I guess that I could try to do it”
+why: It gives proof of skills that the job needs.
+
+topic: 7.5
+question: An interviewer asks when you can work. You have practice until 5:00 on weekdays. What should you say?
+right: Tell the truth about your schedule
+wrong: Say you’re free anytime, then see
+wrong: Refuse to answer that question
+wrong: Say you’ll quit the team tonight
+why: If you hide a conflict, it becomes a problem in your first week.
+
+topic: 7.5
+question: When is usually the best time to talk about pay?
+right: After they’ve offered you the job
+wrong: In the first minute of the interview
+wrong: In the greeting of your cover letter
+wrong: After you’ve worked there for a year
+why: You have the most power to negotiate once they want you. Know the usual pay before then.
+
+topic: 7.5
+question: An employer offers $16 an hour. You ask for $17 for 20 hours a week. If they agree, how much more will you earn in 50 weeks?
+right: $1,000
+wrong: $20
+wrong: $850
+wrong: $17,000
+why: $1 x 20 hours x 50 weeks = $1,000. A short talk can be worth a lot.
+
+topic: 7.5
+question: They can’t raise your pay. What else could you politely ask about?
+right: More hours, training or a flexible schedule
+wrong: A copy of what each of your coworkers earns
+wrong: Taking home some of the store’s products
+wrong: Starting at a higher job than you applied for
+why: Pay is only one part of an offer.
+
+topic: 7.5
+question: You get a job offer but need time to decide. What is the best reply?
+right: Thank them and ask if you can answer by Friday
+wrong: Say yes now, then stop answering their calls
+wrong: Ignore the offer until you have made up your mind
+wrong: Tell them that five other companies want you
+why: Most employers will give you a few days if you ask.
+
+topic: 7.5
+question: You didn’t get the job. What is the most useful thing to do?
+right: Thank them and ask what you could improve
+wrong: Tell them that they made a big mistake
+wrong: Stop applying for jobs for a year or so
+wrong: Post the interviewer’s name online
+why: You might get helpful advice, and they may think of you for the next opening.
+
+topic: 7.5
+question: What does an interviewer learn from “Describe a conflict with a teammate”?
+right: How you handle problems with other people
+wrong: Which of your friends you like the least
+wrong: Whether you’ve ever been late to class
+wrong: How strong and athletic you are
+why: Describe what you did to solve it, and don’t put down the other person.
+
+topic: 7.5
+picture: job-offers.svg
+describe: Two full-time job offers. Harbor Market: $19.00 an hour, 40 hours a week, health insurance costs you $220 a month, no 401(k) match, 5 paid days off. Pine Street Clinic: $17.50 an hour, 40 hours a week, health insurance costs you $60 a month, 401(k) match up to $1,500 a year, 10 paid days off.
+credit: Sample job offers made for this site. The employers are made up.
+question: Harbor Market pays $3,120 more a year. What does a full 401(k) match plus the cheaper insurance at Pine Street add up to?
+right: $3,420, so Pine Street comes out ahead
+wrong: $1,500, so Harbor Market comes out ahead
+wrong: $1,920, so Harbor Market comes out ahead
+wrong: $3,120, so the two offers are exactly equal
+why: The match is $1,500 and the insurance saves $1,920, for a total of $3,420. Pine Street also gives more days off.
+
+# 7.6 Starting a New Job
+
+topic: 7.6
+question: Which form tells your employer how much federal income tax to withhold?
+right: Form W-4
+wrong: Form W-2
+wrong: Form I-9
+wrong: Form 1040
+why: You fill out a W-4 when you start. The W-2 comes after the year ends.
+
+topic: 7.6
+question: What does Form I-9 confirm?
+right: You are allowed to work in the US
+wrong: You passed a test of your job skills
+wrong: You have your own health insurance
+wrong: You paid all of last year’s taxes
+why: You’ll need documents that show your identity and right to work.
+
+topic: 7.6
+question: Job A pays $42,000 with no benefits. Job B pays $40,000 and covers $5,000 of your health insurance. Which is worth more in total?
+right: Job B, by $3,000
+wrong: Job A, by $2,000
+wrong: Job A, by $7,000
+wrong: They are equal
+why: $40,000 + $5,000 = $45,000, which is $3,000 more than $42,000.
+
+topic: 7.6
+question: What is the best way to make a good first impression at a new job?
+right: Arrive on time and ask questions when you’re unsure
+wrong: Tell your boss how the business should be changed
+wrong: Stay quiet even when you don’t understand a task
+wrong: Finish quickly, even if your work has a few mistakes
+why: Being reliable and willing to learn matters most in the first weeks.
+
+topic: 7.6
+question: What should you do before you quit a job?
+right: Give notice, often about two weeks
+wrong: Stop showing up without saying why
+wrong: Delete the files that you worked on
+wrong: Post your complaints for all to see
+why: Leaving on good terms protects your references.
+
+topic: 7.6
+question: You work 46 hours in a week at $16 an hour, with time-and-a-half after 40 hours. What is your gross pay?
+right: $784
+wrong: $736
+wrong: $640
+wrong: $1,104
+why: 40 x $16 = $640. Overtime is $24 an hour, and 6 x $24 = $144. The total is $784.
+
+topic: 7.6
+question: Your employer matches 401(k) savings dollar for dollar up to $1,000 a year. You save $600. How much does your employer add?
+right: $600
+wrong: $1,000
+wrong: $400
+wrong: $1,600
+why: The match equals what you put in, up to the limit. Saving $400 more would get you the full match.
+
+topic: 7.6
+question: Your first paycheck is smaller than you expected. What should you do first?
+right: Read the pay stub to see the hours and deductions
+wrong: Tell everyone at work that the company cheated you
+wrong: Quit before the company can make the same mistake
+wrong: Wait a full year and then ask someone about it
+why: Taxes explain most of the gap. If the hours are wrong, tell your manager or payroll.
+
+topic: 7.6
+question: What is PTO?
+right: Paid time off for vacation or illness
+wrong: A plan for overtime on the weekends
+wrong: A tax that is taken from tips
+wrong: A test you take before you’re hired
+why: Ask how you earn it and whether unused days carry over.
+
+topic: 7.6
+question: You’re sick and can’t work your shift. What should you do?
+right: Tell your manager as early as you can
+wrong: Stay home and explain it the next day
+wrong: Send a friend who doesn’t work there
+wrong: Post about it so your boss will see it
+why: Follow the call-in rules you learned in training.
+
+topic: 7.6
+question: A boss asks workers to clock out and keep cleaning for 20 minutes without pay. What is true about this?
+right: It’s generally illegal, because work time must be paid
+wrong: It’s legal as long as the cleaning takes under an hour
+wrong: It’s legal if the workers are under the age of 18
+wrong: It’s generally illegal, but only in large companies
+why: Hourly workers must be paid for the time they work. The US Department of Labor takes complaints.
+
+topic: 7.6
+question: What is a probationary period at a new job?
+right: The first months, when they see how you’re doing
+wrong: The hour each day when workers get a meal break
+wrong: The week before you quit, when you train others
+wrong: The time that you spend waiting for an interview
+why: Ask for feedback early so that you can fix small problems.
+
+topic: 7.6
+question: Which job benefit helps the most with saving for retirement?
+right: A 401(k) with an employer match
+wrong: A discount on store purchases
+wrong: A flexible weekly schedule
+wrong: A free uniform and name tag
+why: The match is extra pay that goes into your savings.
+
+topic: 7.6
+question: A coworker shows you a faster way to do a task, but it breaks a safety rule. What should you do?
+right: Follow the safety rule and ask your boss if unsure
+wrong: Use the faster way when your boss isn’t looking
+wrong: Use the faster way, since the coworker is older
+wrong: Do neither one, and leave the task for later
+why: Workers have the right to a safe workplace and to ask safety questions.
+
+topic: 7.6
+question: You start at $15 an hour and get a 4% raise. What is your new pay?
+right: $15.60
+wrong: $19.00
+wrong: $15.04
+wrong: $15.40
+why: 4% of $15 is $0.60, so your new pay is $15.60.
+
+topic: 7.6
+question: What is the best way to ask for a raise?
+right: Show what you’ve done and the usual pay for the job
+wrong: Say you’ll quit today if the answer is no
+wrong: Ask in front of customers so they can’t refuse
+wrong: Complain that a coworker is paid more than you
+why: Choose a calm time, bring facts and practice first.
+
+topic: 7.6
+question: Your new job offers direct deposit. What do you need to set it up?
+right: Your bank’s routing number and your account number
+wrong: Your debit card’s PIN and the name of your bank
+wrong: Your credit score and a copy of your last bill
+wrong: Your online banking password and your user name
+why: Your employer never needs your PIN or password.
+
+topic: 7.6
+picture: job-offers.svg
+describe: Two full-time job offers. Harbor Market: $19.00 an hour, 40 hours a week, health insurance costs you $220 a month, no 401(k) match, 5 paid days off. Pine Street Clinic: $17.50 an hour, 40 hours a week, health insurance costs you $60 a month, 401(k) match up to $1,500 a year, 10 paid days off.
+credit: Sample job offers made for this site. The employers are made up.
+question: Before taxes and benefits, how much more does Harbor Market pay for a 40-hour week?
+right: $60
+wrong: $1.50
+wrong: $40
+wrong: $160
+why: $19.00 - $17.50 = $1.50 an hour, and $1.50 x 40 = $60.
+
+topic: 7.6
+picture: job-offers.svg
+describe: Two full-time job offers. Harbor Market: $19.00 an hour, 40 hours a week, health insurance costs you $220 a month, no 401(k) match, 5 paid days off. Pine Street Clinic: $17.50 an hour, 40 hours a week, health insurance costs you $60 a month, 401(k) match up to $1,500 a year, 10 paid days off.
+credit: Sample job offers made for this site. The employers are made up.
+question: How much more would you pay for a year of health insurance at Harbor Market?
+right: $1,920
+wrong: $160
+wrong: $2,640
+wrong: $720
+why: $220 - $60 = $160 a month, and $160 x 12 = $1,920.
+
+=== TERMS ===
+
+# 7.1 Career Exploration
+
+topic: 7.1
+term: Internship
+meaning: A short-term position for learning about a career
+
+topic: 7.1
+term: Apprenticeship
+meaning: Paid training in a trade while you do the work
+
+topic: 7.1
+term: Soft skills
+meaning: How well you communicate and work with others
+
+topic: 7.1
+term: Gig work
+meaning: Short jobs you take on for yourself, often through an app
+
+topic: 7.1
+term: Job shadow
+meaning: Following a worker for a day to see what they do
+
+topic: 7.1
+term: Median pay
+meaning: The middle amount, with half of workers earning more and half less
+
+topic: 7.1
+term: Job outlook
+meaning: How fast an occupation is expected to grow
+
+topic: 7.1
+term: Trade school
+meaning: A place to learn hands-on work, such as plumbing or welding
+
+topic: 7.1
+term: License
+meaning: Permission from the state to work in certain fields, such as nursing
+
+topic: 7.1
+term: Entrepreneur
+meaning: A person who starts and runs a business
+
+topic: 7.1
+term: Freelancer
+meaning: A person who sells their work project by project
+
+# 7.2 Finding a Job
+
+topic: 7.2
+term: Networking
+meaning: Building relationships that can lead to jobs
+
+topic: 7.2
+term: Reference
+meaning: A person who can tell an employer about your work
+
+topic: 7.2
+term: Job listing
+meaning: A post that describes an open position
+
+topic: 7.2
+term: Application
+meaning: The form you fill out to be considered for a position
+
+topic: 7.2
+term: Job scam
+meaning: A fake offer meant to steal your money or information
+
+topic: 7.2
+term: Career fair
+meaning: An event where job seekers meet many employers
+
+topic: 7.2
+term: Hidden job market
+meaning: Openings that are filled before they are advertised
+
+topic: 7.2
+term: Work permit
+meaning: A form some states require before a teen can start a job
+
+topic: 7.2
+term: Job board
+meaning: A website that collects openings from many companies
+
+topic: 7.2
+term: Recruiter
+meaning: A person whose job is to find workers for a company
+
+# 7.3 Resumes and Cover Letters
+
+topic: 7.3
+term: Resume
+meaning: A short summary of your skills and experience
+
+topic: 7.3
+term: Cover letter
+meaning: A page that explains why you want and fit a job
+
+topic: 7.3
+term: Action verb
+meaning: A strong word, such as led or built, that starts a resume line
+
+topic: 7.3
+term: Qualifications
+meaning: The skills and experience that fit you for a position
+
+topic: 7.3
+term: Proofread
+meaning: To check your writing for mistakes before you send it
+
+topic: 7.3
+term: Keywords
+meaning: Terms from a listing that scanning software looks for
+
+topic: 7.3
+term: Work history
+meaning: The list of places where you have been employed
+
+topic: 7.3
+term: Tailor
+meaning: To change your resume so that it fits one opening
+
+topic: 7.3
+term: Volunteer work
+meaning: Unpaid service that still shows your skills
+
+# 7.4 Interview Tips
+
+topic: 7.4
+term: Dress code
+meaning: The rules for what to wear at work
+
+topic: 7.4
+term: Mock interview
+meaning: A practice run for meeting an employer
+
+topic: 7.4
+term: Eye contact
+meaning: Looking at the person you are talking to
+
+topic: 7.4
+term: Body language
+meaning: What your posture and face say about you
+
+topic: 7.4
+term: First impression
+meaning: What someone thinks of you in the opening moments
+
+topic: 7.4
+term: Punctual
+meaning: Arriving on time
+
+topic: 7.4
+term: Handshake
+meaning: A polite greeting that often begins and ends a meeting
+
+topic: 7.4
+term: Interviewer
+meaning: The person who asks you questions about a position
+
+topic: 7.4
+term: Company research
+meaning: Learning what a business does before you meet with it
+
+# 7.5 The Interview
+
+topic: 7.5
+term: STAR method
+meaning: A way to answer using situation, task, action and result
+
+topic: 7.5
+term: Follow-up
+meaning: The thank-you message you send after meeting an employer
+
+topic: 7.5
+term: Negotiation
+meaning: A talk to reach an agreement on pay or hours
+
+topic: 7.5
+term: Job offer
+meaning: When an employer says they want to hire you
+
+topic: 7.5
+term: Strengths
+meaning: The things you are good at
+
+topic: 7.5
+term: Behavioral question
+meaning: One that begins “Tell me about a time when”
+
+topic: 7.5
+term: Availability
+meaning: The days and hours when you are able to work
+
+topic: 7.5
+term: Counteroffer
+meaning: Your reply asking for better pay or terms
+
+# 7.6 Starting a New Job
+
+topic: 7.6
+term: Benefits
+meaning: Extras beyond pay, such as health insurance and paid time off
+
+topic: 7.6
+term: Salary
+meaning: A fixed amount of pay for the year, not by the hour
+
+topic: 7.6
+term: Onboarding
+meaning: The process of training and paperwork for a new worker
+
+topic: 7.6
+term: Overtime
+meaning: Extra pay for working more than 40 hours in a week
+
+topic: 7.6
+term: Direct supervisor
+meaning: The person you report to at work
+
+topic: 7.6
+term: Two weeks' notice
+meaning: The usual warning you give before leaving a position
+
+topic: 7.6
+term: Employer match
+meaning: Money a company adds when you save for retirement
+
+topic: 7.6
+term: Paid time off
+meaning: Days you can miss work and still earn your wages
+
+=== SORTS (for Sorting Office) ===
+
+topic: 7.1
+sort: Is this mostly a soft skill or a technical skill?
+group: Soft skill
+item: Listening well
+why: It’s about how you work with others.
+item: Staying calm with an upset customer
+why: This is a people skill.
+item: Being on time
+why: It shows that you’re reliable.
+group: Technical skill
+item: Writing computer code
+why: It takes specific training.
+item: Welding metal
+why: It takes specific training.
+item: Using spreadsheet formulas
+why: It’s knowledge of a tool.
+
+topic: 7.1
+sort: How do most people prepare for this career?
+group: Apprenticeship or trade program
+item: Electrician
+why: Most learn through a paid apprenticeship.
+item: Plumber
+why: Most learn on the job from licensed workers.
+item: Hair stylist
+why: States require a training program and a license.
+group: Bachelor’s degree or more
+item: High school teacher
+why: Public schools require at least a bachelor’s degree.
+item: Civil engineer
+why: Employers look for an engineering degree.
+item: Lawyer
+why: Most states require law school after college.
+item: Pharmacist
+why: It takes a doctoral degree in pharmacy.
+
+topic: 7.2
+sort: Is this job post a good sign or a warning sign?
+group: Good sign
+item: It lists duties, hours and pay
+why: Clear details help you decide.
+item: The job is on the company’s own website
+why: You can confirm that it’s real.
+item: You will meet the manager at the store
+why: You can see the workplace yourself.
+group: Warning sign
+item: It asks you to buy gift cards
+why: This is a common scam.
+item: It offers you the job with no interview
+why: Real employers usually want to talk with you first.
+item: It promises $500 a day for no experience
+why: Pay that’s too good to be true usually is.
+
+topic: 7.2
+sort: Who would make a good job reference?
+group: Good reference
+item: Your track coach of three years
+why: Coaches know your effort and reliability.
+item: A neighbor whose lawn you mow
+why: They’ve paid you for real work.
+item: The leader of a club where you volunteer
+why: They’ve seen you take responsibility.
+group: Poor reference
+item: Your older sister
+why: Employers expect family to be on your side.
+item: Your best friend from school
+why: Friends usually can’t speak about your work.
+item: A teacher whose class you started yesterday
+why: They don’t know you well yet.
+
+topic: 7.3
+sort: Does this belong on a resume?
+group: Include it
+item: Volunteer work at a food bank
+why: It shows responsibility.
+item: Languages you speak
+why: Employers value this skill.
+item: Leading a school club
+why: It shows leadership.
+group: Leave it out
+item: Your Social Security number
+why: This puts you at risk of identity theft.
+item: Your height and weight
+why: They have nothing to do with the job.
+item: Why you disliked your last boss
+why: Keep it positive and about your skills.
+
+topic: 7.4
+sort: Is this a good idea or a mistake in a job interview?
+group: Good idea
+item: Researching the company first
+why: It shows interest.
+item: Arriving ten minutes early
+why: It shows you’re reliable.
+item: Asking a question about the work
+why: Interviews go both ways.
+item: Giving an example of teamwork
+why: Examples are stronger than claims.
+group: Mistake
+item: Checking your phone
+why: It looks like you don’t care.
+item: Complaining about an old boss
+why: It makes the employer wonder what you’d say about them.
+item: Making up experience
+why: Lies can cost you the job later.
+
+topic: 7.5
+sort: Is this a strong or weak interview answer?
+group: Strong
+item: “I trained two new players on my team”
+why: It gives a specific example.
+item: “I read that you opened a second store”
+why: It shows you did research.
+item: “I’m learning Spanish to help customers”
+why: It shows effort and fits the job.
+group: Weak
+item: “I just need money”
+why: It may be true, but it doesn’t show why you fit the job.
+item: “I don’t know, whatever you want”
+why: It shows no preparation.
+item: “My last boss was awful”
+why: Complaints make a poor impression.
+
+topic: 7.6
+sort: Is this pay or a benefit?
+group: Pay
+item: Hourly wages
+why: This is money for time worked.
+item: Overtime
+why: This is extra money for extra hours.
+item: Tips
+why: Tips count as income.
+group: Benefit
+item: Health insurance
+why: The employer covers part of the cost.
+item: 401(k) match
+why: The employer adds to your retirement savings.
+item: Tuition assistance
+why: The employer helps pay for school.
+
+topic: 7.6
+sort: You’ve started a new job. When should you do each of these?
+group: First week
+item: Fill out a W-4
+why: Your employer needs it to withhold the right tax.
+item: Learn the call-in rules
+why: You need them before you’re ever sick.
+item: Set up direct deposit
+why: It gets your first pay to you faster.
+group: When you decide to leave
+item: Give two weeks’ notice
+why: It gives your boss time to plan.
+item: Train the person taking your place
+why: It helps you leave on good terms.
+item: Ask your boss to be a reference
+why: It’s best to ask while they remember your work.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 7.1
+group: Skilled trades
+words: Electrician, Plumber, Welder, Carpenter
+why: Many people learn these through paid apprenticeships.
+group: Health care jobs
+words: Nurse, Paramedic, Dental hygienist, Pharmacist
+why: Many of these fields are growing as the population gets older.
+group: Ways to test out a career
+words: Job shadow, Internship, Volunteering, Summer job
+why: Each one shows you the daily work before you commit to it.
+group: Things to compare between careers
+words: Typical pay, Job growth, Training needed, Work hours
+why: The Occupational Outlook Handbook lists all four.
+
+topic: 7.2, 7.3
+group: Places to find openings
+words: Job board, Career fair, Company website, Store window sign
+why: Tell people you know that you’re looking, too.
+group: Sections of a resume
+words: Education, Experience, Skills, Contact information
+why: Keep them short and easy to scan.
+group: Strong resume verbs
+words: Led, Built, Organized, Trained
+why: Start each line with a word that shows what you did.
+group: Signs of a job scam
+words: Pay for training, Gift card request, Instant offer by text, Vague company name
+why: A real employer won’t ask you for money.
+
+topic: 7.4, 7.5
+group: Do before an interview
+words: Research the company, Practice aloud, Pick an outfit, Plan your route
+why: Getting ready the day before makes you calmer.
+group: Bring with you
+words: Resume copies, Pen, List of references, Your own questions
+why: Put them in a folder the night before.
+group: Mistakes during it
+words: Checking your phone, Badmouthing a boss, Interrupting, One-word answers
+why: Each one makes you seem careless or rude.
+group: Steps in the STAR method
+words: Situation, Task, Action, Result
+why: Use them in this order to answer “Tell me about a time when” questions.
+
+topic: 7.6
+group: Kinds of pay
+words: Hourly wage, Salary, Tips, Commission
+why: All of these count as income.
+group: Common job benefits
+words: Health insurance, Paid vacation, 401(k) match, Tuition help
+why: Benefits can be worth thousands of dollars a year.
+group: First-day paperwork
+words: W-4, I-9, Direct deposit form, Emergency contacts
+why: Bring your ID and your bank details.
+group: Habits of a good employee
+words: Arriving on time, Asking questions, Following safety rules, Helping coworkers
+why: People notice these in your first weeks.
+
+=== CHARTS (for Skyline) ===
+
+topic: 7.1
+chart: Typical pay for one hour of work
+number: $#
+unit: an hour
+when: May 2025
+credit: US Bureau of Labor Statistics, median hourly wage, to the nearest dollar
+think: Think about how much training a job takes, and how many people can do it. The middle for all jobs was $24.51.
+bar: Lawyer
+amount: 77
+why: It takes about seven years of school after high school.
+bar: Software developer
+amount: 65
+why: Companies in every field need people who can build software.
+bar: Registered nurse
+amount: 47
+why: Nurses need a degree and a license, and hospitals are always hiring.
+bar: Accountant
+amount: 40
+why: Most accountants have a bachelor’s degree.
+bar: Police officer
+amount: 37
+why: Most train at an academy, and some places want college too.
+bar: Electrician
+amount: 30
+why: Apprentices get paid while they learn, so there’s little or no college debt.
+bar: Construction laborer
+short: Construction
+amount: 23
+why: Most learn on the job, and the work can lead to a skilled trade.
+bar: Store salesperson
+short: Store sales
+amount: 17
+why: Many people can do it with little training, which keeps pay low.
+bar: Fast food worker
+short: Fast food
+amount: 15
+why: It’s a common first job with short training.
+question: What does an electrician’s path show about careers?
+right: You can earn more than the typical worker without a four-year degree
+wrong: Only jobs that need college pay well
+wrong: Training for a trade costs more than law school
+wrong: Jobs with paid training pay the least
+why: Electricians earn more than the middle for all jobs. An apprenticeship pays you while you train.
+
+topic: 7.1
+chart: Typical weekly pay by education
+number: $#
+unit: a week
+when: 2025
+credit: US Bureau of Labor Statistics, median for full-time workers 25 and over
+think: In general, more school means more pay. But the steps aren’t all the same size. Where do you think the biggest jumps are?
+bar: Doctoral degree
+amount: 2307
+why: Many teach at a university or do research.
+bar: Master’s degree
+amount: 1876
+why: Many are teachers, nurses and managers who went back to school.
+bar: Bachelor’s degree
+amount: 1578
+why: This is the biggest step up from the level below it, more than $400 a week.
+bar: Associate’s degree
+amount: 1135
+why: It takes about two years and often leads straight to a certain job.
+bar: High school diploma
+short: High school
+amount: 966
+why: Some people at this level earn much more, such as those who learn a trade.
+bar: No high school diploma
+short: No diploma
+amount: 770
+why: Finishing high school adds almost $200 a week.
+question: These numbers are medians. What does that mean for you?
+right: Half of the people at each level earn less than this
+wrong: Everyone at that level earns this much
+wrong: This is the lowest pay at each level
+wrong: This is what you’ll earn in your first job
+why: The median is the middle. Your field, your experience and where you live can put you well above or below it.
+
+topic: 7.2
+chart: Unemployment by education
+number: #%
+unit: looking for work
+when: 2025
+credit: US Bureau of Labor Statistics, workers 25 and over
+think: This counts people who want a job and are looking for one. When companies cut back, which workers do you think they let go first?
+bar: No high school diploma
+short: No diploma
+amount: 6.1
+why: It’s about twice the rate for people with a bachelor’s degree.
+bar: High school diploma
+short: High school
+amount: 4.3
+why: Many work in building, stores and restaurants, where hiring goes up and down.
+bar: Some college, no degree
+short: Some college
+amount: 3.8
+why: It helps a little, but many jobs ask for a finished degree.
+bar: Associate’s degree
+amount: 3
+why: Many of these degrees train you for a job that’s in demand, such as health care.
+bar: Master’s degree
+amount: 2.6
+why: Fewer people have these skills, so they’re harder to replace.
+bar: Doctoral degree
+amount: 1.8
+why: This was the lowest rate of any group.
+question: What is one of the best ways to find a job, whatever your education?
+right: Telling people you know that you’re looking
+wrong: Sending the same resume to every company
+wrong: Waiting for a company to call you
+wrong: Applying to only one job at a time
+why: Many jobs are filled through people someone knows. That’s why networking matters, even for a first job.
+
+topic: 7.6
+chart: Yearly pay for each job offer
+number: $#
+unit: a year
+credit: Made-up offers. Worked out for 52 weeks, before taxes. Overtime pays time and a half after 40 hours
+think: Companies describe pay in different ways. Turn each one into a yearly number: hours × rate × 52, or months × 12. A higher hourly rate can still mean less money if you get fewer hours.
+bar: $17 an hour, 48 hours a week
+short: $17, 48 hours
+amount: 45968
+why: Eight hours of overtime at $25.50 make it the highest, but it’s also the longest week.
+bar: $20 an hour, 40 hours a week
+short: $20, 40 hours
+amount: 41600
+why: A quick trick: for full time, double the hourly rate and add three zeros. That gives $40,000.
+bar: Salary of $38,000
+short: $38,000 salary
+amount: 38000
+why: A salary stays the same even if you work extra hours, so ask how long the week is.
+bar: $3,000 a month
+amount: 36000
+why: Multiply by 12 months.
+bar: $24 an hour, 25 hours a week
+short: $24, 25 hours
+amount: 31200
+why: It has the best hourly rate here, but it’s part time.
+bar: $500 a week
+amount: 26000
+why: It sounds like a lot, but for full time it’s only $12.50 an hour.
+question: What should you ask before you compare two hourly jobs?
+right: How many hours a week you’ll get
+wrong: How many people work there
+wrong: What color the uniform is
+wrong: Who had the job before you
+why: Pay is the rate times the hours. Part-time hours can also mean no health insurance or paid time off.
+
+topic: 7.6
+chart: Pay plus benefits
+number: $#
+unit: a year in total
+credit: Made-up offers. Adds what the company pays for health insurance and retirement to the salary
+think: Benefits are part of what you earn. Add the health insurance the company pays for and any retirement match. The biggest salary might not be the best offer.
+bar: $48,000, health plan worth $6,000, $1,440 match
+short: $48,000 plus both
+amount: 55440
+why: It has both the highest salary and good benefits.
+bar: $40,000, health plan worth $7,500, $1,600 match
+short: $40,000 plus both
+amount: 49100
+why: Benefits add more than $9,000 to the salary.
+bar: $36,000, health plan worth $8,500, $1,800 match
+short: $36,000 plus both
+amount: 46300
+why: It has the lowest salary, but it beats the $44,000 job.
+bar: $44,000 and no benefits
+short: $44,000, no benefits
+amount: 44000
+why: You’d have to buy your own health insurance out of this.
+bar: $38,000, health plan worth $3,500, no match
+short: $38,000, some benefits
+amount: 41500
+why: The company covers only part of the health plan, and it puts nothing toward retirement.
+question: Your company matches what you put into retirement, up to 4% of your pay. What should you try to do?
+right: Put in at least 4%, so you get the full match
+wrong: Put in nothing until you’re 40
+wrong: Put in 1%, so the company pays the rest
+wrong: Ask for the match in cash each week
+why: The match is extra pay. If you don’t put in enough to get all of it, you’re leaving part of your pay behind.
+
+topic: 7.6
+chart: One week’s pay, before taxes
+number: $#
+unit: for the week
+credit: Made-up jobs. Worked out with time and a half for hours over 40
+think: Most hourly workers get 1.5 times their rate for every hour past 40 in a week. Work out the first 40 hours, then add the overtime.
+bar: 48 hours at $20
+amount: 1040
+why: The first 40 hours pay $800, and 8 hours of overtime at $30 add $240.
+bar: 52 hours at $15
+amount: 870
+why: Twelve hours of overtime at $22.50 add $270 to the first $600.
+bar: 40 hours at $21
+amount: 840
+why: It pays almost as much as 52 hours at $15, in a much shorter week.
+bar: 45 hours at $16
+amount: 760
+why: Five hours of overtime at $24 add $120 to the first $640.
+bar: 30 hours at $18
+amount: 540
+why: There’s no overtime under 40 hours.
+bar: 20 hours at $25
+amount: 500
+why: It has the highest rate here, but the fewest hours.
+question: Your first paycheck shows 40 hours, but you worked 44. What should you do?
+right: Show your boss or payroll your record of the hours
+wrong: Say nothing and work less next week
+wrong: Take four hours of pay from the register
+wrong: Wait until the end of the year
+why: Write down your own hours each day. Mistakes happen, and the law says you must be paid for the time you worked.

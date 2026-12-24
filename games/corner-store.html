@@ -425,14 +425,7 @@
           new Image().src = "money/" + v + ".webp";
         }); // start to download before the game begins
         let random = Math.random; // a daily ticket gives the whole class the same numbers, see pack.random in unit.js
-        const mix = a => {
-          a = [...a];
-          for (let i = a.length - 1; i > 0; i--) {
-            const j = rand(0, i);
-            [a[i], a[j]] = [a[j], a[i]];
-          }
-          return a;
-        };
+        const mix = a => EntryTicket.mix(a, random);
         const rand = (a, b) => a + Math.floor(random() * (b - a + 1)),
           one = a => a[rand(0, a.length - 1)],
           total = a => a.reduce((s, x) => s + x, 0);

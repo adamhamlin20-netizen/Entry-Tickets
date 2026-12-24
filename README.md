@@ -6,8 +6,9 @@ A plain website of short games. There is nothing to install or build. GitHub Pag
 - `daily.html` sends a class to today’s game.
 - `teacher.html` has the daily links and makes links for a class, unit and topics.
 - `class-results.html` reads the results pictures a class turned in, or the ZIP file of them from Canvas, and shows scores and missed questions. It runs in the teacher’s browser and sends nothing. `shared/results.js` puts the results in each picture as text, and `shared/class-results.js` reads them.
-- `content/` holds the question bank, one file per unit. See [content/README.md](content/README.md). `content/ap/` holds the AP practice sets, `content/figures/` the charts for Skyline, and `content/people/` the people for Mystery Portrait.
-- `games.js` is the list of games, and `games/` holds one page per game.
+- `check.html` looks for mistakes in the question bank. `node tools/check.js` does the same before a commit.
+- `content/` holds the question bank, one text file per unit, with a folder for each class. [content/README.md](content/README.md) shows how to edit it.
+- `games.js` is the list of games, and `games/` holds one page per game. [games/README.md](games/README.md) explains how a game works and how to add a game or a class.
 - `shared/` holds the site's style, the fonts, the results screen and the code that loads a unit.
 
 ## Move a class to its next unit
@@ -18,10 +19,6 @@ Change its number in `content/current-units.txt`. The home page and the daily li
 
 ## AP review links
 `daily.html?class=us-history&ticket=ap` (or `human-geography`) opens a new review ticket each school day, drawn from every unit up to the class's current one. `shared/exam.js` holds each unit's share of the AP exam and gives units their turns. Every fourth day opens AP Practice instead of AP Review.
-
-## Add a game
-1. Copy `games/quick-check.html` and change it. [content/README.md](content/README.md) shows how a game gets its questions.
-2. Add a block for it in `games.js`.
 
 ## Maps
 Map Builder and Road Trip draw the maps in `shared/maps/`, made by `tools/build-maps.js` from US Census Bureau and Natural Earth outlines, both public domain. The regions and the places in them are in `tools/map-regions.js`. The earlier US maps are in `tools/history-maps.js`, each showing the end of its year. Borders on rivers and mountain crests are close, not exact, and the 1803 map uses the line with New Spain that was only settled in 1819.

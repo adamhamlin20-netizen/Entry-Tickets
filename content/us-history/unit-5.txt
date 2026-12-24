@@ -1,0 +1,2499 @@
+# US History, Period 5: 1844–1877
+# How to edit this file: content/README.md
+
+=== QUESTIONS ===
+
+# 5.1 Contextualizing Period 5
+
+topic: 5.1
+question: Which issue most divided the nation as it expanded west in the 1840s and 1850s?
+right: Whether slavery would spread to new territories
+wrong: Whether states should pay for new railroads and canals
+wrong: Whether to build a larger national navy
+wrong: Whether women should be able to vote
+why: Each new territory raised the question again.
+
+topic: 5.1
+question: What did the Union victory in the Civil War settle?
+right: Slavery would end and states could not secede
+wrong: All citizens would have equal rights in practice
+wrong: The federal government would have less power
+wrong: The states would control their own armies
+why: Questions about citizenship and the rights of freed people stayed unresolved.
+
+topic: 5.1
+question: How did winning new land affect the United States in the 1840s and 1850s?
+right: It deepened the fight over slavery
+wrong: It ended the need for foreign trade
+wrong: It brought peace with American Indian nations
+wrong: It made the two parties agree on slavery
+why: Each new territory raised the question of whether slavery would be allowed there.
+
+topic: 5.1
+question: Which group of people were most directly harmed by US expansion in this period?
+right: American Indians and Mexican Americans
+wrong: Factory owners in New England
+wrong: Cotton merchants in New York
+wrong: Settlers from Ireland and Germany
+why: Many lost their land, their safety and their political power.
+
+topic: 5.1
+question: What does the word “sectionalism” describe in the years before the Civil War?
+right: Loyalty to a region over the whole nation
+wrong: A plan to divide cities into neighborhoods
+wrong: The splitting of large farms into small lots
+wrong: Support for a strong national government
+why: North and South developed different economies, cultures and political goals.
+
+topic: 5.1
+question: How long did Reconstruction last?
+right: From 1865 to 1877
+wrong: From 1861 to 1865
+wrong: From 1877 to 1896
+wrong: From 1848 to 1860
+why: It covers the years when the nation tried to rebuild the South and define freedom.
+
+topic: 5.1
+question: Which question did Americans still debate after slavery ended?
+right: What rights freed people would have
+wrong: Whether to bring back British rule
+wrong: Whether to give Texas back to Mexico
+wrong: How to pay for the War of 1812
+why: Citizenship, voting, land and labor were all fought over during Reconstruction.
+
+# 5.2 Manifest Destiny
+
+topic: 5.2
+question: What was Manifest Destiny?
+right: The belief that the US was meant to spread across the continent
+wrong: The belief that new territories should decide on slavery by themselves
+wrong: The promise of a vote for every citizen
+wrong: The idea that states could reject federal laws
+why: The belief was used to justify taking land from Mexico and American Indians.
+
+topic: 5.2
+question: Why did many Americans move to California in 1849?
+right: To search for gold
+wrong: To claim free land from the Homestead Act
+wrong: To work on cotton plantations
+wrong: To build the transcontinental railroad
+why: Gold had been found at Sutter’s Mill in 1848.
+
+topic: 5.2
+question: Why did many Mormons travel to the Utah region in the 1840s?
+right: To practice their religion in safety
+wrong: To work in new silver mines
+wrong: To claim land under the Homestead Act
+wrong: To trade furs with Russian settlers
+why: They had faced violence in states such as Missouri and Illinois.
+
+topic: 5.2
+question: What did the Pacific Railway Act of 1862 support?
+right: Building a railroad to the Pacific
+wrong: Building a canal across Central America
+wrong: Creating a navy to protect California
+wrong: Steamship travel to China
+why: Laws passed during the Civil War encouraged western transportation and settlement.
+
+topic: 5.2
+question: Why did Commodore Matthew Perry sail to Japan in the 1850s?
+right: To open Japan to American trade
+wrong: To claim Japan as a US colony
+wrong: To buy land for new plantations
+wrong: To stop Japanese attacks on Hawaii
+why: The US wanted more trade and stronger ties with Asia.
+
+topic: 5.2
+question: Why did thousands of families travel the Oregon Trail in the 1840s?
+right: To find good farmland
+wrong: To escape the Civil War
+wrong: To work in steel mills
+wrong: To reach the gold fields of Alaska
+why: The trip covered about 2,000 miles and took four to six months.
+
+topic: 5.2
+question: How did the US settle its dispute with Great Britain over the Oregon Country in 1846?
+right: They divided it at the 49th parallel
+wrong: They fought a war that lasted two years
+wrong: They agreed to rule it together forever
+wrong: They gave all of it to American Indians
+why: The border between the US and Canada still follows that line.
+
+topic: 5.2
+question: How did the government try to help western settlement during the Civil War?
+right: It gave free land to settlers and aid to railroads
+wrong: It banned slavery in Texas and gave its land to soldiers
+wrong: It paid settlers to move back to the East
+wrong: It closed the West until the war was over
+why: Congress passed the Homestead Act, the Pacific Railway Act and the Morrill Act in 1862.
+
+topic: 5.2
+question: How did the gold rush affect California Indians?
+right: Violence and disease killed most of them
+wrong: They gained control of the richest mines
+wrong: They were given seats in the state’s government
+wrong: They moved east to join the Cherokee Nation
+why: Their population fell by more than half within about 20 years.
+
+topic: 5.2
+question: What did many supporters of Manifest Destiny believe about white Americans?
+right: They were superior and had a right to the land
+wrong: They should live only along the Atlantic coast
+wrong: They needed Mexico’s permission to settle
+wrong: They should share power with American Indians
+why: Racial ideas were used to excuse taking land from others.
+
+# 5.3 The Mexican–American War
+
+topic: 5.3
+question: What helped cause the Mexican-American War?
+right: The US annexation of Texas and a border dispute
+wrong: A Mexican attack on the port of New Orleans
+wrong: A US demand that Mexico end slavery
+wrong: A fight between the two countries over the Oregon Country
+why: The two countries disagreed over whether Texas ended at the Rio Grande or the Nueces River.
+
+topic: 5.3
+question: What did the US gain in the 1848 Treaty of Guadalupe Hidalgo?
+right: California and much of the present-day Southwest
+wrong: Alaska, the Oregon Country and the Hawaiian Islands
+wrong: Florida and the Gulf Coast
+wrong: The Louisiana Territory
+why: Mexico gave up about half of its territory.
+
+topic: 5.3
+question: What did the Wilmot Proviso propose?
+right: Banning slavery in land taken from Mexico
+wrong: Splitting Texas into five states
+wrong: Returning California to Mexico
+wrong: Counting enslaved people as full citizens
+why: It never became law, but it deepened the divide between North and South.
+
+topic: 5.3
+question: What new question did land won from Mexico raise in Congress?
+right: Whether slavery would be allowed there
+wrong: Whether Spanish would be the national language
+wrong: Whether to sell the land to France
+wrong: Whether to fight Britain for Canada
+why: The debate split both major parties along regional lines.
+
+topic: 5.3
+question: What happened to many Mexican Americans in the Southwest after 1848?
+right: They lost land despite treaty promises
+wrong: They were given seats in the US Senate
+wrong: They were moved to New England
+wrong: They received free land from railroads
+why: Courts and new settlers often ignored or challenged their land claims.
+
+topic: 5.3
+question: Why did some Americans oppose the war with Mexico?
+right: They thought it was meant to spread slavery
+wrong: They thought Mexico was too strong to defeat
+wrong: They wanted to buy land from Canada instead
+wrong: They wanted Spain to take back control of Texas
+why: Henry David Thoreau went to jail rather than pay a tax that he believed supported the war.
+
+topic: 5.3
+question: Which border did President Polk claim for Texas?
+right: The Rio Grande
+wrong: The Nueces River
+wrong: The Mississippi River
+wrong: The Red River
+why: Mexico said the border was the Nueces River, farther north. Fighting began in the land between them.
+
+topic: 5.3
+question: What did the Treaty of Guadalupe Hidalgo promise Mexicans who stayed in the new US lands?
+right: They could keep their property and become citizens
+wrong: They would be moved south at the government’s cost
+wrong: They could form their own state in Texas
+wrong: They would never have to pay any taxes
+why: In practice, many lost land in American courts.
+
+topic: 5.3
+question: How did the vote on the Wilmot Proviso divide Congress?
+right: By region, North against South
+wrong: By party, Whigs against Democrats
+wrong: By age, young members against old
+wrong: By state size, large against small
+why: The House passed it, but the Senate, where the South had more power, did not.
+
+# 5.4 The Compromise of 1850
+
+topic: 5.4
+question: Which part of the Compromise of 1850 angered many Northerners?
+right: A stricter Fugitive Slave Act
+wrong: The admission of California as a free state
+wrong: The end of the slave trade in Washington, D.C.
+wrong: The payment of Texas’s debts
+why: The law required people in free states to help return those who had escaped slavery.
+
+topic: 5.4
+question: Why did California’s request to join the Union in 1849 cause a crisis?
+right: A new free state would upset the balance in the Senate
+wrong: California wanted to join as a state that allowed slavery
+wrong: Mexico still controlled most of the region
+wrong: California had too few people to become a state
+why: There were 15 free states and 15 slave states at the time.
+
+topic: 5.4
+question: Who proposed the set of bills that became the Compromise of 1850?
+right: Henry Clay
+wrong: Andrew Jackson
+wrong: Jefferson Davis
+wrong: John Brown
+why: Stephen Douglas later guided the separate bills through Congress.
+
+topic: 5.4
+question: What did popular sovereignty mean in the 1850s?
+right: Settlers would vote on slavery in their territory
+wrong: The president would decide on slavery in every territory
+wrong: The Supreme Court would elect new senators
+wrong: Only members of Congress could decide where slavery was legal
+why: The idea was applied to Utah and New Mexico in 1850 and later to Kansas and Nebraska.
+
+topic: 5.4
+question: How did some Northerners resist the Fugitive Slave Act of 1850?
+right: They helped people avoid being captured
+wrong: They paid slave catchers to work faster
+wrong: They voted to stop cotton sales to the North
+wrong: They closed every railroad to the South
+why: Resistance grew because the law forced Northerners to take part in slavery.
+
+topic: 5.4
+question: What did the Fugitive Slave Act of 1850 require of Northerners?
+right: To help capture people who had escaped slavery
+wrong: To pay a tax that supported plantations
+wrong: To send factory goods to the South for free
+wrong: To let slaveholders vote in northern elections
+why: People who refused could be fined or jailed. This made many Northerners feel that slavery reached into their own towns.
+
+topic: 5.4
+question: Which part of the Compromise of 1850 pleased antislavery Northerners?
+right: California joined as a free state
+wrong: Slavery was banned in all new territories
+wrong: The Fugitive Slave Act was repealed
+wrong: Texas became a free state
+why: It gave free states a majority in the Senate.
+
+topic: 5.4
+question: How did the Compromise of 1850 handle slavery in Utah and New Mexico?
+right: Settlers there would decide
+wrong: Congress banned it there forever
+wrong: Mexico would make the decision
+wrong: Slaveholders there were paid to leave
+why: This idea was called popular sovereignty.
+
+topic: 5.4
+question: How did the Compromise of 1850 affect the conflict between North and South?
+right: It delayed the crisis but did not solve it
+wrong: It ended the debate over slavery for good
+wrong: It led the South to secede within a year
+wrong: It gave the North control of the Supreme Court
+why: The Kansas-Nebraska Act reopened the fight only four years later.
+
+# 5.5 Sectional Conflict: Regional Differences
+
+topic: 5.5
+question: How did the North and South differ by the 1850s?
+right: The North had more industry, and the South relied on slavery
+wrong: The South had more railroads, and the North had more plantations
+wrong: The North grew more cotton, and the South had more cities
+wrong: The South had more immigrants, and the North had fewer people
+why: These differences shaped arguments over tariffs, labor and western land.
+
+topic: 5.5
+question: How did “Uncle Tom’s Cabin” affect the debate over slavery?
+right: It increased Northern opposition to slavery
+wrong: It persuaded the South to end slavery
+wrong: It calmed tensions between the regions
+wrong: It led Congress to ban novels about slavery
+why: Harriet Beecher Stowe’s 1852 novel sold widely.
+
+topic: 5.5
+question: What did the Know-Nothing Party oppose in the 1850s?
+right: Immigrants and Catholics
+wrong: War with Mexico
+wrong: Railroads and banks
+wrong: Tariffs and canals
+why: It grew in response to Irish and German immigration.
+
+topic: 5.5
+question: From which two countries did most immigrants come in the 1840s and 1850s?
+right: Ireland and Germany
+wrong: Italy and Poland
+wrong: Mexico and Japan
+wrong: Russia and Greece
+why: Many Irish fled famine, and many Germans fled political unrest and hardship.
+
+topic: 5.5
+question: How did defenders of slavery argue for it in the 1850s?
+right: They falsely called it good for everyone involved
+wrong: They said that it would soon end on its own
+wrong: They said the Constitution had banned it
+wrong: They claimed most Northerners wanted it back
+why: They used racist claims and argued that states’ rights protected slavery.
+
+topic: 5.5
+question: What did William Lloyd Garrison call for in his newspaper, The Liberator?
+right: An immediate end to slavery
+wrong: Slavery only in the Deep South
+wrong: Slow freedom over fifty years
+wrong: A war against Great Britain
+why: Garrison said slavery was a sin and refused to compromise.
+
+topic: 5.5
+question: What did the Underground Railroad do?
+right: It helped people escape from slavery
+wrong: It carried goods beneath northern cities
+wrong: It moved troops to the Mexican border
+wrong: It shipped cotton to New England mills
+why: Harriet Tubman made about 13 trips and led around 70 people to freedom.
+
+topic: 5.5
+question: Why did free labor supporters oppose the spread of slavery?
+right: They thought it would hurt free white workers
+wrong: They wanted to move plantations to the North
+wrong: They thought the South should be a separate nation
+wrong: They hoped to end all paid work
+why: Many of them cared more about jobs and land for white settlers than about the rights of Black people.
+
+topic: 5.5
+question: How did northern factories depend on slavery?
+right: They used cotton grown by enslaved workers
+wrong: They were built on southern plantations
+wrong: They hired enslaved workers from Virginia
+wrong: They sold most of their goods to Africa
+why: Textile mills, banks and shipping companies in the North all profited from cotton.
+
+topic: 5.5
+question: How did most white Southerners who owned no slaves view slavery?
+right: They supported it, since it gave them higher social status
+wrong: They worked with abolitionists to bring it to a quick end
+wrong: They moved to the North to avoid living near it
+wrong: They wanted enslaved people to have the vote
+why: About one in four southern white families held people in slavery in 1860.
+
+topic: 5.5
+question: Why did many Irish people come to the US in the 1840s?
+right: A potato famine caused mass hunger
+wrong: A civil war had divided the island
+wrong: The US offered them free land in Oregon
+wrong: British factories stopped hiring Irish workers
+why: Most settled in northern cities, where they often faced discrimination.
+
+# 5.6 Failure of Compromise
+
+topic: 5.6
+question: What did the Kansas-Nebraska Act of 1854 decide?
+right: Settlers would vote on whether to permit slavery
+wrong: Slavery would be banned in both territories
+wrong: Both territories would become free states at once
+wrong: American Indians would govern both territories
+why: This idea was called popular sovereignty. It led to the violence known as “Bleeding Kansas”.
+
+topic: 5.6
+question: What did the Supreme Court rule in Dred Scott v. Sandford (1857)?
+right: Black Americans were not US citizens
+wrong: Enslaved people became free when they entered a free state
+wrong: Slavery was unconstitutional in every state
+wrong: States could leave the Union by popular vote
+why: The Court also said Congress could not ban slavery in the territories, which outraged many in the North and strengthened the Republican Party.
+
+topic: 5.6
+question: What was the main position of the new Republican Party in the 1850s?
+right: Slavery should not expand into the territories
+wrong: Slavery should be legal in every state
+wrong: The South should become a separate country
+wrong: Slavery should be ended at once in every state
+why: The party formed after the Kansas-Nebraska Act.
+
+topic: 5.6
+question: What did John Brown try to start at Harpers Ferry in 1859?
+right: An uprising of enslaved people
+wrong: A new railroad company
+wrong: A third political party
+wrong: A peace meeting between regions
+why: He was caught and hanged. The raid alarmed the South and made him a hero to some in the North.
+
+topic: 5.6
+question: What happened to the Whig Party in the 1850s?
+right: It fell apart over slavery
+wrong: It joined with the Democrats to win in 1860
+wrong: It became the largest party in the South
+wrong: It passed the 13th Amendment
+why: Many Northern Whigs moved to the new Republican Party.
+
+topic: 5.6
+question: Why did fighting break out in Kansas in the mid-1850s?
+right: Both sides rushed in to win the vote on slavery
+wrong: Mexico tried to take back the territory
+wrong: Railroad workers there went on strike
+wrong: Farmers there refused to pay a tax on whiskey
+why: The violence became known as Bleeding Kansas.
+
+topic: 5.6
+question: Which earlier law did the Kansas-Nebraska Act overturn?
+right: The Missouri Compromise
+wrong: The Northwest Ordinance
+wrong: The Homestead Act
+wrong: The Indian Removal Act
+why: The 1820 law had banned slavery north of the 36°30′ line in the Louisiana Purchase.
+
+topic: 5.6
+question: What did the Dred Scott ruling say about slavery in the territories?
+right: Congress had no power to ban it there
+wrong: Congress had to ban it there within a year
+wrong: Only the president could allow it there
+wrong: It was legal only south of Missouri
+why: The ruling struck at the main goal of the Republican Party.
+
+topic: 5.6
+question: What happened to Senator Charles Sumner in 1856?
+right: A southern congressman beat him with a cane
+wrong: He was arrested for hiding an escaped family
+wrong: He was sent to Kansas to lead antislavery troops
+wrong: He resigned to protest the war with Mexico
+why: Preston Brooks attacked him in the Senate after a speech against slavery. Many Southerners cheered.
+
+topic: 5.6
+question: What made Abraham Lincoln known across the nation in 1858?
+right: His debates with Stephen Douglas
+wrong: His defense of John Brown in court
+wrong: His victory in a battle in Kansas
+wrong: His novel about life on a plantation
+why: Lincoln lost the Senate race in Illinois but became a leading Republican.
+
+# 5.7 Election of 1860 and Secession
+
+topic: 5.7
+question: What did Southern states do after Abraham Lincoln won in 1860?
+right: Several left the Union before he took office
+wrong: They asked the Supreme Court to cancel the vote
+wrong: They agreed to end slavery slowly
+wrong: They joined with Mexico to form a new country
+why: South Carolina was first, in December 1860.
+
+topic: 5.7
+question: What was unusual about Lincoln’s 1860 victory?
+right: He won with no Southern electoral votes
+wrong: He won every state in the Union
+wrong: He was chosen by the House of Representatives
+wrong: He won with support from both North and South
+why: He took about 40 percent of the popular vote in a four-way race.
+
+topic: 5.7
+question: What did Lincoln promise about slavery during the 1860 campaign?
+right: To keep it from spreading into the territories
+wrong: To end it in every state in his first year
+wrong: To allow it in all new territories
+wrong: To let the Supreme Court decide each case
+why: This was called the free-soil position.
+
+topic: 5.7
+question: Why did the Democratic Party split in 1860?
+right: Its members disagreed over slavery in the territories
+wrong: Its members disagreed over giving the vote to women
+wrong: Its members disagreed over whether to go to war with Mexico
+wrong: Its leaders wanted to join the Republican Party
+why: The split helped Lincoln win.
+
+topic: 5.7
+question: What event at Fort Sumter in April 1861 began the Civil War?
+right: Confederate forces fired on a federal fort
+wrong: Union troops burned Atlanta
+wrong: Lincoln was shot at a theater
+wrong: South Carolina voted to leave the Union and form a new nation
+why: The fort stood in the harbor of Charleston, South Carolina.
+
+topic: 5.7
+question: How did southern states explain their decision to secede?
+right: They said the North threatened slavery
+wrong: They said the national bank had failed
+wrong: They said Mexico had offered them better trade
+wrong: They said the Constitution banned all taxes
+why: Their own declarations named the protection of slavery as a main reason.
+
+topic: 5.7
+question: Which state was the first to secede?
+right: South Carolina
+wrong: Virginia
+wrong: Texas
+wrong: Kentucky
+why: It left the Union in December 1860.
+
+topic: 5.7
+question: Why did Virginia and three other states secede after April 1861?
+right: Lincoln called for troops to put down the rebellion
+wrong: The Confederacy promised to end its tariffs
+wrong: Union troops had burned the city of Richmond
+wrong: Congress had voted to free all enslaved people
+why: Virginia, Arkansas, Tennessee and North Carolina then joined the Confederacy.
+
+topic: 5.7
+question: What did the border states do when the war began?
+right: They kept slavery but stayed in the Union
+wrong: They formed a third country between the two sides
+wrong: They ended slavery and joined the Confederacy
+wrong: They asked Great Britain to protect them
+why: Delaware, Maryland, Kentucky and Missouri gave the Union people, factories and key rivers.
+
+topic: 5.7
+question: What was Lincoln’s main goal when the war began?
+right: To keep the Union together
+wrong: To free all enslaved people at once
+wrong: To take land from the southern planters
+wrong: To win back territory from Mexico
+why: Ending slavery became a goal later in the war.
+
+# 5.8 Military Conflict in the Civil War
+
+topic: 5.8
+question: Why was the Battle of Gettysburg important?
+right: It ended Lee’s second invasion of the North
+wrong: It was the first battle of the war
+wrong: It gave the Confederacy control of Washington
+wrong: It forced the Union out of Virginia for good
+why: It was fought in July 1863, and the Union won.
+
+topic: 5.8
+question: Which advantage did the Union have in the Civil War?
+right: More factories, railroads and people
+wrong: More experience fighting on its own land
+wrong: Support from the French army
+wrong: A larger supply of cotton
+why: The Confederacy hoped foreign help and strong military leaders would make up the gap.
+
+topic: 5.8
+question: What did the Union gain by capturing Vicksburg in 1863?
+right: Control of the Mississippi River
+wrong: Control of the Confederate capital
+wrong: Access to California’s gold
+wrong: An alliance with Great Britain
+why: The victory split the Confederacy in two.
+
+topic: 5.8
+question: What was the goal of General Sherman’s March to the Sea in 1864?
+right: To destroy the South’s ability and will to fight
+wrong: To capture the Confederate capital at Richmond
+wrong: To win control of the Mississippi River
+wrong: To deliver food to starving Southern cities
+why: His army wrecked railroads, farms and supplies across Georgia.
+
+topic: 5.8
+question: What set off riots in New York City in 1863?
+right: Anger over the military draft
+wrong: A shortage of bread and meat
+wrong: News of a Union defeat
+wrong: A strike by railroad workers
+why: Wealthy men could pay to avoid service. Mobs attacked Black residents during the violence.
+
+topic: 5.8
+question: What was the Union’s Anaconda Plan?
+right: Blockade southern ports and control the Mississippi
+wrong: Trap the Confederate army inside Washington, DC
+wrong: Hire soldiers from Europe to invade from the west
+wrong: Let the South leave in return for its cotton
+why: The plan aimed to cut the South off from trade and split it in two.
+
+topic: 5.8
+question: What made the Battle of Antietam important in 1862?
+right: It gave Lincoln the chance to announce emancipation
+wrong: It ended the war in the eastern states
+wrong: It brought Great Britain into the war
+wrong: It gave the Confederacy control of Maryland
+why: It was also the bloodiest single day in American history.
+
+topic: 5.8
+question: Why did Great Britain and France not join the war on the Confederate side?
+right: Union victories and emancipation made it unwise
+wrong: They had no need for southern cotton
+wrong: They were at war with each other
+wrong: Confederate leaders refused to ask for help
+why: Many British workers opposed slavery, and Egypt and India supplied more cotton.
+
+topic: 5.8
+question: How did new technology change fighting in the Civil War?
+right: Rifles and railroads made it larger and deadlier
+wrong: Tanks and airplanes ended the use of soldiers on foot
+wrong: Radios let generals speak to every soldier
+wrong: Machine guns made battles short
+why: About 620,000 to 750,000 soldiers died, more from disease than from battle.
+
+topic: 5.8
+question: Where did the main Confederate army surrender in April 1865?
+right: Appomattox Court House, Virginia
+wrong: Fort Sumter, South Carolina
+wrong: Vicksburg, Mississippi
+wrong: Gettysburg, Pennsylvania
+why: Robert E. Lee surrendered to Ulysses S. Grant.
+
+topic: 5.8
+question: What role did women play in the war effort?
+right: They worked as nurses and ran farms and shops
+wrong: They served as most of the Union’s generals
+wrong: They voted on whether to continue the war
+wrong: They were kept from all work outside the home
+why: Clara Barton nursed soldiers and later founded the American Red Cross.
+
+# 5.9 Government Policies During the Civil War
+
+topic: 5.9
+question: What did the Emancipation Proclamation do?
+right: It declared enslaved people free in areas in rebellion
+wrong: It ended slavery in every state and territory at once
+wrong: It gave the vote to formerly enslaved men
+wrong: It paid slaveholders for their losses
+why: It also opened the way for Black men to serve in the Union forces. The 13th Amendment ended slavery nationwide.
+
+topic: 5.9
+question: What did Lincoln say in the Gettysburg Address?
+right: The war was a test of a nation founded on equality
+wrong: The South would be punished for starting the war
+wrong: The war was being fought only to save the Union’s trade
+wrong: The war would end as soon as slavery did
+why: He called for “a new birth of freedom”.
+
+topic: 5.9
+question: How did the Emancipation Proclamation change the purpose of the war for the Union?
+right: It made ending slavery a goal of the war
+wrong: It made the war about lowering tariffs
+wrong: It ended the effort to reunite the country
+wrong: It turned the war against Great Britain
+why: It also helped keep European nations from supporting the Confederacy.
+
+topic: 5.9
+question: About how many Black men served in the Union Army and Navy?
+right: Nearly 200,000
+wrong: About 2,000
+wrong: About 20,000
+wrong: More than 2 million
+why: Their service strengthened the Union and the claim to citizenship.
+
+topic: 5.9
+question: What did Lincoln do about habeas corpus during the Civil War?
+right: He suspended it, so some people were held without trial
+wrong: He added it to the Constitution for the first time
+wrong: He extended it to every Confederate soldier who was captured
+wrong: He asked the states to vote on ending it
+why: Critics said he went beyond his powers. Supporters said the emergency required it.
+
+topic: 5.9
+question: Why did Lincoln wait until after Antietam to issue the Emancipation Proclamation?
+right: He did not want it to look like an act of weakness
+wrong: He had promised Lee that he would wait
+wrong: He needed the approval of the border states
+wrong: He expected the South to free people first
+why: His cabinet advised him to wait for a Union victory.
+
+topic: 5.9
+question: Where did the Emancipation Proclamation not apply?
+right: In slave states that stayed in the Union
+wrong: In the state of Mississippi
+wrong: In the parts of Texas in rebellion
+wrong: In the capital of the Confederacy
+why: Lincoln did not want to push border states such as Kentucky to join the Confederacy.
+
+topic: 5.9
+question: How did many enslaved people help bring about their own freedom?
+right: They escaped to Union army camps
+wrong: They voted in the election of 1864
+wrong: They bought land in the border states
+wrong: They took control of southern ports
+why: Their escapes took away Confederate labor and pressed the Union to act on slavery.
+
+topic: 5.9
+question: How did the federal government pay for the Civil War?
+right: With an income tax, bonds and paper money
+wrong: With gold taken from southern banks
+wrong: With loans from the king of France
+wrong: With the sale of land to Canada
+why: The war led to the first federal income tax.
+
+topic: 5.9
+question: Why was Lincoln’s reelection in 1864 important?
+right: It meant the war would continue until the Union won
+wrong: It gave formerly enslaved men their first vote
+wrong: It ended the draft in the northern states
+wrong: It brought the southern states back at once
+why: The capture of Atlanta helped him win.
+
+# 5.10 Reconstruction
+
+topic: 5.10
+question: What did the 14th Amendment establish?
+right: Birthright citizenship and equal protection of the laws
+wrong: The end of slavery and forced labor in all states
+wrong: The right of women to vote
+wrong: The direct election of senators
+why: The 13th ended slavery, and the 15th addressed voting by race.
+
+topic: 5.10
+question: What did the 15th Amendment say?
+right: The vote could not be denied because of race
+wrong: All citizens over 18 could vote
+wrong: Former Confederates could never vote again
+wrong: Voters had to own property
+why: States later used poll taxes and literacy tests to get around it.
+
+topic: 5.10
+question: What did the Freedmen’s Bureau provide?
+right: Schools, food and help with labor contracts
+wrong: Weapons and uniforms for Black soldiers
+wrong: Yearly pensions for all freed people
+wrong: Homes for Union veterans
+why: Its schools were among its most lasting successes.
+
+topic: 5.10
+question: How did the 14th and 15th Amendments affect the women’s rights movement?
+right: They split it, because women were left out
+wrong: They ended it, because women gained the vote
+wrong: They united it behind the Democratic Party
+wrong: They had no effect on its leaders
+why: Some leaders backed the amendments, while others opposed them for leaving out women.
+
+topic: 5.10
+question: What new role did many Black men take on during Reconstruction?
+right: They held elected office
+wrong: They took over most large plantations
+wrong: They led the Confederate veterans
+wrong: They served as generals in the army
+why: Hiram Revels and Blanche Bruce served in the US Senate.
+
+topic: 5.10
+question: Why did Congress clash with President Andrew Johnson?
+right: He opposed equal rights for freed people
+wrong: He wanted to punish the South too harshly
+wrong: He refused to accept the end of slavery in Texas
+wrong: He asked Congress to raise taxes on cotton
+why: Congress overrode his vetoes and impeached him in 1868. The Senate fell one vote short of removing him.
+
+topic: 5.10
+question: What did Radical Republicans want from Reconstruction?
+right: Federal power used to protect Black rights
+wrong: Quick return of the old southern leaders
+wrong: A separate nation for freed people
+wrong: Payment to slaveholders for their losses
+why: Thaddeus Stevens and Charles Sumner were leading voices.
+
+topic: 5.10
+question: What did the Reconstruction Acts of 1867 do?
+right: Put the South under military control
+wrong: Gave each freed family forty acres
+wrong: Allowed the South to rejoin at once
+wrong: Ended the Freedmen’s Bureau
+why: States had to write new constitutions that let Black men vote.
+
+topic: 5.10
+question: Who was Hiram Revels?
+right: The first Black member of the US Senate
+wrong: The founder of the Ku Klux Klan
+wrong: The general who captured Atlanta
+wrong: The author of the 14th Amendment
+why: He represented Mississippi beginning in 1870.
+
+topic: 5.10
+question: What did freed people do soon after the war to build new lives?
+right: They searched for family and built schools and churches
+wrong: They returned to Africa in large numbers
+wrong: They took over most of the banks in the South
+wrong: They moved to factory jobs in New England
+why: Black churches became centers of community and political life.
+
+topic: 5.10
+question: How was Reconstruction a turning point for the Constitution?
+right: It let the federal government protect rights from the states
+wrong: It gave the states full control over who was a citizen
+wrong: It removed the Bill of Rights from the document
+wrong: It gave the president the power to amend it
+why: The 14th Amendment became the basis for many later civil rights cases.
+
+# 5.11 Failure of Reconstruction
+
+topic: 5.11
+question: What were Black Codes?
+right: Southern laws limiting the freedom of Black people
+wrong: Secret signals used by people on the Underground Railroad
+wrong: Rules for Black soldiers in the Union Army
+wrong: Federal laws protecting Black voters
+why: They were passed in 1865 and 1866 and helped lead Congress to take over Reconstruction.
+
+topic: 5.11
+question: What happened as part of the Compromise of 1877?
+right: Federal troops stopped protecting Reconstruction
+wrong: The South was allowed to bring slavery back in some states
+wrong: Samuel Tilden became president
+wrong: Congress passed the 14th Amendment
+why: Rutherford B. Hayes became president, and Reconstruction came to an end.
+
+topic: 5.11
+question: What did the Ku Klux Klan do during Reconstruction?
+right: It used terror to stop Black people from voting
+wrong: It ran schools for formerly enslaved people
+wrong: It worked to bring Northern businesses to the South
+wrong: It helped the army protect polling places
+why: Congress passed Enforcement Acts to fight the violence.
+
+topic: 5.11
+question: What kept most freed families from owning farms after the war?
+right: Planters kept most of the land
+wrong: Farming had been banned in the South
+wrong: Congress limited farming to white families
+wrong: Most had moved to northern cities by 1870
+why: Many became sharecroppers on land owned by former slaveholders.
+
+topic: 5.11
+question: How did the 14th and 15th Amendments matter after Reconstruction ended?
+right: Courts used them to uphold civil rights in the 1900s
+wrong: They were removed from the Constitution
+wrong: Congress repealed them after Southern states objected
+wrong: They applied only to Northern states
+why: Cases such as Brown v. Board of Education relied on the 14th Amendment.
+
+topic: 5.11
+question: How did sharecropping work?
+right: Families farmed rented land and paid with part of the crop
+wrong: Families owned their land and shared their tools
+wrong: Families worked in factories for shares of stock
+wrong: Families were paid a fixed wage by the government
+why: Debt often tied sharecroppers to the same landowner for years.
+
+topic: 5.11
+question: Why did many Northerners lose interest in Reconstruction in the 1870s?
+right: They were worried about the economy and tired of the issue
+wrong: They believed that equal rights had been fully achieved
+wrong: They wanted to spend the money on a war with Spain
+wrong: They thought that the South had left the Union again
+why: The Panic of 1873 turned attention to jobs and prices.
+
+topic: 5.11
+question: How did white southern Democrats take back control of state governments?
+right: Through violence, threats and unfair voting rules
+wrong: By winning the support of most Black voters
+wrong: By asking the army to remove Republican governors
+wrong: By moving the state capitals to small towns
+why: They called this “redemption.”
+
+topic: 5.11
+question: How did the Supreme Court weaken Reconstruction in the 1870s?
+right: It limited federal power to protect civil rights
+wrong: It ruled the 13th Amendment illegal
+wrong: It ordered the arrest of Black leaders
+wrong: It gave the South its own court system
+why: Rulings such as US v. Cruikshank left enforcement mostly to the states.
+
+topic: 5.11
+question: What decided the disputed presidential election of 1876?
+right: A deal that made Rutherford Hayes president
+wrong: A second vote held in every southern state
+wrong: A ruling that gave the office to Ulysses S. Grant
+wrong: A tie broken by a coin toss in Congress
+why: In return, Hayes pulled the last federal troops away from southern statehouses.
+
+# 5.12 Comparison in Period 5
+
+topic: 5.12
+question: Which was a lasting effect of the Civil War on the federal government?
+right: It became more powerful compared with the states
+wrong: It lost the power to collect taxes from the states
+wrong: It gave each state control of its own army
+wrong: It allowed states to leave by vote
+why: The Union victory settled the question of secession.
+
+topic: 5.12
+question: Which was a continuity in the South before and after the Civil War?
+right: White landowners held most economic power
+wrong: Enslaved people were counted as property
+wrong: Most workers were paid wages in factories
+wrong: Black men voted freely in every state
+why: Slavery ended, but land stayed largely in the same hands.
+
+topic: 5.12
+question: How did the Civil War change the lives of formerly enslaved people the most?
+right: It ended slavery, though equal rights were not secured
+wrong: It gave most families farms of their own
+wrong: It ended racism in the northern states
+wrong: It gave Black women the right to vote
+why: The 13th Amendment freed about four million people.
+
+topic: 5.12
+question: Which comparison of the North and South after the war is most accurate?
+right: Industry grew in the North while the South stayed poor
+wrong: The South became richer than the North within ten years
+wrong: Both regions stopped growing crops for sale
+wrong: The North lost most of its railroads and factories
+why: Fighting had destroyed much of the South, and slavery had been the center of its economy.
+
+topic: 5.12
+question: How did the Compromise of 1850 differ from the 13th Amendment?
+right: One left slavery in place and the other ended it
+wrong: One applied to Texas and the other to Kansas
+wrong: One was a treaty and the other was a court ruling
+wrong: One gave women rights and the other gave men rights
+why: Compromise had failed to settle the issue, and war decided it.
+
+topic: 5.12
+question: Which goal did Reconstruction fail to reach?
+right: Lasting political equality for Black Southerners
+wrong: The return of southern states to the Union
+wrong: The end of legal slavery
+wrong: The rebuilding of southern railroads
+why: By 1900 most Black men in the South had lost the right to vote.
+
+topic: 5.12
+question: How were expansion in the 1840s and the coming of the Civil War connected?
+right: New land forced a decision on the spread of slavery
+wrong: New land gave the South more factories than the North
+wrong: New land made both regions depend on Mexico
+wrong: New land ended the need for enslaved labor
+why: The Wilmot Proviso, the Compromise of 1850 and the Kansas-Nebraska Act all grew from this question.
+
+# 5.1 Contextualizing Period 5
+
+topic: 5.1
+picture: us-growth.svg
+describe: Map of the growth of the United States. Areas are labeled: United States in 1783, Louisiana Purchase 1803, Florida 1819, Texas 1845, Oregon Country 1846, Gadsden Purchase 1853. The area that includes California, Nevada, Utah and most of Arizona is colored orange and labeled 1848.
+credit: Map made for this site. State borders: US Census Bureau.
+question: Which problem did the changes of 1845 to 1853 make worse?
+right: Conflict over the spread of slavery
+wrong: Conflict over who should be king
+wrong: A shortage of land for cotton
+wrong: A shortage of ports on the Pacific
+why: The new land upset the balance between free states and slave states.
+
+# 5.2 Manifest Destiny
+
+topic: 5.2
+quote: … our manifest destiny to overspread the continent allotted by Providence for the free development of our yearly multiplying millions.
+credit: John O’Sullivan, magazine article, 1845
+question: Which idea did this writer give a name to?
+right: Manifest Destiny
+wrong: Popular sovereignty
+wrong: States’ rights
+wrong: Free soil
+why: John O’Sullivan was arguing that the US should take in Texas.
+
+topic: 5.2
+quote: … our manifest destiny to overspread the continent allotted by Providence for the free development of our yearly multiplying millions.
+credit: John O’Sullivan, magazine article, 1845
+question: Who would have been most likely to disagree with this writer?
+right: A leader of the Lakota people
+wrong: A farmer heading to Oregon
+wrong: A miner on the way to California
+wrong: A supporter of President Polk
+why: Expansion took land from American Indians and Mexico.
+
+# 5.3 The Mexican–American War
+
+topic: 5.3
+picture: us-growth.svg
+describe: Map of the growth of the United States. Areas are labeled: United States in 1783, Louisiana Purchase 1803, Florida 1819, Texas 1845, Oregon Country 1846, Gadsden Purchase 1853. The area that includes California, Nevada, Utah and most of Arizona is colored orange and labeled 1848.
+credit: Map made for this site. State borders: US Census Bureau.
+question: How did the US gain the area shown in orange?
+right: By winning a war with Mexico
+wrong: By buying it from France
+wrong: By dividing it with Great Britain
+wrong: By making a deal with Spain
+why: Mexico gave up this land in the Treaty of Guadalupe Hidalgo. The US paid 15 million dollars.
+
+topic: 5.3
+quote: Mexicans now established in territories previously belonging to Mexico … shall be free to continue where they now reside, or to remove at any time to the Mexican Republic …
+credit: Treaty of Guadalupe Hidalgo, 1848
+question: What does this treaty show about people in the Southwest after 1848?
+right: Many Mexicans lived on land that became part of the US
+wrong: All of the Mexican settlers were forced to leave the region
+wrong: The US planned to give the land back to Mexico
+wrong: American settlers had not yet reached the region
+why: About 80,000 to 100,000 Mexicans lived there. Most stayed and could become US citizens.
+
+# 5.4 The Compromise of 1850
+
+topic: 5.4
+picture: compromise-of-1850.svg
+describe: Map of the United States after 1850. Free states, including California, are blue. Slave states, from Delaware to Texas, are orange. The Utah and New Mexico territories are green, labeled settlers will decide on slavery. The other western territories are tan.
+credit: Map made for this site. State borders: US Census Bureau.
+question: Which rule did Congress apply to the areas in green?
+right: Popular sovereignty
+wrong: The Monroe Doctrine
+wrong: The Wilmot Proviso
+wrong: Judicial review
+why: Settlers in Utah and New Mexico would vote on slavery for themselves.
+
+topic: 5.4
+picture: compromise-of-1850.svg
+describe: Map of the United States after 1850. Free states, including California, are blue. Slave states, from Delaware to Texas, are orange. The Utah and New Mexico territories are green, labeled settlers will decide on slavery. The other western territories are tan.
+credit: Map made for this site. State borders: US Census Bureau.
+question: Why did many Southerners worry about the change on the Pacific coast?
+right: Free states would have more votes in the Senate
+wrong: California would sell its gold to Great Britain
+wrong: Slave states would have to pay for California’s roads
+wrong: Mexico could use California to attack Texas
+why: California made 16 free states and 15 slave states.
+
+# 5.5 Sectional Conflict: Regional Differences
+
+topic: 5.5
+picture: cotton-and-slavery.svg
+describe: Two column charts, one above the other. Cotton grown in the US, in thousands of bales. 1800: 75. 1820: 335. 1840: 1,348. 1860: 3,841. People held in slavery, in millions. 1800: 0.9. 1820: 1.5. 1840: 2.5. 1860: 4.0.
+credit: Chart made for this site. Data: US Census Bureau; Pearce Museum.
+question: Which claim do these two charts support?
+right: Growing more cotton went along with more slavery
+wrong: Slavery was fading away before the Civil War
+wrong: Machines had replaced enslaved workers by 1860
+wrong: Cotton farming moved to the northern states
+why: The cotton gin and demand from textile mills made slavery more profitable.
+
+topic: 5.5
+picture: north-south-1860.svg
+describe: Column chart titled Life in the North and South, 1860. Percent of people who farmed: North 40, South 84. Percent who lived in cities or towns: North 26, South 10.
+credit: Chart made for this site. Data: National Park Service.
+question: Which conclusion does this chart support?
+right: The two regions had different economies
+wrong: The South had more factories than the North
+wrong: Most Northerners lived in large cities
+wrong: Farming had ended in the northern states
+why: The North had more industry and trade, while the South depended on crops grown by enslaved people.
+
+topic: 5.5
+quote: … the relation now existing in the slaveholding States between the two, is, instead of an evil, a good – a positive good.
+credit: Senator John C. Calhoun, 1837
+question: Which kind of argument was this senator making?
+right: A defense of slavery as good for society
+wrong: A plan to end slavery slowly
+wrong: A call for the North and South to separate
+wrong: A warning about the cost of the cotton gin
+why: Earlier defenders often called slavery a necessary evil. John C. Calhoun went further and said it was good.
+
+topic: 5.5
+quote: What, to the American slave, is your 4th of July? I answer: a day that reveals to him, more than all other days in the year, the gross injustice and cruelty to which he is the constant victim.
+credit: Frederick Douglass, speech in Rochester, New York, July 5, 1852
+question: What was the speaker’s main point?
+right: A nation with slavery could not honestly celebrate freedom
+wrong: Enslaved people should be given a day off in July
+wrong: The Declaration of Independence had been a mistake
+wrong: White Americans no longer cared about the holiday
+why: Frederick Douglass had escaped from slavery and became a leading abolitionist.
+
+# 5.6 Failure of Compromise
+
+topic: 5.6
+quote: … to leave the people thereof perfectly free to form and regulate their domestic institutions in their own way, subject only to the Constitution of the United States …
+credit: Act to organize the territories of Nebraska and Kansas, 1854
+question: What was the effect of this law?
+right: Settlers on both sides of the slavery issue rushed to Kansas
+wrong: Slavery was banned in all of the land west of Missouri
+wrong: The Whig Party grew stronger in the South
+wrong: Kansas joined the Union as a slave state
+why: The Kansas-Nebraska Act of 1854 led to violence known as Bleeding Kansas.
+
+topic: 5.6
+quote: … they had no rights which the white man was bound to respect …
+credit: Chief Justice Roger Taney, describing Black Americans, US Supreme Court, 1857
+question: How did many Northerners react to this ruling?
+right: With anger, and more support for the Republicans
+wrong: With relief, since it ended the debate over slavery
+wrong: With plans to leave the Union and form a new nation
+wrong: With demands that Dred Scott pay a fine
+why: Chief Justice Roger Taney ruled that Black Americans could not be citizens and that Congress could not ban slavery in the territories.
+
+topic: 5.6
+quote: A house divided against itself cannot stand. I believe this government cannot endure permanently half slave and half free.
+credit: Abraham Lincoln, speech in Springfield, Illinois, June 1858
+question: What did the speaker predict?
+right: The nation would become all free or all slave
+wrong: The nation would split into two peaceful countries
+wrong: Slavery would remain in only half of the states
+wrong: The states would soon vote to rejoin Great Britain
+why: Abraham Lincoln gave this speech as he ran for the Senate against Stephen Douglas.
+
+# 5.7 Election of 1860 and Secession
+
+topic: 5.7
+picture: election-1860.svg
+describe: Map of the 1860 election. Lincoln, a Republican, won the northern states, California and Oregon. Breckinridge, a southern Democrat, won most of the South, including Texas, Georgia and the Carolinas. Bell, of the Constitutional Union party, won Virginia, Kentucky and Tennessee. Douglas, a northern Democrat, won Missouri.
+credit: Map made for this site. New Jersey’s votes were split. State borders: US Census Bureau.
+question: What does this map show about the nation in 1860?
+right: It was divided by region
+wrong: It was united behind one candidate
+wrong: Most states had no clear winner
+wrong: The West supported slavery
+why: Abraham Lincoln won without a single southern electoral vote.
+
+topic: 5.7
+picture: election-1860.svg
+describe: Map of the 1860 election. Lincoln, a Republican, won the northern states, California and Oregon. Breckinridge, a southern Democrat, won most of the South, including Texas, Georgia and the Carolinas. Bell, of the Constitutional Union party, won Virginia, Kentucky and Tennessee. Douglas, a northern Democrat, won Missouri.
+credit: Map made for this site. New Jersey’s votes were split. State borders: US Census Bureau.
+question: How did leaders in the Deep South respond to this result?
+right: They began to secede within weeks
+wrong: They asked for a second election
+wrong: They promised to end slavery
+wrong: They joined the Republican Party
+why: South Carolina seceded in December 1860, before Lincoln took office.
+
+topic: 5.7
+quote: … all the States north of that line have united in the election of a man to the high office of President of the United States whose opinions and purposes are hostile to slavery.
+credit: South Carolina’s declaration of the causes of secession, December 1860
+question: What reason does this statement give for leaving the Union?
+right: The new president opposed slavery
+wrong: The new president had raised taxes
+wrong: The Supreme Court had freed Dred Scott
+wrong: The army had invaded South Carolina
+why: The writers were talking about the election of Abraham Lincoln.
+
+topic: 5.7
+quote: I have no purpose, directly or indirectly, to interfere with the institution of slavery in the States where it exists.
+credit: Abraham Lincoln, first inaugural address, March 4, 1861
+question: What was the speaker trying to do?
+right: Calm the South and prevent more states from leaving
+wrong: Announce that all enslaved people were free
+wrong: Ask Congress to declare war on the Confederacy
+wrong: Persuade the border states to leave the Union
+why: Lincoln opposed the spread of slavery but said he would not touch it where it already existed.
+
+# 5.8 Military Conflict in the Civil War
+
+topic: 5.8
+picture: north-resources-1860.svg
+describe: Bar chart titled The North’s share of the nation’s resources, 1860. Factory goods: 90 percent. Banks: 87 percent. Railroad tracks: 71 percent.
+credit: Chart made for this site. Data: National Park Service.
+question: How did these resources help the Union win the war?
+right: It could make and move more supplies
+wrong: It could fight without using a navy
+wrong: It did not need to draft soldiers
+wrong: It could buy cotton from the South
+why: The Confederacy ran short of weapons, food and railroad parts.
+
+topic: 5.8
+picture: union-confederacy-1861.svg
+describe: Map of the United States in 1861. Free states in the Union are blue. Four slave states that stayed in the Union, Missouri, Kentucky, Maryland and Delaware, are green. Eleven Confederate states, from Virginia to Texas, are orange. Western territories are tan.
+credit: Map made for this site. State borders: US Census Bureau.
+question: Why did Lincoln work so hard to keep the four states in green?
+right: They had people, rivers and land near the capital
+wrong: They grew most of the nation’s cotton
+wrong: They had already ended slavery on their own
+wrong: They controlled the ports on the Gulf of Mexico
+why: If Maryland had left, Washington, DC would have been surrounded by the Confederacy.
+
+# 5.9 Government Policies During the Civil War
+
+topic: 5.9
+quote: … all persons held as slaves within any State or designated part of a State, the people whereof shall then be in rebellion against the United States, shall be then, thenceforward, and forever free …
+credit: Abraham Lincoln, January 1, 1863
+question: Why did this order not free every enslaved person?
+right: It covered only areas in rebellion
+wrong: It covered only people over age 21
+wrong: It had to be approved by each state
+wrong: It covered only people born in the US
+why: Slavery ended everywhere in the US with the 13th Amendment in 1865.
+
+topic: 5.9
+picture: recruitment-broadside-1863.jpg
+describe: Printed poster in large black letters. It begins: To colored men! Freedom, protection, pay, and a call to military duty! Below are orders signed by President Lincoln about protecting colored troops, and a letter from Charles Sumner.
+credit: Recruiting poster, 1863. National Archives. Public domain.
+question: What does this poster show about the war by 1863?
+right: The Union was recruiting Black soldiers
+wrong: The Confederacy was freeing its workers
+wrong: The draft had ended in the North
+wrong: The army refused to pay Black soldiers
+why: Nearly 200,000 Black men served in the Union army and navy.
+
+topic: 5.9
+quote: With malice toward none; with charity for all … let us strive on to finish the work we are in; to bind up the nation’s wounds …
+credit: Abraham Lincoln, second inaugural address, March 4, 1865
+question: How did this speaker think the nation should treat the South?
+right: With mercy, while healing the country
+wrong: With harsh punishment for every soldier
+wrong: As a conquered land with no rights
+wrong: As an equal and separate nation
+why: Lincoln was killed about six weeks later, and fights over Reconstruction followed.
+
+# 5.10 Reconstruction
+
+topic: 5.10
+quote: … nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws.
+credit: US Constitution, amendment ratified in 1868
+question: Which problem was this amendment meant to solve?
+right: States denying freed people their rights
+wrong: States refusing to pay the national debt
+wrong: The army keeping control of the South
+wrong: Women being kept from the ballot box
+why: The 14th Amendment was ratified in 1868, after southern states passed Black Codes.
+
+topic: 5.10
+quote: The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude …
+credit: US Constitution, amendment ratified in 1870
+question: How did many southern states later get around this amendment?
+right: With poll taxes and literacy tests
+wrong: With a rule that only soldiers could vote
+wrong: By ending elections for governor
+wrong: By giving the vote only to women
+why: These rules did not mention race, so courts allowed them for decades.
+
+# 5.11 Failure of Reconstruction
+
+topic: 5.11
+quote: Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States …
+credit: US Constitution, amendment ratified in 1865
+question: Which part of this amendment did southern states use to force people to work?
+right: The exception for people convicted of a crime
+wrong: The words about places under US control
+wrong: The ban on slavery in the territories
+wrong: The promise of equal pay for equal work
+why: States arrested Black people for small offenses and then rented them out as workers.
+
+topic: 5.11
+quote: No negro or freedman shall be permitted to rent or keep a house within the limits of the town under any circumstances …
+credit: Town law, Opelousas, Louisiana, 1865
+question: What were laws like this one meant to do?
+right: Keep freed people under white control
+wrong: Help freed people find good homes
+wrong: Punish the leaders of the Confederacy
+wrong: Protect freed people from high rents
+why: Black Codes limited where freed people could live, work and travel. Northern anger over them led to the 14th Amendment.
+
+topic: 5.11
+quote: … each family shall have a plot of not more than forty acres of tillable ground …
+credit: General William T. Sherman, field order, January 16, 1865
+question: Why did orders like this one fail to give most freed families land?
+right: President Johnson returned the land to its old owners
+wrong: Freed families did not want to work as farmers
+wrong: The land was sold to people from the North
+wrong: The order applied only to soldiers from Ohio
+why: About 40,000 people had settled on the land before they were forced off of it.
+
+# 5.12 Comparison in Period 5
+
+topic: 5.12
+quote: … they had no rights which the white man was bound to respect …
+credit: Chief Justice Roger Taney, describing Black Americans, US Supreme Court, 1857
+question: How does the amendment ratified in 1868 compare with this ruling?
+right: It made Black Americans citizens, reversing the ruling
+wrong: It agreed with the ruling and extended it to the North
+wrong: It applied the ruling to immigrants from Europe
+wrong: It left the question of citizenship to each state
+why: The 14th Amendment says that people born in the US are citizens.
+
+=== TERMS ===
+
+# 5.1 Contextualizing Period 5
+
+topic: 5.1
+term: Sectionalism
+meaning: Loyalty to one’s own region over the nation as a whole
+
+topic: 5.1
+term: Secession
+meaning: The act of leaving a country, as Southern states tried to do
+
+topic: 5.1
+term: Civil war
+meaning: A war between groups of people from the same country
+
+topic: 5.1
+term: Union
+meaning: The United States, or the northern side in the war of 1861 to 1865
+
+topic: 5.1
+term: Expansion
+meaning: Growth of a country’s land
+
+# 5.2 Manifest Destiny
+
+topic: 5.2
+term: Manifest Destiny
+meaning: The belief that the US was meant to spread to the Pacific Ocean
+
+topic: 5.2
+term: Forty-niners
+meaning: People who rushed to California hoping to find gold
+
+topic: 5.2
+term: Oregon Trail
+meaning: Route that thousands of settlers followed to the Pacific Northwest
+
+topic: 5.2
+term: Gold Rush
+meaning: Sudden movement of people to California after a discovery in 1848
+
+topic: 5.2
+term: Mormons
+meaning: Religious group that settled Utah to escape attacks
+
+topic: 5.2
+term: Oregon Country
+meaning: Northwest region split between the US and Britain in 1846
+
+topic: 5.2
+term: Homestead Act
+meaning: 1862 law that gave settlers 160 acres of western land
+
+topic: 5.2
+term: Transcontinental
+meaning: Reaching from one side of a landmass to the other
+
+# 5.3 The Mexican–American War
+
+topic: 5.3
+term: Annexation
+meaning: Adding a territory to a country
+
+topic: 5.3
+term: Wilmot Proviso
+meaning: Failed plan to ban slavery in land won from Mexico
+
+topic: 5.3
+term: Mexican Cession
+meaning: Land including California that the US gained in 1848
+
+topic: 5.3
+term: Rio Grande
+meaning: River that Texas and the US claimed as the border with Mexico
+
+topic: 5.3
+term: Lone Star Republic
+meaning: Nickname for Texas when it was an independent country
+
+topic: 5.3
+term: Gadsden Purchase
+meaning: Land bought from Mexico in 1853 for a railroad route
+
+topic: 5.3
+term: Tejanos
+meaning: People of Mexican background who lived in Texas
+
+# 5.4 The Compromise of 1850
+
+topic: 5.4
+term: Fugitive Slave Act
+meaning: Law that required the return of people who had escaped slavery
+
+topic: 5.4
+term: Popular sovereignty
+meaning: Letting settlers in a territory vote on whether to allow slavery
+
+topic: 5.4
+term: Free state
+meaning: A state where slavery was not allowed
+
+topic: 5.4
+term: Secede
+meaning: To leave a nation or group formally
+
+topic: 5.4
+term: Omnibus bill
+meaning: One large proposed law that joins many separate measures
+
+# 5.5 Sectional Conflict: Regional Differences
+
+topic: 5.5
+term: Abolitionist
+meaning: A person who worked to end slavery
+
+topic: 5.5
+term: Free labor
+meaning: Work done for wages by people who can choose their employer
+
+topic: 5.5
+term: Underground Railroad
+meaning: Secret network that helped people escape slavery
+
+topic: 5.5
+term: Know-Nothings
+meaning: Political party of the 1850s that opposed immigrants and Catholics
+
+topic: 5.5
+term: Nativism
+meaning: Hostility toward immigrants by people born in the country
+
+topic: 5.5
+term: King Cotton
+meaning: Phrase for the South’s belief in the power of its main crop
+
+topic: 5.5
+term: Planter
+meaning: A wealthy owner of a large farm worked by enslaved people
+
+topic: 5.5
+term: The Liberator
+meaning: Antislavery newspaper run by William Lloyd Garrison
+
+# 5.6 Failure of Compromise
+
+topic: 5.6
+term: Bleeding Kansas
+meaning: Violent conflict between settlers for and against slavery in the 1850s
+
+topic: 5.6
+term: Dred Scott
+meaning: Enslaved man who sued for his freedom and lost in the Supreme Court in 1857
+
+topic: 5.6
+term: Republican Party
+meaning: Party formed in 1854 to stop the spread of slavery
+
+topic: 5.6
+term: Kansas-Nebraska Act
+meaning: 1854 law that let settlers in two territories vote on slavery
+
+topic: 5.6
+term: Harpers Ferry
+meaning: Virginia town where John Brown raided a federal arsenal
+
+topic: 5.6
+term: Arsenal
+meaning: A place where weapons are stored
+
+# 5.7 Election of 1860 and Secession
+
+topic: 5.7
+term: Free soil
+meaning: The position that slavery should be kept out of western territories
+
+topic: 5.7
+term: Confederacy
+meaning: The nation that seceding Southern states tried to create
+
+topic: 5.7
+term: Fort Sumter
+meaning: South Carolina site where the first shots of the Civil War were fired
+
+topic: 5.7
+term: Border states
+meaning: Slave states that stayed in the Union
+
+topic: 5.7
+term: States’ rights
+meaning: Belief that states can limit the power of the federal government
+
+topic: 5.7
+term: Crittenden Plan
+meaning: Failed last-minute proposal in 1860 to protect slavery and save the Union
+
+# 5.8 Military Conflict in the Civil War
+
+topic: 5.8
+term: Gettysburg
+meaning: Pennsylvania battle that ended Lee’s second invasion of the North
+
+topic: 5.8
+term: Vicksburg
+meaning: City whose capture gave the Union control of the Mississippi River
+
+topic: 5.8
+term: Total war
+meaning: Fighting that targets an enemy’s economy and supplies as well as its army
+
+topic: 5.8
+term: Conscription
+meaning: Requiring people to serve in the military
+
+topic: 5.8
+term: Anaconda Plan
+meaning: Union strategy to block southern ports and take the Mississippi River
+
+topic: 5.8
+term: Blockade
+meaning: Using ships to stop trade in and out of ports
+
+topic: 5.8
+term: Antietam
+meaning: Bloodiest single day of the war, in Maryland in 1862
+
+topic: 5.8
+term: Appomattox
+meaning: Virginia village where Lee surrendered to Grant
+
+topic: 5.8
+term: Ironclad
+meaning: Warship covered with metal plates
+
+topic: 5.8
+term: Casualties
+meaning: Soldiers who are killed, wounded, captured or missing
+
+# 5.9 Government Policies During the Civil War
+
+topic: 5.9
+term: Emancipation
+meaning: The act of freeing people from slavery
+
+topic: 5.9
+term: Habeas corpus
+meaning: The right of a prisoner to be brought before a judge
+
+topic: 5.9
+term: Gettysburg Address
+meaning: Short speech by Lincoln that called for “a new birth of freedom”
+
+topic: 5.9
+term: Greenbacks
+meaning: Paper money first printed by the Union during the war
+
+topic: 5.9
+term: Copperheads
+meaning: Northern Democrats who wanted peace with the South
+
+topic: 5.9
+term: Colored Troops
+meaning: Name the Union army used for its units of Black soldiers
+
+# 5.10 Reconstruction
+
+topic: 5.10
+term: Reconstruction
+meaning: Period after the Civil War when the South was rebuilt and brought back into the Union
+
+topic: 5.10
+term: Freedmen's Bureau
+meaning: Agency that provided schools and aid to formerly enslaved people
+
+topic: 5.10
+term: Radical Republicans
+meaning: Members of Congress who wanted full rights for freed people and strict terms for the South
+
+topic: 5.10
+term: Equal protection
+meaning: 14th Amendment promise that states must treat people the same under the law
+
+topic: 5.10
+term: Civil rights
+meaning: The equal treatment and freedoms that belong to every citizen
+
+topic: 5.10
+term: Citizenship
+meaning: Being a full legal member of a nation
+
+topic: 5.10
+term: Impeach
+meaning: To formally charge a public official with wrongdoing
+
+topic: 5.10
+term: Veto
+meaning: A president’s refusal to sign a bill into law
+
+topic: 5.10
+term: Scalawags
+meaning: Insult for white Southerners who supported Reconstruction
+
+topic: 5.10
+term: Carpetbaggers
+meaning: Insult for Northerners who moved to the South after the war
+
+# 5.11 Failure of Reconstruction
+
+topic: 5.11
+term: Black Codes
+meaning: Southern laws of 1865 and 1866 that limited the freedom of formerly enslaved people
+
+topic: 5.11
+term: Poll tax
+meaning: A fee charged before a person could vote
+
+topic: 5.11
+term: Redeemers
+meaning: White Southern Democrats who took back control of state governments
+
+topic: 5.11
+term: Sharecropping
+meaning: Farming someone else’s land in return for part of the harvest
+
+topic: 5.11
+term: Ku Klux Klan
+meaning: Secret group that used terror against Black Southerners
+
+topic: 5.11
+term: Literacy test
+meaning: A reading exam used to keep people from voting
+
+=== SORTS (for Sorting Office) ===
+
+topic: 5.1
+sort: Did each happen before, during or after the Civil War?
+group: Before
+item: The Mexican-American War
+why: It lasted from 1846 to 1848.
+item: The Dred Scott ruling
+why: The Court ruled in 1857.
+item: John Brown’s raid
+why: It took place in 1859.
+group: During
+item: The Battle of Gettysburg
+why: It was fought in July 1863.
+item: The Emancipation Proclamation
+why: It took effect in January 1863.
+item: The Homestead Act
+why: Congress passed it in 1862.
+group: After
+item: The 14th Amendment
+why: It was ratified in 1868.
+item: The impeachment of Andrew Johnson
+why: It took place in 1868.
+item: The Compromise of 1877
+why: It ended Reconstruction.
+
+topic: 5.2
+sort: Match each reason for moving west to the group it fits best
+group: Farm families
+item: Rich soil in the Willamette Valley
+why: It drew settlers to Oregon.
+item: 160 acres under the Homestead Act
+why: Settlers had to live on the land for five years.
+group: Gold seekers
+item: News from Sutter’s Mill in California
+why: The discovery came in January 1848.
+item: The hope of getting rich quickly
+why: Few miners made a fortune.
+item: A sea trip around South America to San Francisco
+why: Many people from the East came by ship.
+group: Mormons
+item: Freedom to follow their faith
+why: They had faced mobs in Missouri and Illinois.
+item: Brigham Young’s plan for a new home
+why: He led them to the Great Salt Lake.
+
+topic: 5.3
+sort: Was each a cause or an effect of the Mexican-American War?
+group: Cause
+item: The US annexes Texas
+why: Mexico still claimed it.
+item: Both nations claim land near the Rio Grande
+why: The first shots were fired there.
+item: President Polk wants California
+why: He offered to buy it, but Mexico refused.
+group: Effect
+item: The US gains the Mexican Cession
+why: It includes California and much of the Southwest.
+item: Congress argues over the Wilmot Proviso
+why: It would have banned slavery in the new land.
+item: Mexicans in the Southwest live under US rule
+why: Many later lost their land.
+item: Young officers such as Grant and Lee gain experience
+why: They later fought each other.
+
+topic: 5.4
+sort: Did each part of the Compromise of 1850 favor the North or the South?
+group: Favored the North
+item: California becomes a free state
+why: It tipped the balance in the Senate.
+item: The slave trade ends in Washington, DC
+why: Slavery itself was still legal there.
+item: Texas gives up its claim to New Mexico
+why: Slavery could not simply spread there from Texas.
+group: Favored the South
+item: A stronger Fugitive Slave Act
+why: It forced Northerners to help capture people.
+item: Texas’s debts are paid
+why: The federal government took over the cost.
+item: No ban on slavery in Utah and New Mexico
+why: Settlers would decide.
+
+topic: 5.5
+sort: Which region did each describe better in the 1850s?
+group: North
+item: Most of the nation’s factories
+why: The North had far more industry.
+item: Most of the nation’s railroad miles
+why: Rail lines linked Northern cities and western farms.
+item: Growing cities full of immigrants
+why: Irish and German arrivals mostly settled there.
+group: South
+item: An economy built on cotton
+why: Cotton was the leading US export.
+item: Millions of enslaved workers
+why: Nearly four million people were enslaved in 1860.
+item: Political power held by large planters
+why: Slaveholders dominated state governments.
+
+topic: 5.6
+sort: Did each event raise tension over slavery or try to ease it?
+group: Raised tension
+item: John Brown’s raid
+why: It convinced many Southerners that the North was a threat.
+item: The Dred Scott decision
+why: It opened every territory to slavery.
+item: Fighting between settlers in Kansas
+why: Both sides used violence.
+item: The publishing of “Uncle Tom’s Cabin”
+why: It turned many readers against slavery.
+group: Tried to ease it
+item: The Missouri Compromise
+why: It drew a line between free and slave territory.
+item: The Compromise of 1850
+why: It gave something to each side.
+item: The Crittenden plan of 1860
+why: It was a last attempt to stop secession, and it failed.
+
+topic: 5.7
+sort: Which states joined the Confederacy, and which slave states stayed in the Union?
+group: Joined the Confederacy
+item: South Carolina
+why: It was the first to leave.
+item: Mississippi
+why: It left in January 1861.
+item: Texas
+why: It left in February 1861.
+item: Virginia
+why: It left after Fort Sumter.
+group: Stayed in the Union
+item: Kentucky
+why: Lincoln was born there.
+item: Missouri
+why: Fighting inside the state was fierce.
+item: Maryland
+why: It bordered the nation’s capital.
+item: Delaware
+why: Few people there were enslaved by 1860.
+
+topic: 5.8
+sort: Union or Confederate advantage at the start of the Civil War?
+group: Union
+item: A much larger population
+why: It could raise and replace larger armies.
+item: More factories
+why: It could make more weapons and supplies.
+item: A stronger navy
+why: It blockaded Southern ports.
+item: An established government and banks
+why: It could raise money more easily.
+group: Confederacy
+item: Fighting mostly on familiar home ground
+why: Defenders knew the land.
+item: Needing only to hold out, not to conquer
+why: The Union had to win back a huge area.
+item: Many experienced officers
+why: Leaders such as Robert E. Lee left the US Army to join.
+
+topic: 5.9
+sort: Did each strengthen the Union war effort or cause opposition in the North?
+group: Strengthened it
+item: Black men join the army
+why: Nearly 200,000 served in the army and navy.
+item: The sale of war bonds
+why: They raised money for supplies.
+item: Enslaved people escape to Union lines
+why: The Confederacy lost their labor.
+item: Railroads carry troops and food
+why: The North had most of the tracks.
+group: Caused opposition
+item: The draft law of 1863
+why: Rich men could pay to avoid it.
+item: Jailing critics without trial
+why: Lincoln had suspended habeas corpus.
+item: The long lists of dead soldiers
+why: Some Democrats called for peace.
+
+topic: 5.10
+sort: Match each change to its amendment
+group: 13th
+item: Slavery is abolished
+why: It was ratified in 1865.
+item: Forced labor is banned except as punishment for a crime
+why: This exception was later abused.
+group: 14th
+item: People born in the US are citizens
+why: This overturned the Dred Scott ruling.
+item: States must give equal protection of the laws
+why: Later civil rights cases relied on this.
+item: States must follow due process
+why: It limits what state governments can do.
+group: 15th
+item: Voting cannot be denied because of race
+why: States soon looked for ways around it.
+item: Black men across the nation gain the vote
+why: Women were still left out.
+
+topic: 5.10
+sort: Who supported each plan for the South?
+group: Radical Republicans
+item: Give Black men the vote
+why: The Reconstruction Acts required it.
+item: Keep the army in the South
+why: Troops protected voters.
+item: Keep former Confederate leaders out of office
+why: The 14th Amendment did this.
+item: Extend the Freedmen’s Bureau
+why: Congress did so over a veto.
+group: President Andrew Johnson
+item: Pardon most former Confederates
+why: He gave thousands of pardons.
+item: Return land to former owners
+why: Freed families were forced off of it.
+item: Leave voting rights to the states
+why: No southern state let Black men vote at first.
+
+topic: 5.11
+sort: Did each expand or limit Black Southerners’ rights?
+group: Expanded
+item: Freedmen’s Bureau schools
+why: Many people learned to read for the first time.
+item: The Civil Rights Act of 1866
+why: It defined citizenship and equal rights in law.
+item: Black men elected to Congress
+why: Voters chose them during Reconstruction.
+group: Limited
+item: Black Codes
+why: They controlled work and movement.
+item: Poll taxes and literacy tests
+why: They kept many citizens from voting.
+item: Ku Klux Klan attacks
+why: Terror was used to stop voting and organizing.
+item: Withdrawal of federal protection in 1877
+why: State governments were left to restrict rights.
+
+topic: 5.12
+sort: Did each change or stay mostly the same from 1850 to 1880?
+group: Changed
+item: The legal status of slavery
+why: The 13th Amendment ended it.
+item: The power of the federal government
+why: It grew during the war.
+item: The definition of citizenship
+why: The 14th Amendment included Black Americans.
+group: Stayed mostly the same
+item: Cotton as the South’s main crop
+why: Sharecroppers kept growing it.
+item: White landowners’ control of southern land
+why: Little land went to freed families.
+item: Women’s lack of voting rights in most places
+why: The 15th Amendment left them out.
+item: Racism in the North and South
+why: It shaped laws and daily life.
+
+=== EVENTS (for Timeline Express) ===
+
+topic: 5.3
+year: 1845
+event: The United States annexes Texas
+why: Mexico saw this as an act of aggression.
+
+topic: 5.3
+year: 1846
+event: War begins between the United States and Mexico
+why: A border dispute after the annexation of Texas led to fighting.
+
+topic: 5.3
+year: 1848
+event: The Treaty of Guadalupe Hidalgo ends a war with Mexico
+why: The US gained California and much of the Southwest.
+
+topic: 5.2
+year: 1849
+event: Gold seekers rush to California
+why: The rush filled California so quickly that it soon asked to become a state.
+
+topic: 5.4
+year: 1850
+event: Henry Clay’s compromise admits California as a free state
+why: The deal also included a harsh new Fugitive Slave Act.
+
+topic: 5.5
+year: 1852
+event: “Uncle Tom’s Cabin” is published as a book
+why: Harriet Beecher Stowe’s novel increased Northern opposition to slavery.
+
+topic: 5.3
+year: 1853
+event: The Gadsden Purchase adds land in the far Southwest
+why: The US wanted it for a southern railroad route.
+
+topic: 5.6
+year: 1854
+event: The Kansas-Nebraska Act lets settlers vote on slavery
+why: It ended the Missouri Compromise line and led to violence in Kansas.
+
+topic: 5.6
+year: 1856
+event: A congressman beats Senator Charles Sumner with a cane
+why: It showed how angry the debate over slavery had become.
+
+topic: 5.6
+year: 1857
+event: The Supreme Court rules against Dred Scott
+why: The Court said Black Americans were not citizens, which outraged many in the North.
+
+topic: 5.6
+year: 1859
+event: John Brown raids Harpers Ferry
+why: He hoped to start an uprising of enslaved people.
+
+topic: 5.7
+year: 1860
+event: Abraham Lincoln is elected president
+why: South Carolina seceded within weeks.
+
+topic: 5.7
+year: 1861
+event: Confederate forces fire on Fort Sumter
+why: These shots began the Civil War.
+
+topic: 5.8
+year: 1862
+event: Union and Confederate armies fight at Antietam
+why: It was the bloodiest single day in American history.
+
+topic: 5.9
+year: 1863
+event: The Emancipation Proclamation takes effect
+why: It made ending slavery a goal of the Union war effort.
+
+topic: 5.9
+year: 1864
+event: Lincoln wins a second term as president
+why: The capture of Atlanta helped him.
+
+topic: 5.10
+year: 1865
+event: The 13th Amendment abolishes slavery
+why: It was ratified in December, months after the Confederate surrender.
+
+topic: 5.10
+year: 1867
+event: Congress places the South under military rule
+why: New state constitutions had to let Black men vote.
+
+topic: 5.10
+year: 1868
+event: The 14th Amendment promises equal protection of the laws
+why: It also made people born in the US citizens.
+
+topic: 5.10
+year: 1870
+event: The 15th Amendment bars denying the vote because of race
+why: States later found ways to block Black voters anyway.
+
+topic: 5.11
+year: 1873
+event: A financial panic turns the North’s attention from Reconstruction
+why: Voters worried more about jobs.
+
+topic: 5.11
+year: 1877
+event: Federal troops stop protecting Reconstruction governments
+why: The deal that made Hayes president brought Reconstruction to an end.
+
+=== PUZZLES (for Four Corners) ===
+
+topic: 5.5, 5.8
+group: Battles of the Civil War
+words: Gettysburg, Vicksburg, Antietam, Shiloh
+why: Antietam came in 1862, and Gettysburg and Vicksburg in 1863.
+group: Union generals
+words: Grant, Sherman, Meade, McClellan
+why: Grant took command of all Union armies in 1864.
+group: Confederate leaders
+words: Lee, Longstreet, Jefferson Davis, Stonewall Jackson
+why: Davis was the Confederate president, and the others were generals.
+group: Fighters against slavery
+words: Douglass, Tubman, Stowe, Garrison
+why: They used speeches, escapes and writing to oppose slavery.
+
+topic: 5.2, 5.3
+group: Trails and routes west
+words: Oregon Trail, Santa Fe Trail, Mormon Trail, California Trail
+why: Hundreds of thousands of people used them.
+group: Land the US gained, 1845 to 1853
+words: Texas, California, Gadsden Purchase, Oregon Country
+why: The nation now reached the Pacific.
+group: People in the war with Mexico
+words: Polk, Santa Anna, Zachary Taylor, Winfield Scott
+why: Polk was president, and the others were generals.
+group: Reasons people moved west
+words: Gold, Farmland, Religious freedom, Fur trade
+why: Each group had its own hopes.
+
+topic: 5.4, 5.6
+group: Laws or plans about slavery in new land
+words: Wilmot Proviso, Compromise of 1850, Kansas-Nebraska Act, Crittenden Plan
+why: None of them settled the question for good.
+group: Men in the Senate debates of the 1850s
+words: Clay, Calhoun, Webster, Douglas
+why: They argued over how to hold the Union together.
+group: Violent events before the war
+words: Bleeding Kansas, Harpers Ferry, Caning of Sumner, Sack of Lawrence
+why: Words gave way to weapons.
+group: Political parties
+words: Whig, Republican, Know-Nothing, Free Soil
+why: Old parties broke apart and new ones formed.
+
+topic: 5.5
+group: Ways people resisted slavery
+words: Escaping, Slowing work, Breaking tools, Learning in secret
+why: Resistance took place every day.
+group: Northern industry
+words: Textile mills, Railroads, Shipyards, Iron foundries
+why: Factories grew quickly before the war.
+group: Abolitionists’ tools
+words: Newspapers, Speeches, Petitions, Autobiographies
+why: They tried to change minds across the North.
+group: Crops grown on southern plantations
+words: Cotton, Tobacco, Rice, Sugar
+why: Enslaved people did the work.
+
+topic: 5.7, 5.8
+group: Candidates for president in 1860
+words: Lincoln, Stephen Douglas, Breckinridge, John Bell
+why: Four men split the vote.
+group: Early states to secede
+words: South Carolina, Mississippi, Georgia, Alabama
+why: They left before Lincoln took office.
+group: Slave states that stayed in the Union
+words: Kentucky, Missouri, Maryland, Delaware
+why: They were called border states.
+group: Parts of the Union’s strategy
+words: Naval blockade, Capture Richmond, Take the Mississippi, March to the Sea
+why: The aim was to wear the South down.
+
+topic: 5.8, 5.9
+group: Union military leaders
+words: Grant, Sherman, Meade, Farragut
+why: Farragut led the navy’s attack on New Orleans.
+group: Civil War inventions and tools
+words: Ironclads, Telegraph, Minié ball, Hot-air balloon
+why: Technology changed how armies fought.
+group: Ways the Union paid for or filled its army
+words: Income tax, War bonds, Greenbacks, Draft
+why: The federal government took on new powers.
+group: Lincoln’s famous words and orders
+words: Gettysburg Address, House Divided, Second Inaugural, Emancipation
+why: They shaped the meaning of the war.
+
+topic: 5.10, 5.11
+group: Reconstruction laws and amendments
+words: 13th Amendment, 14th Amendment, 15th Amendment, Civil Rights Act
+why: They promised freedom and equal rights.
+group: Ways Black rights were attacked
+words: Black Codes, Poll taxes, Klan violence, Literacy tests
+why: Southern leaders took back control.
+group: Reconstruction leaders in Washington
+words: Thaddeus Stevens, Hiram Revels, Charles Sumner, Blanche Bruce
+why: Revels and Bruce were the first Black senators.
+group: Things freed people built or sought
+words: Schools, Churches, Lost relatives, Farmland
+why: They worked to give freedom real meaning.
+
+topic: 5.1, 5.12
+group: Effects of the Civil War
+words: End of slavery, Southern ruin, Stronger government, New amendments
+why: The war changed the nation in lasting ways.
+group: Goals Reconstruction did not reach
+words: Land for all, Equal voting, Fair courts, Safety from terror
+why: Progress was rolled back after 1877.
+group: Presidents from 1845 to 1877
+words: Polk, Buchanan, Lincoln, Grant
+why: They led before, during and after the war.
+group: Key years
+words: 1850, 1857, 1865, 1877
+why: Compromise, Dred Scott, the war’s end and the end of Reconstruction.
+
+=== AP SETS (for AP Practice) ===
+
+topic: 5.2
+quote: … limiting our greatness and checking the fulfilment of our manifest destiny to overspread the continent allotted by Providence for the free development of our yearly multiplying millions.
+credit: John L. O’Sullivan, magazine editor, writing about Texas, 1845. “Providence” means God.
+question: What does O’Sullivan believe?
+right: God meant for the United States to spread across the continent
+wrong: The United States should give Texas back to Mexico
+wrong: The population of the United States is growing too fast
+wrong: European countries should settle the American West
+why: He says the continent was “allotted by Providence” for Americans.
+question: Which event soon followed from ideas like these?
+right: A war with Mexico
+wrong: The Louisiana Purchase
+wrong: The War of 1812
+wrong: The Trail of Tears
+why: The United States annexed Texas in 1845 and went to war with Mexico in 1846.
+question: Which problem did the new western land create for Congress?
+right: Whether slavery would be allowed there
+wrong: Whether Britain would rule the territory
+wrong: Whether railroads could be built there
+wrong: Whether the land could be farmed
+why: The land won from Mexico reopened the fight over the spread of slavery and led to the Compromise of 1850.
+write: Briefly explain ONE way that westward expansion between 1844 and 1860 affected a group already living in the West.
+earns: Names a specific group, such as Mexicans in California or Native Americans on the Plains
+earns: Explains how expansion changed their land, rights or way of life
+example: The treaty that ended the war with Mexico promised to protect the property of Mexicans in the new US lands. Even so, many families lost their ranches because US courts were slow and costly, and settlers moved onto the land.
+
+topic: 5.5
+quote: What, to the American slave, is your 4th of July? I answer: a day that reveals to him, more than all other days in the year, the gross injustice and cruelty to which he is the constant victim. To him, your celebration is a sham …
+credit: Frederick Douglass, speech in Rochester, New York, July 1852
+question: What contrast is Douglass pointing out?
+right: The nation celebrates freedom while millions are enslaved
+wrong: The North celebrates the holiday while the South does not
+wrong: Rich people celebrate the holiday while poor people work
+wrong: Britain ended slavery while France kept it
+why: He says Independence Day shows enslaved people how far the nation is from its own ideals.
+question: Which law of 1850 made Douglass’s message more urgent in the North?
+right: The Fugitive Slave Act
+wrong: The Kansas-Nebraska Act
+wrong: The Homestead Act
+wrong: The Missouri Compromise
+why: The law made people in free states help return those who had escaped, so slavery touched communities in the North directly.
+question: How did many white southerners respond to speakers like Douglass?
+right: They defended slavery as good for society
+wrong: They agreed to end slavery over ten years
+wrong: They gave enslaved people the right to vote
+wrong: They moved their plantations to the North
+why: Leaders such as John C. Calhoun called slavery a “positive good,” and southern states limited antislavery writing.
+write: Briefly explain how ONE abolitionist’s actions or writing increased tension between the North and the South before 1861.
+earns: Names a specific person and action, such as Harriet Beecher Stowe or John Brown
+earns: Explains how it changed what northerners or southerners thought
+example: Harriet Beecher Stowe’s novel Uncle Tom’s Cabin showed the cruelty of slavery through the lives of families. It turned many northerners against slavery, while many southerners called it a set of lies about their way of life.
+
+topic: 5.7
+quote: A geographical line has been drawn across the Union, and all the States north of that line have united in the election of a man to the high office of President of the United States whose opinions and purposes are hostile to slavery.
+credit: South Carolina’s declaration of why it left the Union, December 1860
+question: Whose election is described here?
+right: Abraham Lincoln
+wrong: James Buchanan
+wrong: Stephen Douglas
+wrong: Jefferson Davis
+why: Lincoln won in 1860 without winning a single southern state.
+question: What does this document give as the main reason for secession?
+right: A threat to slavery
+wrong: High taxes on imports
+wrong: A lack of railroads
+wrong: The spread of factories
+why: South Carolina says it is leaving because the new president and the North are “hostile to slavery.”
+question: What did Lincoln’s party actually promise in 1860?
+right: To stop slavery from spreading to the territories
+wrong: To end slavery in every state right away
+wrong: To give formerly enslaved people their own land
+wrong: To let each territory vote on slavery
+why: The Republican platform opposed slavery in the territories but said it would not touch slavery where it already existed.
+write: Briefly explain how ONE event between 1850 and 1860 pushed the nation closer to civil war.
+earns: Names a specific event, such as the Kansas-Nebraska Act or the Dred Scott decision
+earns: Explains how it made compromise between North and South harder
+example: The Kansas-Nebraska Act of 1854 let settlers vote on whether to allow slavery. People for and against slavery rushed to Kansas and fought each other, which showed that voting would not settle the issue peacefully.
+
+topic: 5.10
+quote: No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws.
+credit: Fourteenth Amendment to the US Constitution, ratified 1868
+question: Whose power does this passage limit?
+right: State governments
+wrong: The president
+wrong: The Supreme Court
+wrong: Private businesses
+why: It lists things that “no State” may do to the people who live there.
+question: Which southern laws were Republicans in Congress responding to?
+right: The Black Codes
+wrong: The Jim Crow voting laws of the 1890s
+wrong: The Fugitive Slave Act
+wrong: The Homestead Act
+why: In 1865 and 1866, southern states passed Black Codes that limited the freedom of formerly enslaved people.
+question: Which best describes the effect of this amendment by 1900?
+right: Courts and states often failed to enforce it
+wrong: It had ended segregation across the South
+wrong: It had given women the right to vote
+wrong: It had been repealed by southern states
+why: Supreme Court decisions weakened it, but it became the basis for civil rights victories in the 1900s.
+write: Briefly explain ONE way that African Americans used their new freedom during Reconstruction.
+earns: Describes something specific, such as voting, holding office, schools or churches
+earns: Explains how it gave them more control over their lives
+example: Black men voted in large numbers and elected leaders such as Hiram Revels to Congress. For the first time, they had a say in making laws, and they helped set up public schools in the South.
+
+=== PEOPLE (for Mystery Portrait) ===
+
+# 5.2 Manifest Destiny
+
+topic: 5.2
+person: James K. Polk
+lived: 1795–1849
+picture: james-k-polk.webp
+clue: Was speaker of the House and then governor of Tennessee
+clue: Was a surprise pick, or “dark horse,” for president in 1844
+clue: Promised to serve only one term and did
+clue: Settled the border of Oregon with Britain
+clue: Was president during the war with Mexico
+why: The US grew by more than a million square miles in this one term, which raised the question of slavery in the new lands.
+
+topic: 5.2
+person: Sam Houston
+lived: 1793–1863
+picture: sam-houston.webp
+clue: Lived with the Cherokee as a teenager and was given the name Raven
+clue: Was governor of two different states
+clue: Lost the job of governor for refusing to support the Confederacy
+clue: Defeated Santa Anna at San Jacinto in 1836
+clue: Was the first elected president of the Republic of Texas
+why: Texas waited nine years to join the US, partly because it would be another slave state.
+
+topic: 5.2
+person: Brigham Young
+lived: 1801–1877
+picture: brigham-young.webp
+clue: Worked as a carpenter and painter in New York
+clue: Took over as leader after Joseph Smith was killed in 1844
+clue: Led thousands of people west in wagons and on foot
+clue: Was the first governor of Utah Territory
+clue: Founded Salt Lake City with other Mormons
+why: Mormons moved west to practice their religion freely. Other settlers went for land or gold.
+
+topic: 5.2
+person: Matthew Perry
+lived: 1794–1858
+picture: matthew-perry.webp
+clue: Had an older brother who won the Battle of Lake Erie
+clue: Helped bring steam power to the US Navy
+clue: Led a navy fleet in the war with Mexico
+clue: Brought gifts that included a small train and a telegraph
+clue: Sailed “black ships” to Japan and got it to open ports in 1854
+why: Once the US reached the Pacific, it wanted more trade with Asia.
+
+# 5.3 The Mexican–American War
+
+topic: 5.3
+person: Winfield Scott
+lived: 1786–1866
+picture: winfield-scott.webp
+clue: Was an officer for more than 50 years, starting in 1808
+clue: Had the nickname “Old Fuss and Feathers”
+clue: Lost the 1852 presidential election as a Whig
+clue: Made the Anaconda Plan at the start of the Civil War
+clue: Captured Mexico City in 1847
+why: The victory led to the treaty in which Mexico gave up California and most of what is now the Southwest.
+
+# 5.4 The Compromise of 1850
+
+topic: 5.4
+person: Stephen A. Douglas
+lived: 1813–1861
+picture: stephen-douglas.webp
+clue: Was a judge on the Illinois Supreme Court at age 27
+clue: Was called the “Little Giant”
+clue: Got the Compromise of 1850 through Congress by splitting it into parts
+clue: Wrote the Kansas-Nebraska Act
+clue: Debated Abraham Lincoln in 1858
+why: Popular sovereignty let settlers vote on slavery. In Kansas this led to violence.
+
+topic: 5.4
+person: Harriet Tubman
+lived: about 1822–1913
+picture: harriet-tubman.webp
+clue: Had sleeping spells after a head injury as a child
+clue: Worked as a nurse and a spy for the Union army
+clue: Helped lead a raid on the Combahee River in South Carolina in 1863
+clue: Went back to Maryland about 13 times to help people escape
+clue: Was the best-known guide on the Underground Railroad
+why: The Fugitive Slave Act of 1850 meant that people were safe only if they reached Canada.
+
+# 5.5 Sectional Conflict: Regional Differences
+
+topic: 5.5
+person: Harriet Beecher Stowe
+lived: 1811–1896
+picture: harriet-beecher-stowe.webp
+clue: Had a father and several brothers who were famous ministers
+clue: Lived for years in Cincinnati, across the river from a slave state
+clue: Wrote a story that first came out in parts in a newspaper
+clue: Sold about 300,000 copies of a book in one year in the US
+clue: Wrote Uncle Tom’s Cabin
+why: The 1852 novel turned many northerners against slavery and made many southerners angry.
+
+# 5.6 Failure of Compromise
+
+topic: 5.6
+person: Dred Scott
+lived: about 1799–1858
+picture: dred-scott.webp
+clue: Was born enslaved in Virginia and taken to Missouri
+clue: Lived with an army doctor in Illinois and Wisconsin Territory
+clue: Married a woman named Harriet at Fort Snelling
+clue: Became free in 1857, after losing in court
+clue: Sued for freedom in a famous Supreme Court case
+why: The Court said that Black people were not citizens and that Congress could not ban slavery in the territories.
+
+topic: 5.6
+person: Roger Taney
+lived: 1777–1864
+picture: roger-taney.webp
+clue: Was born to a Maryland family that owned a tobacco plantation
+clue: Took federal money out of the national bank for Andrew Jackson
+clue: Told Lincoln that a president could not suspend habeas corpus alone
+clue: Led the Supreme Court for 28 years
+clue: Wrote the Dred Scott decision
+why: The Court hoped to settle the question of slavery, but the 1857 decision made the conflict worse.
+
+topic: 5.6
+person: Charles Sumner
+lived: 1811–1874
+picture: charles-sumner.webp
+clue: Studied and taught law at Harvard
+clue: Argued against separate schools in Boston in 1849
+clue: Gave a speech called “The Crime Against Kansas”
+clue: Was a Radical Republican who pushed for equal rights after the war
+clue: Was beaten with a cane on the Senate floor in 1856
+why: The attack shocked the North, but some southerners sent the attacker new canes.
+
+topic: 5.6
+person: John Brown
+lived: 1800–1859
+picture: john-brown.webp
+clue: Went broke in several businesses, including tanning leather
+clue: Had 20 children
+clue: Killed five men with a small group in Kansas in 1856
+clue: Hoped to start a revolt of enslaved people
+clue: Raided the weapons store at Harpers Ferry
+why: Some northerners saw a hero. Southerners were afraid that the North wanted more revolts.
+
+# 5.7 Election of 1860 and Secession
+
+topic: 5.7
+person: Abraham Lincoln
+lived: 1809–1865
+picture: abraham-lincoln.webp
+clue: Is the only president with a patent, for lifting boats over sandbars
+clue: Served one term in Congress and questioned the war with Mexico
+clue: Was not on the ballot in most southern states in 1860
+clue: Spoke for about two minutes at Gettysburg
+clue: Issued the Emancipation Proclamation
+why: The 1860 election led South Carolina to secede before the new president even took office.
+
+topic: 5.7
+person: Jefferson Davis
+lived: 1808–1889
+picture: jefferson-davis.webp
+clue: Graduated from West Point and fought in the war with Mexico
+clue: Was secretary of war under Franklin Pierce
+clue: Was a senator from Mississippi who left when the state seceded
+clue: Spent two years in prison after 1865 but was never put on trial
+clue: Was president of the Confederacy
+why: Confederate leaders wanted states’ rights to protect slavery, yet they needed a strong government to fight a war.
+
+# 5.8 Military Conflict in the Civil War
+
+topic: 5.8
+person: George McClellan
+lived: 1826–1885
+picture: george-mcclellan.webp
+clue: Worked for railroads before the Civil War
+clue: Trained the Army of the Potomac very well
+clue: Was said to have “the slows” for not chasing the enemy
+clue: Stopped Lee at Antietam in 1862 but was soon removed from command
+clue: Ran against Abraham Lincoln in 1864
+why: Antietam gave Lincoln the chance to announce the Emancipation Proclamation.
+
+topic: 5.8
+person: Robert E. Lee
+lived: 1807–1870
+picture: robert-e-lee.webp
+clue: Had a father who was a hero of the Revolution
+clue: Led the marines who captured John Brown
+clue: Turned down an offer to command the Union army
+clue: Lost at Gettysburg in 1863
+clue: Surrendered at Appomattox Court House
+why: The South won many battles early in the war, but the North had more people, factories and railroads.
+
+topic: 5.8
+person: Ulysses S. Grant
+lived: 1822–1885
+picture: ulysses-s-grant.webp
+clue: Was working in a family leather store when the Civil War started
+clue: Captured Vicksburg on July 4, 1863
+clue: Used federal power against the Ku Klux Klan in the 1870s
+clue: Finished a book of memories days before dying of cancer
+clue: Was the Union’s top general and later president
+why: Taking Vicksburg gave the Union control of the Mississippi River and split the Confederacy.
+
+topic: 5.8
+person: William T. Sherman
+lived: 1820–1891
+picture: william-t-sherman.webp
+clue: Had a middle name that honored a Shawnee leader
+clue: Ran a military school in Louisiana before the war
+clue: Set aside land on the coast for freed families in 1865
+clue: Captured Atlanta before the 1864 election
+clue: Marched an army across Georgia to the sea
+why: Destroying railroads and supplies was meant to break the South’s will to fight.
+
+topic: 5.8
+person: Clara Barton
+lived: 1821–1912
+picture: clara-barton.webp
+clue: Was one of the first women to work as a clerk for the federal government
+clue: Was helping a wounded soldier when a bullet went through a sleeve and killed the man
+clue: Ran an office that helped find missing soldiers
+clue: Was called the “Angel of the Battlefield”
+clue: Started the American Red Cross
+why: Thousands of women worked as nurses in the war, which opened new jobs to women.
+
+topic: 5.8
+person: Robert Smalls
+lived: 1839–1915
+picture: robert-smalls.webp
+clue: Was born enslaved in Beaufort, South Carolina
+clue: Worked as a pilot on boats in Charleston Harbor
+clue: Bought the house where a former owner had lived
+clue: Served five terms in Congress after the war
+clue: Escaped in 1862 by taking over a Confederate ship
+why: Enslaved people helped win their own freedom, and about 180,000 Black men served in the Union army.
+
+# 5.9 Government Policies During the Civil War
+
+topic: 5.9
+person: William Seward
+lived: 1801–1872
+picture: william-seward.webp
+clue: Was governor of New York and then a senator
+clue: Said that the North and South faced an “irrepressible conflict”
+clue: Was expected to be the Republican choice for president in 1860
+clue: Was stabbed on the same night that Lincoln was shot
+clue: Bought Alaska from Russia as secretary of state
+why: This secretary of state worked to keep Britain and France from helping the Confederacy.
+
+# 5.10 Reconstruction
+
+topic: 5.10
+person: Andrew Johnson
+lived: 1808–1875
+picture: andrew-johnson.webp
+clue: Never went to school and worked as a tailor
+clue: Was the only senator from a seceding state who stayed loyal to the Union
+clue: Vetoed the Civil Rights Act of 1866
+clue: Became president after Lincoln was killed
+clue: Was the first president to be impeached
+why: This president let former Confederates return to power, so Congress took over Reconstruction.
+
+topic: 5.10
+person: Thaddeus Stevens
+lived: 1792–1868
+picture: thaddeus-stevens.webp
+clue: Defended free public schools in Pennsylvania in the 1830s
+clue: Was born with a club foot and walked with a limp
+clue: Wanted to give land from rich planters to freed families
+clue: Helped write the Fourteenth Amendment
+clue: Led the Radical Republicans in the House
+why: Radical Republicans wanted full rights for freed people. The plan to give out land did not pass.
+
+topic: 5.10
+person: Hiram Revels
+lived: 1827–1901
+picture: hiram-revels.webp
+clue: Was born free in Fayetteville, North Carolina
+clue: Was a minister and helped sign up Black soldiers for the Union
+clue: Led a college in Mississippi that is now Alcorn State University
+clue: Took a Senate seat that had been empty since Mississippi seceded
+clue: Was the first Black US senator
+why: About 2,000 Black men held public office in the South during Reconstruction.
+
+topic: 5.10
+person: Susan B. Anthony
+lived: 1820–1906
+picture: susan-b-anthony.webp
+clue: Grew up in a Quaker family and became a teacher
+clue: Was not allowed to speak at a temperance meeting in 1852
+clue: Opposed the Fifteenth Amendment because it left out women
+clue: Was arrested for voting in 1872
+clue: Appeared on a dollar coin first made in 1979
+why: The Fifteenth Amendment split the women’s rights movement into two groups for about 20 years.
+
+# 5.11 Failure of Reconstruction
+
+topic: 5.11
+person: Rutherford B. Hayes
+lived: 1822–1893
+picture: rutherford-b-hayes.webp
+clue: Was wounded five times fighting for the Union
+clue: Was the first president whose wife had a college degree
+clue: Was governor of Ohio three times
+clue: Sent federal troops during the railroad strike of 1877
+clue: Became president in a deal that ended Reconstruction
+why: After the Compromise of 1877, the last federal troops stopped protecting Republican governments in the South.

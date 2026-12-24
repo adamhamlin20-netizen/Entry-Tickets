@@ -1,10 +1,26 @@
 // COURSES, UNITS AND TOPICS. Topic numbers are what questions and links use.
 // The unit each class is on now is in current-units.txt.
+// The questions for each unit are in a folder named after the course, such as us-history/unit-6.txt.
 
+// Settings for the whole site
+const SITE = {
+  repository: "https://github.com/adamhamlin20-netizen/Entry-Tickets", // for the teacher pages' edit links
+  timeZone: "America/Denver", // decides when the daily ticket changes
+  start: "2026-08-03", // the Monday that daily tickets count from. Changing it changes every day's ticket
+  skillsFrom: "2027-01-08", // the first Friday with a skills game. Then it's every other Friday
+};
+
+// Each class has:
+//   id       used in links and as the name of its folder. Never change it, or old links stop working
+//   color    its color on the home page. Its picture there is covers/<id>.svg, 400 by 300
+//   source   where its units and topics come from
+//   exam     AP classes only: the middle of each unit's share of the exam in percent, from the course description. AP Review uses it
+// Add a new class at the END of the list. The order decides which game each class gets on a day.
 const COURSES = [
   {
-    id: "us-history", name: "US History", sets: [1, 2, 3, 4, 5, 6, 7, 8, 9], figures: [6, 7, 8, 9], people: [1, 2, 3, 4, 5, 6, 7, 8, 9],   // sets: the units with AP practice sets in content/ap. figures: the units with charts for Skyline in content/figures. people: the units with people for Mystery Portrait in content/people
+    id: "us-history", name: "US History", color: "#c8283a",
     source: "AP U.S. History Course and Exam Description, effective Fall 2026",
+    exam: { 1: 5, 2: 7, 3: 13.5, 4: 13.5, 5: 13.5, 6: 13.5, 7: 13.5, 8: 13.5, 9: 5 },
     units: [
       { id: 1, name: "Period 1: 1491–1607", topics: {
         "1.1": "Contextualizing Period 1",
@@ -123,8 +139,9 @@ const COURSES = [
     ]
   },
   {
-    id: "human-geography", name: "Human Geography", sets: [1, 2, 3, 4, 5, 6, 7], figures: [4, 5, 6, 7],
+    id: "human-geography", name: "Human Geography", color: "#0a6791",
     source: "AP Human Geography Course and Exam Description",
+    exam: { 1: 9, 2: 14.5, 3: 14.5, 4: 14.5, 5: 14.5, 6: 14.5, 7: 14.5 },
     units: [
       { id: 1, name: "Unit 1: Thinking Geographically", topics: {
         "1.1": "Introduction to Maps",
@@ -204,7 +221,7 @@ const COURSES = [
     ]
   },
   {
-    id: "personal-finance", name: "Personal Finance", figures: [4, 5, 6, 7, 8, 9, 10, 11],
+    id: "personal-finance", name: "Personal Finance", color: "#69307a",
     source: "NGPF Semester Course",
     units: [
       { id: 1, name: "Unit 1: Making Money Decisions", topics: {
