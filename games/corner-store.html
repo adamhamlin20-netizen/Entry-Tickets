@@ -228,7 +228,7 @@ function play(pack){
     if(tries){check.textContent="Try again";Kit.say(say,"One more try.",`${cash(first)} was not right.`)}
     scrollTo(0,0);h.focus({preventScroll:true});
   }
-  Kit.open(box,{intro,begin,resume});
+  Kit.open(box,{intro,begin:fixed?begin:intro,resume});   // on a reloaded results screen the level is forgotten, so Play again asks for it
 }
 EntryTicket.loadUnit({courses:["personal-finance"]}).then(play);
 }</script></body></html>

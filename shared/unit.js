@@ -118,6 +118,9 @@ function screen(title,text,links){
   box.append(card);document.body.append(box);h.focus();
 }
 const retry=()=>screen("The game didn’t load","Check your internet and try again. If it still won’t open, let me know.",[{name:"Try again",href:location.href}]);
+// A file the page itself asks for didn't arrive, so nothing on it would work. Files added later (async) have their own checks.
+addEventListener("error",e=>{if(e.target.tagName==="SCRIPT"&&!e.target.async)retry()},true);
+if(typeof COURSES==="undefined")retry();
 // The random numbers a game should use: the same for everyone on a daily ticket, new each time otherwise
 function randomFrom(seed){
   if(seed===null)return Math.random;
