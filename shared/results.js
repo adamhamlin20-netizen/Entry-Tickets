@@ -346,7 +346,7 @@
     }
     if (typeof o.onPlayAgain === 'function') {
       var warned = 0;
-      warn = body.appendChild(el('p', { class: 'err warn', role: 'status', 'data-read': '' }));
+      warn = body.appendChild(el('p', { class: 'err warn', role: 'status' }));
       again = body.appendChild(el('button', { class: 'again', type: 'button' }, 'Play again'));
       again.addEventListener('click', function () {
         /* Playing again replaces these results, so ask once if they have not been downloaded. The wait ignores a double tap. */
