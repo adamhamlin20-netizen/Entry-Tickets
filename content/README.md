@@ -91,6 +91,22 @@ addFigures("human-geography", 4, [{
 - Keep the charts linear: buildings are drawn to scale. Aim for six charts in a unit, or the daily ticket leaves the game out.
 - Figures with a year go out of date. `when` is on screen, so change both together.
 
+## People
+Mystery Portrait (`games/mystery-portrait.html`) gives one clue at a time about a person and uncovers a strip of their portrait with each one. Its people are in `content/people/`, one file per unit with the same name as the unit file. A unit's people are used only when `courses.js` lists its number in that course's `people`.
+
+```js
+addPeople("us-history", 6, [{
+  topic: "6.11", name: "Jane Addams", lived: "1860–1935", picture: "jane-addams.webp",   // in content/people/portraits
+  clues: ["Hardest clue", "...", "...", "...", "Easiest clue"],
+  why: "One or two sentences on why the person matters in the unit."
+}]);
+```
+
+- Clues start with a verb and have no period at the end, no name, and no "he" or "she". Order them from hardest to easiest. Together the five must fit only one person in the unit.
+- Check every clue against a source.
+- Portraits are 320 by 400 pixels with the eyes a little above the middle, and must be in the public domain. List where each one came from in `content/people/portraits/README.md`.
+- A game uses four people with six names to pick from. Aim for 18 or more people in a unit, or the daily ticket leaves the game out.
+
 ## Game length
 No game may take a student longer than 5 to 6 minutes, results screen included. Choose the number of items with that in mind, and have the game end early for a slow player, scoring only what they answered.
 

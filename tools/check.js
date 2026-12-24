@@ -88,6 +88,25 @@ for(const f of fs.readdirSync(figDir).sort()){
     text(w,q.prompt,"ask prompt",200);text(w,q.why,"ask why",320);if(o.length!==4||new Set(o.map(x=>String(x).trim().toLowerCase())).size!==4)say(w,"ask needs four different options");o.forEach(x=>text(w,x,"option",120))});
   apRows.push(`figures/${f}  ${list.length} charts`);
 }
+// People for Mystery Portrait, in content/people, and their pictures in content/people/portraits
+const whoDir=path.join(dir,"people"),faces=path.join(whoDir,"portraits"),shown=new Set();
+for(const c of box.COURSES)for(const u of c.people||[])if(!fs.existsSync(path.join(whoDir,`${c.id}-${u}.js`))){bad++;console.log(`courses.js: ${c.id} lists people for unit ${u}, but content/people has no file for it`)}
+for(const f of fs.readdirSync(whoDir).filter(f=>f.endsWith(".js")).sort()){
+  const say=(w,m)=>{bad++;console.log(`people/${f}: ${w}: ${m}`)};let calls=[];box.addPeople=(...a)=>calls.push(a);
+  try{vm.runInContext(fs.readFileSync(path.join(whoDir,f),"utf8"),box,{filename:f})}catch(e){say("file",e.message);continue}
+  const [c,u,list]=calls[0]||[],course=box.COURSES.find(x=>x.id===c),unit=course?.units.find(x=>x.id===u);
+  if(calls.length!==1||!unit||f!==`${c}-${u}.js`){say("file","must call addPeople once, for the unit in its name");continue}
+  if(!course.people?.includes(u))say("file",`courses.js does not list unit ${u} in people, so students never get these`);
+  const text=(w,v,k,max)=>{if(typeof v!=="string"||!v.trim())return say(w,`${k} is missing`);if(v.length>max)say(w,`${k} is ${v.length} characters, the limit is ${max}`);if(/<\/?[a-z]/i.test(v))say(w,`${k} has HTML in it`)};
+  if(new Set(list.map(p=>p.name)).size!==list.length)say("file","has a person twice");
+  list.forEach(p=>{const w=p.name||"someone";text(w,p.name,"name",30);text(w,p.lived,"lived",30);text(w,p.why,"why",220);shown.add(p.picture);
+    if(!unit.topics[p.topic])say(w,`topic "${p.topic}" is not in this unit`);if(p.clues?.length!==5)say(w,"needs five clues");
+    if(!fs.existsSync(path.join(faces,p.picture||"?")))say(w,`${p.picture} is not in content/people/portraits`);
+    (p.clues||[]).forEach((x,i)=>{text(w,x,`clue ${i+1}`,120);if(/\.$/.test(x))say(w,`clue ${i+1} ends with a period, and the game adds one`);if(/\b(he|she|his|her|him|hers)\b/i.test(x))say(w,`clue ${i+1} gives away he or she`);
+      for(const part of p.name.split(/[\s.]+/))if(part.length>3&&!/^(Queen|Chief|Mother)$/.test(part)&&x.includes(part))say(w,`clue ${i+1} has "${part}" in it`)})});
+  apRows.push(`people/${f}  ${list.length} people`);
+}
+for(const f of fs.readdirSync(faces))if(/\.webp$/.test(f)&&!shown.has(f)){bad++;console.log(`content/people/portraits/${f}: nobody uses it`)}
 for(const f of fs.readdirSync(pics))if(!used.has(f)){bad++;console.log(`content/sources/${f}: no question uses it`)}
 apRows.forEach(r=>console.log(r));
 console.log(bad?`${bad} problem(s) found`:"No problems found");process.exit(bad?1:0);
