@@ -10,10 +10,11 @@
 .clues [aria-current=true]{background:var(--main);color:var(--on-main);border-color:transparent}.clues .hit{border-color:var(--good);box-shadow:inset 0 0 0 2px var(--good)}.clues .off{border-color:var(--bad);border-style:dashed}
 .trail h2{font:700 clamp(18px,2.6vw,23px)/1.25 Figtree,system-ui,sans-serif;margin-bottom:4px}
 .trail .say{margin-block:6px;min-height:26px}.trail .say:empty{display:block}
+.easy-font .land{--rest:310px}
 #next{margin-bottom:10px}
 /* The map is light in both themes, so its letters are always dark */
 .land{position:relative;width:calc(var(--c)*var(--cols));height:calc(var(--c)*var(--rows));margin:4px auto 12px;color:#1d1408;touch-action:none;user-select:none;-webkit-user-select:none;
-  --c:clamp(32px,min((100vw - 60px)/var(--cols),(100vh - 252px)/var(--rows)),62px);--c:clamp(32px,min((100vw - 60px)/var(--cols),(100svh - 252px)/var(--rows)),62px)}
+  --rest:290px;--c:clamp(32px,min((100vw - 60px)/var(--cols),(100vh - var(--rest))/var(--rows)),62px);--c:clamp(32px,min((100vw - 60px)/var(--cols),(100svh - var(--rest))/var(--rows)),62px)}
 .land>svg{position:absolute;inset:0;width:100%;height:100%;border-radius:12px}
 .cells{position:relative;display:grid;grid-template-columns:repeat(var(--cols),var(--c));grid-auto-rows:var(--c)}
 .cells button{all:unset;display:grid;place-items:center;font:700 calc(var(--c)*.58)/1 "Passion One",Impact,sans-serif;cursor:pointer;border-radius:50%;-webkit-tap-highlight-color:transparent}
@@ -120,12 +121,14 @@ function play(pack){
     const next=el("button",{className:"main",id:"next",hidden:true,onclick(){if(g.log.length>=g.clues)return end();busy=false;bad=null;pick=[];show(open())}});
     const land=el("div",{className:"land"}),cells=el("div",{className:"cells fast"});land.setAttribute("data-read","");cells.setAttribute("role","group");cells.setAttribute("aria-label","Letters on the map. Use the arrow keys to move and Enter to pick a letter.");
     const undo=el("button",{id:"undo",className:"fast",textContent:"Undo",onclick(){pick.pop();draw()}}),clear=el("button",{id:"clear",className:"fast",textContent:"Clear",onclick(){pick=[];draw()}});
-    const hint=el("button",{id:"hint",onclick(){const n=g.tips[g.now]=(g.tips[g.now]||0)+1;save();draw();spot=map.paths[g.now][0];roving();Kit.say(say,n===1?"The red circle is the first letter.":"Now every letter in the term is circled.","")}});
+    const hint=el("button",{id:"hint",onclick(){const n=g.tips[g.now]=(g.tips[g.now]||0)+1;save();draw();spot=map.paths[g.now][0];roving();Kit.say(say,n===1?"The red circle is the first letter.":"Every letter is circled now.","")}});
     const buttons=[];
+    // Takes the message away but keeps its space, so the map doesn't move under a finger in the middle of a trail
+    const hush=()=>{say.style.minHeight=Math.max(parseFloat(say.style.minHeight)||0,say.offsetHeight)+"px";say.replaceChildren()};
 
     function open(){for(let k=1;k<=g.clues;k++){const i=(g.now+k)%g.clues;if(!g.got[i])return i}return 0}
     function show(i){
-      g.now=i;save();const t=g.terms[i];pick=[];say.replaceChildren();next.hidden=true;
+      g.now=i;save();const t=g.terms[i];pick=[];say.replaceChildren();say.style.minHeight="";next.hidden=true;
       const parts=t.term.split(/[\s-]+/).map(w=>plain(w).length);
       count.textContent=`Clue ${i+1} of ${g.clues}. ${parts.length>1?parts.length+" words, "+parts.slice(0,-1).join(", ")+" and "+parts.at(-1):parts[0]} letters.`+Kit.from(t);
       h.textContent=t.meaning;draw();h.focus({preventScroll:true});
@@ -182,7 +185,7 @@ function play(pack){
       if(busy)return;
       const at=pick.indexOf(i),last=pick.at(-1);
       if(at>=0)pick=at===pick.length-1?pick.slice(0,-1):pick.slice(0,at+1);else if(last!==undefined&&near(last,i))pick.push(i);else pick=[i];
-      say.replaceChildren();draw();check();
+      hush();draw();check();
     }
     // The square under the finger. Corners belong to nobody, so a diagonal doesn't pick up the letter beside it.
     function under(e){
@@ -202,7 +205,7 @@ function play(pack){
     },{signal});
     function over(i){
       if(i<0||(!drag.moved&&i===drag.from))return;
-      if(!drag.moved){drag.moved=true;say.replaceChildren();if(pick.at(-1)!==drag.from)pick=[drag.from]}
+      if(!drag.moved){drag.moved=true;hush();if(pick.at(-1)!==drag.from)pick=[drag.from]}
       if(i===pick.at(-1))return;
       if(i===pick.at(-2))pick.pop();else if(!pick.includes(i)&&near(pick.at(-1),i))pick.push(i);else return;
       draw();
