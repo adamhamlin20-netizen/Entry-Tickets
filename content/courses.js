@@ -204,7 +204,7 @@ const COURSES = [
     ]
   },
   {
-    id: "personal-finance", name: "Personal Finance", figures: [4, 5],
+    id: "personal-finance", name: "Personal Finance", figures: [4, 5, 6, 7, 8, 9, 10, 11],
     source: "NGPF Semester Course",
     units: [
       { id: 1, name: "Unit 1: Making Money Decisions", topics: {
