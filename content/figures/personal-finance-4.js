@@ -72,13 +72,13 @@ addFigures("personal-finance", 4, [
     credit: "Worked out month by month, with no new purchases or fees",
     think: "A credit card charges interest on whatever you still owe. The more you pay each month, the less is left to charge interest on.",
     items: [
-      { name: "Pay it in full by the due date", short: "Pay in full", value: 0, why: "Most cards charge no interest on purchases if you pay the whole statement on time." },
-      { name: "Pay $300 a month", value: 88, why: "The balance is gone in 6 months." },
-      { name: "Pay $150 a month", value: 172, why: "The balance is gone in about a year." },
-      { name: "Pay $100 a month", value: 270, why: "It takes a year and a half." },
-      { name: "Pay $75 a month", value: 386, why: "It takes a little over 2 years." },
-      { name: "Pay $50 a month", value: 698, why: "It takes almost 4 years, and the interest is nearly half of what you spent." },
-      { name: "Pay $40 a month", value: 1061, why: "It takes over 5 years. That’s almost 2 years longer than paying $50 a month." }
+      { name: "Paying it in full by the due date", short: "Paid in full", value: 0, why: "Most cards charge no interest on purchases if you pay the whole statement on time." },
+      { name: "Paying $300 a month", short: "$300 a month", value: 88, why: "The balance is gone in 6 months." },
+      { name: "Paying $150 a month", short: "$150 a month", value: 172, why: "The balance is gone in about a year." },
+      { name: "Paying $100 a month", short: "$100 a month", value: 270, why: "It takes a year and a half." },
+      { name: "Paying $75 a month", short: "$75 a month", value: 386, why: "It takes a little over 2 years." },
+      { name: "Paying $50 a month", short: "$50 a month", value: 698, why: "It takes almost 4 years, and the interest is nearly half of what you spent." },
+      { name: "Paying $40 a month", short: "$40 a month", value: 1061, why: "It takes over 5 years. That’s almost 2 years longer than paying $50 a month." }
     ],
     ask: { prompt: "Why does paying only a little each month cost so much?", options: ["Most of each payment goes to interest, so the balance drops slowly", "The card company raises the price of what you bought", "The card adds a late fee every time you pay", "Interest is charged only on the first month"], why: "At 22%, the first month’s interest on $1,500 is about $27. A $40 payment takes only about $13 off what you owe." }
   },

@@ -2,6 +2,7 @@
 {
 const LISTS=["questions","terms","sorts","events","puzzles","sets","figures"],root=new URL("..",document.currentScript.src).href,cache={};
 const files={};
+{const s=document.createElement("script");s.src=root+"shared/easy-font.js";document.head.append(s)}   // the dyslexia friendly font and its button
 window.addUnit=(course,unit,data)=>{files[course+"-"+unit]=data};
 window.addSets=(course,unit,sets)=>{files["ap/"+course+"-"+unit]={sets}};   // AP practice sets have files of their own, in content/ap
 window.addFigures=(course,unit,figures)=>{files["figures/"+course+"-"+unit]={figures}};   // so do the figures for Skyline, in content/figures

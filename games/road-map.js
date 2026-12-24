@@ -72,6 +72,24 @@ const RoadMap={
     const put=(key,x,y,h)=>{const q=RoadMap.pic(key,soon);if(q){const w=h*q.w/q.h;g.drawImage(q.c,x-w/2,y-h,w,h)}};
     let waiting=0;const soon=()=>{waiting||=requestAnimationFrame(()=>{waiting=0;paint()})};
 
+    // The land before it is painted, with its shadow in the water
+    function ground(g,list,u,px){
+      g.save();g.translate(0,3*u);g.fillStyle="#6fa9b5";for(const i of list)g.fill(shape(i),"evenodd");g.restore();
+      g.lineWidth=1.3*px;g.strokeStyle="#a1946f";for(const i of list){g.fillStyle=whole.includes(i)?"#f1e6ca":"#d9d3c4";g.fill(shape(i),"evenodd");g.stroke(shape(i))}
+    }
+    // All those outlines are slow to draw on a school computer. So while the car moves, one picture of the land, larger than the screen,
+    // is slid along and scaled. A new one is made when the view leaves it or has zoomed too far. A map at rest is always drawn in full.
+    let still=null;
+    function moving(W,H,d,K,cam,u){
+      const w=W/K,h=H/K,x=cam[0]-w/2,y=cam[1]-h/2,s=still,good=s&&K<s.K*1.5&&K>s.K*.6&&x>=s.x&&y>=s.y&&x+w<=s.x+s.w&&y+h<=s.y+s.h;
+      if(!good){
+        const c=s?.c||document.createElement("canvas"),q=c.getContext("2d"),m=1.6,X=cam[0]-w*m/2,Y=cam[1]-h*m/2;
+        c.width=Math.round(W*m*d);c.height=Math.round(H*m*d);   // this also wipes it clean
+        q.setTransform(K*d,0,0,K*d,-X*K*d,-Y*K*d);q.lineJoin=q.lineCap="round";
+        ground(q,Object.keys(P).filter(i=>P[i].d&&P[i].b[0]<X+w*m&&P[i].b[2]>X&&P[i].b[1]<Y+h*m&&P[i].b[3]>Y-4*u),u,1/K);still={c,K,x:X,y:Y,w:w*m,h:h*m};
+      }
+      g.drawImage(still.c,still.x,still.y,still.w,still.h);
+    }
     function draw(){
       const W=cv.clientWidth,H=cv.clientHeight;if(!W||!H)return;
       const d=Math.min(2,devicePixelRatio||1);if(cv.width!==Math.round(W*d)||cv.height!==Math.round(H*d)){cv.width=Math.round(W*d);cv.height=Math.round(H*d)}
@@ -82,8 +100,7 @@ const RoadMap={
       const x0=cam[0]-W/2/K,x1=cam[0]+W/2/K,y0=cam[1]-H/2/K,y1=cam[1]+H/2/K,seen=Object.keys(P).filter(i=>P[i].d&&P[i].b[0]<x1&&P[i].b[2]>x0&&P[i].b[1]<y1&&P[i].b[3]>y0-4*u);
       g.setTransform(d,0,0,d,0,0);g.fillStyle="#a9d6de";g.fillRect(0,0,W,H);
       g.translate(W/2,H/2);g.scale(K,K);g.translate(-cam[0],-cam[1]);g.lineJoin=g.lineCap="round";
-      g.save();g.translate(0,3*u);g.fillStyle="#6fa9b5";for(const i of seen)g.fill(shape(i),"evenodd");g.restore();
-      g.lineWidth=1.3*px;g.strokeStyle="#a1946f";for(const i of seen){g.fillStyle=whole.includes(i)?"#f1e6ca":"#d9d3c4";g.fill(shape(i),"evenodd");g.stroke(shape(i))}
+      if(leg||over)moving(W,H,d,K,cam,u);else ground(g,seen,u,px);
       // Paint spreads from where the car crosses the border
       const edge=leg?on(leg,leg.t):null,far=B.far*1.05,spread=i=>leg&&i===at?ease(part(q,leg.t,1))*far:Infinity;
       for(const i of been){const R=spread(i);if(R<=0||!seen.includes(i))continue;g.fillStyle=about(i).look.ground;

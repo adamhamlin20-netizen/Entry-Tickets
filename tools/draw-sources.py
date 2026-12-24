@@ -112,6 +112,17 @@ def pairs(name,title,sub,groups,series,h=350,fmt=lambda v:f"{v:.1f}"):  # two co
         for v,x,(c,_) in zip(vs,(cx-bw-1,cx+1),series):H=(base-top)*v/m;p+=[bar(x,base-H,bw,H,c),T(x+bw/2,base-H-8,fmt(v),15,"middle",weight=600)]
         p.append(T(cx,base+22,k,15,"middle",SOFT))
     save(name,h,p+[f'<path d="M20 {base}H{W-20}" stroke="{SOFT}"/>'])
+# US History Period 5
+def stack(name,title,panels):  # two small column charts, one above the other
+    p=[T(20,30,title,19,weight=700)]
+    for m,(sub,data,fmt,c) in enumerate(panels):
+        base=206+m*190;top=base-112;mx=max(v for _,v in data);step=(W-40)/len(data);p.append(T(20,base-142,sub,15,fill=SOFT))
+        for i,(k,v) in enumerate(data):x=20+step*i+(step-58)/2;H=(base-top)*v/mx;p+=[bar(x,base-H,58,H,c),T(x+29,base-H-7,fmt(v),15,"middle",weight=600),T(x+29,base+20,k,15,"middle",SOFT)]
+        p.append(f'<path d="M20 {base}H{W-20}" stroke="{SOFT}"/>')
+    save(name,430,p)
+stack("cotton-and-slavery.svg","Cotton and slavery in the United States",(("Cotton grown (thousands of bales)",[("1800",75),("1820",335),("1840",1348),("1860",3841)],lambda v:f"{v:,}",BLUE),("People held in slavery (millions)",[("1800",.894),("1820",1.538),("1840",2.487),("1860",3.954)],lambda v:f"{v:.1f}",ORANGE)))
+pairs("north-south-1860.svg","Life in the North and South, 1860","Percent of people",[("Farmed for a living",40,84),("Lived in cities or towns",26,10)],((BLUE,"North"),(ORANGE,"South")),fmt=str)
+rows("north-resources-1860.svg","The North’s share of resources, 1860","Percent of the nation’s total",[("Factory goods",90),("Banks",87),("Railroad tracks",71)],100)
 pairs("us-stagflation.svg","Inflation and unemployment","Percent",[("1965",1.6,4.5),("1970",5.7,4.9),("1975",9.1,8.5),("1980",13.5,7.1)],((BLUE,"How much prices rose that year"),(ORANGE,"Workers without a job")))
 pairs("black-voter-registration.svg","Black adults registered to vote","Percent in four southern states",[("Mississippi",6.7,59.8),("Alabama",19.3,51.6),("Georgia",27.4,52.6),("Louisiana",31.6,58.9)],((BLUE,"Before the Voting Rights Act of 1965"),(ORANGE,"In 1967")),fmt=lambda v:f"{v:.0f}")
 pairs("us-foreign-born-regions.svg","Where US immigrants were born","Percent of people in the US born in another country",[("1960",75,14.5+1e-9),("1980",39,52.4),("2000",15.8,78.1),("2010",12.1,81.3)],((BLUE,"Europe"),(ORANGE,"Latin America and Asia")),fmt=lambda v:f"{v+.001:.0f}")
@@ -421,6 +432,98 @@ def denmark():
     save("denmark-electricity.svg",336,p)
 denmark()
 
+# ---- Maps and spatial thinking (Human Geography Unit 1)
+def tag(x,y,k):return f'<rect x="{x}" y="{y}" width="26" height="26" rx="5" fill="#fff" stroke="{GRID}"/>'+T(x+13,y+19,k,18,"middle",weight=700)
+def maptypes():
+    import random;R=random.Random(4);p=[T(20,30,"Four thematic maps of one area",19,weight=700)];sh=("#dbe9fb","#8dbcf0","#257de0","#0d3f7d")
+    cells=[(0,0,70,60),(70,0,75,60),(145,0,65,60),(0,60,90,65),(90,60,55,65),(145,60,65,65),(0,125,70,55),(70,125,75,55),(145,125,65,55)];v=(0,1,3,1,2,3,0,0,1)
+    for m,k in enumerate("ABCD"):
+        ox,oy=20+230*(m%2),48+m//2*200;p.append(f'<clipPath id="mt{k}"><rect x="{ox}" y="{oy}" width="210" height="180"/></clipPath><g clip-path="url(#mt{k})"><rect x="{ox}" y="{oy}" width="210" height="180" fill="#fff"/>')
+        if k=="D":
+            for (x,y,w,h),c in zip(((40,40,20,18),(60,36,30,24),(90,14,84,62),(36,60,28,28),(66,62,40,40),(108,78,76,66),(48,92,16,14),(50,108,22,18),(76,110,30,26)),v):p.append(f'<rect x="{ox+x}" y="{oy+y}" width="{w}" height="{h}" fill="{ORANGE}" stroke="#fff" stroke-width="2"/>')
+        else:
+            for (x,y,w,h),c in zip(cells,v):p.append(f'<rect x="{ox+x}" y="{oy+y}" width="{w}" height="{h}" fill="{sh[c] if k=="A" else "#f4f1ea"}" stroke="{"#fff" if k=="A" else "#b5aea0"}" stroke-width="{2 if k=="A" else 1}"/>')
+        if k=="B":
+            for (x,y,w,h),c in zip(cells,v):
+                for _ in range((2,6,12,26)[c]):p.append(f'<circle cx="{ox+x+R.uniform(5,w-5):.0f}" cy="{oy+y+R.uniform(5,h-5):.0f}" r="3" fill="{INK}"/>')
+        if k=="C":
+            for i,r in enumerate((26,54,86,124,166)):p.append(f'<ellipse cx="{ox+160}" cy="{oy+66}" rx="{r}" ry="{r*.8:.0f}" fill="none" stroke="{ORANGE}" stroke-width="2.5"/>'+T(ox+160-r,oy+71,50-i*10,14,"middle",weight=700,extra=HALO))
+        p.append(f'</g><rect x="{ox}" y="{oy}" width="210" height="180" fill="none" stroke="{EDGE}"/>'+tag(ox+4,oy+4,k))
+    save("map-types.svg",440,p)
+maptypes()
+def patterns1():
+    import random;R=random.Random(9);p=[T(20,30,"Where the stores are in three towns",19,weight=700),T(20,54,"Each dot is one store",15,fill=SOFT)]
+    P=([(60+R.gauss(0,11),105+R.gauss(0,13)) for _ in range(16)],[(18+i%4*33+R.uniform(-6,6),22+i//4*42+R.uniform(-7,7)) for i in range(16)],[(12+i*7.4,150-i*7.6+R.uniform(-3,3)) for i in range(16)])
+    for m,k in enumerate("ABC"):
+        x0=20+m*150;p.append(f'<rect x="{x0}" y="70" width="140" height="180" fill="#f1efe8" stroke="{EDGE}"/>')
+        if k=="C":p.append(f'<path d="M{x0} 228V244L{x0+140} 100V84z" fill="#fff"/>')
+        p+=[f'<circle cx="{x0+x+(8 if k=="B" else 5):.0f}" cy="{74+y+(14 if k!="C" else 8):.0f}" r="5" fill="{BLUE}"/>' for x,y in P[m]]+[tag(x0+4,74,k)]
+    save("store-patterns.svg",264,p)
+patterns1()
+def contour():
+    p=[T(20,30,"Elevation map of a hill",19,weight=700),T(20,54,"Lines join places of equal height, in feet",15,fill=SOFT),'<rect x="20" y="70" width="440" height="250" fill="#e4ecd6"/>']
+    for i,(l,r,h) in enumerate(((60,430,112),(76,372,92),(92,312,72),(108,254,50),(124,196,28))):
+        cx=(l+r)/2;p.append(f'<ellipse cx="{cx}" cy="195" rx="{(r-l)/2}" ry="{h}" fill="{("#d9e3c2","#d6d9ae","#d9cd9d","#d0b98a","#bd9f73")[i]}" stroke="#7a5c3a" stroke-width="2"/>'+T(cx+20,195+h+4,500+i*100,13,"middle",weight=600,extra=HALO))
+    p+=[f'<path d="M34 182L118 182M446 182L200 182" stroke="{INK}" stroke-width="3" stroke-dasharray="7 5"/>',f'<circle cx="160" cy="182" r="5" fill="{INK}"/>',T(160,172,"Top",14,"middle",weight=700,extra=HALO)]
+    for x,k in((36,"A"),(444,"B")):p+=[f'<circle cx="{x}" cy="182" r="14" fill="{ORANGE}" stroke="#fff" stroke-width="2"/>',T(x,188,k,16,"middle",weight=700)]
+    save("hill-elevation.svg",334,p)
+contour()
+def layers():
+    c=46;p=[T(20,30,"Three map layers of one town",19,weight=700),T(20,54,"The squares in each layer show the same places",15,fill=SOFT)];F={(0,0),(1,0),(2,0),(0,1)};C={(1,0):3,(2,0):3,(1,1):1,(3,1):3,(3,2):3,(2,2):2,(0,3):1,(3,3):1,(0,1):2};B={(0,2),(1,2),(2,2),(3,2),(2,0),(2,1),(2,3)}
+    for m,(t,k) in enumerate((("Flood zone","f"),("Children","c"),("Bus line","b"))):
+        x0=20+m*152;y0=100;p.append(T(x0,90,t,16,weight=700))
+        for j in range(4):
+            p.append(T(x0-2 if 0 else x0+16+j*33+.5,y0+4*33+18,"ABCD"[j],14,"middle",SOFT))
+            for i in range(4):
+                x,y=x0+j*33,y0+i*33;q=(j,i);col="#f4f1ea"
+                if k=="f" and q in F:col="#7fb4de"
+                p.append(f'<rect x="{x}" y="{y}" width="33" height="33" fill="{col}" stroke="#b5aea0"/>')
+                if k=="c":p+=[f'<circle cx="{x+9+7.5*n}" cy="{y+17}" r="3.4" fill="{ORANGE}"/>' for n in range(C.get(q,0))]
+        if k=="b":p.append(f'<path d="M{x0} {y0+82}h132M{x0+82} {y0}v132" stroke="{INK}" stroke-width="5"/>')
+        for i in range(4):p.append(T(x0-5,y0+21+i*33,i+1,13,"end",SOFT)) if m else p.append(T(x0-5,y0+21+i*33,i+1,13,"end",SOFT))
+    p+=[f'<rect x="20" y="266" width="14" height="14" fill="#7fb4de"/>',T(42,278,"Floods often",14),f'<circle cx="150" cy="273" r="4" fill="{ORANGE}"/>',T(161,278,"100 children",14),f'<path d="M272 273h26" stroke="{INK}" stroke-width="5"/>',T(306,278,"Bus line",14)]
+    save("map-layers.svg",294,p)
+layers()
+def decay():
+    d=((1,410),(2,260),(4,140),(6,80),(8,45),(10,25));X=lambda v:66+v*37;Y=lambda v:290-v*.5;p=[T(20,30,"Who shops at one store?",19,weight=700),T(20,54,"Shoppers each day, by how far away they live",15,fill=SOFT)]
+    for v in(0,100,200,300,400):p+=[f'<path d="M58 {Y(v)}H452" stroke="{GRID if v else SOFT}"/>',T(50,Y(v)+5,v,13,"end",SOFT)]
+    p.append(f'<polyline points="{" ".join(f"{X(a):.0f},{Y(b):.0f}" for a,b in d)}" fill="none" stroke="{BLUE}" stroke-width="4" stroke-linejoin="round"/>')
+    for a,b in d:p+=[f'<circle cx="{X(a):.0f}" cy="{Y(b):.0f}" r="5.5" fill="{BLUE}" stroke="#fff" stroke-width="1.5"/>',T(X(a)+6,Y(b)-11,b,15,weight=600),T(X(a),312,a,15,"middle",SOFT)]
+    save("store-distance.svg",350,p+[T(255,336,"Miles from the store",15,"middle",SOFT)])
+decay()
+columns("atlantic-crossing.svg","Crossing the Atlantic Ocean","Days between Britain and New York on fast ships and planes",[("1838",15.5),("1907",4.5),("1952",3.5),("1958",.3)],lambda v:"7 hours" if v<1 else f"{v:g} days")
+def scales():
+    G=((82,74,51),(66,95,38),(41,58,35));sh=lambda v:"#dbe9fb" if v<45 else "#8dbcf0" if v<62 else "#257de0" if v<80 else "#0d3f7d";p=[T(20,30,"Average income in one state",19,weight=700),T(20,54,"Thousands of dollars for each household",15,fill=SOFT)]
+    for m in(0,1):
+        x0=20+m*232;p.append(T(x0,84,("Map A: whole state","Map B: by county")[m],15,weight=700))
+        for i in range(3):
+            for j in range(3):v=G[i][j] if m else 60;x,y=x0+j*70,96+i*56;p.append(f'<rect x="{x}" y="{y}" width="70" height="56" fill="{sh(v)}" stroke="{"#fff" if m else sh(v)}" stroke-width="1.5"/>'+(T(x+35,y+34,f"${v}",16,"middle","#fff" if v>61 else INK,600) if m else ""))
+        if not m:p.append(T(x0+105,186,"$60",24,"middle",weight=700))
+    save("income-scales.svg",282,p)
+scales()
+def regions():
+    p=[T(20,30,"Three kinds of regions",19,weight=700)];L=(("A","Every county where most","people speak Spanish at home"),("B","Homes that get one","city’s newspaper"),("C","Where four people say","that “the South” begins"))
+    for m,(k,a,b) in enumerate(L):
+        y=48+m*142;p.append(f'<rect x="20" y="{y}" width="210" height="130" fill="#f1efe8" stroke="{EDGE}"/>')
+        if k=="A":
+            for i in range(3):
+                for j in range(5):p.append(f'<rect x="{20+j*42}" y="{y+i*43.3:.0f}" width="42" height="43.3" fill="{BLUE if (j,i) in {(0,1),(1,1),(0,2),(1,2),(2,2),(3,2),(2,1)} else "#f1efe8"}" stroke="#b5aea0"/>')
+        if k=="B":
+            for i in range(12):q=i*math.pi/6;r=(50,38)[i%2];X,Y=125+r*1.5*math.cos(q),y+65+r*math.sin(q);p+=[f'<path d="M125 {y+65}L{X:.0f} {Y:.0f}" stroke="{ORANGE}" stroke-width="2.5"/>',house(X,Y,.8)]
+            p.append(f'<rect x="113" y="{y+53}" width="24" height="24" rx="4" fill="{INK}"/>')
+        if k=="C":
+            for i,c in enumerate((BLUE,ORANGE,"#4c7a3d","#8a4fbf")):h=(34,56,76,48)[i];p.append(f'<path d="M20 {y+h}Q{80+i*18} {y+h+(24,-20,16,-6)[i]} 125 {y+h-6}T230 {y+h+(10,-14,-26,30)[i]}" fill="none" stroke="{c}" stroke-width="4" stroke-dasharray="{(0,"9 6","3 5","14 5")[i]}"/>')
+            p.append(T(125,y+120,"South",14,"middle",SOFT))
+        p+=[tag(24,y+4,k),T(246,y+58,a,15),T(246,y+80,b,15)]
+    save("region-types.svg",482,p)
+regions()
+def town():
+    X=lambda v:60+v*60;Y=lambda v:70+v*55;p=[T(20,30,"Map of a small town",19,weight=700),'<rect x="20" y="48" width="440" height="262" fill="#e9eedd"/><path d="'+"".join(f"M{X(i)} 48v262" for i in range(7))+"".join(f"M20 {Y(i)}h440" for i in range(5))+'" stroke="#fff" stroke-width="12"/>']
+    for x,y,t,c in((1,1,"Library",BLUE),(1,3,"School",ORANGE),(5,1,"Park","#4c7a3d"),(4,3,"Station",INK)):p+=[f'<circle cx="{X(x)}" cy="{Y(y)}" r="12" fill="{c}" stroke="#fff" stroke-width="3"/>',T(X(x)+18,Y(y)+6,t,16,weight=700,extra=HALO)]
+    p+=[f'<path d="M430 104V66m-9 12l9-14 9 14" fill="none" stroke="{INK}" stroke-width="3"/>',T(430,122,"N",16,"middle",weight=700,extra=HALO),f'<path d="M60 330v10h120v-10M120 340v-7" fill="none" stroke="{INK}" stroke-width="2.5"/>',T(60,358,"0",14,"middle"),T(120,358,"1",14,"middle"),T(180,358,"2 miles",14,"middle")]
+    save("town-map.svg",370,p)
+town()
+
 # ---- Maps
 feats=[(f["properties"],shape(f["geometry"]).buffer(0)) for f in json.load(open(sys.argv[1]))["features"]]
 # Natural Earth draws Crimea with Russia. Most countries, the US included, count it as Ukraine's.
@@ -482,6 +585,49 @@ geomap("nato-growth.svg","Countries that joined NATO after 1991","Members added 
 
 # Human Geography Unit 7
 geomap("mercosur.svg","Full members of one trade group, 2026","",(-95,-60,-25,16),flat(-20),[(-88,-56),(-28,13)],on=("ARG","BRA","PRY","URY","BOL"),legend="Full members. Venezuela is suspended.",labels=[(-52,-10,"Brazil"),(-65.5,-35,"Argentina",13),(-64.6,-16.6,"Bolivia",12),(-71.5,-31,"Chile",12)])
+
+# Human Geography Unit 1
+def projections():
+    AF="DZA AGO BEN BWA BFA BDI CMR CPV CAF TCD COM COG COD CIV DJI EGY GNQ ERI SWZ ETH GAB GMB GHA GIN GNB KEN LSO LBR LBY MDG MWI MLI MRT MAR MOZ NAM NER NGA RWA SAH SEN SLE SOM SOL ZAF SDS SDN TZA TGO TUN UGA ZMB ZWE".split();r=math.radians
+    P={"A":lambda x,y:(r(x),math.log(math.tan(math.pi/4+r(y)/2))),"B":lambda x,y:(r(x)*.78,math.sin(r(y))/.78)};out=[T(20,30,"Two ways to draw the world",19,weight=700)];top=48
+    for k,f in P.items():
+        s=440/(f(180,0)[0]*2);y1=f(0,83)[1];y0=f(0,-57)[1];H=(y1-y0)*s;out.append(f'<rect x="20" y="{top}" width="440" height="{H:.0f}" fill="{SEA}"/>')
+        for on,c in((None,LAND),(AF,BLUE),(["GRL"],ORANGE)):
+            d=""
+            for p,G in feats:
+                a=p["ADM0_A3"]
+                if (on is None and (a in AF or a=="GRL")) or (on is not None and a not in on):continue
+                for q in getattr(G.intersection(box(-180,-57,180,83)),"geoms",[G.intersection(box(-180,-57,180,83))]):
+                    if q.geom_type!="Polygon":continue
+                    g=transform(lambda xs,ys,zs=None:tuple(zip(*[(20+(f(x,y)[0]+f(180,0)[0])*s,top+(y1-f(x,y)[1])*s) for x,y in zip(xs,ys)])),q).simplify(.5)
+                    if g.is_empty or g.area<1.2:continue
+                    d+="M"+"L".join(f"{u:.0f} {v:.0f}" for u,v in list(g.exterior.coords)[:-1])+"z"
+            out.append(f'<path d="{d}" fill="{c}" stroke="{c if on else EDGE}" stroke-width=".6"/>')
+        out.append(f'<rect x="24" y="{top+4}" width="26" height="26" rx="5" fill="#fff" stroke="{GRID}"/>'+T(37,top+23,k,18,"middle",weight=700));top+=round(H)+12
+    save("two-projections.svg",top+26,out+[f'<rect x="20" y="{top+2}" width="14" height="14" fill="{ORANGE}"/>',T(42,top+14,"Greenland",15),f'<rect x="150" y="{top+2}" width="14" height="14" fill="{BLUE}"/>',T(172,top+14,"Africa",15)])
+projections()
+def grid(P):
+    o=""
+    for v in(-60,-30,0,30,60):
+        (a,b),(c,d)=P(-170,v),P(180,v);o+=f'<path d="M{a:.0f} {b:.0f}H{c:.0f}" stroke="{INK}" stroke-width="{2 if v==0 else .7}" opacity=".6"/>'+T(4,b-4,"0°" if v==0 else f"{abs(v)}° {'N' if v>0 else 'S'}",12,weight=600,extra=HALO)
+    for v in range(-150,180,30):(a,b),(c,d)=P(v,78),P(v,-62);o+=f'<path d="M{a:.0f} {b:.0f}V{d:.0f}" stroke="{INK}" stroke-width="{2 if v==0 else .7}" opacity=".6"/>'+(T(a,d-4,"0°" if v==0 else f"{abs(v)}° {'E' if v>0 else 'W'}",12,"middle",weight=600,extra=HALO) if v%60==0 else "")
+    for k,x,y in(("W",-90,30),("X",30,30),("Y",-60,-30),("Z",150,-30)):a,b=P(x,y);o+=f'<circle cx="{a:.0f}" cy="{b:.0f}" r="11" fill="{ORANGE}" stroke="#fff" stroke-width="2"/>'+T(a,b+5,k,14,"middle",weight=700)
+    return o
+geomap("world-coordinates.svg","Latitude and longitude","",(-179,-62,179,78),flat(0),[(-175,-62),(180,78)],marks=[grid])
+def states(name,title,sub,kinds,note=None):  # kinds: (color, label, "states")
+    f=lcc(-96,38,29.5,45.5);S=[(q["properties"]["postal"],shape(q["geometry"]).buffer(0)) for q in json.load(open(sys.argv[2]))["features"] if q["properties"]["adm0_a3"]=="USA" and q["properties"]["postal"] not in("AK","HI")]
+    G=[(c,transform(lambda x,y,z=None:tuple(zip(*[f(a,b) for a,b in zip(x,y)])),g.segmentize(1))) for c,g in S]
+    x0=min(g.bounds[0] for _,g in G);x1=max(g.bounds[2] for _,g in G);y1=max(g.bounds[3] for _,g in G);y0=min(g.bounds[1] for _,g in G);s=(W-20)/(x1-x0);top=72;h=top+(y1-y0)*s;p=[T(20,30,title,19,weight=700),T(20,54,sub,15,fill=SOFT)]
+    for col,_,on in((LAND,"",""),*kinds):
+        d=""
+        for c,g in G:
+            if (c not in on.split()) if on else any(c in k[2].split() for k in kinds):continue
+            for q in getattr(g,"geoms",[g]):d+="M"+"L".join(f"{10+(a-x0)*s:.1f} {top+(y1-b)*s:.1f}" for a,b in list(q.simplify(.0005).exterior.coords)[:-1])+"z"
+        p.append(f'<path d="{d}" fill="{col}" stroke="{"#fff" if on else EDGE}" stroke-width="{1.2 if on else .8}" stroke-linejoin="round"/>')
+    for i,(c,t,_) in enumerate(kinds):p+=[f'<rect x="20" y="{h+14+i*24:.0f}" width="14" height="14" rx="3" fill="{c}"/>',T(42,h+26+i*24,t,15)]
+    save(name,round(h+16+24*len(kinds)),p)
+states("house-seats-2020.svg","Seats in the US House after the 2020 census","A state’s share depends on its population",((BLUE,"Gained seats","TX CO FL MT NC OR"),(ORANGE,"Lost a seat","CA IL MI NY OH PA WV")))
+states("census-midwest.svg","One map of the Midwest","As the US Census Bureau draws it",((BLUE,"Midwest","OH MI IN WI IL MN IA MO ND SD NE KS"),))
 
 # ---- US states where women had full voting rights before the 19th Amendment. Drawn from the states file.
 def suffrage():
