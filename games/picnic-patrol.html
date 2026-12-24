@@ -32,6 +32,7 @@
 .pad h2{margin-bottom:12px}.pad h2+p{margin-bottom:12px}
 @media(max-height:420px){.pad{padding:12px}.pad h1{font-size:30px}.pad h2{font-size:21px}#field .spot{font-size:20px}}
 @media(max-width:699px) and (orientation:portrait) and (max-height:600px){#field{max-height:34vh}}
+@media(max-width:699px) and (orientation:portrait){.board:has(#begin) #field{max-height:25vh}}   /* room for the directions */
 </style></head><body>
 <header class="wrap top"><a href="../index.html" data-home>All games</a><span><span id="unit"></span><span id="clock"></span></span></header>
 <main class="wrap"><div id="game"></div><noscript><p>You need to turn on JavaScript to play this game.</p></noscript></main>
@@ -51,7 +52,7 @@ const calm=matchMedia("(prefers-reduced-motion:reduce)"),plural=(n,w)=>n+" "+w+(
 const scene='<div class="lawn"><div id="field"><canvas role="img" aria-label="A path winding across a lawn to a picnic blanket covered in food"></canvas><span id="treats" data-read=""></span></div></div>';
 
 function play(pack){
-  let qs,log,helpers,treats,wave,owed,kind,t0,panel,field,stop=()=>{};
+  let qs,log,helpers,treats,wave,owed,kind,t0,panel,field,over,stop=()=>{};
   // The field stops under the bar at the top of the page, when that stays in place
   const bar=$("header"),fit=()=>{const h=getComputedStyle(bar).position==="sticky"?bar.offsetHeight:0;box.style.setProperty("--bar",h+"px");return h};addEventListener("resize",fit);
   $("#unit").textContent=pack.courseName;
@@ -60,10 +61,10 @@ function play(pack){
   function lay(){stop();field?.stop();box.className="board";box.innerHTML=scene;field=Picnic.mount($("#field"))}
   function intro(){
     Kit.intro(box,{title:TITLE,scene,steps:[
-      "Ants are after our picnic, and I need you to guard the food.",
-      "Answer a question. If you get it right, you earn a helper to put next to the path. If you miss it, you’ll get another shot at it at the end.",
+      "Ants are after our picnic. Every question you get right earns you a helper to guard the path.",
       "After every two questions, the ants march. Each one that gets past your helpers takes a treat.",
-      "I’m looking at how you do on the questions, not how many treats you save, so read carefully."],onStart:begin});
+      "If you miss a question, you’ll get another shot at it at the end.",
+      "I’m looking at your answers, not how many treats you save."],onStart:begin});
     field?.stop();field=Picnic.mount($("#field"));treats=Picnic.TREATS;
     helpers=[{spot:0,kind:"sprinkler",level:1},{spot:3,kind:"slingshot",level:2},{spot:4,kind:"fan",level:1}];
     draw({ants:[90,150,330,390,640,700].map((d,i)=>({d,hp:1,full:1,state:"walk",big:i===2}))});$("#treats").hidden=true;
@@ -74,9 +75,10 @@ function play(pack){
   function resume(s,began){({qs,log,helpers,treats,wave,owed,kind}=s);t0=began;run()}
   function run(){
     lay();panel=el("div",{className:"pad"});box.append(panel);
-    Kit.clock.start(()=>end(log.length<qs.length),t0);owed?reward():onward();
+    over=false;owed?reward():onward();
+    if(!over)Kit.clock.start(()=>end(log.length<qs.length),t0);   // last, because a page that reloads after the time is up ends the game right here
   }
-  function end(late){stop();field.stop();Kit.finish(box,TITLE,pack,log,t0,begin,late)}
+  function end(late){over=true;stop();field.stop();Kit.finish(box,TITLE,pack,log,t0,begin,late)}
   const marches=()=>Math.ceil(qs.length/2);
   // What comes next: the ants, the end, or a question
   const antsDue=()=>wave<marches()&&log.length>=Math.min(qs.length,(wave+1)*2);
