@@ -31,7 +31,9 @@ function sourceCard(q,scrollTo){
   if(s.text)return make("figure",{className:"source"},make("blockquote",{textContent:s.text}),credit);   // a situation, not anyone's words, so no quotation marks
   if(s.quote)return make("figure",{className:"source"},make("blockquote",{textContent:"“"+s.quote+"”"}),credit);
   const pic=make("img",{src:folder+s.image,alt:s.alt});
-  if(scrollTo)pic.addEventListener("load",()=>{if(scrollTo.contains(pic))scrollTo.scrollIntoView()},{once:true});
+  // On a slow connection the student may have scrolled or answered before the picture arrives. Then the page stays where they are
+  let from=null;if(scrollTo)setTimeout(()=>{from=scrollY},60);
+  if(scrollTo)pic.addEventListener("load",()=>{if(scrollTo.contains(pic)&&(from===null||Math.abs(scrollY-from)<5)&&!scrollTo.querySelector("#next:not([hidden])"))scrollTo.scrollIntoView()},{once:true});
   const hint=make("span",{className:"hint",textContent:"Tap the picture to make it bigger."});hint.dataset.read="";
   credit.prepend(hint);return make("figure",{className:"source pic"},make("button",{type:"button",className:"zoom",onclick:()=>enlarge(s)},pic),credit);
 }
