@@ -8,7 +8,7 @@ addPeople("us-history", 8, [
     "Became president when Franklin Roosevelt died in 1945"],
     why: "The Truman Doctrine made containment, or stopping the spread of communism, the center of US foreign policy." },
   { topic: "8.7", name: "Dwight D. Eisenhower", lived: "1890–1969", picture: "dwight-d-eisenhower.webp", clues: [
-    "Served as president of Columbia University before entering politics",
+    "Became president of Columbia University after World War II",
     "Signed the 1956 law that paid for the interstate highways",
     "Sent soldiers to protect nine Black students in Little Rock, Arkansas",
     "Warned Americans about the “military-industrial complex”",
@@ -17,9 +17,9 @@ addPeople("us-history", 8, [
   { topic: "8.2", name: "George Marshall", lived: "1880–1959", picture: "george-marshall.webp", clues: [
     "Graduated from the Virginia Military Institute in 1901",
     "Was the army’s chief of staff during all of World War II",
-    "Won the Nobel Peace Prize in 1953, which was rare for a career soldier",
+    "Won the Nobel Peace Prize in 1953, a rare award for an army general",
     "Was both secretary of state and secretary of defense under Truman",
-    "Gave a name to the plan that sent billions of dollars to rebuild Western Europe"],
+    "Has a name on the plan that sent billions of dollars to rebuild Western Europe"],
     why: "The Marshall Plan rebuilt economies in Western Europe so that communism would be less appealing there." },
   { topic: "8.3", name: "Joseph McCarthy", lived: "1908–1957", picture: "joseph-mccarthy.webp", clues: [
     "Was a judge in Wisconsin before joining the Senate",
@@ -48,7 +48,7 @@ addPeople("us-history", 8, [
     "Led the official investigation of President Kennedy’s murder",
     "Wrote that separate schools are “inherently unequal”",
     "Was chief justice when the Supreme Court decided Brown v. Board of Education"],
-    why: "The Warren Court ended legal school segregation and expanded the rights of people accused of crimes." },
+    why: "The Warren Court ruled against school segregation and expanded the rights of people accused of crimes." },
   { topic: "8.7", name: "John F. Kennedy", lived: "1917–1963", picture: "john-f-kennedy.webp", clues: [
     "Commanded a small navy boat that was sunk in World War II",
     "Started the Peace Corps",
@@ -64,7 +64,7 @@ addPeople("us-history", 8, [
     "Signed the Civil Rights Act of 1964 and sent combat troops to Vietnam"],
     why: "Johnson’s Great Society was the largest growth of federal programs since the New Deal." },
   { topic: "8.8", name: "Robert McNamara", lived: "1916–2009", picture: "robert-mcnamara.webp", clues: [
-    "Was president of the Ford Motor Company for only a few weeks",
+    "Was president of the Ford Motor Company for only about two months",
     "Advised President Kennedy during the Cuban Missile Crisis",
     "Later led the World Bank",
     "Ordered the secret study known as the Pentagon Papers",

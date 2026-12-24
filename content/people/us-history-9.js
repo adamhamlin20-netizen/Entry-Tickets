@@ -23,7 +23,7 @@ addPeople("us-history", 9, [
     why: "O’Connor was often the deciding vote in close cases, including one that kept most of Roe v. Wade in 1992." },
   { topic: "9.2", name: "Geraldine Ferraro", lived: "1935–2011", picture: "geraldine-ferraro.webp", clues: [
     "Taught school in Queens, New York, while going to law school at night",
-    "Worked as a prosecutor on cases that involved children and older people",
+    "Worked as a prosecutor on cases of child abuse and violence at home",
     "Served three terms in the House of Representatives",
     "Debated George H. W. Bush in 1984",
     "Was the first woman to run for vice president for a major party"],
@@ -31,7 +31,7 @@ addPeople("us-history", 9, [
   { topic: "9.2", name: "Jesse Jackson", lived: "1941–2026", picture: "jesse-jackson.webp", clues: [
     "Went to college in North Carolina and became a student leader in sit-ins",
     "Worked with Martin Luther King Jr. in Chicago",
-    "Won the release of a captured US Navy flier from Syria in 1984",
+    "Won the release of a captured US Navy flier from Syria",
     "Told the 1988 Democratic convention to “keep hope alive”",
     "Ran for president in 1984 and 1988 and led the Rainbow Coalition"],
     why: "Jackson’s campaigns signed up many new voters and spoke for people who opposed Reagan’s cuts to social programs." },
@@ -41,7 +41,7 @@ addPeople("us-history", 9, [
     "Led the Equal Employment Opportunity Commission in the 1980s",
     "Faced televised hearings in 1991 after Anita Hill testified",
     "Took Thurgood Marshall’s seat on the Supreme Court"],
-    why: "The 1991 hearings started a national discussion of harassment at work, and the Supreme Court became more conservative." },
+    why: "The 1991 hearings started a national discussion of harassment at work. The new justice made the Court more conservative." },
   { topic: "9.2", name: "Newt Gingrich", lived: "born 1943", picture: "newt-gingrich.webp", clues: [
     "Taught history at a college in Georgia",
     "Won a seat in the House of Representatives in 1978, on the third try",
