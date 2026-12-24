@@ -102,7 +102,7 @@ addPeople("us-history", 4, [
     "Worked with silver and had a bad leg",
     "Could not read English, but was interested in “talking leaves”",
     "Taught a young daughter to read first",
-    "Made 86 symbols, one for each sound",
+    "Made 86 symbols, one for each syllable",
     "Created a way to write the Cherokee language"],
     why: "The Cherokee started a newspaper in their own language in 1828, while the US still pushed for their removal." },
   { topic: "4.9", name: "Henry David Thoreau", lived: "1817–1862", picture: "henry-david-thoreau.webp", clues: [

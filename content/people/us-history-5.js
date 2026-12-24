@@ -177,7 +177,7 @@ addPeople("us-history", 5, [
     why: "The Fifteenth Amendment split the women’s rights movement into two groups for about 20 years." },
   { topic: "5.11", name: "Rutherford B. Hayes", lived: "1822–1893", picture: "rutherford-b-hayes.webp", clues: [
     "Was wounded five times fighting for the Union",
-    "Was married to the first president’s wife to have a college degree",
+    "Was the first president whose wife had a college degree",
     "Was governor of Ohio three times",
     "Sent federal troops during the railroad strike of 1877",
     "Became president in a deal that ended Reconstruction"],
