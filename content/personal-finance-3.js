@@ -389,7 +389,7 @@ addUnit("personal-finance", 3, {
     { topic: "3.8", term: "Pension", meaning: "Regular income an employer pays to former workers" },
     { topic: "3.8", term: "Social Security", meaning: "A federal program that pays monthly income to retired workers" },
     { topic: "3.8", term: "Retirement", meaning: "The stage of life after you stop working" },
-    { topic: "3.8", term: "Compounding years", meaning: "The time an early start gives your savings to grow" },
+    { topic: "3.8", term: "Catch-up contribution", meaning: "Extra money that workers 50 and older can add to a 401(k) or IRA" },
     { topic: "3.9", term: "Roth IRA", meaning: "A retirement account you fund with money already taxed" },
     { topic: "3.9", term: "Traditional IRA", meaning: "A retirement account where you usually pay the tax later" },
     { topic: "3.9", term: "Rollover", meaning: "Moving retirement money to a new account without a penalty" },

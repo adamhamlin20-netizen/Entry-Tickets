@@ -158,7 +158,7 @@ addUnit("us-history", 5, {
       why: "The violence became known as Bleeding Kansas." },
     { topic: "5.6", prompt: "Which earlier law did the Kansas-Nebraska Act overturn?",
       options: ["The Missouri Compromise", "The Northwest Ordinance", "The Homestead Act", "The Indian Removal Act"],
-      why: "The 1820 law had banned slavery north of the 36°30’ line in the Louisiana Purchase." },
+      why: "The 1820 law had banned slavery north of the 36°30′ line in the Louisiana Purchase." },
     { topic: "5.6", prompt: "What did the Dred Scott ruling say about slavery in the territories?",
       options: ["Congress had no power to ban it there", "Congress had to ban it there within a year", "Only the president could allow it there", "It was legal only south of Missouri"],
       why: "The ruling struck at the main goal of the Republican Party." },
@@ -457,7 +457,7 @@ addUnit("us-history", 5, {
       source: { quote: "… each family shall have a plot of not more than forty acres of tillable ground …", credit: "General William T. Sherman, field order, January 16, 1865" },
       options: ["President Johnson returned the land to its old owners", "Freed families did not want to work as farmers", "The land was sold to people from the North", "The order applied only to soldiers from Ohio"],
       why: "About 40,000 people had settled on the land before they were forced off of it." },
-    { topic: "5.12", prompt: "How does the 1868 law that followed this ruling compare with it?",
+    { topic: "5.12", prompt: "How does the amendment ratified in 1868 compare with this ruling?",
       source: { quote: "… they had no rights which the white man was bound to respect …", credit: "Chief Justice Roger Taney, describing Black Americans, US Supreme Court, 1857" },
       options: ["It made Black Americans citizens, reversing the ruling", "It agreed with the ruling and extended it to the North", "It applied the ruling to immigrants from Europe", "It left the question of citizenship to each state"],
       why: "The 14th Amendment says that people born in the US are citizens." }

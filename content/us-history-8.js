@@ -360,7 +360,7 @@ addUnit("us-history", 8, {
       options: ["Helping nations resist communism", "Sending the navy to blockade Cuba", "Easing tensions with the Soviet Union", "Bringing US troops home from Europe"],
       why: "The Truman Doctrine began with aid to Greece and Turkey and shaped US policy for decades." },
     { topic: "8.2", prompt: "What did US leaders hope to gain from the plan described here?",
-      source: { quote: "Our policy is directed not against any country or doctrine but against hunger, poverty, desperation, and chaos. Its purpose should be the revival of working economy in the world …", credit: "George Marshall, secretary of state, June 5, 1947" },
+      source: { quote: "Our policy is directed not against any country or doctrine but against hunger, poverty, desperation, and chaos. Its purpose should be the revival of a working economy in the world …", credit: "George Marshall, secretary of state, June 5, 1947" },
       options: ["A stronger Europe that would not turn to communism", "New colonies to replace the ones lost in the war", "Lower tariffs on goods made in the Soviet Union", "Money from Europe to pay for the New Deal"],
       why: "The Marshall Plan sent about 13 billion dollars to Western Europe. Leaders believed poverty made communism more appealing." },
     { topic: "8.3", prompt: "Which feeling of the late 1940s does this comic book try to stir up?",
