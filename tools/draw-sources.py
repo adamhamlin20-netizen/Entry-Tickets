@@ -629,6 +629,29 @@ def shops():
     save("street-signs.svg",274,p)
 shops()
 
+# ---- Political geography, second set (Human Geography Unit 4)
+def governments():
+    p=[T(20,30,"Who makes the decisions?",19,weight=700)]
+    for m,(k,t) in enumerate((("A","Country A"),("B","Country B"))):
+        x=20+230*m;c=x+105;p+=[f'<rect x="{x}" y="46" width="210" height="246" fill="#f7f5ef" stroke="{EDGE}"/>',T(c,70,t,16,"middle",weight=700),f'<rect x="{c-62}" y="84" width="124" height="46" rx="6" fill="{BLUE}"/>',T(c,112,"National capital",14,"middle","#fff",700)]
+        for i in range(3):
+            u=x+38+67*i;p+=[f'<path d="M{c+(i-1)*36} 130L{u} 196" stroke="{INK}" stroke-width="3"/>',f'<path d="M{u} 200l{-7 if i<2 else -9} -11l{12 if i!=1 else 14} {0 if i==1 else (-3 if i==2 else 3)}z" fill="{INK}"/>' if k=="A" else "",f'<rect x="{u-30}" y="200" width="60" height="42" rx="6" fill="{ORANGE if k=="B" else "#d8d2c4"}"/>',T(u,226,"Region",13,"middle",weight=700)]
+        for i,l in enumerate((("Carries out orders","from the capital") if k=="A" else ("Makes its own laws on","schools and police"))):p.append(T(c,264+17*i,l,14,"middle",weight=600))
+    save("two-governments.svg",306,p)
+governments()
+def overlap():
+    p=[T(20,30,"Two coasts, 300 nautical miles apart",19,weight=700),T(20,54,"Each country claims 200 nautical miles of sea",15,fill=SOFT),'<rect x="20" y="70" width="440" height="190" fill="#eef6fa"/>'];f=lambda v:80+v*320/300
+    p+=[f'<rect x="{f(0)}" y="70" width="{f(200)-f(0):.0f}" height="190" fill="{BLUE}" opacity=".32"/>',f'<rect x="{f(100):.0f}" y="70" width="{f(300)-f(100):.0f}" height="190" fill="{ORANGE}" opacity=".32"/>','<path d="M20 70h60v190H20zM400 70h60v190h-60z" fill="#d8c79e"/>']
+    p+=[T(50,170,"East",15,"middle",weight=700) if 0 else T(50,170,"P",22,"middle",weight=700),T(430,170,"Q",22,"middle",weight=700),f'<circle cx="240" cy="150" r="13" fill="{INK}"/>',T(240,155.5,"1",16,"middle","#fff",700),T(240,186,"Natural gas",14,"middle",weight=600),T(240,204,"field",14,"middle",weight=600)]
+    for v in(0,100,200,300):p+=[f'<path d="M{f(v):.0f} 260v8" stroke="{INK}" stroke-width="2"/>',T(f(v),286,v,14,"middle",SOFT)]
+    save("overlapping-sea-claims.svg",300,p)
+overlap()
+grouped("oil-choke-points.svg","Oil shipped along three sea routes","Millions of barrels each day",[("Strait of Malacca, in Southeast Asia",23.7,23.2),("Bab el-Mandeb, into the Red Sea",8.6,4.2),("Cape of Good Hope, around Africa",6,9.1)],((BLUE,"2023"),(ORANGE,"Early 2025")),None,23.7,"{:.1f}")
+rows("catalonia-share.svg","Catalonia’s share of Spain","Percent of the total for the country",[("People, 2024",16.5),("Economy, 2024",19),("Exports, 2025",26)],30)
+table("uneven-country.svg","Two regions of one country",("","Capital|region","Northern|region"),(("Homes with power","96%","22%"),("Roads that are paved","81%","9%"),("Doctors per 10,000","24","2"),("Seats in the cabinet","17 of 20","0 of 20")),(32,285,395),"The country is made up.")
+table("district-populations.svg","Three voting districts in one state",("District","2010|census","2020|census"),(("1","710,000","905,000"),("2","710,000","698,000"),("3","710,000","584,000")),(32,245,385),"The state is made up.")
+table("belgium-regions.svg","The three regions of Belgium",("Region","Share of|people","Official|language"),(("Flanders","58%","Dutch"),("Wallonia","31%","French"),("Brussels","11%","Dutch and French")),(32,220,370),"A small area in Wallonia also uses German.")
+
 # ---- Maps
 feats=[(f["properties"],shape(f["geometry"]).buffer(0)) for f in json.load(open(sys.argv[1]))["features"]]
 # Natural Earth draws Crimea with Russia. Most countries, the US included, count it as Ukraine's.
@@ -779,6 +802,18 @@ def names(P):
         for t,x,y,k in L:a,b=P(x,y);o+=f'<circle cx="{a:.0f}" cy="{b:.0f}" r="5.5" fill="{c}" stroke="#fff" stroke-width="1.5"/>'+T(a+(9 if k>0 else -9 if k<0 else 0),b+(5 if k else -10),t,13,"start" if k>0 else "end" if k<0 else "middle",weight=600,extra=HALO)
     return o+"".join(f'<rect x="{x}" y="287" width="14" height="14" rx="3" fill="{c}"/>'+T(x+22,299,t,15) for x,c,t in((168,"#8a5cc2","French name"),(306,BLUE,"English name")))
 geomap("city-names.svg","Where some US city names come from","",(-128,22,-60,52),flat(38),[(-125,25),(-63,48.5)],marks=[names],fill=ORANGE,legend="Spanish name")
+
+# Human Geography Unit 4
+def kurds(P):
+    q=[P(*v) for v in((37.2,37.2),(39,38.9),(41.5,39.6),(44,39.4),(45.2,38),(46.6,36),(46.8,34.4),(45.6,34.3),(44.3,35.6),(42.8,36.7),(41,36.6),(39,36.8))];n=len(q);d=""
+    for i in range(n):(a,b),(c,e)=q[i],q[(i+1)%n];d+=f"{'M' if i==0 else 'Q'}"+(f"{(a+c)/2:.0f} {(b+e)/2:.0f}" if i==0 else f"{a:.0f} {b:.0f} {(a+c)/2:.0f} {(b+e)/2:.0f}")
+    (a,b),(c,e)=q[0],q[1];d+=f"Q{a:.0f} {b:.0f} {(a+c)/2:.0f} {(b+e)/2:.0f}z";x,y=P(42.6,38.1);return f'<path d="{d}" fill="{ORANGE}" fill-opacity=".55" stroke="{ORANGE}" stroke-width="2.5"/>'
+geomap("kurdish-area.svg","Where many Kurds live","",(24,24,66,46),flat(36),[(31,30.5),(54,42)],marks=[kurds],fill=ORANGE,legend="Area is approximate",labels=[(35,39.6,"Turkey",16),(38.6,34.6,"Syria",15),(43,32.4,"Iraq",16),(51,34.6,"Iran",16)])
+def dmz(P):
+    a,b=P(124.3,38),P(129.2,38);x,y=P(127,37.57);u,v=P(125.75,39.02);z=[P(*q) for q in((126.6,37.75),(126.7,37.95),(127.1,38.25),(127.8,38.33),(128.35,38.6))]
+    return f'<path d="M{a[0]:.0f} {a[1]:.0f}H{b[0]:.0f}" stroke="{INK}" stroke-width="2.5" stroke-dasharray="7 6"/>'+T(b[0]+6,a[1]+5,"38° N",14,weight=600,extra=HALO)+'<path d="M'+"L".join(f"{c:.0f} {d:.0f}" for c,d in z)+f'" fill="none" stroke="{ORANGE}" stroke-width="6" stroke-linejoin="round"/>'+"".join(f'<circle cx="{c:.0f}" cy="{d:.0f}" r="5" fill="{INK}" stroke="#fff" stroke-width="1.5"/>'+T(c+w,d+e,t,14,an,weight=600,extra=HALO) for c,d,t,w,e,an in((x,y,"Seoul",9,14,"start"),(u,v,"Pyongyang",9,-5,"start")))
+geomap("korea-border.svg","The border on the Korean Peninsula","",(120,30,136,46),flat(38),[(121.5,34),(132.5,42.7)],marks=[dmz],labels=[(127.4,40.4,"North Korea",15),(128,36.2,"South Korea",15)],fill=ORANGE,legend="Demilitarized zone, since 1953")
+geomap("nato-members.svg","Members of a military alliance in Europe, 2026","",(-30,25,60,75),lcc(12,52,40,62),[(-11,35),(34,34.5),(-12,58),(20,71),(38,60)],on="ALB BEL BGR HRV CZE DNK EST FIN FRA DEU GRC HUN ISL ITA LVA LTU LUX MNE NLD MKD NOR POL PRT ROU SVK SVN ESP SWE TUR GBR".split(),legend="Members. The US and Canada also belong.",labels=[(26.5,63,"Finland",13),(15,60.4,"Sweden",13),(32,49.3,"Ukraine",13),(35,57,"Russia",13),(30.5,39,"Turkey",13)])
 
 # ---- US states where women had full voting rights before the 19th Amendment. Drawn from the states file.
 def suffrage():
