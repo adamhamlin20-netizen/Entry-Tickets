@@ -63,7 +63,7 @@ addFigures("personal-finance", 6, [
     think: "Subtract only the free money. Loans and work-study aren’t gifts, so leave them out. The college with the highest price isn’t always the one that costs you the most.",
     items: [
       { name: "College A: costs $67,000, gives $43,000", short: "College A", value: 24000, why: "It gives the most money, but it still costs the most." },
-      { name: "College B: costs $30,000, gives $10,000", short: "College B", value: 20000, why: "The price is lower than most of the others, but so is the grant." },
+      { name: "College B: costs $30,000, gives $10,000", short: "College B", value: 20000, why: "The price isn’t the highest, but the grant is small." },
       { name: "College C: costs $22,000, gives $7,000", short: "College C", value: 15000, why: "It has one of the lowest prices, but some pricier schools cost less after grants." },
       { name: "College D: costs $52,000, gives $38,000", short: "College D", value: 14000, why: "A big scholarship makes an expensive college cheaper than a public one with little aid." },
       { name: "College E: costs $28,000, gives $19,000", short: "College E", value: 9000, why: "A good grant cuts the price by about two thirds." },

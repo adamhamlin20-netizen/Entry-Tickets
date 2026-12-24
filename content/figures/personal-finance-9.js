@@ -16,14 +16,14 @@ addFigures("personal-finance", 9, [
   },
   {
     topic: "9.1", name: "Top state income tax rate", value: "#%", unit: "on the highest incomes", when: "2026",
-    credit: "Tax Foundation, 2026 State Income Tax Rates",
+    credit: "Tax Foundation, 2026 State Income Tax Rates. Georgia’s rate is from a law signed in May 2026",
     think: "Each state decides whether to tax income. Some charge everyone one flat rate. Others charge higher rates on higher incomes, so most people there pay less than the top rate.",
     items: [
       { name: "California", value: 13.3, why: "The top rate is only for income above $1 million." },
       { name: "Hawaii", value: 11, why: "The top rate starts at $325,000 for a single person." },
       { name: "Oregon", value: 9.9, why: "The state has no sales tax, so it relies on income tax." },
       { name: "Massachusetts", short: "Massa\u00adchusetts", value: 9, why: "It charges an extra 4% on income above about $1 million." },
-      { name: "Georgia", value: 5.19, why: "It has one flat rate." },
+      { name: "Georgia", value: 4.99, why: "It has one flat rate, which the state lowered in 2026." },
       { name: "Colorado", value: 4.4, why: "It’s one flat rate for everyone." },
       { name: "Pennsylvania", short: "Pennsyl\u00advania", value: 3.07, why: "It has one of the lowest flat rates." },
       { name: "Texas", value: 0, why: "It has no income tax, but it has high property taxes and a sales tax." }

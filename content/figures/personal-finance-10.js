@@ -2,16 +2,16 @@
 // Update each year: household spending (BLS Consumer Expenditures)
 addFigures("personal-finance", 10, [
   {
-    topic: "10.1", name: "What the average household spends", value: "$#", unit: "a year", when: "2024",
-    credit: "US Bureau of Labor Statistics, Consumer Expenditures 2024",
-    think: "The average household spent $78,535. Two things took half of it. Start with needs, then think about wants.",
+    topic: "10.1", name: "What the average household spends", value: "$#", unit: "a year", when: "2025",
+    credit: "US Bureau of Labor Statistics, Consumer Expenditures 2025",
+    think: "The average household spent $81,905. Two things took half of it. Start with needs, then think about wants.",
     items: [
-      { name: "Housing", value: 26266, why: "It’s one dollar in every three, counting rent or a mortgage, power, water and furniture." },
-      { name: "Transportation", short: "Trans\u00adportation", value: 13318, why: "Cars, gas, repairs and insurance add up to about 17% of spending." },
-      { name: "Food", value: 10169, why: "About $6,200 went to groceries and $3,900 to eating out." },
-      { name: "Health care", value: 6197, why: "Most of this is the cost of insurance." },
-      { name: "Entertainment", short: "Entertain\u00adment", value: 3609, why: "This includes streaming, tickets, pets and hobbies." },
-      { name: "Clothes and shoes", short: "Clothes", value: 2001, why: "It feels like a lot when you shop, but it’s a small part of the year." }
+      { name: "Housing", value: 27790, why: "It’s one dollar in every three, counting rent or a mortgage, power, water and furniture." },
+      { name: "Transportation", short: "Trans\u00adportation", value: 13492, why: "Cars, gas, repairs and insurance add up to about 16% of spending." },
+      { name: "Food", value: 10633, why: "About $6,500 went to groceries and $4,100 to eating out." },
+      { name: "Health care", value: 6470, why: "Most of this is the cost of insurance." },
+      { name: "Entertainment", short: "Entertain\u00adment", value: 4084, why: "This includes streaming, tickets, pets and hobbies." },
+      { name: "Clothes and shoes", short: "Clothes", value: 2010, why: "It feels like a lot when you shop, but it’s a small part of the year." }
     ],
     ask: { prompt: "You need to cut your spending by a lot. Where should you look first?", options: ["Housing and transportation, because they cost the most", "Clothes, because they’re the smallest part", "Savings, because you can always start later", "Groceries only, because food is a want"], why: "A small cut to a big cost can save more than a big cut to a small one. A roommate or a cheaper car changes the whole budget." }
   },
