@@ -38,7 +38,7 @@ const Kit = {
     box.replaceChildren(Kit.el("b", { textContent: head }), why || "");
   },
   /* Play ends within LIMIT seconds, or longer with extra time, and any second try soon after. When time runs out, stop() is called and should show the results.
-     Only what was answered is scored, and the ticket says that time ran out. */
+     The questions they never got to count as missed, and the ticket says how many there were. */
   LIMIT: 270,
   clock: {
     start(stop, t0) {
@@ -105,6 +105,7 @@ const Kit = {
     document.querySelectorAll("dialog.source-big[open]").forEach(d => d.close());
   },
   /* Offers a second try at missed questions that carry a retry (see ../shared/second-try.js), then shows the results.
+     ranOut is how many questions the student never got to because time ran out, or true if only the writing was cut short.
      written is optional: { prompt, answer }, shown under the questions. Add auto: true if the game wrote it and not the student. */
   async finish(box, title, pack, questions, startedAt, again, ranOut, written) {
     Kit.clock.stop();
@@ -123,6 +124,7 @@ const Kit = {
       subject: pack.courseName,
       topic: pack.label + (ranOut ? " (time ran out)" : ""),
       questions,
+      unreached: ranOut === true ? 0 : ranOut,
       startedAt,
       written,
       onPlayAgain: again,

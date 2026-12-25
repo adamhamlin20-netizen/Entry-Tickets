@@ -76,7 +76,7 @@ A student who types this week's code on a game's opening screen gets a longer cl
 - The codes: `shared/extra-time.txt` has a scrambled one for each week, made by `node tools/extra-time.js codes.txt`. Keep the readable list out of this repository. Anyone can read these files, and the check runs on the student's device, so a code stops casual sharing and nothing stronger.
 
 ## Keeping a student's place
-If the page reloads during a game, the game carries on where it was and the clock keeps its start time. `EntryTicket.keep` in `shared/unit.js` does this. It saves to the browser tab only, never a student's name, and works without saving where a school blocks storage.
+If the page reloads during a game, the game carries on where it was and the clock keeps its start time. `EntryTicket.keep` in `shared/unit.js` does this. It saves to the browser tab only, never a student's name, and works without saving where a school blocks storage. A game left alone is erased after 30 minutes, results 30 minutes after the game ends, and downloaded results after 10 minutes. The times are `LEFT_ALONE` and `DOWNLOADED`.
 
 - Games on `games/kit.js`: `t0 = EntryTicket.keep.begin()` when play starts, `Kit.save(state, t0)` after each answer, `Kit.clock.start(stop, t0)`, and `Kit.open(box, { intro, begin, resume })` in place of showing the opening screen. `state` must be plain data that `JSON.stringify` can copy. `Kit.finish` and `showResults` save the second try and the results themselves.
 - Other games use `keep.begin()`, `keep.save({ t0, game })` and `keep.load()` directly. `games/four-corners.html` is an example.

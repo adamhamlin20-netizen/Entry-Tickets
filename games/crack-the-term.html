@@ -340,7 +340,7 @@ ${art("framed-picture", 150, 34, 84)}${art("potted-plant", 40, 82, 92)}${art("po
             ask(now);
             Kit.clock.start(() => {
               document.removeEventListener("keydown", keyed);
-              Kit.finish(box, "Crack the Term", pack, log, t0, begin, log.length < list.length);
+              Kit.finish(box, "Crack the Term", pack, log, t0, begin, list.length - log.length);
             }, t0);
           }
           function ask(again = []) {

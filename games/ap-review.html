@@ -134,7 +134,7 @@
           function run() {
             save();
             ask();
-            Kit.clock.start(() => finish(log.length < list.length), t0);
+            Kit.clock.start(() => finish(list.length - log.length), t0);
           }
           const save = () => Kit.save({ list, log }, t0);
           function resume(s, began) {

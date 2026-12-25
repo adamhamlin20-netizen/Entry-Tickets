@@ -97,6 +97,7 @@
       subject: s(d.subject),
       topic: topic.replace(late, ""),
       cut: topic.endsWith(late),
+      left: Number.isFinite(d.unreached) ? Math.min(n(d.unreached), possible) : null, // null in results from before December 25, 2026
       unit: s(d.unit),
       day: /^\d{4}-\d\d-\d\d$/.test(d.day) && !isNaN(Date.parse(d.day)) ? d.day : "",
       at: isNaN(Date.parse(d.at)) ? null : new Date(d.at),

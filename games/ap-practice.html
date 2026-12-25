@@ -458,7 +458,11 @@
                   ? `First answer: ${s.first.trim()}\nFixed answer: ${text}`
                   : text) +
                 `\n\nSelf check: ${done || n ? `${n} of ${w.earns.length} parts checked off` : "not finished"}`;
-            Kit.finish(box, TITLE, pack, s.log, t0, begin, ranOut, { prompt: "Short answer: " + w.prompt, answer });
+            const left = s.set.questions.length - s.log.length; // the questions have their own time limit
+            Kit.finish(box, TITLE, pack, s.log, t0, begin, left || ranOut, {
+              prompt: "Short answer: " + w.prompt,
+              answer,
+            });
           }
           function resume(was, began) {
             s = was;

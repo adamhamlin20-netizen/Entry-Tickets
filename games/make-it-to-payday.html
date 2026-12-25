@@ -886,7 +886,7 @@
           function run(again) {
             save();
             s.last ? went(again) : plan();
-            Kit.clock.start(() => over(s.log.length < MONTHS * 3), t0);
+            Kit.clock.start(() => over(MONTHS * 3 - s.log.length), t0);
           }
           const board = (...kids) => {
             box.className = "board live";

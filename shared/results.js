@@ -11,6 +11,7 @@
      subject: 'US History', topic: 'Reconstruction',
      attempt: 1,                           // otherwise counted by EntryTicket.keep in unit.js
      score: { earned: 8, possible: 10 },   // otherwise counted from questions
+     unreached: 0,                         // questions the student never got to because time ran out. They count in possible
      startedAt: Date, finishedAt: Date,    // finishedAt is now if left out
      written: { prompt, answer, auto },     // auto: true when the game wrote it and not the student
      askClassWord: true,                   // false hides the class word box
@@ -18,7 +19,8 @@
    });
 
    Look: set --et-accent and --et-font in the page's CSS.
-   Nothing is sent or stored. The picture is drawn in the student's browser.
+   Nothing is sent. The picture is drawn in the student's browser. The tab keeps the results for a few minutes, without the name,
+   so a reload brings them back (keep in unit.js).
    The picture file also holds the results as text, which class-results.html reads. See "inside" below. */
 (function () {
   "use strict";
@@ -155,6 +157,8 @@
       }).length,
       possible: qs.length,
     };
+    var left = Math.max(0, Math.floor(+o.unreached) || 0);
+    s = { earned: s.earned, possible: s.possible + left };
     var missed = qs.filter(function (q) {
       return !q.ok;
     });
@@ -191,6 +195,7 @@
             " correct"
           : "",
       count: qs.length,
+      left: left,
       missed: missed,
       after: retried.length ? s.earned + fixed : null,
       second: !missed.length ? "" : retried.length ? fixed + " of " + retried.length + " right" : "Not taken",
@@ -212,6 +217,7 @@
         attempt: o.attempt || 0,
         earned: s.earned,
         possible: s.possible,
+        unreached: left,
         after: retried.length ? s.earned + fixed : null,
         questions: qs.map(function (q) {
           return {
@@ -247,8 +253,12 @@
     return !r.count
       ? "No questions answered"
       : !r.missed.length
-        ? "No questions missed"
-        : (r.after == null ? "Questions missed: " : "Missed on the first try: ") + r.missed.length;
+        ? r.left
+          ? "Answered " + r.count + ", missed none"
+          : "No questions missed"
+        : (r.after == null ? "Questions missed: " : "Missed on the first try: ") +
+          r.missed.length +
+          (r.left ? " of the " + r.count + " answered" : "");
   }
 
   /* Draws the results as one tall picture. Run once to measure, once to paint. */
@@ -352,6 +362,7 @@
         ["Finished", when(r.finishedAt)],
         ["Class word", r.word],
         ["Time taken", r.took],
+        ["Not reached", r.left ? r.left + " of " + r.possible + " questions, because time ran out" : ""],
         ["Review", r.review],
         ["Attempt", r.attempt ? String(r.attempt) : ""],
         ["Second try", r.second],
@@ -574,7 +585,7 @@
         .then(function (res) {
           if (shown) URL.revokeObjectURL(shown);
           shown = URL.createObjectURL(pic);
-          o.saved = true;
+          o.saved = Date.now();
           store();
           if (again) {
             again.textContent = "Play again";
@@ -598,6 +609,7 @@
               : "Look for " + file + " in your Downloads or Files.",
             "Go to this assignment in Canvas and start your submission.",
             "Choose File Upload, pick that file, and submit it.",
+            "Once Canvas shows it’s turned in, delete the file from your device.",
           ].forEach(function (s) {
             ol.appendChild(el("li", null, s));
           });
@@ -623,6 +635,20 @@
         });
     });
 
+    if (r.left)
+      form.before(
+        el(
+          "p",
+          null,
+          "Time ran out before you got to " +
+            r.left +
+            " of the " +
+            r.possible +
+            " questions, so " +
+            (r.left === 1 ? "that one" : "those") +
+            " didn’t earn points.",
+        ),
+      );
     body.appendChild(el("h3", null, missedTitle(r)));
     var ul = body.appendChild(el("ul"));
     r.missed.forEach(function (q) {

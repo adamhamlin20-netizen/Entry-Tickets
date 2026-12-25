@@ -290,7 +290,7 @@
             box.append(panel);
             over = false;
             owed ? reward() : onward();
-            if (!over) Kit.clock.start(() => end(log.length < qs.length), t0); // last, because a page that reloads after the time is up ends the game right here
+            if (!over) Kit.clock.start(() => end(qs.length - log.length), t0); // last, because a page that reloads after the time is up ends the game right here
           }
           function end(late) {
             over = true;

@@ -147,7 +147,8 @@
             box.append(panel);
             now ? ask(now) : (save(), choose());
             Kit.clock.start(() => {
-              Kit.finish(box, "Stepping Stones", pack, log, t0, begin, at < STEPS && asked < MAX);
+              const left = Math.min(STEPS - 1 - at, MAX - asked, pool.length); // the fewest that would get the frog across
+              Kit.finish(box, "Stepping Stones", pack, log, t0, begin, Math.max(0, left));
             }, t0);
           }
           function choose() {
