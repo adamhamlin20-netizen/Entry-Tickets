@@ -414,12 +414,15 @@
   }
 
   // Keeps a game's place, so a page that reloads carries on where it was. It is saved only in this browser tab, and never the student's name.
+  // Nothing stays longer than a student needs to download the results and turn them in. "until" says when it is erased.
   // It also counts how many times this device has started the same game today. How a game uses it: games/README.md, "Keeping a student's place"
   const nav = performance.getEntriesByType?.("navigation")[0]?.type,
     reloaded = nav === "reload" || nav === "back_forward" || !!document.wasDiscarded;
   const PLACE = "entry ticket " + location.pathname + location.search,
     PLAYS = "entry ticket plays",
-    MINUTE = 60000;
+    MINUTE = 60000,
+    LEFT_ALONE = 30 * MINUTE, // a game nobody is playing, or results nobody downloaded
+    DOWNLOADED = 10 * MINUTE; // time to find the file, or to download it again
   const stored = (where, key, value) => {
     try {
       const s = window[where];
@@ -428,6 +431,27 @@
       return null;
     }
   }; // some browsers block storage
+  const over = s => Date.now() >= (s.until || s.at + LEFT_ALONE);
+  let mine = null; // what this page saved last
+  // Runs when a page opens and every minute after that
+  function eraseOld() {
+    try {
+      for (const key of Object.keys(sessionStorage)) {
+        const s = key.startsWith("entry ticket /") && stored("sessionStorage", key);
+        if (s && over(s)) sessionStorage.removeItem(key);
+      }
+      const plays = stored("localStorage", PLAYS);
+      if (plays && plays.day !== new Date().toDateString()) localStorage.removeItem(PLAYS);
+    } catch {}
+    // Results still on the screen go too, name included, once they have been downloaded
+    if (mine?.results?.saved && over(mine)) {
+      mine = null;
+      location.reload();
+    }
+  }
+  eraseOld();
+  setInterval(eraseOld, MINUTE);
+  addEventListener("pageshow", e => e.persisted && eraseOld()); // the Back button can bring a page back as it was
   const keep = {
     attempt: 0,
     // Call when a game starts. Returns the start time
@@ -443,13 +467,17 @@
       return new Date();
     },
     save(state) {
-      stored("sessionStorage", PLACE, { ...state, t0: +state.t0, at: Date.now(), attempt: this.attempt, readings });
+      const at = Date.now(),
+        { saved, finishedAt } = state.results || {},
+        until = saved ? saved + DOWNLOADED : (finishedAt ? +new Date(finishedAt) : at) + LEFT_ALONE;
+      mine = { ...state, t0: +state.t0, at, until, attempt: this.attempt, readings };
+      stored("sessionStorage", PLACE, mine);
     },
     // What was saved, or null when there is nothing to go back to. Finished results come back only when the page reloads, not when someone opens the game again
     load() {
       const s = stored("sessionStorage", PLACE),
         now = Date.now();
-      if (!s || now - s.at > 30 * MINUTE || (!reloaded && (s.results || now - s.t0 > 6 * MINUTE))) return null;
+      if (!s || over(s) || (!reloaded && (s.results || now - s.t0 > 6 * MINUTE))) return null;
       this.attempt = s.attempt || 1;
       readings.push(...(s.readings || []).map(([a, b]) => [a, b || s.at]));
       return s;

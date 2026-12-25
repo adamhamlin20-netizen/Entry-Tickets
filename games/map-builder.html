@@ -280,7 +280,7 @@
             const left = rounds.reduce((n, x) => n + x.cards.length, 0) - log.length;
             watch.disconnect();
             rounds.forEach(x => x.close?.());
-            Kit.finish(box, "Map Builder", title, log, t0, begin, ranOut && left > 0);
+            Kit.finish(box, "Map Builder", title, log, t0, begin, ranOut && left);
           }
           // Scores the names a student tried in a round. A name left behind by skipping counts as missed; one cut off by the clock doesn't count
           function record(R, skipped) {

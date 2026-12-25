@@ -386,7 +386,14 @@
             out.push(d.word ? "Class word: “" + d.word + "”" : "No class word");
           if (mates.filter(x => r.who && x.who === r.who).length > 1) out.push("Turned in more than one result");
           if (r.late) out.push("Late on Canvas");
-          if (d.cut) out.push("Time ran out");
+          if (d.cut)
+            out.push(
+              d.left === null
+                ? "Time ran out, and the score leaves out the questions this student didn’t get to"
+                : d.left
+                  ? `Time ran out with ${d.left} of ${count(d.possible, "question")} not reached`
+                  : "Time ran out",
+            );
           if (d.attempt > 1) out.push("Attempt " + d.attempt);
           if (r.twice) out.push("Turned in twice, counted once");
           if (d.typed) out.push("You typed this score");

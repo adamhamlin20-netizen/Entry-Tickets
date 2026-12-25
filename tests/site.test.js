@@ -2,7 +2,8 @@
 const { test, before, after } = require("node:test"),
   assert = require("node:assert"),
   { start } = require("./browser.js"),
-  { SITE, COURSES } = require("./bank.js");
+  { units, answers, SITE, COURSES, GAMES } = require("./bank.js"),
+  { play, results } = require("./robot.js");
 let site;
 before(async () => (site = await start()));
 after(() => site.stop());
@@ -73,5 +74,98 @@ test("links to a unit, to topics and without review", async () => {
 test("a game opened without a class asks which one", async () => {
   const page = await visit("games/quick-check.html", "[role=dialog] a");
   assert.equal(await page.locator("[role=dialog] a").count(), COURSES.length);
+  await done(page);
+});
+
+// Plays the first few moves of a game, then lets minutes go by at once
+const NOON = "2027-01-11T12:00:00",
+  wait = (page, minutes) => page.clock.fastForward(minutes * 60000);
+async function someMoves(page, moves) {
+  let n = 0;
+  await play(page, answers(), {
+    accuracy: 1,
+    step() {
+      if (n++ === moves) throw new Error("enough");
+    },
+  }).catch(e => assert.equal(e.message, "enough"));
+}
+const RESULTS = "#et-name";
+async function runOut(page) {
+  for (let i = 0; i < 4 && !(await page.locator(RESULTS).count()); i++) {
+    await wait(page, 5.6);
+    const on = page.locator("#skip, #done, #ride, .go, #finish").filter({ visible: true }).first();
+    await page.waitForTimeout(400);
+    if (await on.count()) await on.click();
+    await page.waitForTimeout(450); // a second click right after the first is taken for a double tap
+  }
+  await page.locator(RESULTS).waitFor({ timeout: 5000 });
+}
+test("questions a student never got to count when time runs out", async () => {
+  for (const g of GAMES) {
+    const unit = units.find(({ bank }) =>
+        Object.entries(g.needs || {}).every(([k, n]) => bank[k].filter(x => !x.source || k === "sets").length >= n),
+      ),
+      address = g.page + (g.courses ? `?class=${g.courses[0]}` : `?unit=${unit.key}`),
+      page = await site.open(address, { now: NOON });
+    await someMoves(page, 5);
+    await runOut(page);
+    const got = await results(page);
+    assert.equal(got.possible, got.questions.length + got.unreached, address);
+    if (!/four-corners/.test(address)) assert.ok(got.unreached > 0, address + " says nothing was left");
+    await done(page);
+  }
+});
+
+// What the browser still keeps from games. The attempt count and settings are separate
+const kept = page =>
+  page.evaluate(() => Object.keys(sessionStorage).filter(k => k.startsWith("entry ticket /")).length);
+const QUICK = "games/quick-check.html?unit=us-history-6";
+test("a game and its results come back after a reload, and are erased when nobody needs them", async () => {
+  const page = await site.open(QUICK, { now: NOON });
+  // The test's clock hides whether a page was reloaded, so this says that it was
+  await page.addInitScript(() => Object.defineProperty(document, "wasDiscarded", { value: true }));
+  await someMoves(page, 5);
+  await page.evaluate(() => sessionStorage.setItem("entry ticket time", "1")); // other settings stay
+  const place = await page.locator(".count").innerText();
+  await page.reload();
+  await page.locator(".count").waitFor();
+  assert.equal(await page.locator(".count").innerText(), place);
+
+  await runOut(page);
+  await wait(page, 20); // not downloaded yet
+  await page.reload();
+  await page.locator(RESULTS).waitFor();
+  await page.waitForTimeout(450);
+  const got = await results(page);
+  assert.equal(got.attempt, 1);
+  await wait(page, 8);
+  await page.reload();
+  await page.locator(RESULTS).waitFor();
+  assert.equal(await page.locator(RESULTS).inputValue(), "");
+  await page.locator(RESULTS).fill("Ana Test");
+  await wait(page, 3); // more than 10 minutes since the download
+  await page.locator("#begin").waitFor();
+  assert.equal(await page.locator(RESULTS).count(), 0);
+  assert.equal(await kept(page), 0);
+  assert.equal(await page.evaluate(() => sessionStorage.getItem("entry ticket time")), "1");
+
+  // A second game the same day is attempt 2. Results nobody downloads go after 30 minutes, on any page
+  await someMoves(page, 5);
+  await runOut(page);
+  await page.goto(site.url + "index.html");
+  assert.equal(await kept(page), 1);
+  await wait(page, 31);
+  assert.equal(await kept(page), 0);
+  await page.goBack();
+  await page.locator("#begin").waitFor();
+  await someMoves(page, 5);
+  await runOut(page);
+  await page.waitForTimeout(450);
+  assert.equal((await results(page)).attempt, 3);
+
+  // The next day the count is gone as soon as any page opens
+  await wait(page, 24 * 60);
+  await page.goto(site.url + "index.html");
+  assert.equal(await page.evaluate(() => localStorage.getItem("entry ticket plays")), null);
   await done(page);
 });

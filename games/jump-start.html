@@ -296,7 +296,7 @@
         const FALLS_FOR_LIFT = 3; // falls in one stretch before the balloon is offered
 
         const HURRY = 4 * 60; // seconds. After this the balloon does the crossing, so only questions are left.
-        const LIMIT = 5.5 * 60; // seconds. The game ends here. Only answered questions are scored, and the ticket says time ran out.
+        const LIMIT = 5.5 * 60; // seconds. The game ends here. Questions not reached count as missed, and the ticket says how many.
 
         // ---------- The rooftops ----------
         // One stretch between two charging stations: [gap, how much higher, width, how it moves]. No width means a station roof.
@@ -662,6 +662,7 @@
                   subject: unit.courseName,
                   topic: unit.label + (cut ? " (time ran out)" : ""),
                   questions: answers,
+                  unreached: cut ? QUESTIONS.length - answers.length : 0,
                   startedAt: began,
                   finishedAt: new Date(),
                   onPlayAgain: again,

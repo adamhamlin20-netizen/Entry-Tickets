@@ -692,7 +692,7 @@
           function run(tried) {
             save();
             ask(tried);
-            Kit.clock.start(() => over(log.length < jobs.length), t0);
+            Kit.clock.start(() => over(jobs.length - log.length), t0);
           }
           function ask(tried) {
             // tried: a wrong first answer from before the page reloaded

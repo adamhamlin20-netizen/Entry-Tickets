@@ -1334,6 +1334,7 @@
                 secondAnswer: a.again?.said,
                 secondCorrect: a.again?.ok,
               })),
+              unreached: S.late ? S.deck.length - S.log.length : 0,
               written: GAME.writtenQuestion ? { prompt: GAME.writtenQuestion, answer: S.written } : undefined,
               onPlayAgain: begin,
             });

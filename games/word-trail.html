@@ -440,7 +440,7 @@ ${[
           function run() {
             save();
             board();
-            Kit.clock.start(() => end(true), t0);
+            Kit.clock.start(() => end(g.clues - g.log.length), t0);
           }
 
           function board() {

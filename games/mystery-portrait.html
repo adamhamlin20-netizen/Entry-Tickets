@@ -189,7 +189,7 @@ ${bust(120, "#7f98a5")}${bust(256, "#4d6472")}${bust(540, "#4d6472")}${bust(676,
           function run() {
             save();
             ask();
-            Kit.clock.start(() => end(log.length < list.length), t0);
+            Kit.clock.start(() => end(list.length - log.length), t0);
           }
           function ask() {
             const n = log.length,
