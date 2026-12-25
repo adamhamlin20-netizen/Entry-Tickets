@@ -21,6 +21,9 @@ Change its number in `content/current-units.txt`. The home page and the daily li
 ## AP review links
 `daily.html?class=us-history&ticket=ap` (or `human-geography`) opens a new review ticket each school day, drawn from every unit up to the class's current one. `shared/exam.js` holds each unit's share of the AP exam and gives units their turns. Every fourth day opens AP Practice instead of AP Review.
 
+## Extra time
+A weekly code gives a student a longer clock. See "Extra time" in [games/README.md](games/README.md).
+
 ## Maps
 Map Builder and Road Trip draw the maps in `shared/maps/`, made by `tools/build-maps.js` from US Census Bureau and Natural Earth outlines, both public domain. The regions and the places in them are in `tools/map-regions.js`. The earlier US maps are in `tools/history-maps.js`, each showing the end of its year. Borders on rivers and mountain crests are close, not exact, and the 1803 map uses the line with New Spain that was only settled in 1819.
 

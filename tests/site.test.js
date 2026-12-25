@@ -3,7 +3,8 @@ const { test, before, after } = require("node:test"),
   assert = require("node:assert"),
   { start } = require("./browser.js"),
   { units, answers, SITE, COURSES, GAMES } = require("./bank.js"),
-  { play, results } = require("./robot.js");
+  { play, results } = require("./robot.js"),
+  ExtraTime = require("../shared/extra-time.js");
 let site;
 before(async () => (site = await start()));
 after(() => site.stop());
@@ -77,6 +78,38 @@ test("a game opened without a class asks which one", async () => {
   await done(page);
 });
 
+test("a code gives extra time", async () => {
+  const seconds = 270 * SITE.extraTime,
+    page = await visit("games/quick-check.html?unit=us-history-6", "more-time button", { now: "2027-01-13T18:00:00Z" }),
+    code = await ExtraTime.scramble("sample", "2027-01-11"),
+    use = async text => {
+      await page.getByLabel("This week’s code").fill(text);
+      await page.getByRole("button", { name: "Use code" }).click();
+    },
+    left = async () => {
+      const [m, s] = (await page.locator("#clock").innerText()).split(/[: ]/);
+      return m * 60 + +s;
+    };
+  await page.route("**/extra-time.txt", r => r.fulfill({ body: `Codes\n2027-01-04 abc\n2027-01-11 ${code}\n` }));
+  await page.getByRole("button", { name: "Have a code for more time?" }).click();
+  await use("simple");
+  await page.getByText("not this week’s code").waitFor();
+  await use("AB1 Sample");
+  await page.getByText("Your clock is longer").waitFor();
+  await page.locator("#begin").click();
+  assert.ok(Math.abs((await left()) - seconds) < 5);
+  await page.reload(); // the tab remembers it
+  await page.locator("#clock:not(:empty)").waitFor();
+  assert.ok(Math.abs((await left()) - seconds) < 15);
+  await done(page);
+});
+test("without a code the clock is the usual length", async () => {
+  const page = await visit("games/quick-check.html?unit=us-history-6", "more-time button");
+  await page.locator("#begin").click();
+  assert.match(await page.locator("#clock").innerText(), /4:(30|2\d) left/);
+  await done(page);
+});
+
 // Plays the first few moves of a game, then lets minutes go by at once
 const NOON = "2027-01-11T12:00:00",
   wait = (page, minutes) => page.clock.fastForward(minutes * 60000);
@@ -125,7 +158,7 @@ test("a game and its results come back after a reload, and are erased when nobod
   // The test's clock hides whether a page was reloaded, so this says that it was
   await page.addInitScript(() => Object.defineProperty(document, "wasDiscarded", { value: true }));
   await someMoves(page, 5);
-  await page.evaluate(() => sessionStorage.setItem("entry ticket time", "1")); // other settings stay
+  await page.evaluate(() => sessionStorage.setItem("entry ticket other", "1")); // other settings stay
   const place = await page.locator(".count").innerText();
   await page.reload();
   await page.locator(".count").waitFor();
@@ -147,7 +180,7 @@ test("a game and its results come back after a reload, and are erased when nobod
   await page.locator("#begin").waitFor();
   assert.equal(await page.locator(RESULTS).count(), 0);
   assert.equal(await kept(page), 0);
-  assert.equal(await page.evaluate(() => sessionStorage.getItem("entry ticket time")), "1");
+  assert.equal(await page.evaluate(() => sessionStorage.getItem("entry ticket other")), "1");
 
   // A second game the same day is attempt 2. Results nobody downloads go after 30 minutes, on any page
   await someMoves(page, 5);

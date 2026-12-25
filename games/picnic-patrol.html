@@ -498,7 +498,7 @@
                   ? "Watch your helpers work."
                   : "You have no helpers yet, so they will walk right in.",
               });
-            let fast = EntryTicket.played(t0) / 1000 > HURRY ? 2.2 : 1;
+            let fast = EntryTicket.played(t0) / 1000 > EntryTicket.limit(HURRY) ? 2.2 : 1;
             const speed = el("button", {
               className: "fast",
               id: "speed",

@@ -37,7 +37,7 @@ const Kit = {
   say(box, head, why) {
     box.replaceChildren(Kit.el("b", { textContent: head }), why || "");
   },
-  /* Play ends within LIMIT seconds, and any second try soon after. When time runs out, stop() is called and should show the results.
+  /* Play ends within LIMIT seconds, or longer with extra time, and any second try soon after. When time runs out, stop() is called and should show the results.
      The questions they never got to count as missed, and the ticket says how many there were. */
   LIMIT: 270,
   clock: {
@@ -46,8 +46,8 @@ const Kit = {
       const began = +t0,
         face = Kit.$("#clock");
       const tick = () => {
-        const s = Math.max(0, Math.ceil(Kit.LIMIT - EntryTicket.played(began) / 1000));
-        face.textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0") + " left";
+        const s = Math.max(0, Math.ceil(EntryTicket.limit(Kit.LIMIT) - EntryTicket.played(began) / 1000));
+        face.textContent = EntryTicket.clock(s) + " left";
         face.classList.toggle("low", s <= 60);
         if (!s) {
           this.stop();
@@ -83,6 +83,7 @@ const Kit = {
         { className: "pad" },
         Kit.el("h1", { textContent: title }),
         Kit.el("ol", {}, ...steps.map(s => Kit.el("li", { textContent: s }))),
+        Kit.el("more-time"),
         go,
       ),
     );

@@ -781,6 +781,7 @@
             </ol>
           </div>
         </div>
+        <div class="wrap"><more-time></more-time></div>
         <div class="wrap startrow"><button class="go" id="begin" disabled>Start the game</button></div>
       </section>
 
@@ -880,6 +881,7 @@
         };
         const LAST_TICKET_AFTER = 200000; // milliseconds. After this no new tickets, only second tries
         const LAST_RETRY_AFTER = 240000; // after four minutes the game moves on to the written question
+        const limit = EntryTicket.limit; // longer for a student with extra time
         let timer;
         const moving = () => (S.movedAt ? Math.min(6000, Date.now() - S.movedAt) : 0);
         // Time the student has had for tickets. The clock stands still while the crane works, so watching it costs nobody a car
@@ -936,8 +938,8 @@
         // Shows the time left for tickets, and moves on when it is gone
         function tick() {
           if (S.view !== "play") return clearInterval(timer);
-          const s = Math.max(0, Math.ceil((LAST_RETRY_AFTER - used()) / 1000));
-          $("clock").textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0") + " left";
+          const s = Math.max(0, Math.ceil((limit(LAST_RETRY_AFTER) - used()) / 1000));
+          $("clock").textContent = EntryTicket.clock(s) + " left";
           if (!s) {
             if (!S.second && (!S.placed || S.n + 1 < S.deck.length)) S.late = true;
             if (!S.placed || S.n + 1 < S.deck.length || (!S.second && S.missed.length)) S.timeUp = true;
@@ -975,7 +977,7 @@
           } else if (S.second) settle(c);
           S.placed = true;
           S.ok = ok;
-          if (used() > (S.second ? LAST_RETRY_AFTER : LAST_TICKET_AFTER)) {
+          if (used() > limit(S.second ? LAST_RETRY_AFTER : LAST_TICKET_AFTER)) {
             if (!S.second && S.n + 1 < S.deck.length) S.late = true;
             S.deck.length = S.n + 1;
           }
@@ -1021,7 +1023,7 @@
           if (S.busy) return;
           S.n++;
           S.placed = false;
-          if (S.n >= S.deck.length && !S.second && S.missed.length && used() < LAST_RETRY_AFTER) {
+          if (S.n >= S.deck.length && !S.second && S.missed.length && used() < limit(LAST_RETRY_AFTER)) {
             S.second = true;
             S.deck = S.missed.map(m => m.i);
             S.n = 0;
@@ -1065,7 +1067,7 @@
             .forEach(a => a.cancel());
           document.querySelectorAll(".star").forEach(e => e.remove());
           $("ticket").innerHTML = S.placed
-            ? `<div role="status"><p class="verdict">${S.ok ? "Correct! It was " + when(c) + "." : S.second ? "Not quite. It was " + when(c) + "." : "Not quite."}</p><p class="why">${S.ok || S.second ? esc(e.why || "") : used() < LAST_RETRY_AFTER ? "You’ll get another shot at this car at the end." : ""}</p></div><button class="go" id="next">${S.n + 1 < T || (!S.second && S.missed.length) ? "Next car" : "Finish the line"}</button>`
+            ? `<div role="status"><p class="verdict">${S.ok ? "Correct! It was " + when(c) + "." : S.second ? "Not quite. It was " + when(c) + "." : "Not quite."}</p><p class="why">${S.ok || S.second ? esc(e.why || "") : used() < limit(LAST_RETRY_AFTER) ? "You’ll get another shot at this car at the end." : ""}</p></div><button class="go" id="next">${S.n + 1 < T || (!S.second && S.missed.length) ? "Next car" : "Finish the line"}</button>`
             : `<div><small>${S.second ? "Second try. " : ""}Where does this car go?</small><p class="verdict">Tap a + on the train</p></div>`;
           const off = S.placed && S.line.includes(c); // the crane has let go of the car
           $("thead").textContent = e.event;
