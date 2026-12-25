@@ -67,7 +67,7 @@ No game may take a student longer than 5 to 6 minutes, results screen included. 
 The clock pauses while read aloud is speaking, for up to 2 extra minutes in a game. So measure play time with `EntryTicket.played(startedAt)`, in milliseconds, not with `Date.now()`.
 
 ## Keeping a student's place
-If the page reloads during a game, the game carries on where it was and the clock keeps its start time. `EntryTicket.keep` in `shared/unit.js` does this. It saves to the browser tab only, never a student's name, and works without saving where a school blocks storage.
+If the page reloads during a game, the game carries on where it was and the clock keeps its start time. `EntryTicket.keep` in `shared/unit.js` does this. It saves to the browser tab only, never a student's name, and works without saving where a school blocks storage. A game left alone is erased after 30 minutes, results 30 minutes after the game ends, and downloaded results after 10 minutes. The times are `LEFT_ALONE` and `DOWNLOADED`.
 
 - Games on `games/kit.js`: `t0 = EntryTicket.keep.begin()` when play starts, `Kit.save(state, t0)` after each answer, `Kit.clock.start(stop, t0)`, and `Kit.open(box, { intro, begin, resume })` in place of showing the opening screen. `state` must be plain data that `JSON.stringify` can copy. `Kit.finish` and `showResults` save the second try and the results themselves.
 - Other games use `keep.begin()`, `keep.save({ t0, game })` and `keep.load()` directly. `games/four-corners.html` is an example.

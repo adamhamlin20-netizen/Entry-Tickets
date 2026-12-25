@@ -322,9 +322,8 @@ ${[
           function run(back) {
             round(back);
             Kit.clock.start(() => {
-              const over = log.length === rounds.flat().length;
               if (!$("#next:not([hidden])", box)) record(rounds[r]);
-              Kit.finish(box, "Switchboard", pack, log, t0, begin, !over);
+              Kit.finish(box, "Switchboard", pack, log, t0, begin, rounds.flat().length - log.length);
             }, t0);
           }
           function record(list) {

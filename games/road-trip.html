@@ -135,7 +135,7 @@
           }
           function end(ranOut) {
             watch.disconnect();
-            Kit.finish(box, "Road Trip", title, log, t0, begin, ranOut && log.length < total);
+            Kit.finish(box, "Road Trip", title, log, t0, begin, ranOut && total - log.length);
           }
 
           function trip(now) {

@@ -604,7 +604,7 @@ ${STARS.map(([x, y], i) => `<path class="star${i < lit ? " on" : ""}" fill="#fff
               s.log,
               t0,
               begin,
-              ranOut && !s.over,
+              ranOut && s.rounds.reduce((n, g) => n + g.items.length, 0) - s.log.length, // each chart has a question in place of its first item
               s.log.length ? { auto: true, prompt: "Longest streak", answer: s.best + " right in a row" } : undefined,
             );
           }

@@ -320,7 +320,7 @@ ${COLORS.map((c, i) => {
             ask();
             Kit.clock.start(() => {
               document.removeEventListener("keydown", keyed);
-              Kit.finish(box, "Sorting Office", pack, log, t0, begin, log.length < jobs.length);
+              Kit.finish(box, "Sorting Office", pack, log, t0, begin, jobs.length - log.length);
             }, t0);
           }
           // The bin is given away by a miss, so the second try asks for the reason. Wrong choices are reasons for the other bins.
