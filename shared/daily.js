@@ -1,21 +1,13 @@
 // Works out the daily ticket. Everyone in a class gets the same game on a given school day.
 // The page opens the game with a set number, and loadUnit in unit.js uses that numbered set of the unit's questions.
 {
-  const { unitGames, skillGames, query, content } = EntryTicket.site,
+  const { unitGames, skillGames, query, content, today } = EntryTicket.site,
     DAY = 864e5;
   const START = Date.parse(SITE.start);
   const SKILLS_FROM = Date.parse(SITE.skillsFrom) - 4 * DAY; // the Monday of that week
   const name = g => g.page.replace(/^.*\/|\.html$/g, ""),
     place = g => (DAILY.order.indexOf(name(g)) + 99) % 99; // games not listed go last
 
-  // Today as "2026-12-22", whatever the device's own time zone is
-  const today = () =>
-    new Intl.DateTimeFormat("en-CA", {
-      timeZone: SITE.timeZone,
-      year: "numeric",
-      month: "2-digit",
-      day: "2-digit",
-    }).format(new Date());
   const valid = d => /^\d{4}-\d\d-\d\d$/.test(d || "") && !isNaN(Date.parse(d));
   // School days since a Monday. Saturday and Sunday keep Friday's ticket.
   function schoolDay(date, from = START) {

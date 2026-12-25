@@ -33,7 +33,8 @@
     const box = typeof container === "string" ? document.querySelector(container) : container;
     const list = questions.filter(q => !q.correct && q.retry && !q.secondAnswer),
       began = new Date(startedAt);
-    const left = () => Math.max(0, Math.ceil(TICKET_LIMIT - window.EntryTicket.played(began) / 1000));
+    const left = () =>
+      Math.max(0, Math.ceil(window.EntryTicket.limit(TICKET_LIMIT) - window.EntryTicket.played(began) / 1000));
     if (!list.length || left() < LEAST) return Promise.resolve(questions);
     return new Promise(finish => {
       let n = 0,
@@ -48,7 +49,7 @@
       }; // an enlarged picture may be open when time runs out
       const tick = () => {
         const s = left();
-        time.textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0") + " left";
+        time.textContent = window.EntryTicket.clock(s) + " left";
         if (!s) done();
       };
       function ask() {

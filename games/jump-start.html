@@ -298,6 +298,8 @@
         const HURRY = 4 * 60; // seconds. After this the balloon does the crossing, so only questions are left.
         const LIMIT = 5.5 * 60; // seconds. The game ends here. Only answered questions are scored, and the ticket says time ran out.
 
+        const limit = EntryTicket.limit; // longer for a student with extra time
+
         // ---------- The rooftops ----------
         // One stretch between two charging stations: [gap, how much higher, width, how it moves]. No width means a station roof.
         const PAD = 310,
@@ -473,8 +475,9 @@
           panel(`<h1 tabindex="-1">Jump Start</h1>
     <p>Your robot’s battery is dead. Every jump uses one charge, and you earn more by answering questions.</p>
     <p>If you get a question right on the first try, you earn <strong>${FIRST_TRY} jumps</strong>. If it takes you more tries, you still get <strong>${LATER_TRY}</strong>. To reach the light bulbs, press jump again while you’re in the air.</p>
-    <p>You have five and a half minutes.</p>
+    <p>You have <span data-seconds="${LIMIT}">${EntryTicket.clock(limit(LIMIT))}</span> on the clock.</p>
     <p>${touch ? "Use the buttons at the bottom to move and jump." : "Move with the arrow keys or A and D. Jump with the space bar."}</p>
+    <more-time></more-time>
     <button class="main" id="go">Start</button>
     <p class="small" style="margin:14px 0 0">If you can’t play a jumping game, that’s fine. Do <a id="plain">Quick Check</a> instead. It has the same kind of questions.</p>`);
           $("plain").href = "quick-check.html" + location.search;
@@ -681,7 +684,7 @@
           const stuck = state === "run" && bot.on && roofs.indexOf(bot.on) < target().roof;
           const bonus = stuck && energy === 0,
             lift = stuck && falls >= FALLS_FOR_LIFT;
-          const secs = Math.max(0, Math.ceil(LIMIT - clock)),
+          const secs = Math.max(0, Math.ceil(limit(LIMIT) - clock)),
             k = [energy, next, bonus, lift, secs].join();
           if (k === shown) return;
           shown = k;
@@ -692,8 +695,7 @@
             { length: Math.max(5, Math.min(energy, 10)) },
             (_, i) => `<i class="${i < energy ? "on" : ""}"></i>`,
           ).join("");
-          $("where").innerHTML =
-            `<span>Answered </span>${next} of ${QUESTIONS.length} · ${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, "0")}`;
+          $("where").innerHTML = `<span>Answered </span>${next} of ${QUESTIONS.length} · ${EntryTicket.clock(secs)}`;
           if (bonus && $("bonus").hidden) $("live").textContent = "Out of jumps. Answer a bonus question to earn more.";
           $("bonus").textContent =
             `Out of jumps. Answer a bonus question${document.body.classList.contains("touch") ? "" : " (E)"}`;
@@ -935,7 +937,7 @@
             letGo();
             $("live").textContent = "You fell. Back on the last roof.";
           }
-          if (b.on && clock > HURRY && roofs.indexOf(b.on) < target().roof) {
+          if (b.on && clock > limit(HURRY) && roofs.indexOf(b.on) < target().roof) {
             ride();
             return;
           }
@@ -1213,7 +1215,7 @@
           if (!bot || $("stage").hidden) return;
           if (began && state !== "end" && state !== "wait") {
             clock = EntryTicket.played(began) / 1000;
-            if (clock >= LIMIT) timeUp();
+            if (clock >= limit(LIMIT)) timeUp();
           }
           if (!box.open) {
             left += dt;

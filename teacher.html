@@ -278,6 +278,23 @@
         <h3>Unit numbers</h3>
         <div id="numbers"></div>
       </details>
+      <details class="box" id="time">
+        <summary>Give a student more time</summary>
+        <ol>
+          <li>Give the student this week’s code. It isn’t on this page, because anyone can open this page.</li>
+          <li>Before they start a game, they choose “Have a code for more time?” and type it in.</li>
+        </ol>
+        <p>
+          The game’s clock then runs <b id="longer"></b> times as long. It stays on for the games they play in that
+          browser tab, and turns off when the tab closes or half an hour after their last game started. The code changes
+          every Monday.
+        </p>
+        <p style="margin-top: 10px">
+          The results never say a student had a code. They do show how long the game took. To change how much time a
+          code gives, edit <code style="display: inline">extraTime</code> in
+          <a data-edit="content/courses.js">the settings</a>.
+        </p>
+      </details>
       <details class="box" id="edit">
         <summary>Edit the questions</summary>
         <p>
@@ -529,6 +546,7 @@
         const editor = file => SITE.repository + "/edit/main/" + file,
           shortName = u => u.name.replace(/^(Unit|Period) \d+: /, "");
         for (const a of document.querySelectorAll("a[data-edit]")) a.href = editor(a.dataset.edit);
+        $("longer").textContent = SITE.extraTime;
         $("guide").href = SITE.repository + "/tree/main/content#readme";
         $("files").innerHTML = COURSES.map(
           c =>

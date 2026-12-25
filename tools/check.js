@@ -17,6 +17,17 @@ const problem = text => {
 const now = Bank.currentUnits(read("current-units.txt"), COURSES);
 for (const c of COURSES) if (!now[c.id]) problem(`current-units.txt: ${c.name} needs a unit number`);
 
+const lastWeek = /.*(\d{4}-\d\d-\d\d) \w+\s*$/.exec(
+  fs.readFileSync(path.join(__dirname, "../shared/extra-time.txt"), "utf8"),
+)?.[1];
+if (!lastWeek) problem("shared/extra-time.txt has no codes");
+else if (Date.parse(lastWeek) - Date.now() < 60 * 864e5) {
+  tips++;
+  console.log(
+    `tip  shared/extra-time.txt: the last week with a code is ${lastWeek}. Make more with tools/extra-time.js`,
+  );
+}
+
 const used = { sources: new Set(["README.md"]), portraits: new Set(["README.md"]) },
   counts = [["file", ...Bank.LISTS]];
 for (const c of COURSES) {

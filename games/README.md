@@ -62,9 +62,18 @@ EntryTicket.loadUnit({ needs: { questions: 5 } }).then(unit => {
 - **Topics:** give each line of the results the question's `topic`, which `Kit.answer` does. Class results groups scores by it.
 
 ## Game length
-No game may take a student longer than 5 to 6 minutes, results screen included. Choose the number of items with that in mind, and have the game end early for a slow player, scoring only what they answered.
+No game may take a student longer than 5 to 6 minutes, results screen included, unless they have a code for extra time. Choose the number of items with that in mind, and have the game end early for a slow player, scoring only what they answered.
 
 The clock pauses while read aloud is speaking, for up to 2 extra minutes in a game. So measure play time with `EntryTicket.played(startedAt)`, in milliseconds, not with `Date.now()`.
+
+## Extra time
+A student who types this week's code on a game's opening screen gets a longer clock, `SITE.extraTime` in `content/courses.js` times as long.
+
+- Put `<more-time></more-time>` just above the start button. `Kit.intro` does this. `shared/extra-time.js` fills it in.
+- Pass every time limit through `EntryTicket.limit(270)`, at the moment you check it. `Kit.clock` and the second try do this. It gives the same number back for everyone else.
+- When the opening screen says how long the game is, write it as `<span data-seconds="270">${EntryTicket.clock(EntryTicket.limit(270))}</span>`, so it changes when a code is used.
+- Never show or save in the results that a student had extra time.
+- The codes: `shared/extra-time.txt` has a scrambled one for each week, made by `node tools/extra-time.js codes.txt`. Keep the readable list out of this repository. Anyone can read these files, and the check runs on the student's device, so a code stops casual sharing and nothing stronger.
 
 ## Keeping a student's place
 If the page reloads during a game, the game carries on where it was and the clock keeps its start time. `EntryTicket.keep` in `shared/unit.js` does this. It saves to the browser tab only, never a student's name, and works without saving where a school blocks storage.

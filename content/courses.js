@@ -8,6 +8,7 @@ const SITE = {
   timeZone: "America/Denver", // decides when the daily ticket changes
   start: "2026-08-03", // the Monday that daily tickets count from. Changing it changes every day's ticket
   skillsFrom: "2027-01-08", // the first Friday with a skills game. Then it's every other Friday
+  extraTime: 1.5, // how much longer a game's clock gets with a code for extra time. 1.5 is time and a half, 2 is double time
 };
 
 // Each class has:

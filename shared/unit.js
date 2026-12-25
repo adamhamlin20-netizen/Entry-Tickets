@@ -280,9 +280,10 @@
       return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
     };
   }
-  // The read aloud and sound buttons
+  // The read aloud and sound buttons, and the box for an extra time code
   const buttons = () => {
     optional("read-aloud.js");
+    optional("extra-time.js");
     optional("sound.js");
   };
   // Skills games don't follow the unit, so they load no questions. The address says class=us-history, or a unit as usual.
@@ -413,6 +414,15 @@
     );
   }
 
+  // Today as "2026-12-22", whatever the device's own time zone is
+  const today = () =>
+    new Intl.DateTimeFormat("en-CA", {
+      timeZone: SITE.timeZone,
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+    }).format(new Date());
+
   // Keeps a game's place, so a page that reloads carries on where it was. It is saved only in this browser tab, and never the student's name.
   // It also counts how many times this device has started the same game today. How a game uses it: games/README.md, "Keeping a student's place"
   const nav = performance.getEntriesByType?.("navigation")[0]?.type,
@@ -428,6 +438,23 @@
       return null;
     }
   }; // some browsers block storage
+  // Extra time. moreTime() says whether it is on, and moreTime(true) turns it on. It lasts until the tab closes, or half an hour
+  // after the last game started, so the next student on a shared computer doesn't get it. The codes are in extra-time.js.
+  const LONGER = "entry ticket time",
+    since = stored("sessionStorage", LONGER);
+  let longer = !!since && Date.now() - since < 30 * MINUTE;
+  function moreTime(on) {
+    if (on) {
+      longer = true;
+      stored("sessionStorage", LONGER, Date.now());
+    }
+    return longer;
+  }
+  // A time limit, in seconds or milliseconds, made longer for a student with extra time. Every limit in a game goes through this
+  const limit = time => (longer ? Math.round(time * SITE.extraTime) : time);
+  // 270 to "4:30"
+  const clock = seconds => Math.floor(seconds / 60) + ":" + String(seconds % 60).padStart(2, "0");
+
   const keep = {
     attempt: 0,
     // Call when a game starts. Returns the start time
@@ -440,6 +467,7 @@
         n = (old?.day === day && old.n) || {};
       this.attempt = n[game] = Math.max(this.attempt, +n[game] || 0) + 1;
       stored("localStorage", PLAYS, { day, n });
+      if (longer) moreTime(true);
       return new Date();
     },
     save(state) {
@@ -449,7 +477,7 @@
     load() {
       const s = stored("sessionStorage", PLACE),
         now = Date.now();
-      if (!s || now - s.at > 30 * MINUTE || (!reloaded && (s.results || now - s.t0 > 6 * MINUTE))) return null;
+      if (!s || now - s.at > 30 * MINUTE || (!reloaded && (s.results || now - s.t0 > limit(6 * MINUTE)))) return null;
       this.attempt = s.attempt || 1;
       readings.push(...(s.readings || []).map(([a, b]) => [a, b || s.at]));
       return s;
@@ -465,6 +493,9 @@
     esc,
     mix,
     played,
+    limit,
+    clock,
+    moreTime,
     readings,
     keep,
     site: {
@@ -477,6 +508,7 @@
       unitGames,
       skillGames,
       currentUnits,
+      today,
       slice,
       setNumber,
       screen,
